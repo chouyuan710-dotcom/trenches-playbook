@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 784" width="760" height="784" role="img" aria-label="Every trade passes four gates before money moves" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+<rect width="760" height="784" fill="#ffffff"/>
+<defs><marker id="gate-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker></defs>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">Every trade passes four gates before money moves</text>
+<text x="24" y="52" font-size="11.5" fill="#57606a">Fail any gate and the idea goes to the archive, not into your wallet</text>
+<rect x="124" y="232" width="392" height="360" rx="8" fill="#eef2f8"/>
+<text x="140" y="254" font-size="11.5" font-weight="600" fill="#57606a">THE FOUR GATES</text>
+<g fill="none" stroke="#8c959f" stroke-width="1.25">
+<path d="M320 132V160" marker-end="url(#gate-arrow)"/>
+<path d="M320 216V268" marker-end="url(#gate-arrow)"/>
+<path d="M320 324V352" marker-end="url(#gate-arrow)"/>
+<path d="M320 408V436" marker-end="url(#gate-arrow)"/>
+<path d="M320 492V520" marker-end="url(#gate-arrow)"/>
+<path d="M320 576V620" marker-end="url(#gate-arrow)"/>
+<path d="M320 676V704" marker-end="url(#gate-arrow)"/>
+<path d="M500 296H560" marker-end="url(#gate-arrow)"/>
+<path d="M500 380H560" marker-end="url(#gate-arrow)"/>
+<path d="M500 464H560" marker-end="url(#gate-arrow)"/>
+<path d="M500 548H560" marker-end="url(#gate-arrow)"/>
+<path d="M140 732H60V104H140" marker-end="url(#gate-arrow)"/>
+</g>
+<rect x="140" y="76" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="100" text-anchor="middle" font-weight="600" fill="#1f2328">Big forces in the next 72 hours</text>
+<text x="320" y="116" text-anchor="middle" font-size="11.5" fill="#57606a">Politics, products, chains, listings, AI, culture</text>
+<rect x="140" y="160" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="184" text-anchor="middle" font-weight="600" fill="#1f2328">Discovery funnel</text>
+<text x="320" y="200" text-anchor="middle" font-size="11.5" fill="#57606a">5 forces → 3 objects each → 1–3 CAs → max 3 to act</text>
+<rect x="140" y="268" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="292" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 1 · Trade type</text>
+<text x="320" y="308" text-anchor="middle" font-size="11.5" fill="#57606a">Speed, second wave, info gap, leader, event or cult?</text>
+<rect x="140" y="352" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="376" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 2 · Evidence</text>
+<text x="320" y="392" text-anchor="middle" font-size="11.5" fill="#57606a">Thesis card full, score 13+/20, safety check passed</text>
+<rect x="140" y="436" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="460" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 3 · Maximum loss</text>
+<text x="320" y="476" text-anchor="middle" font-size="11.5" fill="#57606a">Size = smallest of portfolio, trade, liquidity caps</text>
+<rect x="140" y="520" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="544" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 4 · Exit path</text>
+<text x="320" y="560" text-anchor="middle" font-size="11.5" fill="#57606a">Risk, pay-yourself and attention exits written?</text>
+<rect x="140" y="620" width="360" height="56" rx="8" fill="#2f6fde" fill-opacity="0.12" stroke="#2f6fde" stroke-width="2"/>
+<text x="320" y="644" text-anchor="middle" font-weight="600" fill="#1f2328">Execute: money moves only here</text>
+<text x="320" y="660" text-anchor="middle" font-size="11.5" fill="#1f2328">Probe first; add only on new evidence</text>
+<rect x="140" y="704" width="360" height="56" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
+<text x="320" y="728" text-anchor="middle" font-weight="600" fill="#1f2328">Exit, journal and classify</text>
+<text x="320" y="744" text-anchor="middle" font-size="11.5" fill="#57606a">Sell by the three exit lines, then review the trade</text>
+<rect x="560" y="268" width="176" height="308" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25" stroke-dasharray="4 4"/>
+<text x="648" y="416" text-anchor="middle" font-weight="600" fill="#1f2328">Archive: no trade</text>
+<text x="648" y="436" text-anchor="middle" font-size="11.5" fill="#57606a">Log which gate failed</text>
+<text x="648" y="452" text-anchor="middle" font-size="11.5" fill="#57606a">Review misses weekly</text>
+<text x="530" y="288" text-anchor="middle" font-size="11.5" fill="#57606a">no</text>
+<text x="530" y="372" text-anchor="middle" font-size="11.5" fill="#57606a">no</text>
+<text x="530" y="456" text-anchor="middle" font-size="11.5" fill="#57606a">no</text>
+<text x="530" y="540" text-anchor="middle" font-size="11.5" fill="#57606a">no</text>
+<text x="328" y="342" font-size="11.5" fill="#57606a">yes</text>
+<text x="328" y="426" font-size="11.5" fill="#57606a">yes</text>
+<text x="328" y="510" font-size="11.5" fill="#57606a">yes</text>
+<text x="328" y="602" font-size="11.5" fill="#57606a">yes</text>
+<text x="68" y="176" font-size="11.5" fill="#57606a">Lessons</text>
+<text x="68" y="192" font-size="11.5" fill="#57606a">update</text>
+<text x="68" y="208" font-size="11.5" fill="#57606a">the rules</text>
+</svg>

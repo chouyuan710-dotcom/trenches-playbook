@@ -50,7 +50,7 @@ Meme coins can go to zero within minutes. Contracts, liquidity, permissions, MEV
 
 ## At a glance: the four gates
 
-&#91;embedded content: trade pipeline · 4 gates, 1 archive, 1 feedback loop\]
+![Every trade passes four gates before money moves: big forces, discovery funnel, four gates (trade type, evidence, maximum loss, exit path), execute, then exit and journal; failures go to the archive and lessons feed back into the rules](images/trade-pipeline.svg)
 
 Read it top to bottom: an idea reaches your wallet only after it survives the discovery funnel and all four gates. Anything that fails goes to the archive and the weekly miss review, and every closed trade feeds lessons back into your rules and alerts.
 

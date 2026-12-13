@@ -1274,3 +1274,7 @@ Most traders lose for five reasons: they size too big, so one rug erases a week;
 - [0xN10N (@0xN10N) on X](https://x.com/0xN10N) — method reconstructed from the encyclopedia's summary of public recaps.
 
 * English auto-captions of 22 recent *in the trenches* videos, downloaded and read in full on 2026-12-02 (Ep 81–82, Ep 84, Ep 86–87, Ep 89–91, Ep 94 and Ep 96–107, with Ep 100 skimmed, plus the Brian Shannon special). Timestamped notes behind every claim are available on request.
+
+### E. Smart money follow list
+
+The wallets I follow for alerts are in [`smart-money/`](smart-money/): 2,127 addresses, 966 on EVM and 1,161 on Solana. Each one has my label and group (车头 lead wallets, 默认 default, Kol). Use them as discovery signals for Part II (chapter 13, holder and wallet analysis), not as buy signals. Recheck a wallet's recent trades before you trust it.

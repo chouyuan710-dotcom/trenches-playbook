@@ -245,3 +245,11 @@ The whole research on one image (2160 × 2700 PNG), ready to save and share:
 ![OPENFACE deep analysis — one-page summary](img/2026-12-13-openface-summary.png)
 
 [Open the full-size image](img/2026-12-13-openface-summary.png)
+
+### 一页总结（中文版）
+
+Same content in Chinese (2160 × 2700 PNG):
+
+![OPENFACE 深度分析 — 一页总结（中文）](img/2026-12-13-openface-summary-zh.png)
+
+[打开原尺寸图片](img/2026-12-13-openface-summary-zh.png)

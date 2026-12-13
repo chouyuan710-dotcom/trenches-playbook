@@ -235,3 +235,13 @@ The book's rule still applies: a good cause is not a bid. The fee link makes thi
 4. Check the WSOL balance of `8ucCU7tG…`. That is the fee waiting for OpenFace.
 
 Sources: Solana mainnet RPC, the pump.fun program IDLs and docs (`pump-fun/pump-public-docs`), DexScreener and GeckoTerminal APIs, and the GitHub repos `openface-ai/openface` and `openface-ai/.github`. The raw evidence is in [`data/2026-12-13-openface-onchain.json`](data/2026-12-13-openface-onchain.json).
+
+---
+
+## One-page summary
+
+The whole research on one image (2160 × 2700 PNG), ready to save and share:
+
+![OPENFACE deep analysis — one-page summary](img/2026-12-13-openface-summary.png)
+
+[Open the full-size image](img/2026-12-13-openface-summary.png)

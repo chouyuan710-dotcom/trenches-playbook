@@ -1,0 +1,177 @@
+{
+ "TA": [
+  {
+   "name": "开兴果稳盘7",
+   "wallet": "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1",
+   "pct": 2.981,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "",
+   "wallet": "DfMxre4cKmvogbLrPigxmibVTTQDuzjdXojWzjCXXhzj",
+   "pct": 2.589,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "float庄4最终DCTY9",
+   "wallet": "8k1sAmVUjzaZkxqexeYkCPphjcQobYugQeGmCyvKtHNG",
+   "pct": 2.0,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "矮子阴谋1remus出货1",
+   "wallet": "Dq2UkKj2bAWusWGDkuJsRRz52y3NQpYvmqgyhd8PkRzA",
+   "pct": 0.988,
+   "groups": [
+    "车头"
+   ]
+  },
+  {
+   "name": "dacity5",
+   "wallet": "GAsnqm4XkNkPVgrAofNQ65jWf8f3tKCLHhE9ZqSy2AP1",
+   "pct": 0.877,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "山姆阴谋3",
+   "wallet": "9Dq1kz9PBTY7ZqnK7ZcgrSsjtb2LytnLrdftZYBJEvCp",
+   "pct": 0.084,
+   "groups": [
+    "车头"
+   ]
+  },
+  {
+   "name": "",
+   "wallet": "2fg5QD1eD7rzNNCsvnhmXFm5hqNgwTTG8p7kQ6f3rx6f",
+   "pct": 0.002,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  }
+ ],
+ "POPPY": [
+  {
+   "name": "punch阴谋10小河马阴谋6浣熊出货29",
+   "wallet": "4VvdcB1Bde2qCPdbxkFcy79qk3cT1nMXFoGuhfhCa7gr",
+   "pct": 0.514,
+   "groups": [
+    "车头"
+   ]
+  }
+ ],
+ "LAURA": [
+  {
+   "name": "ethchy庄7",
+   "wallet": "EWJuYRkYc5rPRFoRkuuevVRwrkXBQgEQttwFXqDzG3Hs",
+   "pct": 2.195,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "asen小号2",
+   "wallet": "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC",
+   "pct": 1.967,
+   "groups": []
+  },
+  {
+   "name": "ethchy1",
+   "wallet": "9eeQ2gtHWJesWRbQWpiQM43RQny46TBC6qJrJFDL73BD",
+   "pct": 1.435,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "厉害最终DCTY10ethchy庄4",
+   "wallet": "9SbpRzApy9ruStXLPXNsAqEHKrF3jPKLxSEyQ9monnsB",
+   "pct": 1.213,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "nihao15",
+   "wallet": "FtVq2huUhU33TNmEbmEQb4kwDEfZeU9tFvBgk7mwWnBx",
+   "pct": 1.122,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "ethchy6",
+   "wallet": "J5DQX1u8rwFWXXaJZvxs8tLB2cUR3ZaxenrsFuq6RacG",
+   "pct": 1.088,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "ethchy2",
+   "wallet": "6jrkLaC9Ppnx4EmBnM4UJisymZXJZjt84J8y5VL6Uswy",
+   "pct": 0.531,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "asen大单2",
+   "wallet": "APgKzZkvoYfP14aSk6G8sx4JaSc1gpHkVz2X39Djk8vD",
+   "pct": 0.373,
+   "groups": [
+    "车头"
+   ]
+  },
+  {
+   "name": "ethchy16",
+   "wallet": "FBENxPxMeSHGWv5xMSo2P7Nhtrep2khTLucAAZDEjdHP",
+   "pct": 0.071,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  },
+  {
+   "name": "",
+   "wallet": "84vL38o5zTQjvA2fv7f3MgwXVBm8rBs1QBVXHtranQy5",
+   "pct": 0.003,
+   "groups": []
+  },
+  {
+   "name": "",
+   "wallet": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
+   "pct": 0.001,
+   "groups": [
+    "车头"
+   ]
+  },
+  {
+   "name": "float庄4最终DCTY9",
+   "wallet": "8k1sAmVUjzaZkxqexeYkCPphjcQobYugQeGmCyvKtHNG",
+   "pct": 0.001,
+   "groups": [
+    "车头",
+    "默认"
+   ]
+  }
+ ]
+}

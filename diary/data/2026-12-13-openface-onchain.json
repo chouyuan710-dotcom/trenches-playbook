@@ -1,0 +1,361 @@
+{
+ "snapshot_utc": "2026-12-13",
+ "token": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump",
+ "pool": "Bugj91o57L22Kiumfc4FXFNB49ihsaaNVSuuEUb5G7Hh",
+ "bonding_curve": "2qYNX6ED2UDXmEbez97S6xYB71xuVrvvKC2ZRXrBc5xW",
+ "fee_sharing_config": {
+  "address": "5yaWeA66bvJGsTgqhMkLiVoJxHBXJVtdpX2CHKP3H51H",
+  "program": "pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ",
+  "version": 2,
+  "status": "Active",
+  "admin": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+  "admin_revoked": true,
+  "shareholders": [
+   {
+    "address": "6JKn8TNoiqJMo55ypVQ61hWKe5sfvkvpFJHjJxGKoMHj",
+    "share_bps": 10000
+   }
+  ],
+  "set_in_tx": "3kZuLkq5DSaNdtXMjY6aHvJeYMyNgGNyBS93RQpq1ZfcQsZmcLFXG1iRScqerF4Xf9HKFmTthZfwQ5MLsxpDRixv"
+ },
+ "pending_amm_creator_vault": {
+  "wsol_account": "8ucCU7tGec5w1x4SmGAowyszY2iFZrBuTDRXR9RU8iRN",
+  "authority": "6MU2kqjMqm4b74h68P6kYE34nvXPvz2uxfvrHyyfjviq",
+  "wsol": 86.011415898
+ },
+ "openface_wallet": {
+  "address": "6JKn8TNoiqJMo55ypVQ61hWKe5sfvkvpFJHjJxGKoMHj",
+  "sol": 46.773728152,
+  "usdc": 2145.002246,
+  "openface_tokens": 100000000
+ },
+ "distributions_to_openface": [
+  {
+   "time_utc": "2026-12-11 01:49:56",
+   "signature": "39HnJUmFwgNkgGdHMh7ziKRLUtqsRQyhVe7Ycdkyrgjx7EeVPJBK27wdgdmT6K15xquMcv2fAa5g85ghT8cJYVGn",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 22.576665264
+  },
+  {
+   "time_utc": "2026-12-11 01:50:30",
+   "signature": "2eyH7pMGi9jqDsh4oqn2jsPY2Vs3GDwWhuQA9r8AV2rMd18VgZ8Fnii1yeyd8sbVAHm7DTmY3PMAkGGxYePfJCTM",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.339492392
+  },
+  {
+   "time_utc": "2026-12-11 03:21:26",
+   "signature": "4EdtgxF4AxAMUWVMUXBmQdEo999WskjKvNMnacC5DddmxJ1MqxW7SkQZRX12YYKpUe3PkumsBetvJaTiqyNEYZpN",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 30.25239133
+  },
+  {
+   "time_utc": "2026-12-11 03:21:49",
+   "signature": "5jazsqZf3yhKu8r2HYxTkpmzEA2C5vAHJ37rP9hPvAkUWoRr8eVGBk7RBh4Pwe6WkHNeiKVKQkmphTE1ErvqFBaH",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 3.765432241
+  },
+  {
+   "time_utc": "2026-12-11 03:21:54",
+   "signature": "C9eKmDfyhwNX15SiMGjKvULNDvBGv5P6DjCa2f8ecmAUDZ429kVxa8t3GuTzHxKJHuDuNovKcF13jsArkxysRb8",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.739583649
+  },
+  {
+   "time_utc": "2026-12-11 03:21:57",
+   "signature": "5Mbv7EXSMcTR18jiq2pu8HVse3bJUgLZNndvXmvXykuzuVunhP4MvxMZpznVK36ezwjGGKss6SdNZUz7T8L8RoDD",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 1.173518917
+  },
+  {
+   "time_utc": "2026-12-11 03:22:04",
+   "signature": "62bEi2RdcEXn3pfXCzZUyTTQsqAgZhgm42KbK8aWdU7murmrKKv2U89oFsKuJjC1U811TvHnKZkA9Cn9nHCPkCqf",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.982260683
+  },
+  {
+   "time_utc": "2026-12-11 03:22:08",
+   "signature": "3Q86gjQHquytSFTs8RmK4nZiccKt9xJ3vAe6iBp4aRU2J84bz8MtbZXEKZ16k5cDqA44dBvaKsEhw5vyR9vwi9m8",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.372630294
+  },
+  {
+   "time_utc": "2026-12-11 03:22:15",
+   "signature": "3NNpYQyRTbT5ia4uqkSGoaBv2X8z3RhhfySN6ZwGxS2hGWkF36h7TtPabFJHU6ptgL5MNAXtcqs6zXDunihPyTLt",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 3.338346501
+  },
+  {
+   "time_utc": "2026-12-11 03:22:20",
+   "signature": "pqLJgqSAhZnGt6iNwBXLxGNHbqcoWSCCc69DNM7exDKQiTHimAT6wfDk9RuL9NkWSz4wvE9MF6Syz9Y2bpt3ZWQ",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 1.573172423
+  },
+  {
+   "time_utc": "2026-12-11 03:22:25",
+   "signature": "3cB6AHX9uwzwJK6YnduPzJYTHDTPqDudK6VYh4rdP2awswAXdNugxiWdw16BmrvYQFky3ZcmKMfxAUBin4emYLsK",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.123099382
+  },
+  {
+   "time_utc": "2026-12-11 03:22:31",
+   "signature": "3gV39FsRgvXsCbaQf9H3hTK6PDxmUCbC7XUxjgg1DeKEpyZcBEiGoshe14yawLQSm9FNcRwPcebA8i9rSGx23yvg",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.966749306
+  },
+  {
+   "time_utc": "2026-12-11 03:22:34",
+   "signature": "5m48m3NH9Zg3YYjmCre8s9Byf2ZacZ5qXaRgD4zihtRg6CEQrF4Kse4BY8u7ozBEcyvWXaKUXYYzLjHEZsuxQ8cJ",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.134298662
+  },
+  {
+   "time_utc": "2026-12-11 03:22:40",
+   "signature": "5JP92weP42mPKBS4pRajt6YiuyTvq8YkAdCKam3bWLss69BR8vKU9Yky8EwHmNYtebcDmtHfqGeor2DBm3RF2Y1j",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.290158025
+  },
+  {
+   "time_utc": "2026-12-11 03:22:44",
+   "signature": "2RM5sgkCHLu5EisWTakavCHcUErNZn3LCBeQozUtJY7mjoT1ms75WbNGKSmBNdYw6cTZetfXFqvFy4oAgqfyj9WA",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.128973327
+  },
+  {
+   "time_utc": "2026-12-11 03:22:48",
+   "signature": "3jd3DamHnn4rfHNt21pq4y42re2opeTEp5Q9JmFJorKcPxg9iBC5vNtNmpm5LB81ScbndtnfRH1YSrpaWSnWvjEq",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.313132077
+  },
+  {
+   "time_utc": "2026-12-11 03:22:52",
+   "signature": "4t7QaUJMRPKw3YmV3fibrLccsgkZjJJZkwBrr94oRJ3NAgnMR7Uz251EJyK2kBZ6uXngCevFeu2dVXU2qTbSHWYe",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.25391502
+  },
+  {
+   "time_utc": "2026-12-11 03:23:03",
+   "signature": "zRcA4pzeybQ2Vtm8w8ohSkWKn1HvokgBuNECyHp75UHVS6HDs3oeiCgs58qmjrhAw324iD163YG1ihmHkbEyrom",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.359183356
+  },
+  {
+   "time_utc": "2026-12-11 03:23:07",
+   "signature": "3t4U7odK9csix6fd42eNsBqwMC59AkhpQ2AwzTweZ8yhp75WiX7PA3t9gEBZy9EwLBHB5TZB6b1cAD7enJRq5mC1",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.02816812
+  },
+  {
+   "time_utc": "2026-12-11 03:23:20",
+   "signature": "5woAt7zxUkBThFztueXYjhdmQd66kC4c4jDSkYAos1ctmTfkyvoRCTRpim9ZL9s4JentrBP9dqZ73mF4twj5wMwE",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 0.483703516
+  },
+  {
+   "time_utc": "2026-12-11 03:25:39",
+   "signature": "3ocsLvJk9h7nqNM3ACjo4x6SRkY1UUAAQMRvhHg3aEkXqtmUpk7q3xxAcsGpJHFpYaVbsN3wYSadNTrGBC424Fq9",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 2.309461025
+  },
+  {
+   "time_utc": "2026-12-11 03:34:41",
+   "signature": "3g2cQCpH7FyF1wBH8kTpguompMuju5vU7fq5E6xe4GQRdNTLsJPTNUktMwP6jBmHQrZBFqUTG6Cn1ZgikxbPq7yR",
+   "cranked_by": "2q1riMsS7i8sQSpaEXjXRZt9mri4aBJWb4ggWxbUeHmN",
+   "sol_to_openface": 8.612918843
+  },
+  {
+   "time_utc": "2026-12-11 03:55:25",
+   "signature": "2bvCQYqa96untQtnnQ7VfdcUQnvZL68tCeZ1X17axgYsds5Dz29pvAbE91GifPK9oSiQJXEhJgXsEYDgWydJ9uBW",
+   "cranked_by": "BpaAw2jWQY5QJxg4cLYiJ99mch9gMcAw1xnsytPDoH7R",
+   "sol_to_openface": 14.429780008
+  }
+ ],
+ "distributions_total_sol": 93.547034361,
+ "deployer": {
+  "address": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+  "openface_token_account": "B6QFTFjTn5Ci7iNJc8eiHZjkUjVWAr8bVjBtfqQHDTsA",
+  "actions": [
+   {
+    "time_utc": "2026-12-11 01:22:54",
+    "signature": "4mAgSs8597hJQHspMn6M4M9ZbLhhFT53f3W1WpkEJ4X8MNjjm7PY6Dum3LDtoDgkW2QJAdN5K7rwSjknLzWsQ7xW",
+    "action": "create+buy",
+    "openface_change": 487727272.727272,
+    "deployer_sol_change": -25.562560275
+   },
+   {
+    "time_utc": "2026-12-11 01:22:54",
+    "signature": "425XaUGf3r9sBkV8YQdm7ZkDEeiqKMG8B9DvpJLF7kPo8HDYTet9u66EJSSHbi11J2HYq4fJnfKAGMd8X2QMTwec",
+    "action": "transfer to OpenFace",
+    "openface_change": -100000000.0,
+    "deployer_sol_change": -0.0007925
+   },
+   {
+    "time_utc": "2026-12-11 01:22:55",
+    "signature": "3gHUiowHiqa55JwBxc6tWaunJFMDbdhdCuxzcXoUUjxWgRS69aapbZCjKdYitEnwdHyD6gDPnA5fSb9rTRMiFetD",
+    "action": "sell",
+    "openface_change": -38772727.272727,
+    "deployer_sol_change": 4.535067543
+   },
+   {
+    "time_utc": "2026-12-11 01:22:55",
+    "signature": "3koMA4pbt9DBtrU134HrJpf4NnfjLDLCvvrqK9K79TpuBJL9wNpxVpS4ZQRssTHeKvc4rzhNhQBix2WMpp8AhmiX",
+    "action": "sell",
+    "openface_change": -34895454.545454,
+    "deployer_sol_change": 3.59862376
+   },
+   {
+    "time_utc": "2026-12-11 01:22:56",
+    "signature": "3JrorGtFJ5JnPPkEu41i3EEMHL9JnibywZebZyF8i7ZRAgVN8f12o5AZ8BN8j9LSinDTcDT2vF1b9Fyvgm6stqxM",
+    "action": "sell",
+    "openface_change": -31405909.090909,
+    "deployer_sol_change": 3.029178935
+   },
+   {
+    "time_utc": "2026-12-11 01:22:56",
+    "signature": "2yya6YxFQHgteSJZJN8orhQMTsffdPbQXwEBVY3wuCJJvsvuSL5h48Udw5hWVJMNJxhVEdL1jtT946TpbTJUD5bP",
+    "action": "sell",
+    "openface_change": -28265318.181818,
+    "deployer_sol_change": 2.557041195
+   },
+   {
+    "time_utc": "2026-12-11 01:22:56",
+    "signature": "2sCf9df8QZPySTpWBPti4kdDTp24BEzLQj3JzEY6PFaHetAPndXFj7f2L71uESyLHdqNBFmNfjd4WreA4Erh2uHC",
+    "action": "sell",
+    "openface_change": -25438786.363636,
+    "deployer_sol_change": 2.343995262
+   },
+   {
+    "time_utc": "2026-12-11 01:22:56",
+    "signature": "2oRWFZFhMr9VovpkF88WKMxeHSXToyNwJUeeWw54h5thvGeFPvzcwcs7U3CnZpPtF5W2oZUwBES98SJtFJKe1bo8",
+    "action": "sell",
+    "openface_change": -22894907.727272,
+    "deployer_sol_change": 2.139674413
+   },
+   {
+    "time_utc": "2026-12-11 01:22:56",
+    "signature": "VKbenxwDHzXJBWVJJ4RVfxT8TaDVxwfb4kgMkFrkfzvJHZXgjiAmGVPE72XPLAXnUNYe1SpDSvts7YWMMKrU2nq",
+    "action": "sell",
+    "openface_change": -20605416.954545,
+    "deployer_sol_change": 2.015191611
+   },
+   {
+    "time_utc": "2026-12-11 01:22:56",
+    "signature": "WKgCVk29gG9fxrHPVu8vMFsnFw4Tp3YvMeBHcaFSzSgkUV7jKLUcNR2uSpFC9gfmuR1KePuB9E4NRKFv6HUFGZK",
+    "action": "sell",
+    "openface_change": -18544875.259091,
+    "deployer_sol_change": 1.757737094
+   },
+   {
+    "time_utc": "2026-12-11 01:22:57",
+    "signature": "2hRiuN5u3moiwnaj9PcQKcP4Q2Q9v5sfPq5jwNFqceit7Dpc5QKBe7gf6nYULKjGGZeJ216M462LaTK6mmLATQ2N",
+    "action": "sell",
+    "openface_change": -16690387.733182,
+    "deployer_sol_change": 1.613925411
+   },
+   {
+    "time_utc": "2026-12-11 01:22:57",
+    "signature": "2DDTYUiZuY5voCB27GTv5jVVdKiR3sd9tshsaGkwDw9rRwExAggo436A3w97taFpgRSdwu7d3tQ7czMfjj1HAW9u",
+    "action": "sell",
+    "openface_change": -15021348.959863,
+    "deployer_sol_change": 1.485691781
+   },
+   {
+    "time_utc": "2026-12-11 01:22:57",
+    "signature": "4dLd4dSSjKAyv2TL3bYquDFEM7Eawn9nd46FRKh5Nz6DVGzWTwudw3xhPJ6tTW8ZzwDVyDH1aRavTMfRvtDHMgWX",
+    "action": "sell",
+    "openface_change": -13519214.063877,
+    "deployer_sol_change": 1.330960894
+   },
+   {
+    "time_utc": "2026-12-11 01:22:57",
+    "signature": "3Tx69my9QY31zLg4gMg9BKbfAiEQMgpvbSP1qtBUVAbnGWUaNEpGUh8fwgS1LFSHE67kaEsjgofR1uDvg4D3tfJ6",
+    "action": "sell",
+    "openface_change": -12167292.657489,
+    "deployer_sol_change": 1.198842829
+   },
+   {
+    "time_utc": "2026-12-11 01:22:57",
+    "signature": "5rWNHEcJVjKBXTT1wzvvk9rNCTXyGAyMGwutHeGVhZZNry4SsYma3YpcLZBJkCipt6ZF9uX7hNtdruoaLVNZHb5r",
+    "action": "sell",
+    "openface_change": -10950563.39174,
+    "deployer_sol_change": 1.045945271
+   },
+   {
+    "time_utc": "2026-12-11 01:22:58",
+    "signature": "2i6kHTfgMwX3jW4KEvApsV6xwG9CX9yLb4eTKNNvuSBseFPSiRNANC76ShzqEY8DmmMFKu2UtXwWDQFWpTJUXAHa",
+    "action": "sell",
+    "openface_change": -9855507.052566,
+    "deployer_sol_change": 0.909775867
+   },
+   {
+    "time_utc": "2026-12-11 01:22:58",
+    "signature": "2d43wzzzTNAef9q6cTPsVto7b5gmiAz3DLuZjrbmd5fF5YDJ4gqNVngzUVBtA7AzGca6QKy7dgt3ocAQiB7DWqKe",
+    "action": "sell",
+    "openface_change": -8869956.34731,
+    "deployer_sol_change": 0.815655705
+   },
+   {
+    "time_utc": "2026-12-11 01:22:58",
+    "signature": "2UrkM3LTxRKXCNmSvZG6832WoD35TEHxw2kHENmTmqSuwupvrzq8dDDFid9gV2XgJh973PqrXwPJ3CDfnHay9kvZ",
+    "action": "sell",
+    "openface_change": -7982960.712579,
+    "deployer_sol_change": 0.713095659
+   },
+   {
+    "time_utc": "2026-12-11 01:22:58",
+    "signature": "5rxunvmgf8s73tCr6BwbCuoPypRVi2tiSvqMiHsm6MvRNjLrxwBNQDUSfPgx8vgjwjG8kHWy3fNwhLk766d7xGb4",
+    "action": "sell",
+    "openface_change": -7184664.641321,
+    "deployer_sol_change": 0.723139414
+   },
+   {
+    "time_utc": "2026-12-11 01:22:59",
+    "signature": "3THKGBeyNh62y35S7WezzheacK3cM6NaK6XMmQvnYuGnCjy1DjVfj6VsEj6AmiCmUq19LnAVuJRrcPXi3jsd13yJ",
+    "action": "sell",
+    "openface_change": -6466198.177189,
+    "deployer_sol_change": 0.750460305
+   },
+   {
+    "time_utc": "2026-12-11 01:22:59",
+    "signature": "y3TbZXJm9jLxv8QhEnJF15di67PpUTRYkBE98fPsieLZ7U4DPmvNXwirW8jZ4p33PjGF2en7wETgtoYRMRvtJsD",
+    "action": "sell",
+    "openface_change": -14548945.898676,
+    "deployer_sol_change": 1.576640807
+   },
+   {
+    "time_utc": "2026-12-11 01:22:59",
+    "signature": "34f4pQvwssbMCA72VH8HQZWq5KjPJEb7a635zwdm8U6wJnP6pho6h4ynFfsZp1D3GX188S5mDsX4b3i5RoHy9eaM",
+    "action": "sell",
+    "openface_change": -10911709.424007,
+    "deployer_sol_change": 1.242648339
+   },
+   {
+    "time_utc": "2026-12-11 01:22:59",
+    "signature": "4Yp2hnANfu9nunGXMDWDpj5PKoc9fG3yoPrvK4JGQgN7QkjLfna28a5ZunQM6YocCfqG59PqCVKkQ7DHAcj6ucEx",
+    "action": "sell",
+    "openface_change": -8183782.068005,
+    "deployer_sol_change": 0.917915842
+   },
+   {
+    "time_utc": "2026-12-11 01:23:00",
+    "signature": "sE1UgKEKYEXkEks5vsKUnqWZRFJrLJ2CWNiavXrM7LCskaav8J73TtELDyxaQuMGGJQJANnHX8CcbqtiuxhAev3",
+    "action": "sell",
+    "openface_change": -12275673.102008,
+    "deployer_sol_change": 1.408499004
+   },
+   {
+    "time_utc": "2026-12-11 01:23:00",
+    "signature": "5z82cEgr7NqzMcm4Cv6R65jkUKd4hbsLDo88jwRtjeNGBvxgKxkXrKvFfpNYPDQjx4RvQVZHawWCHuTcWekEYG3n",
+    "action": "sell",
+    "openface_change": -12275673.102008,
+    "deployer_sol_change": 1.458606814
+   },
+   {
+    "time_utc": "2026-12-11 16:08:31",
+    "signature": "y4w2Rm7EAGqJkPk3VXiMgsE5VfDeeJa6in62HwcrPAv1rU7YKdxv3fKHVEZJwFMJ2Jxqn3v3vWMjtgA6cXc8WtR",
+    "action": "close token account",
+    "openface_change": 0.0,
+    "deployer_sol_change": 0.01956643
+   }
+  ]
+ }
+}

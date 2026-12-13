@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Turn WORKDIR/activity.jsonl into top-50 bought / sold memecoins (WORKDIR/summary.json).
+
+usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX
+"""
+import collections, json, os, re, sys
+from common import load_wallets
+
+WORK, CUTOFF, END = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+names = load_wallets()
+
+# stables, SOL/LSTs, wrapped majors and tokenized stocks are not memes
+EXCLUDE = {
+    "So11111111111111111111111111111111111111112",   # wSOL
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",  # USDC
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",  # USDT
+    "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",   # USD1
+    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",  # JitoSOL
+    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",   # mSOL
+    "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",   # JupSOL
+}
+EXCLUDE_SYMBOLS = {"SOL", "WSOL", "USDC", "USDT", "USD1", "PYUSD", "USDG", "USDS", "JITOSOL", "MSOL", "JUPSOL",
+                   "BNSOL", "INF", "CBBTC", "WBTC", "ZBTC", "TBTC", "WETH", "ETH", "JLP", "JUP", "XAUT0"}
+XSTOCK = re.compile(r"^[A-Z]{1,6}x$")  # NVDAx, TSLAx, SPYx ...
+NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC"}  # flagged, not removed
+RECENT = 6 * 3600
+
+rows, seen = [], set()
+for l in open(os.path.join(WORK, "activity.jsonl")):
+    r = json.loads(l)
+    if not (CUTOFF <= r["timestamp"] <= END):
+        continue
+    k = (r["tx_hash"], r["token"]["address"], r["event_type"], r["wallet"], r.get("token_amount"))
+    if k not in seen:
+        seen.add(k)
+        rows.append(r)
+
+hop = collections.defaultdict(set)  # quote legs inside a multi-hop tx are routing, not trades
+for r in rows:
+    hop[r["tx_hash"]].add(r.get("quote_address") or "")
+
+agg, excluded_usd = {}, 0.0
+for r in rows:
+    t = r["token"]
+    addr, sym = t["address"], (t.get("symbol") or "")
+    usd = float(r.get("cost_usd") or 0)
+    is_hop = addr in hop[r["tx_hash"]] and addr != r.get("quote_address")
+    if addr in EXCLUDE or sym.upper() in EXCLUDE_SYMBOLS or XSTOCK.match(sym) or is_hop:
+        excluded_usd += usd
+        continue
+    a = agg.setdefault(addr, {"address": addr, "symbol": sym, "launchpad": r.get("launchpad_platform") or "",
+                              "buy_usd": 0.0, "sell_usd": 0.0, "buys": 0, "sells": 0, "recent_net": 0.0,
+                              "buy_wallets": collections.Counter(), "sell_wallets": collections.Counter(),
+                              "net_by_wallet": collections.Counter(), "last_ts": 0, "last_price": 0.0,
+                              "total_supply": t.get("total_supply")})
+    sign = 1 if r["event_type"] == "buy" else -1 if r["event_type"] == "sell" else 0
+    if sign > 0:
+        a["buy_usd"] += usd; a["buys"] += 1; a["buy_wallets"][r["wallet"]] += usd
+    elif sign < 0:
+        a["sell_usd"] += usd; a["sells"] += 1; a["sell_wallets"][r["wallet"]] += usd
+    a["net_by_wallet"][r["wallet"]] += sign * usd
+    if r["timestamp"] >= END - RECENT:
+        a["recent_net"] += sign * usd
+    if r["timestamp"] >= a["last_ts"]:
+        a["last_ts"] = r["timestamp"]
+        try:
+            a["last_price"] = float(r.get("price_usd") or 0)
+        except ValueError:
+            pass
+
+
+def fmt(a, side):
+    top = [{"wallet": w, "name": names.get(w, ""), "usd": round(u, 2)} for w, u in a[f"{side}_wallets"].most_common(5)]
+    try:
+        mc = round(a["last_price"] * float(a["total_supply"])) if a["total_supply"] else None
+    except (TypeError, ValueError):
+        mc = None
+    nb = [w for w, v in a["net_by_wallet"].items() if v > 200]
+    ns = [w for w, v in a["net_by_wallet"].items() if v < -200]
+    return {"address": a["address"], "symbol": a["symbol"], "launchpad": a["launchpad"],
+            "non_meme": NONMEME_PREFIX.get(a["address"][:6]),
+            "buy_usd": round(a["buy_usd"], 2), "sell_usd": round(a["sell_usd"], 2),
+            "net_usd": round(a["buy_usd"] - a["sell_usd"], 2), "recent6h_net_usd": round(a["recent_net"], 2),
+            "buy_wallets": len(a["buy_wallets"]), "sell_wallets": len(a["sell_wallets"]),
+            "net_buyers": len(nb), "net_sellers": len(ns),
+            "net_buyer_names": [names.get(w, "") or w[:6] for w in sorted(nb, key=lambda w: -a["net_by_wallet"][w])][:5],
+            "buys": a["buys"], "sells": a["sells"], "last_ts": a["last_ts"], "approx_mcap": mc,
+            "top_wallets": top}
+
+
+vals = list(agg.values())
+done = {}
+for l in open(os.path.join(WORK, "done.jsonl")):
+    x = json.loads(l)
+    done[x["wallet"]] = x
+summary = {
+    "cutoff": CUTOFF, "now": END,
+    "wallets_total": len(names), "wallets_scanned": len(done),
+    "wallets_error": sum(1 for d in done.values() if d["status"] == "error"),
+    "wallets_capped": [names.get(w, "") or w for w, d in done.items() if d["status"] == "capped"],
+    "wallets_active": len({r["wallet"] for r in rows}), "trade_rows": len(rows), "tokens": len(vals),
+    "total_buy_usd": round(sum(a["buy_usd"] for a in vals), 2),
+    "total_sell_usd": round(sum(a["sell_usd"] for a in vals), 2),
+    "excluded_usd": round(excluded_usd, 2),
+    "top_buy": [fmt(a, "buy") for a in sorted(vals, key=lambda a: -a["buy_usd"]) if a["buy_usd"] > 0][:50],
+    "top_sell": [fmt(a, "sell") for a in sorted(vals, key=lambda a: -a["sell_usd"]) if a["sell_usd"] > 0][:50],
+    # wider pool for the sub-$500k screen
+    "pool": [fmt(a, "buy") for a in vals if a["buy_usd"] >= 1500],
+}
+json.dump(summary, open(os.path.join(WORK, "summary.json"), "w"), ensure_ascii=False, indent=1)
+print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool")})

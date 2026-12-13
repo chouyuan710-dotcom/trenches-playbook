@@ -1,6 +1,6 @@
 # Smart money follow list
 
-2,127 wallets I follow for alerts: 966 on EVM chains and 1,161 on Solana. Names and groups are my own labels.
+2,127 wallets I follow for alerts: 966 on EVM chains and 1,161 on Solana. Names and groups are my own labels. What the Solana wallets bought and sold each day is in [daily flow](../daily-flow/README.md).
 
 | File | Chain | Wallets | Use it for |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Daily smart-money flow scan. Usage:
-#   ./run.sh            scan the last 20h, aggregate, screen, write reports/DATE.md
+#   ./run.sh            scan the last 20h (HOURS=24 ./run.sh for 24h), aggregate, screen, write reports/DATE.md
 #   ./run.sh report     re-render today's report (e.g. after adding work/DATE/notes.md)
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -13,7 +13,7 @@ if [ "${1:-}" = "report" ]; then
   python3 report.py "$WORK" "$DATE"; exit 0
 fi
 
-END=$(date +%s); CUTOFF=$((END - 72000))
+END=$(date +%s); CUTOFF=$((END - ${HOURS:-20} * 3600))
 DATE=$(TZ=Asia/Shanghai date -d "@$END" +%F)
 WORK="work/$DATE"
 if [ -f "$WORK/window" ]; then read -r CUTOFF END < "$WORK/window"; else mkdir -p "$WORK"; echo "$CUTOFF $END" > "$WORK/window"; fi

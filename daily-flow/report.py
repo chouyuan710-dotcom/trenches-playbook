@@ -32,8 +32,9 @@ def nm(w):
 
 
 ok = lambda b: "✅" if b else "❌"
+HRS = round((s["now"] - s["cutoff"]) / 3600)
 L = [f"# Smart-money flow · {DATE}", "",
-     f"Window: Beijing {bj(s['cutoff'])} → {bj(s['now'])} (20h). "
+     f"Window: Beijing {bj(s['cutoff'])} → {bj(s['now'])} ({HRS}h). "
      f"{s['wallets_scanned']}/{s['wallets_total']} followed Solana wallets scanned, {s['wallets_active']} traded. "
      f"Memecoins bought {usd(s['total_buy_usd'])}, sold {usd(s['total_sell_usd'])} "
      f"(net {usd(s['total_buy_usd'] - s['total_sell_usd'])}).", ""]
@@ -45,7 +46,7 @@ L += ["## Analyst notes", "", notes, ""]
 L += ["## Sub-$500k screen", "",
       "Coins under $500k that followed wallets are net buying, checked live against the gates. "
       "Gate 1 (catalyst still ahead) needs a human read; see the analyst notes.", "",
-      "| Coin | MCap | ATH | Liq | Flow 20h | Flow 6h | Net buy/sell wallets | Chart | Flow | Structure | CA |",
+      f"| Coin | MCap | ATH | Liq | Flow {HRS}h | Flow 6h | Net buy/sell wallets | Chart | Flow | Structure | CA |",
       "|---|---|---|---|---|---|---|---|---|---|---|"]
 for x in screen:
     L.append(f"| {x['symbol']} | {usd(x['mcap'])} | {usd(x['ath_mcap'])} | {usd(x['liquidity'])} | {usd(x['flow_net_usd'])} | "

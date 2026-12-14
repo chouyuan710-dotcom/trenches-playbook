@@ -1,6 +1,6 @@
 # Daily flow
 
-Every day this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) for the last 20 hours, then writes one report: the top 50 memecoins they bought, the top 50 they sold, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
+Every day this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) for the last 20 hours by default (`HOURS=24 ./run.sh` for 24), then writes one report: the top 50 memecoins they bought, the top 50 they sold, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
 
 **[→ Daily reports](reports/README.md)**
 

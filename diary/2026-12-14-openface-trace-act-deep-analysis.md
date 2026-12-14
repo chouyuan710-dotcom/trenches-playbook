@@ -143,7 +143,7 @@ This follows the book's "keep a file for each force" template (Part II §7).
 | People | For: Gottheimer and Moolenaar. Against, on record: Hugging Face's Delangue, Coin Center, MiniMax's Ryan Lee. |
 | Slogans | "without leaving a trace" and "know their customers" from the sponsors; "KYC for model downloads" from critics |
 | Flagship objects | Hugging Face, GitHub, and Chinese open models (Qwen, DeepSeek, Kimi, GLM, MiniMax) |
-| On-chain carriers | OPENFACE is the only coin with a verified link to an anti-takedown project. No coin named after the bill appears in DexScreener's top 30 search results today ([search](https://api.dexscreener.com/latest/dex/search?q=TRACE%20ACT)). |
+| On-chain carriers | OPENFACE is the only coin I found with a verified link to an anti-takedown project. No coin named after the bill appears in DexScreener's top 30 search results today ([search](https://api.dexscreener.com/latest/dex/search?q=TRACE%20ACT)). |
 | First catalyst | Introduction and the Semafor exclusive on Dec 9. **Already spent.** |
 | Next catalysts | New cosponsors, a Senate companion bill, an Energy and Commerce hearing, formal statements from Hugging Face or GitHub, signals from Commerce on thresholds, and **reintroduction in the 120th Congress** (from Jan 3, 2027) |
 | Biggest re-rating risk | A rewrite that swaps the "and" for "or". That would put US and EU models in scope too, and the story becomes much bigger. |
@@ -232,7 +232,7 @@ In practice, the pressure points are the gateway, its domain and its CDN. Hacker
 
 ### 2.6 Not the only lifeboat
 
-Pirate Face (pirateface.co) launched in September 2026 as a torrent index for open Hugging Face models, with its own tracker ([AI/TLDR](https://ai-tldr.dev/releases/pirateface-model-torrents/), [RuntimeWire](https://runtimewire.com/article/pirate-face-bittorrent-tracker-open-ai-models)). AI/TLDR also lists a Pirate Face "Canonical Packing Standard v1" dated Dec 13. OpenFace's `cross-seed` already scans PirateFace folders (v0.3.6). OpenFace is the newest and fastest-shipping of these projects, but not the first. For a meme, that weakens "the one archive" framing.
+Pirate Face (pirateface.co) launched in September 2026 as a torrent index for open Hugging Face models, with its own tracker ([AI/TLDR](https://ai-tldr.dev/releases/pirateface-model-torrents/), [RuntimeWire](https://runtimewire.com/article/pirate-face-bittorrent-tracker-open-ai-models)). AI/TLDR also lists a Pirate Face "Canonical Packing Standard v1" dated Dec 13. OpenFace's `cross-seed` already scans PirateFace folders (v0.3.6). OpenFace is the newest of these projects and is shipping fast, but it is not the first. For a meme, that weakens "the one archive" framing.
 
 ---
 

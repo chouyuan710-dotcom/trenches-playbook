@@ -4,6 +4,7 @@ One entry per day, written with the book's process: daily dashboard, then for ea
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
+| [2026-12-14 special](2026-12-14-openface-trace-act-deep-analysis.md) | OpenFace + TRACE Act update. The bill (H.R. 11301) is stalled in committee, dies Jan 3 unless enacted, and only covers models from or derived from Chinese and other "foreign entity of concern" labs. OpenFace shipped a RESCUED monitor for deleted or gated models. OPENFACE fell 25.7% to $21.8K, and the OpenFace wallet is untouched: strong social, weak chain. | — |
 | [2026-12-14 smart-money flow](../daily-flow/reports/2026-12-14.md) | 24h rescan of all 1,161 followed wallets. Passes all 4 gates: SANTAHAT (micro-probe). Watch: xQc, BITTY. Out: LAURA | Wallets net buying again (+$112k); ETCH theme rotating |
 | [2026-12-13 special](2026-12-13-openface-deep-analysis.md) | Deep analysis: does OPENFACE pay OpenFace? Yes, 100% of creator fees locked to the project's own donation wallet (≈179.6 SOL so far), but the coin is unofficial | — |
 | [2026-12-13](2026-12-13.md) | LAURA (15, B), Poppy (13, B), TA (11, Watch) | Contracting, PVP |

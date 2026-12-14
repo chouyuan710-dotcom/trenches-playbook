@@ -1,0 +1,318 @@
+{
+  "snapshot_utc": "2026-12-14 13:15",
+  "follows": "diary/2026-12-13-openface-deep-analysis.md (snapshot 2026-12-13 15:19 UTC)",
+  "openface_coin": {
+    "mint": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump",
+    "pool": "Bugj91o57L22Kiumfc4FXFNB49ihsaaNVSuuEUb5G7Hh",
+    "dexscreener_2026_12_14_1315": {
+      "source": "https://api.dexscreener.com/latest/dex/tokens/6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump",
+      "timestamp_note": "openGraph cache-buster 1797254100000 ms = 2026-12-14 13:15:00 UTC",
+      "priceUsd": 2.182e-05,
+      "priceNative_SOL": 3.82e-07,
+      "marketCap_usd": 21782,
+      "liquidity": {
+        "usd": 9574.34,
+        "base_OPENFACE": 243259238,
+        "quote_SOL": 74.6336
+      },
+      "volume_usd": {
+        "h24": 15922.13,
+        "h6": 4034.09,
+        "h1": 251.98
+      },
+      "priceChange_pct": {
+        "h24": -34.15,
+        "h6": -1.9,
+        "h1": 9.3
+      },
+      "txns": {
+        "h24": {
+          "buys": 213,
+          "sells": 282
+        },
+        "h6": {
+          "buys": 66,
+          "sells": 54
+        },
+        "h1": {
+          "buys": 15,
+          "sells": 1
+        }
+      },
+      "implied_SOL_usd": 57.12
+    },
+    "previous_2026_12_13_1519": {
+      "marketCap_usd": 29300,
+      "liquidity_usd": 11300,
+      "pool_SOL": 89.8,
+      "volume_h24_usd": 48700,
+      "holders": 393,
+      "top10_pct": 52.6
+    },
+    "dexscreener_search_cache_2026_12_11_0833": {
+      "source": "https://api.dexscreener.com/latest/dex/search?q=OPENFACE (stored copy retrieved 2026-12-11 08:33 UTC)",
+      "canonical_pair": {
+        "marketCap_usd": 89421,
+        "liquidity_usd": 19664.88,
+        "volume_h24_usd": 760649.87,
+        "buys": 9813,
+        "sells": 7807
+      },
+      "other_openface_named_tokens": 27,
+      "chains": [
+        "solana",
+        "arc",
+        "robinhood"
+      ]
+    },
+    "changes_vs_dec13": {
+      "marketCap_pct": -25.7,
+      "pool_SOL_delta": -15.17,
+      "volume_h24_pct": -67.3
+    },
+    "openface_wallet": {
+      "address": "6JKn8TNoiqJMo55ypVQ61hWKe5sfvkvpFJHjJxGKoMHj",
+      "sol_2026_12_14_solscan": 46.773728152,
+      "sol_2026_12_13_rpc": 46.773728152,
+      "delta_lamports": 0,
+      "inference": "No creator-fee payout landed and the wallet paid no transaction fee since the Dec 13 snapshot, so it signed no sends, swaps or sells. Token balances were not re-read (Solscan page showed SOL only).",
+      "source": "https://solscan.io/account/6JKn8TNoiqJMo55ypVQ61hWKe5sfvkvpFJHjJxGKoMHj"
+    },
+    "fee_vault_estimate": {
+      "wsol_account": "8ucCU7tGec5w1x4SmGAowyszY2iFZrBuTDRXR9RU8iRN",
+      "dec13_read_SOL": 86.011415898,
+      "method": "0.95% creator fee x DexScreener 24h volume / SOL price, prorated to 22 h since the Dec 13 snapshot; NOT re-read on-chain",
+      "fee_SOL_per_day_est": 2.65,
+      "fee_usd_per_day_est": 151.3,
+      "vault_SOL_est": 88.4,
+      "total_earned_for_openface_SOL_est": 182.0
+    },
+    "trace_named_coin_check": "DexScreener search 'TRACE ACT' (live, 2026-12-14): no token named after the bill in the top 30 results"
+  },
+  "openface_project": {
+    "repo": "openface-ai/openface",
+    "head": "ccaf45f",
+    "head_utc": "2026-12-14 12:17:13",
+    "total_commits": 71,
+    "commits_after_1fced2a": 24,
+    "releases_since_dec13_snapshot": [
+      {
+        "version": "v0.3.7",
+        "commit": "0cc40fd",
+        "utc": "2026-12-13 15:42:25"
+      },
+      {
+        "version": "v0.4.0",
+        "commit": "14e01f4",
+        "utc": "2026-12-13 19:47:35"
+      },
+      {
+        "version": "v0.4.1",
+        "commit": "26ca175",
+        "utc": "2026-12-14 08:12:04"
+      },
+      {
+        "version": "v0.4.2",
+        "commit": "0d45aed",
+        "utc": "2026-12-14 11:58:10"
+      }
+    ],
+    "outside_prs_merged": [
+      2,
+      8,
+      10
+    ],
+    "security_advisories": [
+      "GHSA-fcjf-85w2-g7qf (v0.3.5)",
+      "GHSA-cwwp-h393-7c44 (v0.4.1)"
+    ],
+    "rescued_logic": {
+      "file": "pkg/catalog/store.go",
+      "lines": "40-53",
+      "summary": "IsRescuedUpstream() is true for upstream status 'deleted' or 'gated'; canary is opt-in (--upstream-canary, default false)"
+    },
+    "catalog_edits_dec13_14": [
+      {
+        "commit": "fe8464c",
+        "utc": "2026-12-13 21:53:08",
+        "change": "HuggingFaceFW/fineweb-2 Tier 0 -> Tier 1"
+      },
+      {
+        "commit": "0bc3d8f",
+        "utc": "2026-12-14 05:01:43",
+        "change": "gated meta-models/Muse-Spark-Open-816B-A42B and black-forest-labs/flux-3-image-klein Tier 0 -> Tier 1"
+      }
+    ],
+    "tier0_seed_list": {
+      "file": "spec/seed_tier0_noahs_ark.json",
+      "entries": 37,
+      "total_TB": 35.68,
+      "tier0_models": 31,
+      "tier0_model_TB": 11.62,
+      "chinese_lab_tier0_models": 14,
+      "chinese_lab_TB": 6.4,
+      "chinese_share_by_count_pct": 45.2,
+      "chinese_share_by_bytes_pct": 55.1,
+      "chinese_lab_models": [
+        {
+          "repo_id": "Qwen/Qwen4-35B-A3B",
+          "lab": "Alibaba",
+          "GB": 113.7
+        },
+        {
+          "repo_id": "Qwen/Qwen3.8-27B",
+          "lab": "Alibaba",
+          "GB": 55.6
+        },
+        {
+          "repo_id": "deepseek-ai/DeepSeek-V4-Pro",
+          "lab": "DeepSeek",
+          "GB": 864.7
+        },
+        {
+          "repo_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "lab": "DeepSeek",
+          "GB": 510.3
+        },
+        {
+          "repo_id": "deepseek-ai/DeepSeek-R1",
+          "lab": "DeepSeek",
+          "GB": 688.6
+        },
+        {
+          "repo_id": "zai-org/GLM-5.3",
+          "lab": "Zhipu (Z.ai)",
+          "GB": 755.7
+        },
+        {
+          "repo_id": "zai-org/GLM-5.3-Flash",
+          "lab": "Zhipu (Z.ai)",
+          "GB": 328.4
+        },
+        {
+          "repo_id": "MiniMaxAI/MiniMax-H3",
+          "lab": "MiniMax",
+          "GB": 498.5
+        },
+        {
+          "repo_id": "MiniMaxAI/MiniMax-M3.1-Flash",
+          "lab": "MiniMax",
+          "GB": 252.4
+        },
+        {
+          "repo_id": "moonshotai/Kimi-K3.1-Pro",
+          "lab": "Moonshot (Kimi)",
+          "GB": 1561.4
+        },
+        {
+          "repo_id": "inclusionAI/Ling-3.2-flash",
+          "lab": "Ant Group",
+          "GB": 574.7
+        },
+        {
+          "repo_id": "Qwen/Qwen3-Coder-Next",
+          "lab": "Alibaba",
+          "GB": 159.4
+        },
+        {
+          "repo_id": "Wan-AI/Wan2.2-TI2V-5B",
+          "lab": "Alibaba (Wan)",
+          "GB": 34.2
+        },
+        {
+          "repo_id": "Qwen/Qwen3-0.6B-FP8",
+          "lab": "Alibaba",
+          "GB": 1.1
+        }
+      ],
+      "webseed_hosts": [
+        "huggingface.co"
+      ]
+    },
+    "token_policy_checks": {
+      "site_config_sol": "6JKn8TNoiqJMo55ypVQ61hWKe5sfvkvpFJHjJxGKoMHj (unchanged; file last changed 1aec594, contact_email only)",
+      "no_tokens_line": "present in web/index.html and 18 i18n files",
+      "governance": "openface-ai/.github GOVERNANCE.md lines 25-26 unchanged (single commit, Dec 10)",
+      "coin_mentions_in_history": 0,
+      "trace_act_mentions_in_history": 0,
+      "zh_CN_translation_note": "web/i18n/zh-CN.json:333 renders 'no tokens' as 无需令牌 (no access token needed); zh-TW uses 無代幣 (no coins)"
+    }
+  },
+  "trace_act": {
+    "bill": "H.R. 11301, 119th Congress",
+    "introduced": "2026-12-09",
+    "sponsors": [
+      "Rep. Josh Gottheimer (D-NJ-5)",
+      "Rep. John Moolenaar (R-MI-2), chair, House Select Committee on China"
+    ],
+    "committee": "House Energy and Commerce",
+    "hearing_markup_vote": "none reported as of 2026-12-14",
+    "draft": {
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+      "date_line": "December 7, 2026 (5:46 p.m.)",
+      "file": "GOTTHE_293.XML",
+      "number_in_draft": "blank"
+    },
+    "covered_model_test": "(A) developed/provided by a foreign entity of concern OR derived from such a foundation model; AND (B) for foundation models: parameters >= Commerce level, OR designated, OR declared for covered use",
+    "covered_use": "an offensive cyber operation or the development of a chemical, biological, radiological, or nuclear weapon",
+    "feoc_definition": "42 U.S.C. 18741(a)",
+    "registration": {
+      "downloaders": [
+        "name",
+        "country",
+        "affiliation",
+        "verified email",
+        "verified phone",
+        "payment info if applicable"
+      ],
+      "individual_uploaders": [
+        "government ID"
+      ],
+      "org_uploaders": [
+        "formation documents",
+        "EIN",
+        "beneficial owners"
+      ],
+      "logs": [
+        "date",
+        "time",
+        "IP address",
+        "model"
+      ],
+      "retention": "delete <= 2 years after account last accessed"
+    },
+    "penalties_usd": {
+      "platform_per_violation": 50000,
+      "user_false_info_per_violation": 10000
+    },
+    "rulemaking_deadline": "1 year after enactment (Commerce, Office of ICTS)",
+    "congress_end": "2027-01-03 12:00 ET (17:00 UTC); unpassed bills die",
+    "reactions": [
+      {
+        "who": "Coin Center (Peter Van Valkenburgh)",
+        "what": "'constitutionally suspect'",
+        "src": "https://www.bankless.com/read/news/trace-act-would-put-kyc-on-open-weight-ai-downloads"
+      },
+      {
+        "who": "Hugging Face (Clem Delangue)",
+        "what": "asked to meet Gottheimer; says existing cyber laws suffice",
+        "src": "https://www.winzheng.com/en/article/trace-act-open-weight-ai-kyc-frontier-labs-lobbying"
+      },
+      {
+        "who": "MiniMax (Ryan Lee)",
+        "what": "burden on US students, researchers, small businesses",
+        "src": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+      },
+      {
+        "who": "X replies",
+        "what": "Gottheimer post: 1,200+ replies vs ~110 likes",
+        "src": "https://www.bankless.com/read/news/trace-act-would-put-kyc-on-open-weight-ai-downloads"
+      },
+      {
+        "who": "Hacker News",
+        "what": "item 50852005: 2,088 points, 1,009 comments",
+        "src": "https://news.ycombinator.com/item?id=50852005"
+      }
+    ]
+  }
+}

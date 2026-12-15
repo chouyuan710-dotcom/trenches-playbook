@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Write reports/DATE.md and data/DATE.json from WORKDIR, and refresh reports/README.md.
 
-usage: report.py WORKDIR DATE        (DATE = YYYY-MM-DD, Beijing date of the window end)
+usage: report.py WORKDIR DATE [CHAIN]   (DATE = YYYY-MM-DD, Beijing date of the window end; CHAIN sol or bsc)
 Optional WORKDIR/notes.md is inserted as the day's analyst notes.
 """
 import glob, json, os, sys, time
-from common import HERE
+from common import HERE, CHAIN_NAME
 
 WORK, DATE = sys.argv[1], sys.argv[2]
+CHAIN = sys.argv[3] if len(sys.argv) > 3 else "sol"
+SUFFIX = "" if CHAIN == "sol" else "-" + CHAIN          # Solana keeps the original file names
+LIST = {"sol": "solana.csv", "bsc": "evm.csv"}[CHAIN]
 s = json.load(open(os.path.join(WORK, "summary.json")))
 screen = json.load(open(os.path.join(WORK, "screen.json"))) if os.path.exists(os.path.join(WORK, "screen.json")) else []
 notes_path = os.path.join(WORK, "notes.md")
@@ -33,9 +36,9 @@ def nm(w):
 
 ok = lambda b: "✅" if b else "❌"
 HRS = round((s["now"] - s["cutoff"]) / 3600)
-L = [f"# Smart-money flow · {DATE}", "",
+L = [f"# Smart-money flow · {DATE}" + ("" if CHAIN == "sol" else f" · {CHAIN_NAME[CHAIN]}"), "",
      f"Window: Beijing {bj(s['cutoff'])} → {bj(s['now'])} ({HRS}h). "
-     f"{s['wallets_scanned']}/{s['wallets_total']} followed Solana wallets scanned, {s['wallets_active']} traded. "
+     f"{s['wallets_scanned']}/{s['wallets_total']} followed {CHAIN_NAME[CHAIN]} wallets scanned, {s['wallets_active']} traded. "
      f"Memecoins bought {usd(s['total_buy_usd'])}, sold {usd(s['total_sell_usd'])} "
      f"(net {usd(s['total_buy_usd'] - s['total_sell_usd'])}).", ""]
 if s["wallets_capped"]:
@@ -65,17 +68,23 @@ for key, title in (("top_buy", "Top 50 bought"), ("top_sell", "Top 50 sold")):
                  f"{t['buy_wallets']}/{t['sell_wallets']} | {'、'.join(nm(w) for w in t['top_wallets'][:2])} | `{t['address']}` |")
     L.append("")
 L += ["## Method", "",
-      "- Source: GMGN `portfolio activity` for every wallet in [`smart-money/solana.csv`](../../smart-money/solana.csv); amounts are GMGN's USD value per trade.",
-      "- Excluded: SOL and liquid-staked SOL, stablecoins, wrapped BTC/ETH, tokenized stocks, and tokens that were only a routing hop inside a swap.",
+      f"- Source: GMGN `portfolio activity` for every wallet in [`smart-money/{LIST}`](../../smart-money/{LIST}); amounts are GMGN's USD value per trade.",
+      ("- Excluded: SOL and liquid-staked SOL, stablecoins, wrapped BTC/ETH, tokenized stocks, and tokens that were only a routing hop inside a swap." if CHAIN == "sol" else
+       "- Excluded: BNB and WBNB, stablecoins (USDT, USDC, BUSD, FDUSD, USD1), BTCB, Binance-peg ETH, and tokens that were only a routing hop inside a swap."),
       "- \"Main wallets\" are the biggest buyers in the bought table and the biggest sellers in the sold table.",
       "- Wallet names are my own labels, not verified facts about anyone. Nothing here is financial advice.", ""]
-open(os.path.join(HERE, "reports", f"{DATE}.md"), "w", encoding="utf8").write("\n".join(L))
+open(os.path.join(HERE, "reports", f"{DATE}{SUFFIX}.md"), "w", encoding="utf8").write("\n".join(L))
 
 data = {k: v for k, v in s.items() if k != "pool"}
 data["screen"] = screen
-json.dump(data, open(os.path.join(HERE, "data", f"{DATE}.json"), "w"), ensure_ascii=False, indent=1)
+json.dump(data, open(os.path.join(HERE, "data", f"{DATE}{SUFFIX}.json"), "w"), ensure_ascii=False, indent=1)
 
-days = sorted((os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "reports", "20*.md"))), reverse=True)
-idx = ["# Daily reports", "", "Newest first.", ""] + [f"- [{d}]({d}.md)" for d in days] + [""]
+names = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "reports", "20*.md"))}
+days = sorted({n[:10] for n in names}, reverse=True)
+idx = ["# Daily reports", "", "Newest first.", "", "| Date | Solana | BSC |", "|---|---|---|"]
+for d in days:
+    idx.append(f"| {d} | " + (f"[Solana]({d}.md)" if d in names else "—") + " | "
+               + (f"[BSC]({d}-bsc.md)" if f"{d}-bsc" in names else "—") + " |")
+idx.append("")
 open(os.path.join(HERE, "reports", "README.md"), "w", encoding="utf8").write("\n".join(idx))
 print("wrote", DATE)

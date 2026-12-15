@@ -1,6 +1,6 @@
 # Daily flow
 
-Every day this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) for the last 20 hours by default (`HOURS=24 ./run.sh` for 24), then writes one report: the top 50 memecoins they bought, the top 50 they sold, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
+Every day this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) and the 966 BSC wallets in [`smart-money/evm.csv`](../smart-money/evm.csv) for the last 20 hours by default (`HOURS=24 ./run.sh` for 24), then writes one report per chain (`DATE.md` for Solana, `DATE-bsc.md` for BSC): the top 50 memecoins they bought, the top 50 they sold, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
 
 **[→ Daily reports](reports/README.md)**
 
@@ -22,6 +22,7 @@ Raw machine-readable output for each day is in [`data/`](data).
 cd daily-flow
 GMGN_API_KEY=... ./run.sh      # about 45 minutes on GMGN's free plan
 ./run.sh report                # re-render today's report after editing work/DATE/notes.md
+CHAIN=bsc ./run.sh             # the BSC wallets; CHAIN=bsc ./run.sh report re-renders work/DATE-bsc/notes.md
 ```
 
 It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.

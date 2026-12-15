@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Turn WORKDIR/activity.jsonl into top-50 bought / sold memecoins (WORKDIR/summary.json).
 
-usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX
+usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX [CHAIN]
 """
 import collections, json, os, re, sys
 from common import load_wallets
 
 WORK, CUTOFF, END = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-names = load_wallets()
+CHAIN = sys.argv[4] if len(sys.argv) > 4 else "sol"
+names = load_wallets(CHAIN)
 
 # stables, SOL/LSTs, wrapped majors and tokenized stocks are not memes
 EXCLUDE = {
@@ -18,9 +19,19 @@ EXCLUDE = {
     "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",  # JitoSOL
     "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",   # mSOL
     "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",   # JupSOL
+    # BSC (lower case)
+    "0x0000000000000000000000000000000000000000",    # BNB
+    "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",    # WBNB
+    "0x55d398326f99059ff775485246999027b3197955",    # USDT
+    "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",    # USDC
+    "0xe9e7cea3dedca5984780bafc599bd69add087d56",    # BUSD
+    "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",    # FDUSD
+    "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",    # USD1
+    "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",    # BTCB
+    "0x2170ed0880ac9a755fd29b2688956bd959f933f8",    # ETH (Binance-peg)
 }
 EXCLUDE_SYMBOLS = {"SOL", "WSOL", "USDC", "USDT", "USD1", "PYUSD", "USDG", "USDS", "JITOSOL", "MSOL", "JUPSOL",
-                   "BNSOL", "INF", "CBBTC", "WBTC", "ZBTC", "TBTC", "WETH", "ETH", "JLP", "JUP", "XAUT0"}
+                   "BNSOL", "INF", "CBBTC", "BNB", "WBNB", "BUSD", "FDUSD", "BTCB", "USDE", "SLISBNB", "ASBNB", "WBTC", "ZBTC", "TBTC", "WETH", "ETH", "JLP", "JUP", "XAUT0"}
 XSTOCK = re.compile(r"^[A-Z]{1,6}x$")  # NVDAx, TSLAx, SPYx ...
 NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC"}  # flagged, not removed
 RECENT = 6 * 3600
@@ -43,9 +54,10 @@ agg, excluded_usd = {}, 0.0
 for r in rows:
     t = r["token"]
     addr, sym = t["address"], (t.get("symbol") or "")
+    key = addr.lower() if addr.startswith("0x") else addr
     usd = float(r.get("cost_usd") or 0)
     is_hop = addr in hop[r["tx_hash"]] and addr != r.get("quote_address")
-    if addr in EXCLUDE or sym.upper() in EXCLUDE_SYMBOLS or XSTOCK.match(sym) or is_hop:
+    if key in EXCLUDE or sym.upper() in EXCLUDE_SYMBOLS or XSTOCK.match(sym) or is_hop:
         excluded_usd += usd
         continue
     a = agg.setdefault(addr, {"address": addr, "symbol": sym, "launchpad": r.get("launchpad_platform") or "",
@@ -94,6 +106,7 @@ for l in open(os.path.join(WORK, "done.jsonl")):
     x = json.loads(l)
     done[x["wallet"]] = x
 summary = {
+    "chain": CHAIN,
     "cutoff": CUTOFF, "now": END,
     "wallets_total": len(names), "wallets_scanned": len(done),
     "wallets_error": sum(1 for d in done.values() if d["status"] == "error"),

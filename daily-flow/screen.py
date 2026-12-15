@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Screen sub-$500k coins your wallets are net buying against the playbook's gates (live GMGN data).
 
-usage: screen.py WORKDIR      reads WORKDIR/summary.json, writes WORKDIR/screen.json
+usage: screen.py WORKDIR [CHAIN]      reads WORKDIR/summary.json, writes WORKDIR/screen.json
 
 Gates checked automatically (gate 1, "catalyst still ahead", needs a human read):
   2 chart     not fading (price >= 50% of the last-24h high) and either near ATH (>= 70%)
@@ -13,6 +13,7 @@ Gates checked automatically (gate 1, "catalyst still ahead", needs a human read)
 import json, os, subprocess, sys, time
 
 WORK = sys.argv[1]
+CHAIN = sys.argv[2] if len(sys.argv) > 2 else "sol"
 MAX_MCAP, MIN_MCAP, LIMIT = 500_000, 5_000, 12
 s = json.load(open(os.path.join(WORK, "summary.json")))
 
@@ -37,7 +38,7 @@ out = []
 for t in cands[: LIMIT * 2]:
     if len(out) >= LIMIT:
         break
-    info = cli(["token", "info", "--chain", "sol", "--address", t["address"]])
+    info = cli(["token", "info", "--chain", CHAIN, "--address", t["address"]])
     time.sleep(2)
     if not info:
         continue
@@ -47,7 +48,7 @@ for t in cands[: LIMIT * 2]:
     if mcap > MAX_MCAP:
         continue
     now = int(time.time())
-    k = cli(["market", "kline", "--chain", "sol", "--address", t["address"], "--resolution", "4h",
+    k = cli(["market", "kline", "--chain", CHAIN, "--address", t["address"], "--resolution", "4h",
              "--from", str(now - 3 * 86400), "--to", str(now)]) or {}
     time.sleep(2)
     candles = [{"t": c["time"] // 1000, "c": float(c["close"]) * supply, "h": float(c["high"]) * supply,

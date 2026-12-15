@@ -1,10 +1,10 @@
 # Smart money follow list
 
-2,127 wallets I follow for alerts: 966 on EVM chains and 1,161 on Solana. Names and groups are my own labels. What the Solana wallets bought and sold each day is in [daily flow](../daily-flow/README.md).
+2,127 wallets I follow for alerts: 966 on EVM chains (BSC) and 1,161 on Solana. Names and groups are my own labels. The BSC and Solana lists are the same people with different addresses, so a name can appear in both. What both lists bought and sold each day is in [daily flow](../daily-flow/README.md).
 
 | File | Chain | Wallets | Use it for |
 | --- | --- | --- | --- |
-| [evm.csv](evm.csv) | EVM | 966 | Browse and search on GitHub |
+| [evm.csv](evm.csv) | EVM (BSC) | 966 | Browse and search on GitHub; the BSC daily flow scans this list |
 | [solana.csv](solana.csv) | Solana | 1,161 | Browse and search on GitHub |
 | [evm-watchlist.json](evm-watchlist.json) | EVM | 966 | Re-import into a wallet tracker (original export format) |
 | [solana-watchlist.json](solana-watchlist.json) | Solana | 1,161 | Re-import into a wallet tracker (original export format) |

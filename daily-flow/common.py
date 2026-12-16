@@ -54,7 +54,8 @@ EXCLUDE = {
 EXCLUDE_SYMBOLS = {"SOL", "WSOL", "USDC", "USDT", "USD1", "PYUSD", "USDG", "USDS", "JITOSOL", "MSOL", "JUPSOL",
                    "BNSOL", "INF", "CBBTC", "BNB", "WBNB", "BUSD", "FDUSD", "BTCB", "USDE", "SLISBNB", "ASBNB", "WBTC", "ZBTC", "TBTC", "WETH", "ETH", "JLP", "JUP", "XAUT0"}
 XSTOCK = re.compile(r"^[A-Z]{1,6}x$")  # NVDAx, TSLAx, SPYx ...
-NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC"}  # flagged, not removed
+NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC",
+                  "ANTBTZ": "Anthropic pre-IPO share", "PreweJ": "OpenAI pre-IPO share"}  # flagged, not removed
 
 
 def excluded(addr, sym):

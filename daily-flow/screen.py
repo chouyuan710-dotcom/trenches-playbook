@@ -21,12 +21,14 @@ cands = [t for t in s["pool"] if not t["non_meme"] and t["approx_mcap"] and MIN_
 cands.sort(key=lambda t: (t["sm_net_buyers"] - t["sm_net_sellers"], t["net_buyers"] - t["net_sellers"], t["net_usd"]),
            reverse=True)
 
-out = []
-for t in cands[: LIMIT * 2]:
-    if len(out) >= LIMIT:
-        break
+out, todo, retry = [], cands[: LIMIT * 2], []
+while todo and len(out) < LIMIT:
+    t = todo.pop(0)
     x = check(CHAIN, t["address"])
-    if not x or x["mcap"] > MAX_MCAP:
+    if not x and t["address"] not in retry:  # GMGN did not answer: try once more at the end
+        retry.append(t["address"]); todo.append(t)
+        continue
+    if not x or x.get("not_meme") or x["mcap"] > MAX_MCAP:
         continue
     g3 = t["recent6h_net_usd"] >= 300 and t["net_buyers"] > t["net_sellers"]
     x.update({

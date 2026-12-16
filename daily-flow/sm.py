@@ -85,11 +85,18 @@ for a, g in by_token.items():
         cands.append((len(g["buyers"]) - len(g["sellers"]), net, a))
 cands.sort(reverse=True)
 
-out = []
-for _, net, a in cands[:LIMIT]:
+out, skipped, todo = [], [], [a for _, _, a in cands]
+retry = []
+while todo and len(out) < LIMIT:
+    a = todo.pop(0)
     g = by_token[a]
     x = check(CHAIN, a)
-    if not x:
+    if not x:  # GMGN did not answer: try once more at the end
+        if a not in retry:
+            retry.append(a); todo.append(a)
+        continue
+    if x.get("not_meme"):
+        skipped.append(f"{x['symbol']} ({x['name']})")
         continue
     wallets, holding = [], 0
     buy_usd = buy_amt = 0.0
@@ -124,6 +131,7 @@ for _, net, a in cands[:LIMIT]:
 out.sort(key=lambda x: (x["gates_passed"], x["sm_holding"], x["sm_net_usd_7d"]), reverse=True)
 result = {"chain": CHAIN, "days": DAYS, "cutoff": CUTOFF, "now": END,
           "sm_total": len(names), "sm_scanned": len({json.loads(l)["wallet"] for l in open(os.path.join(WORK, "done-sm.jsonl"))}),
-          "sm_active": len({r["wallet"] for r in rows}), "trade_rows": len(rows), "positions": out}
+          "sm_active": len({r["wallet"] for r in rows}), "trade_rows": len(rows), "not_memes_skipped": skipped,
+          "positions": out}
 json.dump(result, open(os.path.join(WORK, "sm.json"), "w"), ensure_ascii=False, indent=1)
 print("wrote sm.json", len(out))

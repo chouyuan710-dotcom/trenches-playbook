@@ -6,18 +6,22 @@
               bots < 60%, bundlers < 30%
 Gate 3 (flow) depends on whose flow you look at, so each caller decides it.
 """
-import json, subprocess, time
+import json, re, subprocess, time
+
+# tokenized stocks and pre-IPO shares trade like memes on Solana but are not memes
+NOT_MEME_NAME = re.compile(r"prestocks?|securities|xstock|tokenized", re.I)
 
 
 def cli(args):
-    for attempt in range(5):
+    for attempt in range(8):
         p = subprocess.run(["gmgn-cli"] + args + ["--raw"], capture_output=True, text=True, timeout=120)
         if p.returncode == 0:
             try:
                 return json.loads(p.stdout)
             except json.JSONDecodeError:
                 pass
-        time.sleep(8 * (attempt + 1))
+        m = re.search(r"~(\d+)s remaining", p.stderr or "")  # rate-limit ban: wait it out instead of extending it
+        time.sleep(int(m.group(1)) + 3 if m else 8 * (attempt + 1))
     return None
 
 
@@ -27,6 +31,8 @@ def check(chain, address):
     time.sleep(2)
     if not info:
         return None
+    if NOT_MEME_NAME.search(info.get("name") or ""):
+        return {"symbol": info.get("symbol"), "name": info.get("name"), "address": address, "not_meme": True}
     price = float(info["price"]["price"])
     supply = float(info.get("circulating_supply") or info["total_supply"])
     mcap = price * supply

@@ -3,37 +3,14 @@
 
 usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX [CHAIN]
 """
-import collections, json, os, re, sys
-from common import load_wallets
+import collections, json, os, sys
+from common import load_wallets, sm_wallets, EXCLUDE, EXCLUDE_SYMBOLS, XSTOCK, NONMEME_PREFIX
 
 WORK, CUTOFF, END = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
 CHAIN = sys.argv[4] if len(sys.argv) > 4 else "sol"
 names = load_wallets(CHAIN)
+sm = sm_wallets(CHAIN)  # SM wallets get their own columns and tables
 
-# stables, SOL/LSTs, wrapped majors and tokenized stocks are not memes
-EXCLUDE = {
-    "So11111111111111111111111111111111111111112",   # wSOL
-    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",  # USDC
-    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",  # USDT
-    "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",   # USD1
-    "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",  # JitoSOL
-    "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",   # mSOL
-    "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",   # JupSOL
-    # BSC (lower case)
-    "0x0000000000000000000000000000000000000000",    # BNB
-    "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",    # WBNB
-    "0x55d398326f99059ff775485246999027b3197955",    # USDT
-    "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",    # USDC
-    "0xe9e7cea3dedca5984780bafc599bd69add087d56",    # BUSD
-    "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",    # FDUSD
-    "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",    # USD1
-    "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",    # BTCB
-    "0x2170ed0880ac9a755fd29b2688956bd959f933f8",    # ETH (Binance-peg)
-}
-EXCLUDE_SYMBOLS = {"SOL", "WSOL", "USDC", "USDT", "USD1", "PYUSD", "USDG", "USDS", "JITOSOL", "MSOL", "JUPSOL",
-                   "BNSOL", "INF", "CBBTC", "BNB", "WBNB", "BUSD", "FDUSD", "BTCB", "USDE", "SLISBNB", "ASBNB", "WBTC", "ZBTC", "TBTC", "WETH", "ETH", "JLP", "JUP", "XAUT0"}
-XSTOCK = re.compile(r"^[A-Z]{1,6}x$")  # NVDAx, TSLAx, SPYx ...
-NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC"}  # flagged, not removed
 RECENT = 6 * 3600
 
 rows, seen = [], set()
@@ -89,6 +66,9 @@ def fmt(a, side):
         mc = None
     nb = [w for w, v in a["net_by_wallet"].items() if v > 200]
     ns = [w for w, v in a["net_by_wallet"].items() if v < -200]
+    smb, sms = [w for w in nb if w in sm], [w for w in ns if w in sm]
+    sm_buy = sum(u for w, u in a["buy_wallets"].items() if w in sm)
+    sm_sell = sum(u for w, u in a["sell_wallets"].items() if w in sm)
     return {"address": a["address"], "symbol": a["symbol"], "launchpad": a["launchpad"],
             "non_meme": NONMEME_PREFIX.get(a["address"][:6]),
             "buy_usd": round(a["buy_usd"], 2), "sell_usd": round(a["sell_usd"], 2),
@@ -97,7 +77,11 @@ def fmt(a, side):
             "net_buyers": len(nb), "net_sellers": len(ns),
             "net_buyer_names": [names.get(w, "") or w[:6] for w in sorted(nb, key=lambda w: -a["net_by_wallet"][w])][:5],
             "buys": a["buys"], "sells": a["sells"], "last_ts": a["last_ts"], "approx_mcap": mc,
-            "top_wallets": top}
+            "top_wallets": top,
+            "sm_buy_usd": round(sm_buy, 2), "sm_sell_usd": round(sm_sell, 2), "sm_net_usd": round(sm_buy - sm_sell, 2),
+            "sm_net_buyers": len(smb), "sm_net_sellers": len(sms),
+            "sm_net_buyer_names": [names.get(w, "") or w[:6] for w in sorted(smb, key=lambda w: -a["net_by_wallet"][w])],
+            "sm_net_seller_names": [names.get(w, "") or w[:6] for w in sorted(sms, key=lambda w: a["net_by_wallet"][w])]}
 
 
 vals = list(agg.values())
@@ -115,10 +99,19 @@ summary = {
     "total_buy_usd": round(sum(a["buy_usd"] for a in vals), 2),
     "total_sell_usd": round(sum(a["sell_usd"] for a in vals), 2),
     "excluded_usd": round(excluded_usd, 2),
+    "sm_total": len(sm), "sm_active": len({r["wallet"] for r in rows} & set(sm)),
+    "sm_buy_usd": round(sum(u for a in vals for w, u in a["buy_wallets"].items() if w in sm), 2),
+    "sm_sell_usd": round(sum(u for a in vals for w, u in a["sell_wallets"].items() if w in sm), 2),
     "top_buy": [fmt(a, "buy") for a in sorted(vals, key=lambda a: -a["buy_usd"]) if a["buy_usd"] > 0][:50],
     "top_sell": [fmt(a, "sell") for a in sorted(vals, key=lambda a: -a["sell_usd"]) if a["sell_usd"] > 0][:50],
-    # wider pool for the sub-$500k screen
-    "pool": [fmt(a, "buy") for a in vals if a["buy_usd"] >= 1500],
+    # coins SM wallets net bought / net sold, most SM wallets first
+    "sm_buys": sorted([t for t in (fmt(a, "buy") for a in vals) if t["sm_net_buyers"] > 0],
+                      key=lambda t: (t["sm_net_buyers"] - t["sm_net_sellers"], t["sm_net_usd"]), reverse=True)[:30],
+    "sm_sells": sorted([t for t in (fmt(a, "sell") for a in vals) if t["sm_net_sellers"] > 0],
+                       key=lambda t: (t["sm_net_sellers"] - t["sm_net_buyers"], -t["sm_net_usd"]), reverse=True)[:30],
+    # wider pool for the sub-$500k screen; any coin an SM wallet net bought is in it
+    "pool": [fmt(a, "buy") for a in vals if a["buy_usd"] >= 1500 or any(
+        w in sm and v > 200 for w, v in a["net_by_wallet"].items())],
 }
 json.dump(summary, open(os.path.join(WORK, "summary.json"), "w"), ensure_ascii=False, indent=1)
-print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool")})
+print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells")})

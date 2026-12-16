@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Pull every followed Solana wallet's buys/sells since CUTOFF via gmgn-cli. Resumable.
+"""Pull every followed wallet's buys/sells since CUTOFF via gmgn-cli. Resumable.
 
-usage: scan.py WORKDIR CUTOFF_UNIX [CHAIN]     CHAIN: sol (default) or bsc
-writes WORKDIR/activity.jsonl (one trade row per line) and WORKDIR/done.jsonl (one line per wallet)
+usage: scan.py WORKDIR CUTOFF_UNIX [CHAIN] [GROUP]     CHAIN: sol (default) or bsc
+writes WORKDIR/activity.jsonl (one trade row per line) and WORKDIR/done.jsonl (one line per wallet).
+With GROUP (e.g. SM) only that group is scanned, into activity-sm.jsonl and done-sm.jsonl.
 """
 import json, os, re, subprocess, sys, time
 from common import load_wallets
 
 WORK, CUTOFF = sys.argv[1], int(sys.argv[2])
 CHAIN = sys.argv[3] if len(sys.argv) > 3 else "sol"
-OUT, DONE = os.path.join(WORK, "activity.jsonl"), os.path.join(WORK, "done.jsonl")
+GROUP = sys.argv[4] if len(sys.argv) > 4 else None
+TAG = "-" + GROUP.lower() if GROUP else ""
+OUT, DONE = os.path.join(WORK, f"activity{TAG}.jsonl"), os.path.join(WORK, f"done{TAG}.jsonl")
 MAX_PAGES = 60          # 60 pages x 20 rows; very active wallets get capped
 MIN_INTERVAL = [1.3]    # seconds between calls; adapts to the free plan's rate limit
 env = dict(os.environ, GMGN_RATE_LIMIT_AUTO_RETRY_MAX_WAIT_MS="90000")
@@ -55,7 +58,7 @@ if os.path.exists(DONE):
         if d["status"] != "error":
             done.add(d["wallet"])
 
-wallets = list(load_wallets(CHAIN))
+wallets = list(load_wallets(CHAIN, GROUP))
 out, dlog, t0 = open(OUT, "a"), open(DONE, "a"), time.time()
 for i, w in enumerate(wallets):
     if w in done:

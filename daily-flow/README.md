@@ -1,8 +1,8 @@
 # Daily flow
 
-Every day this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) and the 966 BSC wallets in [`smart-money/evm.csv`](../smart-money/evm.csv) for the last 20 hours by default (`HOURS=24 ./run.sh` for 24), then writes one report per chain (`DATE.md` for Solana, `DATE-bsc.md` for BSC): what the [SM wallets](../smart-money/README.md#sm-super-smart-wallets) are holding and buying, the top 50 memecoins all wallets bought, the top 50 they sold, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
+Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) and the 966 BSC wallets in [`smart-money/evm.csv`](../smart-money/evm.csv) for everything they traded since the previous run, then writes **one report for both chains** (`reports/YYYY-MM-DD-HHMM.md`, Beijing time the window ends). Each report has what the [SM wallets](../smart-money/README.md#sm-super-smart-wallets) are holding and buying, the top memecoins all wallets bought and sold on each chain, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
 
-**[→ Daily reports](reports/README.md)**
+**[→ Reports](reports/README.md)**
 
 ## What each report has
 
@@ -14,7 +14,7 @@ Every day this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../s
    - **Flow:** the wallets are net buying at least $300 in the last 6h, with more net buyers than net sellers.
    - **Structure:** the dev has sold out, the top 10 hold under 30%, liquidity is at least 10% of market cap, bots under 60%, bundlers under 30%.
    - Gate 1, catalyst still ahead, is judged by hand in the notes.
-5. **Top 50 bought and top 50 sold,** with the main wallets by name, how many SM wallets were on each side, and the CA.
+5. **Top 30 bought and top 30 sold per chain,** with the main wallets by name, how many SM wallets were on each side, and the CA.
 
 Raw machine-readable output for each day is in [`data/`](data).
 
@@ -22,9 +22,10 @@ Raw machine-readable output for each day is in [`data/`](data).
 
 ```bash
 cd daily-flow
-GMGN_API_KEY=... ./run.sh      # about 1 hour 15 minutes per chain on GMGN's free plan
-./run.sh report                # re-render today's report after editing work/DATE/notes.md
-CHAIN=bsc ./run.sh             # the BSC wallets; CHAIN=bsc ./run.sh report re-renders work/DATE-bsc/notes.md
+GMGN_API_KEY=... ./run.sh      # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
+./run.sh report                # re-render the latest report after writing work/STAMP/notes.md
 ```
 
-It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.
+The window starts where the previous run ended (or covers the last 12 hours if there was no run in the last 36). It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.
+
+Before 2026-12-17 there was one report per chain per day (`DATE.md` for Solana, `DATE-bsc.md` for BSC); those stay in `reports/`.

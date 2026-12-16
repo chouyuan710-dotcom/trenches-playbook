@@ -11,7 +11,7 @@ command -v gmgn-cli >/dev/null || npm install -g gmgn-cli@1.7.4 >/dev/null
 # In cloud sessions the network proxy injects the real key; this placeholder is replaced on the wire.
 export GMGN_API_KEY="${GMGN_API_KEY:-gmgn_placeholder_injected_by_proxy}"
 
-latest() { ls -d work/20??-??-??-???? 2>/dev/null | sort | tail -1; }
+latest() { ls -d work/20??-??-??-???? 2>/dev/null | sort | tail -1 || true; }
 if [ "${1:-}" = "report" ]; then
   WORK=$(latest); python3 report.py "$WORK" "$(basename "$WORK")"; exit 0
 fi

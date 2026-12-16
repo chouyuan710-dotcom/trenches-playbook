@@ -40,11 +40,12 @@
   },
   {
     "address": "6hcX7fVMzeRpW3d7XhFsxYw2CuePfgSMmouZxSiNLj1U",
-    "name": "ethchy庄2",
+    "name": "SM ethchy庄2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -309,11 +310,12 @@
   },
   {
     "address": "9ab9J1hMmkgvNUpNHfNh85qrtYHAiEujyfYb2xSJhiFr",
-    "name": "Claudia 新庄5",
+    "name": "SM Claudia 新庄5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -374,11 +376,12 @@
   },
   {
     "address": "5dzH7gh5FjtrxUwtfBufJyTBA4fyCUGheZsdYQsE9vag",
-    "name": "最终DCTY12",
+    "name": "SM 最终DCTY12",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -439,11 +442,12 @@
   },
   {
     "address": "4HrjDQGJdToLY62jYnqRrejEEyLZxUUrLjUsFA9ZLczf",
-    "name": "最终DCTY6",
+    "name": "SM 最终DCTY6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -465,11 +469,12 @@
   },
   {
     "address": "23cKMyD5BLnSyy7riTCjgbNj4sTbPQrC1Ei69X6HuAea",
-    "name": "最终DCTY4",
+    "name": "SM 最终DCTY4",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -491,12 +496,15 @@
   },
   {
     "address": "GchtJyL2sncRFVTH868UHVyS9AXwRpVys4Xpo4LJ8xHL",
-    "name": "DacityCoin9",
+    "name": "SM DacityCoin9",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "CzpwuNRsLLcYS6pqtUokVsf8MsVA771CPkT2pcZWt11K",
@@ -571,11 +579,12 @@
   },
   {
     "address": "DJFc4TjJ51W5VrW7BuSyycTAYPXzQH2DvULbG7RDLBow",
-    "name": "儿子狗8",
+    "name": "SM 儿子狗8",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -688,11 +697,12 @@
   },
   {
     "address": "FtVq2huUhU33TNmEbmEQb4kwDEfZeU9tFvBgk7mwWnBx",
-    "name": "nihao15",
+    "name": "SM nihao15",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -805,11 +815,12 @@
   },
   {
     "address": "EFmDSnRbFCHkUz3z9vVMahma725xe8zXoT1ru7ymwAgz",
-    "name": "nihao4",
+    "name": "SM nihao4",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -831,11 +842,12 @@
   },
   {
     "address": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
-    "name": "nihao2",
+    "name": "SM nihao2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -857,11 +869,12 @@
   },
   {
     "address": "G3gZWqrYkNmYFKYCyfRCNtGuxdyuE2wiYKkZpiZn4WSS",
-    "name": "float庄7最终DCTY庄9",
+    "name": "SM float庄7最终DCTY庄9",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -883,11 +896,12 @@
   },
   {
     "address": "F5MYbjEATQFD6rxwdS2zXzEHBGuUhSGvJkUhLFAcr4hv",
-    "name": "float庄5",
+    "name": "SM float庄5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -909,11 +923,12 @@
   },
   {
     "address": "CAcPyBM3t7NhrFDAVxToqoBoM8zumrXf8NPsj7Pn9pa9",
-    "name": "float庄3",
+    "name": "SM float庄3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1282,11 +1297,12 @@
   },
   {
     "address": "3SW1va94ZdQGyRVW7hUFj9Mt3BX3KvqCPo42zZDSApFC",
-    "name": "GTA4 DacityCoin2",
+    "name": "SM GTA4 DacityCoin2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1499,11 +1515,12 @@
   },
   {
     "address": "CFJr1M2z3SZpQpBMoY3nagpafvS7Uzanq4L7KVXVKi22",
-    "name": "dacity14GTA8 DacityCoin3",
+    "name": "SM dacity14GTA8 DacityCoin3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1538,11 +1555,12 @@
   },
   {
     "address": "4Bc4Ue2G37zoQCiksAvwMgXQQJFKcYQThnoHPKizAmWB",
-    "name": "dacity11",
+    "name": "SM dacity11",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1551,11 +1569,12 @@
   },
   {
     "address": "EHXRqrpttvDLXxsgvav5mHQ8RX7pcUZd2nCzystxmYGe",
-    "name": "dacity10",
+    "name": "SM dacity10",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1564,11 +1583,12 @@
   },
   {
     "address": "BSWzqnWrir5s54Fa94GEwBi1CSAR1q6Nio9JGsPGFcy1",
-    "name": "dacity8最终DCTY2",
+    "name": "SM dacity8最终DCTY2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1577,11 +1597,12 @@
   },
   {
     "address": "Nsgx8SAf9jSmwqewSttpXbEKAHSPZPae2gFLfj6Yu44",
-    "name": "dacity7",
+    "name": "SM dacity7",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1629,11 +1650,12 @@
   },
   {
     "address": "G3VpUHSXdXtiP2TEsDkkgdXKLzakAxfWtbPAYnoDX9uk",
-    "name": "kimchi阴谋7",
+    "name": "SM kimchi阴谋7",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1642,11 +1664,12 @@
   },
   {
     "address": "r9BtYient2jrC6ikwsZimGpyZi82PEuZFJU3yLi5txk",
-    "name": "kimchi阴谋6",
+    "name": "SM kimchi阴谋6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1681,11 +1704,12 @@
   },
   {
     "address": "EFSr396A6Jh7bNCSujGRLMkyXspbWitEvjNVatGD56oF",
-    "name": "kimchi阴谋2",
+    "name": "SM kimchi阴谋2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -1846,12 +1870,15 @@
   },
   {
     "address": "4ceopHPgw9wATNvAMnDdekQoLtRxs4ELvq4FAdMA8UQq",
-    "name": "Claudia7",
+    "name": "SM Claudia7",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "DFZYHaTZiRFWo23q5NQZCBTxXGZi36ZwVNP62iyB2Vmj",
@@ -1918,12 +1945,15 @@
   },
   {
     "address": "8xipFDzXMSk27UvZEYKQzpmWjiWu4uwjWdpPrniujKQQ",
-    "name": "stonk21",
+    "name": "SM stonk21",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "ESwsqcyPFkZUw6uMTxWHBxjYFarZZKaXQrVtz4anvmQs",
@@ -2259,11 +2289,12 @@
   },
   {
     "address": "D2GNU3Vd2RdjcdBt5Vi4FB762u1Dkwx7oGjaGCLhtGES",
-    "name": "mask庄7",
+    "name": "SM mask庄7",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2324,11 +2355,12 @@
   },
   {
     "address": "AUUfXGarpr92TMNvuknF6RSrgtMGCrSqf5RcpRzkHjJD",
-    "name": "mask庄2",
+    "name": "SM mask庄2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2428,11 +2460,12 @@
   },
   {
     "address": "3HEfkkmaAyfn4tn3pXhk6ZXkapArNki52kJ6F5oYbDWq",
-    "name": "mask14",
+    "name": "SM mask14",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2441,11 +2474,12 @@
   },
   {
     "address": "5JDZBdwdofbyHciXwETbYD2vwCagRM5zjNwfp2JmdbHH",
-    "name": "mask13",
+    "name": "SM mask13",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2493,11 +2527,12 @@
   },
   {
     "address": "9iRXaY6JvQXLEpCDHT67sDgTfYTs5ngZvLFgB2aua4Hr",
-    "name": "mask9",
+    "name": "SM mask9",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2532,11 +2567,12 @@
   },
   {
     "address": "B8DPFQW7csdzWh5cK91gkdLT39zPV6oiY2rVsUa7e5H6",
-    "name": "mask7",
+    "name": "SM mask7",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2545,11 +2581,12 @@
   },
   {
     "address": "GaTVJLoBBbgBzWi5TiqUBAw8UQ68z9ANbLoEffBtX2z8",
-    "name": "mask6",
+    "name": "SM mask6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2610,11 +2647,12 @@
   },
   {
     "address": "72DKX3xwPkcCNdjUK98sXdncToKBezi6p285LnECBtLy",
-    "name": "mask1",
+    "name": "SM mask1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2623,11 +2661,12 @@
   },
   {
     "address": "7ybWzw2aVutwpPeU73rC7HwDrTk73icCwAWECTeDH35u",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -2844,12 +2883,15 @@
   },
   {
     "address": "6F5x9fKqXCfPf8Rufs6ZvLjzPfCicytUgWexzx6LxoDi",
-    "name": "asen小号6",
+    "name": "SM asen小号6",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "7DWxMck6FvHWbsAZBiKXfP4r5V7ebbD4hkL8pdf8dSvE",
@@ -2929,12 +2971,15 @@
   },
   {
     "address": "7UBjMaYsE3tKcanfgGrtso6aHAMhVNSVHkkX5j3t7f5y",
-    "name": "Tekkerrs ",
+    "name": "SM Tekkerrs",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "3n6HeoVNxqrZJ4sprbvGTiZ3JjQ4d4Lcgt1iR8WmLUa6",
@@ -3003,11 +3048,12 @@
   },
   {
     "address": "AGdtsMmphhymH5wYW3dWKSkAxpLYRrNDCTFAfuq8ii9v",
-    "name": "SI庄2",
+    "name": "SM SI庄2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3029,11 +3075,12 @@
   },
   {
     "address": "G6V9o6GHbgdawNrp5q1zdgJCwQuGLULxe2Sta1WLvxbE",
-    "name": "SI6",
+    "name": "SM SI6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3081,11 +3128,12 @@
   },
   {
     "address": "HYTPw32D959p9qkCVt5oE4VD4a5m79KWSVj7K9P2T4LA",
-    "name": "SI7",
+    "name": "SM SI7",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3094,11 +3142,12 @@
   },
   {
     "address": "CPK7JrooiYRyuDJdaipR9uBVt1zC9jLSfgkH1qJEmWRi",
-    "name": "SI6",
+    "name": "SM SI6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3250,11 +3299,12 @@
   },
   {
     "address": "5RZPhPW9qGEd3hRGibgYaF5Yk2jBzXR1VZMKSP71C3Lb",
-    "name": "厉害paid名人币15SI1",
+    "name": "SM 厉害paid名人币15SI1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3289,11 +3339,12 @@
   },
   {
     "address": "6wVaq2PbBLc1nqv1d8JCEHE1Pk2v5eFKSBCnZksYv41i",
-    "name": "paid名人币12最终DCTY庄3",
+    "name": "SM paid名人币12最终DCTY庄3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3419,11 +3470,12 @@
   },
   {
     "address": "9hVshY72iH5r1GWNiZtY8b6JFFJHRtQQ4h35t2Ema6td",
-    "name": "paid名人币1",
+    "name": "SM paid名人币1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3523,11 +3575,12 @@
   },
   {
     "address": "9ALkCaMKfSkEmXoGVrbCDptQj9f9YQhF4sxEiTBHgvdB",
-    "name": "paid15",
+    "name": "SM paid15",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3562,11 +3615,12 @@
   },
   {
     "address": "Cqu5uKfKh6mSfqasYKGDYghGc7J54FAp9WCus9QnQSsR",
-    "name": "paid11agency庄5",
+    "name": "SM paid11agency庄5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3640,11 +3694,12 @@
   },
   {
     "address": "HWYpE693cw8AWxHSynrHhUsKDbfzubAFYWpTcMZdNWKR",
-    "name": "paid3dacity1",
+    "name": "SM paid3dacity1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3800,11 +3855,12 @@
   },
   {
     "address": "4yMQPYwEVcJKScnqjvmdXJ5JXLxCQcxoMGLk4zPnQjEX",
-    "name": "zcat出货10",
+    "name": "SM zcat出货10",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3852,11 +3908,12 @@
   },
   {
     "address": "FtDwzAxJuMmLa3MDVxcGjKRwHmpNnMyCzmEwGQYX5q9J",
-    "name": "zcat出货6",
+    "name": "SM zcat出货6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3865,11 +3922,12 @@
   },
   {
     "address": "FRJB1ZuDJ1RtPGs5gWSxE87kKV53sKEdGfgTReVzcSoH",
-    "name": "zcat出货5",
+    "name": "SM zcat出货5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3878,11 +3936,12 @@
   },
   {
     "address": "4oK7tTF1uksmQwS1CNwoR7zJwtALaBjiBDCTCHjdrX8m",
-    "name": "zcat出货3",
+    "name": "SM zcat出货3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3904,11 +3963,12 @@
   },
   {
     "address": "BPjuxgARGFgBoMwJrMrhEmYat4TavCjW9wG9i3UZ1dbZ",
-    "name": "zcat出货1",
+    "name": "SM zcat出货1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4021,11 +4081,12 @@
   },
   {
     "address": "3jWTgYPG5s7WfaRvppPBXio4hHQxg18fLUkV2z5covSQ",
-    "name": "zcat庄4",
+    "name": "SM zcat庄4",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4082,11 +4143,12 @@
   },
   {
     "address": "Gz3jNBsWMHNydXFRrJj3wzSCi22pLvL5TYpzwkGBKu6i",
-    "name": "厉害厉害stonk庄10ethchy庄3",
+    "name": "SM 厉害厉害stonk庄10ethchy庄3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4095,11 +4157,12 @@
   },
   {
     "address": "EC2f5DnHzuNRit1ExqghSifDbp1wgrzktsRRZCtU92MJ",
-    "name": "厉害stonk庄9agency庄13 0xdetweiler",
+    "name": "SM 厉害stonk庄9agency庄13 0xdetweiler",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4108,11 +4171,12 @@
   },
   {
     "address": "J9HtjCY8UwMjgeqnCCMSffKEtVK4s1x9dz7W1tkJsDrB",
-    "name": "stonk庄8",
+    "name": "SM stonk庄8",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4147,11 +4211,12 @@
   },
   {
     "address": "ARW9NzhpuBVYaYBZo6fW1P1U6LTNwUY6jfi7XC37Sa97",
-    "name": "stonk庄5",
+    "name": "SM stonk庄5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4160,11 +4225,12 @@
   },
   {
     "address": "AEtL29wgARtujVynpgoDtUMLvM7NmZ6WALcjD2NjU8Dk",
-    "name": "厉害stonk庄4agency庄2float庄9",
+    "name": "SM 厉害stonk庄4agency庄2float庄9",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4173,11 +4239,12 @@
   },
   {
     "address": "F5hkYsi8JxjyA2JHN5CA7MbnnhWubkXB2ZQB7Gkaxqs6",
-    "name": "stonk庄3",
+    "name": "SM stonk庄3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4212,11 +4279,12 @@
   },
   {
     "address": "HspgvMUZf9AtZz6EiqL5wjFPaEDSDegGtqFqXE6MDNxm",
-    "name": "stonk7",
+    "name": "SM stonk7",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4251,11 +4319,12 @@
   },
   {
     "address": "GXALK8cnxJcRALYxoXNTjkmfKPmxrDSoQQN3MCYtvYb6",
-    "name": "stonk4",
+    "name": "SM stonk4",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4264,11 +4333,12 @@
   },
   {
     "address": "HRAgtMD7JLBipYzunZFUNNSGSXs81CfcrJ9bet47Rqpv",
-    "name": "stonk3",
+    "name": "SM stonk3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4290,11 +4360,12 @@
   },
   {
     "address": "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR",
-    "name": "stonk1",
+    "name": "SM stonk1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4420,11 +4491,12 @@
   },
   {
     "address": "AJofLRzr9Hj6P86u2pQuxhLM12ZaMupRtxMDmyAJ18KN",
-    "name": "猴子11",
+    "name": "SM 猴子11",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4706,11 +4778,12 @@
   },
   {
     "address": "8ZXnRVHWzcqgy54q6WUQKfAqfk6fZTYfK9BV37XjNcAf",
-    "name": "开兴果稳盘5",
+    "name": "SM 开兴果稳盘5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4836,11 +4909,12 @@
   },
   {
     "address": "CPZfoAcQKnsWYApcFR7jh2GvtbUGjcjSARCZsypmBGhP",
-    "name": "开兴果5",
+    "name": "SM 开兴果5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4875,11 +4949,12 @@
   },
   {
     "address": "6KqVAU5CW47JSKtH24vnGo5an3SAGJLZY2VQuhaD2igu",
-    "name": "开兴果2",
+    "name": "SM 开兴果2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -4979,11 +5054,12 @@
   },
   {
     "address": "HmxM7bvq39R6UixdmYsStpQh2qUqEMJtEH8TSQpMKiGV",
-    "name": "cyberleak3",
+    "name": "SM cyberleak3",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5157,11 +5233,12 @@
   },
   {
     "address": "XXXXXahGswEH6i3Czn19XbGxQrobJoY1TYJegPxp3ex",
-    "name": "浣熊出货44",
+    "name": "SM 浣熊出货44",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5209,11 +5286,12 @@
   },
   {
     "address": "DwtF6KdjB9xgzKhCvcxKQLGU1NezdFFdVo8tLzSb7C8W",
-    "name": "浣熊出货38",
+    "name": "SM 浣熊出货38",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5248,11 +5326,12 @@
   },
   {
     "address": "52YXFG9ksGps7P9ZSDLK79f9Hpa5ihR24w6dkikW5aEB",
-    "name": "浣熊出货34",
+    "name": "SM 浣熊出货34",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5274,11 +5353,12 @@
   },
   {
     "address": "6WstSjZoBgJDS6ZivCAxVVxoFJzeeQsDjYpd4CogDibp",
-    "name": "浣熊出货32",
+    "name": "SM 浣熊出货32",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5300,11 +5380,12 @@
   },
   {
     "address": "dmuXAmcXJcdNuK264vsJQNBpVBPAx4JLujBzBMahJ6C",
-    "name": "浣熊出货30",
+    "name": "SM 浣熊出货30",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5352,11 +5433,12 @@
   },
   {
     "address": "EvxbPV3uwE2e4cKkGXRrLJKbXcJmRdnWFqiVAm3rtK8F",
-    "name": "浣熊出货26",
+    "name": "SM 浣熊出货26",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5478,11 +5560,12 @@
   },
   {
     "address": "J9WiAZKf8JnCkHFL8fLCCXdEgdoLjLRqU2EGsDjdqYga",
-    "name": "浣熊出货14",
+    "name": "SM 浣熊出货14",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5517,11 +5600,12 @@
   },
   {
     "address": "H1XD6MKNWhJDaNBgsJxNWCMEb7yTTMeqCod1jfYhh9iq",
-    "name": "浣熊出货11",
+    "name": "SM 浣熊出货11",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -5806,11 +5890,12 @@
   },
   {
     "address": "257NW6dpsweSLuWuCzn2NhYmwRKkZ152me9h7hxZwqJr",
-    "name": "bark出货4claudia1",
+    "name": "SM bark出货4claudia1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -6126,12 +6211,15 @@
   },
   {
     "address": "5qx7yV4Cwg67iEDSuszwMHYrQDJRnSCDF5DS6ZPAFvnV",
-    "name": "tado出货3浣熊出货40",
+    "name": "SM tado出货3浣熊出货40",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "AsaWoyuzSbFevuZZ1o27feDnC2tV2NmwAJJ9H1NtPMxq",
@@ -6421,12 +6509,15 @@
   },
   {
     "address": "suqh5sHtr8HyJ7q8scBimULPkPpA557prMG47xCHQfK",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM",
@@ -6484,12 +6575,15 @@
   },
   {
     "address": "26kZ9rg8Y5pd4j1tdT4cbT8BQRu5uDbXkaVs3L5QasHy",
-    "name": "泡菜疑似10",
+    "name": "SM 泡菜疑似10",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "4zq1iLpmepj2Rj7W6A3XQMRQA1HyjYqVpZiBzM6aPyH7",
@@ -6705,11 +6799,12 @@
   },
   {
     "address": "F2hA2zDVnHyDUiMQ6b3K9Gx9A2JAxJn66ASH9xZ9LqbG",
-    "name": "黑熊出货2",
+    "name": "SM 黑熊出货2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -6718,11 +6813,12 @@
   },
   {
     "address": "GeBJSHK4WsGrz2HRvTbqvWGx4JRMpHfJG2ikzrYBDuwR",
-    "name": "吉尼斯出货黑熊出货1",
+    "name": "SM 吉尼斯出货黑熊出货1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -7870,11 +7966,12 @@
   },
   {
     "address": "cN3odeHSBtaP2HiiDS5xkLSLxmtEr2d5jDzBnQJEodX",
-    "name": "浣熊阴谋1",
+    "name": "SM 浣熊阴谋1",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -7940,10 +8037,11 @@
   },
   {
     "address": "AGq77pfqHyyJ7hiLdw6CRwgWRJwcZUmTfVuXd5GJV4XY",
-    "name": "矮子阴谋4",
+    "name": "SM 矮子阴谋4",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -7964,10 +8062,11 @@
   },
   {
     "address": "Dq2UkKj2bAWusWGDkuJsRRz52y3NQpYvmqgyhd8PkRzA",
-    "name": "矮子阴谋1remus出货1",
+    "name": "SM 矮子阴谋1remus出货1",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8037,10 +8136,11 @@
   },
   {
     "address": "3H9LVHarjBoZ2YPEsgFbVD1zuERCGwfp4AeyHoHsFSEC",
-    "name": "asen阴谋.5",
+    "name": "SM asen阴谋.5",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8058,21 +8158,27 @@
   },
   {
     "address": "CfmbsuBmZiHqFCDD6Msq3MYYWM4yhsCcbH66zsJUAhiA",
-    "name": "厉害Asen大单",
+    "name": "SM 厉害Asen大单",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "HDixbrzwwLXczhDBk1JVrurPQsuLE8FUKnW2pucSXN3o",
-    "name": "厉害asen小号7猫币1",
+    "name": "SM 厉害asen小号7猫币1",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC",
@@ -8106,10 +8212,11 @@
   },
   {
     "address": "CxCTVjvgK3bWcgavMKo8PushR8ycw1atrWiSTruZrdtT",
-    "name": "asen阴谋9",
+    "name": "SM asen阴谋9",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8142,11 +8249,12 @@
   },
   {
     "address": "AAbnUKvGS7w4esxZ9Pyxf7SYKZsi8rNEJeYrrtHoiFxA",
-    "name": "asen阴谋6",
+    "name": "SM asen阴谋6",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8155,11 +8263,12 @@
   },
   {
     "address": "9aP2vSFp2rydWR7C7kVZSQLQa2sT62w23ZHVP8BVSR5T",
-    "name": "asen阴谋4",
+    "name": "SM asen阴谋4",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8168,11 +8277,12 @@
   },
   {
     "address": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
-    "name": "厉害asen阴谋3顶层老板阴谋1骗子",
+    "name": "SM 厉害asen阴谋3顶层老板阴谋1骗子",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8229,10 +8339,11 @@
   },
   {
     "address": "DszdVmXqsJh1fgbY3kKZpTBuYBCBBsigHgjutps3uBQd",
-    "name": "neet阴谋5",
+    "name": "SM neet阴谋5",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8241,10 +8352,11 @@
   },
   {
     "address": "45mfiYVTzLpTPQCHc8fDibbpDjuCK665xdp78bDyYekY",
-    "name": "neet阴谋3",
+    "name": "SM neet阴谋3",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8304,12 +8416,15 @@
   },
   {
     "address": "FgD5DznxqF5npknhjdsuWCS73Ts1NoL7Wax9tPwy2ako",
-    "name": "67阴谋3",
+    "name": "SM 67阴谋3",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "H7PKyDYaESrpuZEMcPv7wjCnSjYA5R3n4i11bRKZFB2E",
@@ -8331,21 +8446,27 @@
   },
   {
     "address": "G2vhbPCG5jAbBjFCJnLBbGJco93r3iw1WuvmL8csvJMD",
-    "name": "zero阴谋4",
+    "name": "SM zero阴谋4",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "8Hh4H35D498baNnWXdsAct6pj5LtnkNS1Xi8KtQq6huK",
-    "name": "zero阴谋3",
+    "name": "SM zero阴谋3",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "8wQvYq6nU1mTguJkMERrzqyrgtzApRQiUjUDkpuN5Mzm",
@@ -8394,12 +8515,15 @@
   },
   {
     "address": "GUZHvFofZhYaMpuq5zgs6xGTkj9G1RD6V9SaZDcpNmtS",
-    "name": "松鼠阴谋24",
+    "name": "SM 松鼠阴谋24",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "6sVnysAboVzyBQjgW4bCy4SvLVm3dvrKi3Yawg2WjAfT",
@@ -8448,12 +8572,15 @@
   },
   {
     "address": "6Xz8soPjencTUNUJrNsazoZCgzsvQhmKWeBwAtcSsxR2",
-    "name": "松鼠阴谋17",
+    "name": "SM 松鼠阴谋17",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "ARSCioRVWDgZqZ2APaKmq4mb6sxRmLZ3Rkh1TwypjftJ",
@@ -8484,12 +8611,15 @@
   },
   {
     "address": "DCRSAhR9Q4RVSKX19oc2Zq7j8qCw3V4X632etRRX8Lr4",
-    "name": "企鹅阴谋新增4",
+    "name": "SM 企鹅阴谋新增4",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "6rwXnAp6EfgfRAqaiq3zTRaBrAuNKc4CGRq7y6QesSCL",
@@ -8604,10 +8734,11 @@
   },
   {
     "address": "FhsbQzAJWVDNwaH61cTo6XkkfEsmSYMZKs9VJHH32bVG",
-    "name": "kins阴谋3",
+    "name": "SM kins阴谋3",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8640,10 +8771,11 @@
   },
   {
     "address": "mDR91ufq4S2uSHa9E2PYL7xg4LwcQXaQFP7YK864a1z",
-    "name": "厉害眼钱狗内幕13paid8",
+    "name": "SM 厉害眼钱狗内幕13paid8",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -8853,10 +8985,11 @@
   },
   {
     "address": "3CkgBB2ryzxQuSmzPSQ53jtVffPf1Wb1t1HBVs8GmGfw",
-    "name": "magpie聪明kind聪明11ansem11",
+    "name": "SM magpie聪明kind聪明11ansem11",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9069,10 +9202,11 @@
   },
   {
     "address": "4jSmEmBkuBi1JxZHM1khkf57xPR2oW1EnkRxqehq1cSK",
-    "name": "小行星阴谋3",
+    "name": "SM 小行星阴谋3",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9225,10 +9359,11 @@
   },
   {
     "address": "14DRqqWwGckgju11crFXtiagMEsESMkW12DFkMKT2sAV",
-    "name": "松鼠阴谋5",
+    "name": "SM 松鼠阴谋5",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9249,10 +9384,11 @@
   },
   {
     "address": "8fSnLTnRViK83dDesivTsPx2wiRhwti9xoafeMGjEyLJ",
-    "name": "松鼠阴谋3",
+    "name": "SM 松鼠阴谋3",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9261,10 +9397,11 @@
   },
   {
     "address": "GmM5UFm8xu6TnZD7avwYcQ1zq25hD5yvHfYyAksHu9vB",
-    "name": "松鼠阴谋2",
+    "name": "SM 松鼠阴谋2",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9456,12 +9593,15 @@
   },
   {
     "address": "9yHA2HwcsHfjSLZQXPx3eJUQAnbYU3YdbfBuNxkgFQSP",
-    "name": "scammer转2",
+    "name": "SM scammer转2",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "HaBWvvNTCBfZci2vwa5jAAMeFrWrtYFkB1LCu9msxGC6",
@@ -9642,10 +9782,11 @@
   },
   {
     "address": "9qpucJgTkTVSbMPksG4fequu9STgFxr9AQmLN25MwiBV",
-    "name": "厉害巨魔阴谋1ethchy庄6",
+    "name": "SM 厉害巨魔阴谋1ethchy庄6",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9966,10 +10107,11 @@
   },
   {
     "address": "FdznkcALkpRaZDVWi1oUvE8o8FFrh8JYkqqJzS5u9KBC",
-    "name": "aura阴谋6",
+    "name": "SM aura阴谋6",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -9978,10 +10120,11 @@
   },
   {
     "address": "GkCr2miyeWdibpUAv9VycjG4qFTcSbwmwaUfDrvDQX9o",
-    "name": "aura阴谋5",
+    "name": "SM aura阴谋5",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -10038,10 +10181,11 @@
   },
   {
     "address": "7QtrYYJJBhYHToY1j4UMAppirW789aub8ANGKdQJdr6g",
-    "name": "aura阴谋1",
+    "name": "SM aura阴谋1",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -10654,10 +10798,11 @@
   },
   {
     "address": "9nzMbowKkDUGyipxzgLsH6Qj74U77pMP8QUDezVP7BPh",
-    "name": "unc阴谋1wjac阴谋",
+    "name": "SM unc阴谋1wjac阴谋",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -10759,10 +10904,11 @@
   },
   {
     "address": "77n6X7LtGy5AZprsvjZu1eaekJpxqLeVRZLPJZdBYyg9",
-    "name": "ttt阴谋1浣熊出货17",
+    "name": "SM ttt阴谋1浣熊出货17",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -10840,10 +10986,11 @@
   },
   {
     "address": "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa",
-    "name": "勾号阴谋3小行星阴谋6zero阴谋1浣熊3大Vpain3",
+    "name": "SM 勾号阴谋3小行星阴谋6zero阴谋1浣熊3大Vpain3",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -10864,10 +11011,11 @@
   },
   {
     "address": "316WvHCXTDJSH6PA1BQw4w4Zizky1J73hSRVCFL6U1im",
-    "name": "勾号阴谋2",
+    "name": "SM 勾号阴谋2",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -10954,10 +11102,11 @@
   },
   {
     "address": "MobS6L5HhVJtxpeafDgREsweWFh53xFoUeP9pgbaDSf",
-    "name": "臭币阴谋1",
+    "name": "SM 臭币阴谋1",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11107,10 +11256,11 @@
   },
   {
     "address": "4VvdcB1Bde2qCPdbxkFcy79qk3cT1nMXFoGuhfhCa7gr",
-    "name": "punch阴谋10小河马阴谋6浣熊出货29",
+    "name": "SM punch阴谋10小河马阴谋6浣熊出货29",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11119,10 +11269,11 @@
   },
   {
     "address": "6rq8QHA89oeaPix1jUP7raHJ9HwNejUVCzwdwmpqcMhe",
-    "name": "厉害punch阴谋9zcat34",
+    "name": "SM 厉害punch阴谋9zcat34",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11143,10 +11294,11 @@
   },
   {
     "address": "4pcfEWH1s3qsLUYMvRquH2hPcpMokMHDLShNyukvxb5e",
-    "name": "punch阴谋4",
+    "name": "SM punch阴谋4",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11155,10 +11307,11 @@
   },
   {
     "address": "24sooxvh6thrZjNu86YX6AqzpS1jRRa5QyF336yBRizi",
-    "name": "punch阴谋3",
+    "name": "SM punch阴谋3",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11179,10 +11332,11 @@
   },
   {
     "address": "E1zGzPY1WdJoHSzf928NWTkZjcAhnUaN1xzF6BhCTsvS",
-    "name": "macmini阴谋1",
+    "name": "SM macmini阴谋1",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11254,10 +11408,11 @@
   },
   {
     "address": "BBcAd5sTRLdRxcJdhvSUXridFe23dCBJzzG7BMZFgMp4",
-    "name": "67阴谋2",
+    "name": "SM 67阴谋2",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11314,10 +11469,11 @@
   },
   {
     "address": "BZmxuXQ68QeZABbDFSzveHyrXCv5EG6Ut1ATw5qZgm2Q",
-    "name": "有钱大哥",
+    "name": "SM 有钱大哥",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11407,12 +11563,15 @@
   },
   {
     "address": "52XDHvqoSUuBso8riCy9LGfyfidvVzKkN2MgLp4qCAQJ",
-    "name": "lobstar阴谋3bernie阴谋2",
+    "name": "SM lobstar阴谋3bernie阴谋2",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "9x5aj9Zyud6kAqgP1q3TSKXRwwvEmzGr6EvHdjVNVWRg",
@@ -11665,12 +11824,15 @@
   },
   {
     "address": "FbwieHQ1uymkrX7tXbxZ3kAsJiuwSDnVUapcuzQHxs8H",
-    "name": "punch阴谋4",
+    "name": "SM punch阴谋4",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "3ABA191xHH2eVAdBXu8wv2W1kfUWvZoNYbF7Yhkn418G",
@@ -11713,12 +11875,15 @@
   },
   {
     "address": "DxM1hfY8FQ8dNGrucuJzhJcF8KRbjk8WBwrgKvQ9spPv",
-    "name": "Lobstar厉害病毒阴谋2陨石狗10rich4kat13paid名人币2",
+    "name": "SM Lobstar厉害病毒阴谋2陨石狗10rich4kat13paid名人币2",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "4ZHgfdgnhkD6ZATdkD78p63rW8U57qugKVysiD3McpXz",
@@ -11743,12 +11908,15 @@
   },
   {
     "address": "4LztH4KnygNmpjzV9wyPT22HZnzV8RTeDWjVAFrHb3Wp",
-    "name": "铜狗阴谋5",
+    "name": "SM 铜狗阴谋5",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "7bnmN7FY2CmnK7kU8eYURdAUhMDmZTnFEagb4CZYyLMG",
@@ -11899,10 +12067,11 @@
   },
   {
     "address": "6btcCbEdYnCUyuzV3JEMDpw9YbbF1tPFzNSN2Sfwg5eT",
-    "name": "asen小号5新鱼头内幕2",
+    "name": "SM asen小号5新鱼头内幕2",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -11935,10 +12104,11 @@
   },
   {
     "address": "Gf9XgdmvNHt8fUTFsWAccNbKeyDXsgJyZN8iFJKg5Pbd",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12034,12 +12204,15 @@
   },
   {
     "address": "6EDaVsS6enYgJ81tmhEkiKFcb4HuzPUVFZeom6PHUqN3",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "DVDMchpGsXYQU4Jr6tbtV9H3PMAMA152ote384cveqAq",
@@ -12190,21 +12363,27 @@
   },
   {
     "address": "F7KSBM7SVVYUczJTCLpLJFPDEBrmrfi9ZiGru1BzAuwi",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "DNfuF1L62WWyW3pNakVkyGGFzVVhj4Yr52jSmdTyeBHm",
-    "name": "gakekins116711ttt出货4",
+    "name": "SM gakekins116711ttt出货4",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "Bva5dSHMcg4sf7LntZyF8SeJqniZNDNpc9gcjcBZnyeP",
@@ -12286,10 +12465,11 @@
   },
   {
     "address": "3esujzN8FkmkY1GK9naHxY9MmJCfFhJmoJpLV4S6pKXd",
-    "name": "白鲸阴谋9",
+    "name": "SM 白鲸阴谋9",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12454,10 +12634,11 @@
   },
   {
     "address": "J3k4T9XHhhAGrZ64ukcya19FApC8jf8xaTWwYJfjTR4p",
-    "name": "Womack阴毛",
+    "name": "SM Womack阴毛",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12541,19 +12722,23 @@
   },
   {
     "address": "GH4NtrMtTrxRDMbQacT6bgyWVwDkoujLnCYwUY9pa5Cu",
-    "name": "雨中kolcyberleek7",
+    "name": "SM 雨中kolcyberleek7",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "Cr1n5ZTc1W42zxHQ2LEAHUyvKPrm3ABAHKmFABMh9bKT",
-    "name": "wojack阴谋9企鹅kins9zero阴谋5猫币9猴子9",
+    "name": "SM wojack阴谋9企鹅kins9zero阴谋5猫币9猴子9",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12574,10 +12759,11 @@
   },
   {
     "address": "CwK65AA9dfc9sBKPZH9EycbZ43GrZPpRkzNw2K5wCykQ",
-    "name": "wojack阴谋7",
+    "name": "SM wojack阴谋7",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12598,10 +12784,11 @@
   },
   {
     "address": "7iRo63BzGA3BoXyNhrhR3WNzBzRN1WP4bDik4Q5t9fDR",
-    "name": "wojack阴谋5",
+    "name": "SM wojack阴谋5",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12610,10 +12797,11 @@
   },
   {
     "address": "76ZUBj1JLz7arTVHSRJok5oSTEqDuVBgySFMVHtzxzZc",
-    "name": "厉害wojack阴谋4新鱼头阴谋",
+    "name": "SM 厉害wojack阴谋4新鱼头阴谋",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": false,
     "alertsOnFeed": true,
@@ -12646,10 +12834,11 @@
   },
   {
     "address": "7Z5VhcNSpMpaTVqRg8QTkySw6syfcTehTx8CqRPvf9bg",
-    "name": "Wojack车头眼钱狗内幕2",
+    "name": "SM Wojack车头眼钱狗内幕2",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12874,10 +13063,11 @@
   },
   {
     "address": "G5nxEXuFMfV74DSnsrSatqCW32F34XUnBeq3PfDS7w5E",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12898,10 +13088,11 @@
   },
   {
     "address": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
-    "name": "jelly阴谋4",
+    "name": "SM jelly阴谋4",
     "emoji": "",
     "groups": [
-      "车头"
+      "车头",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
@@ -12985,12 +13176,15 @@
   },
   {
     "address": "AVAZvHLR2PcWpDf8BXY4rVxNHYRBytycHkcB5z5QNXYm",
-    "name": "",
+    "name": "SM",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "FwrAabr7WXxbBE4SgAxcYyHaXE6jAZfB15n9LJzWXL8D",
@@ -13246,12 +13440,15 @@
   },
   {
     "address": "fNrJmJ1aQMx1vgnGwJcLWkUCBrDy7GF7ZpVqiXuRFrJ",
-    "name": "阴谋 JBneet阴谋",
+    "name": "SM 阴谋 JBneet阴谋",
     "emoji": "",
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
-    "sound": "default"
+    "sound": "default",
+    "groups": [
+      "SM"
+    ]
   },
   {
     "address": "BoBo2S28s9E2gE2qMJPSMFUvdptpBCXaRhLg6UYR8teE",

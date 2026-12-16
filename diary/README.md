@@ -4,6 +4,7 @@ One entry per day, written with the book's process: daily dashboard, then for ea
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
+| [2026-12-17 05:38 smart-money flow](../daily-flow/reports/2026-12-17-0538.md) | First 12-hour run, Solana + BSC in one report. No pick. Watch #1: QUOTA (gates 2–4 pass, SM + 稳盘 buying). Also watch: ADAM, PEARL. SANTAHAT stopped out (half sold at 2x earlier). bun, LOOKSMAX, WAVE removed | Overnight, quiet: Solana −$22.6k but SM +$55.1k; BSC −$4.7k, SM only selling |
 | [2026-12-16 BSC smart-money flow](../daily-flow/reports/2026-12-16-bsc.md) | 24h rescan of all 966 BSC wallets, plus the 67 SM wallets' last 7 days. No pick; SM wallets sold MarsCoin and 牛来. 羊高 removed | BSC wallets net sold (−$50.7k); SM bought $4.2k, sold $49.2k |
 | [2026-12-16 smart-money flow](../daily-flow/reports/2026-12-16.md) | First SM-weighted scan: 24h for all 1,161 wallets, plus the 143 SM wallets' last 7 days with a live still-holding check. No pick passes all 4 gates. Watch #1: bun (2/2 SM holding, gates 2–4 pass). Also watch: ADAM, LOOKSMAX, PEARL. SANTAHAT hit 2x; BOX removed | Wallets net buying (+$112.5k); SM only +$16.7k |
 | [2026-12-15 BSC smart-money flow](../daily-flow/reports/2026-12-15-bsc.md) | First BSC scan of all 966 followed BSC wallets (same people as the Solana list). No pick. Watch: 羊高 (old contract) | BSC wallets net sold (−$112k); buying spread across same-name flap.sh memes |

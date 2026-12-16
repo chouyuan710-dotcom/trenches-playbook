@@ -1,6 +1,12 @@
-# Daily reports
+# Reports
 
-Newest first.
+Newest first. Every 12 hours, one report covers both chains.
+
+| Run (Beijing) | Report |
+|---|---|
+| 2026-12-17 05:38 | [Solana + BSC](2026-12-17-0538.md) |
+
+## Earlier: one report per chain per day
 
 | Date | Solana | BSC |
 |---|---|---|

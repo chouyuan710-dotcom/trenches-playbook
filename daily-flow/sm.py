@@ -78,22 +78,29 @@ for (w, a), p in pos.items():
     elif net <= -MIN_NET:
         by_token[a]["sellers"].append(w)
 
-cands = []
+def sm_net(a):
+    return sum(pos[(w, a)]["buy_usd"] - pos[(w, a)]["sell_usd"] for w in by_token[a]["buyers"])
+
+
+cands, skipped = [], []
 for a, g in by_token.items():
-    net = sum(pos[(w, a)]["buy_usd"] - pos[(w, a)]["sell_usd"] for w in g["buyers"])
-    if not NONMEME_PREFIX.get(a[:6]) and (len(g["buyers"]) >= 2 or net >= BIG_NET):
-        cands.append((len(g["buyers"]) - len(g["sellers"]), net, a))
+    if len(g["buyers"]) >= 2 or sm_net(a) >= BIG_NET:
+        if NONMEME_PREFIX.get(a[:6]):
+            skipped.append(f"{meta[a]['symbol']} ({NONMEME_PREFIX[a[:6]]})")
+        else:
+            cands.append((len(g["buyers"]) - len(g["sellers"]), sm_net(a), a))
 cands.sort(reverse=True)
 
-out, skipped, todo = [], [], [a for _, _, a in cands]
-retry = []
+out, todo = [], [a for _, _, a in cands]
 while todo and len(out) < LIMIT:
     a = todo.pop(0)
     g = by_token[a]
     x = check(CHAIN, a)
-    if not x:  # GMGN did not answer: try once more at the end
-        if a not in retry:
-            retry.append(a); todo.append(a)
+    if not x:  # GMGN did not answer: pause and try once more
+        time.sleep(30)
+        x = check(CHAIN, a)
+    if not x:
+        print("no GMGN data:", meta[a]["symbol"], a, flush=True)
         continue
     if x.get("not_meme"):
         skipped.append(f"{x['symbol']} ({x['name']})")
@@ -117,7 +124,7 @@ while todo and len(out) < LIMIT:
     x.update({
         "launchpad": meta[a]["launchpad"],
         "sm_buyers": len(g["buyers"]), "sm_holding": holding, "sm_sellers": len(g["sellers"]),
-        "sm_net_usd_7d": round(net, 2),
+        "sm_net_usd_7d": round(sm_net(a), 2),
         "sm_seller_names": [names.get(w, "") or w[:6] for w in g["sellers"]],
         "sm_avg_entry_mcap": round(entry) if entry else None,
         "vs_sm_entry": round(x["mcap"] / entry - 1, 3) if entry else None,

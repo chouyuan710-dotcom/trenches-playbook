@@ -1,6 +1,6 @@
 # Social News Diary · 2026-12-17 21:15（北京时间）
 
-[日报索引](../README.md) · [逐币证据](#assets) · [账号审计](#audit) · [离线阅读版](report.pdf) · [Excel 工作簿](report.xlsx)
+[本期手机 PDF](mobile.pdf) · [日报索引](../README.md) · [逐币证据](#assets) · [账号审计](#audit) · [标准 PDF](report.pdf) · [Excel 工作簿](report.xlsx)
 
 2026-12-16 13:15:14 至 2026-12-17 13:15:14 UTC<br>北京时间 2026-12-16 21:15:14 至 2026-12-17 21:15:14。以下证据时间均为 UTC。
 

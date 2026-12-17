@@ -170,14 +170,15 @@ json.dump(data, open(os.path.join(HERE, "data", f"{STAMP}.json"), "w"), ensure_a
 names = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "reports", "20*.md"))}
 runs = sorted((n_ for n_ in names if re.fullmatch(r"\d{4}-\d\d-\d\d-\d{4}", n_)), reverse=True)
 old = sorted({n_[:10] for n_ in names if n_ not in runs}, reverse=True)
-idx = ["# Reports", "", "Newest first. Every 12 hours, one report covers both chains.", "",
-       "| Run (Beijing) | Report |", "|---|---|"]
-idx += [f"| {r[:10]} {r[11:13]}:{r[13:15]} | [Solana + BSC]({r}.md) |" for r in runs]
+idx = ["# Reports", "", "Newest first. Every 12 hours, one report covers both chains. "
+       "On a phone, the PDF is easier to read: tap PDF, then the file opens in GitHub's viewer.", "",
+       "| Run (Beijing) | Report | PDF |", "|---|---|---|"]
+idx += [f"| {r[:10]} {r[11:13]}:{r[13:15]} | [Solana + BSC]({r}.md) | [PDF](pdf/{r}.pdf) |" for r in runs]
 if old:
     idx += ["", "## Earlier: one report per chain per day", "", "| Date | Solana | BSC |", "|---|---|---|"]
     for d in old:
-        idx.append(f"| {d} | " + (f"[Solana]({d}.md)" if d in names else "—") + " | "
-                   + (f"[BSC]({d}-bsc.md)" if f"{d}-bsc" in names else "—") + " |")
+        idx.append(f"| {d} | " + (f"[Solana]({d}.md) · [PDF](pdf/{d}.pdf)" if d in names else "—") + " | "
+                   + (f"[BSC]({d}-bsc.md) · [PDF](pdf/{d}-bsc.pdf)" if f"{d}-bsc" in names else "—") + " |")
 idx.append("")
 open(os.path.join(HERE, "reports", "README.md"), "w", encoding="utf8").write("\n".join(idx))
 print("wrote", STAMP)

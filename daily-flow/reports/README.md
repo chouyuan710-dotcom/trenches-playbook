@@ -1,17 +1,17 @@
 # Reports
 
-Newest first. Every 12 hours, one report covers both chains.
+Newest first. Every 12 hours, one report covers both chains. On a phone, the PDF is easier to read: tap PDF, then the file opens in GitHub's viewer.
 
-| Run (Beijing) | Report |
-|---|---|
-| 2026-12-17 17:37 | [Solana + BSC](2026-12-17-1737.md) |
-| 2026-12-17 05:38 | [Solana + BSC](2026-12-17-0538.md) |
+| Run (Beijing) | Report | PDF |
+|---|---|---|
+| 2026-12-17 17:37 | [Solana + BSC](2026-12-17-1737.md) | [PDF](pdf/2026-12-17-1737.pdf) |
+| 2026-12-17 05:38 | [Solana + BSC](2026-12-17-0538.md) | [PDF](pdf/2026-12-17-0538.pdf) |
 
 ## Earlier: one report per chain per day
 
 | Date | Solana | BSC |
 |---|---|---|
-| 2026-12-16 | [Solana](2026-12-16.md) | [BSC](2026-12-16-bsc.md) |
-| 2026-12-15 | [Solana](2026-12-15.md) | [BSC](2026-12-15-bsc.md) |
-| 2026-12-14 | [Solana](2026-12-14.md) | — |
-| 2026-12-13 | [Solana](2026-12-13.md) | — |
+| 2026-12-16 | [Solana](2026-12-16.md) · [PDF](pdf/2026-12-16.pdf) | [BSC](2026-12-16-bsc.md) · [PDF](pdf/2026-12-16-bsc.pdf) |
+| 2026-12-15 | [Solana](2026-12-15.md) · [PDF](pdf/2026-12-15.pdf) | [BSC](2026-12-15-bsc.md) · [PDF](pdf/2026-12-15-bsc.pdf) |
+| 2026-12-14 | [Solana](2026-12-14.md) · [PDF](pdf/2026-12-14.pdf) | — |
+| 2026-12-13 | [Solana](2026-12-13.md) · [PDF](pdf/2026-12-13.pdf) | — |

@@ -2,7 +2,7 @@
 
 Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`](../smart-money/solana.csv) and the 966 BSC wallets in [`smart-money/evm.csv`](../smart-money/evm.csv) for everything they traded since the previous run, then writes **one report for both chains** (`reports/YYYY-MM-DD-HHMM.md`, Beijing time the window ends). Each report has what the [SM wallets](../smart-money/README.md#sm-super-smart-wallets) are holding and buying, the top memecoins all wallets bought and sold on each chain, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
 
-**[→ Reports](reports/README.md)**
+**[→ Reports](reports/README.md)**. Every report also has a PDF copy in [`reports/pdf/`](reports/pdf), which is easier to read on a phone.
 
 ## What each report has
 

@@ -6,7 +6,7 @@ Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`]
 
 ## What each report has
 
-1. **Analyst notes.** Whether anything is worth acting on today, how the previous picks did, and a watchlist with triggers.
+1. **Analyst notes.** Whether anything is worth acting on today, how the previous picks did, and a watchlist with triggers. After the opening call, include a [short review of what changed and what to test next](CLAUDE.md) in every report, including no-pick runs.
 2. **SM positions, last 7 days.** SM wallets hold for days, so their 7-day trades are scanned too. Coins that at least 2 SM wallets net bought (or 1 put in $5k+) are listed with how many still hold today (asked live, per wallet), their average entry market cap against today's, and the chart and structure gates. SM flow passes when at least 2 SM wallets still hold and more hold than net sold.
 3. **SM net buying and net selling in the window,** with the SM wallets by name.
 4. **Sub-$500k screen.** Coins the wallets are net buying, checked live. Coins SM wallets net bought are checked first, and an SM column shows how many SM wallets net bought and net sold each one:

@@ -9,6 +9,7 @@ Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`]
 1. **Summary table** for both chains: wallets that traded, bought, sold and net, for all followed wallets and for the SM wallets.
 2. **Analyst notes.** The opening call (is anything worth acting on), then a [short review of the previous call](CLAUDE.md) in Chinese, then an overview of the window.
 3. **Coins, one by one.** Every coin gets its own numbered entry with all of its signals in one place, so nothing about a coin is spread across sections. A short table at the top lists them all; tap a name to jump to it. Each entry has:
+   - **Created:** when the coin was created (Beijing time), how long it has been alive, and whether it is a **new** (under 3 days), **young** (3 to 15 days) or **old** coin (over 15 days). The table at the top shows the age too.
    - **CA** and market data: market cap, ATH, 24h high, age, liquidity, holders, the last 4h closes, and the change since the last report.
    - **All followed wallets in the window:** bought, sold, net, net buyers and sellers, the last 6h, and the biggest buyers and sellers by name.
    - **SM wallets in the window:** the same for SM wallets only.

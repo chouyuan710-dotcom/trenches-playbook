@@ -34,6 +34,7 @@ S = {c: load(os.path.join(WORK, c, "summary.json")) for c in CHAINS}
 SCREEN = {c: load(os.path.join(WORK, c, "screen.json"), []) for c in CHAINS}
 SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
 LIVE = load(os.path.join(WORK, "live.json"), {})
+CREATED = load(os.path.join(HERE, "data", "created.json"), {})   # "chain:address" -> unix time, from created.py
 NOTES_PATH = os.path.join(WORK, "notes.md")
 notes = open(NOTES_PATH, encoding="utf8").read().strip() if os.path.exists(NOTES_PATH) else ""
 
@@ -118,6 +119,21 @@ def mcap_of(k):
     return (m or {}).get("mcap") or (f or {}).get("approx_mcap")
 
 
+def created_of(k):
+    ts = CREATED.get(f"{k[0]}:{k[1]}") or (MARKET.get(k) or {}).get("created")
+    return int(ts) if ts else None
+
+
+def age(k):
+    """(short age like '19h' or '6.7d', label new / young / old) at the end of the window, or (None, None)."""
+    ts = created_of(k)
+    if not ts:
+        return None, None
+    d = max(0, first["now"] - ts) / 86400
+    short = f"{d * 24:.0f}h" if d < 1 else f"{d:.1f}d" if d < 60 else f"{d:.0f}d"
+    return short, "new" if d < 3 else "young" if d <= 15 else "old"
+
+
 # ---- which coins get an entry, in what order ----
 MIN_TRADED = 1000   # a coin from the most bought / sold lists needs at least this much bought or sold to get an entry
 cands = []          # (group, rank, key): group 0 = SM signal, 1 = screen, 2 = most bought / sold
@@ -187,6 +203,14 @@ def entry(i, k):
     name = (m or p or {}).get("name") or ""
     title = sym + (f" · {name}" if name and name.lower() != sym.lower() else "")
     L = [f'<a id="coin-{i}"></a>', "", f"### {i}. {title} · {CN[c]} — {call or auto_call(k)}", "", f"**CA** `{addr}`", ""]
+    ts = created_of(k)
+    if ts:
+        a_short, a_label = age(k)
+        d = (first["now"] - ts) / 86400
+        alive = f"{d * 24:.0f} hours" if d < 1 else f"{d:.1f} days" if d < 60 else f"{d:.0f} days"
+        L += [f"**Created** {time.strftime('%Y-%m-%d %H:%M', time.gmtime(ts + 8 * 3600))} Beijing · alive {alive} · **{a_label} coin**", ""]
+    else:
+        L += ["**Created** unknown (GMGN gave no creation time)", ""]
 
     # market
     mc = mcap_of(k)
@@ -194,8 +218,6 @@ def entry(i, k):
         bits = [f"[{usd(m['mcap'])}]({GMGN[c]}{addr}) market cap", f"ATH {usd(m.get('ath_mcap'))}"]
         if m.get("hi24"):
             bits.append(f"24h high {usd(m['hi24'])}")
-        if m.get("age_days") is not None:
-            bits.append(f"{m['age_days']} days old")
         bits += [f"liquidity {usd(m.get('liquidity'))}", f"{m['holders']:,} holders" if m.get("holders") else "holders ?"]
         mline = " · ".join(bits)
         cs = (m.get("candles_4h") or [])[-6:]
@@ -298,11 +320,13 @@ L += ["## Analyst notes", "", intro.strip() or "_No analyst notes for this run._
 L += [f"## Coins, one by one · {len(order)}", "",
       "The coins I have a call on come first. Then the other coins under $500k: those with an SM signal first, then the "
       "screen, then the most bought and sold. Coins above $500k come last. Tap a name to jump to it.", "",
-      "| # | Coin | Chain | MCap | Call |", "|---|---|---|---|---|"]
+      "| # | Coin | Chain | Age | MCap | Call |", "|---|---|---|---|---|---|"]
 for i, k in enumerate(order, 1):
     m, p, f = MARKET.get(k), POS.get(k), FLOW.get(k)
     sym = ((m or p or f or {}).get("symbol") or k[1][:6])[:16]
-    L.append(f"| {i} | [{sym}](#coin-{i}) | {CN[k[0]]} | {usd(mcap_of(k))} | {NOTE.get(k, (None,))[0] or auto_call(k)} |")
+    a_short, a_label = age(k)
+    L.append(f"| {i} | [{sym}](#coin-{i}) | {CN[k[0]]} | {f'{a_short} {a_label}' if a_short else '?'} | {usd(mcap_of(k))} | "
+             f"{NOTE.get(k, (None,))[0] or auto_call(k)} |")
 L.append("")
 for i, k in enumerate(order, 1):
     L += entry(i, k)
@@ -322,6 +346,8 @@ L += ["## Method", "",
       "making a higher 12h high. 3 flow: the wallets net bought at least $300 in the last 6h, with more net buyers than "
       "sellers. 4 structure: dev sold out, top 10 under 30%, liquidity at least 10% of market cap, bots under 60%, "
       "bundlers under 30%. Only a coin passing all four is a pick.",
+      "- Age is the time from the coin's creation (GMGN) to the end of the window: new is under 3 days, young is 3 to 15 days, "
+      "old is over 15 days.",
       "- Market data comes from the live check closest to the report time. Coins without one show the price of their last trade.",
       "- BSC: flap.sh contracts end in `7777` and four.meme contracts end in `4444`. Names repeat across contracts, so check the CA.",
       "- Wallet names are my own labels, not verified facts about anyone. Nothing here is financial advice.", ""]

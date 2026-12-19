@@ -13,7 +13,7 @@ export GMGN_API_KEY="${GMGN_API_KEY:-gmgn_placeholder_injected_by_proxy}"
 
 latest() { ls -d work/20??-??-??-???? 2>/dev/null | sort | tail -1 || true; }
 if [ "${1:-}" = "report" ]; then
-  WORK=$(latest); python3 report.py "$WORK" "$(basename "$WORK")"; python3 pdf.py "$(basename "$WORK")"; exit 0
+  WORK=$(latest); python3 created.py "$WORK"; python3 report.py "$WORK" "$(basename "$WORK")"; python3 pdf.py "$(basename "$WORK")"; exit 0
 fi
 
 # resume an unfinished run (no report yet), else start a new one
@@ -49,6 +49,7 @@ for CHAIN in sol bsc; do
   python3 sm.py "$WORK/$CHAIN" "$CHAIN" > "$WORK/$CHAIN/sm.log"
   echo "checked $CHAIN"
 done
+python3 created.py "$WORK" > /dev/null   # creation time of every coin in the report (cached in data/created.json)
 python3 report.py "$WORK" "$STAMP"
 python3 pdf.py "$STAMP" > /dev/null   # phone-friendly copy: reports/pdf/STAMP.pdf
 echo "FINISHED $STAMP"

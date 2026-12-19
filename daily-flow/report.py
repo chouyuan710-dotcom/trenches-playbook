@@ -114,6 +114,11 @@ if prev_files:
 
 # ---- the notes: intro, then one block per coin ----
 intro, _, coin_part = notes.partition("\n## Coins")
+# optional "## Meta" paragraph at the top of the notes: 2-3 sentences on market meta and narrative rotation, shown first
+META = ""
+m_ = re.match(r"\s*## Meta[^\n]*\n+(.*?)(?=\n\s*\n|\n## |\Z)", intro, flags=re.S)   # one paragraph
+if m_:
+    META, intro = m_.group(1).strip(), intro[m_.end():]
 NOTE = {}
 for block in re.split(r"^### ", coin_part, flags=re.M)[1:]:
     head, _, body = block.partition("\n")
@@ -405,7 +410,10 @@ def themes_section():
 # ---- write the report ----
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
      f"Window: Beijing {bj(first['cutoff'])} → {bj(first['now'])} ({HRS}h), both chains. "
-     "Every coin has its own entry below, with all of its signals in one place.", "",
+     "Every coin has its own entry below, with all of its signals in one place.", ""]
+if META:
+    L += ["## Market Meta & Narrative Rotation", "", META, ""]
+L += [
      "| | " + " | ".join(CN[c] for c in CHAINS) + " |", "|---|" + "---|" * len(CHAINS),
      "| Followed wallets scanned / traded | " + " | ".join(f"{S[c]['wallets_scanned']:,} / {S[c]['wallets_active']}" for c in CHAINS) + " |",
      "| Memecoins bought / sold | " + " | ".join(f"{usd(S[c]['total_buy_usd'])} / {usd(S[c]['total_sell_usd'])}" for c in CHAINS) + " |",

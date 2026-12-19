@@ -1,9 +1,20 @@
 #!/usr/bin/env python3
-"""Write one report for both chains: reports/STAMP.md and data/STAMP.json, and refresh reports/README.md.
+"""Write one report for both chains, coin by coin: reports/STAMP.md and data/STAMP.json; refresh reports/README.md.
 
 usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the window ends
-WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json,
-and an optional notes.md that is inserted as the analyst notes.
+
+WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, an optional live.json
+(from recheck.py) and an optional notes.md:
+
+    Opening call, the review of the previous call, and an overview (any markdown).
+
+    ## Coins
+
+    ### <contract address> | <call, e.g. Watch #1>
+    My read of this coin (any markdown).
+
+Coins in the notes come first, in the notes' order, each with every signal found for it. Then every other coin
+with an SM signal, then the rest of the sub-$500k screen and the most bought and sold coins.
 """
 import glob, json, os, re, sys, time
 from common import HERE, CHAIN_NAME
@@ -11,138 +22,290 @@ from common import HERE, CHAIN_NAME
 WORK, STAMP = sys.argv[1], sys.argv[2]
 CHAINS = [c for c in ("sol", "bsc") if os.path.exists(os.path.join(WORK, c, "summary.json"))]
 LIST = {"sol": "solana.csv", "bsc": "evm.csv"}
+TOP = 30          # most bought and most sold coins per chain that get their own entry
+GMGN = {"sol": "https://gmgn.ai/sol/token/", "bsc": "https://gmgn.ai/bsc/token/"}
 
 
-def load(c, name, default=None):
-    p = os.path.join(WORK, c, name)
-    return json.load(open(p)) if os.path.exists(p) else default
+def load(path, default=None):
+    return json.load(open(path, encoding="utf8")) if os.path.exists(path) else default
 
 
-S = {c: load(c, "summary.json") for c in CHAINS}
-SCREEN = {c: load(c, "screen.json", []) for c in CHAINS}
-SMJ = {c: load(c, "sm.json") for c in CHAINS}
-notes_path = os.path.join(WORK, "notes.md")
-notes = open(notes_path, encoding="utf8").read().strip() if os.path.exists(notes_path) else "_No analyst notes for this run._"
+S = {c: load(os.path.join(WORK, c, "summary.json")) for c in CHAINS}
+SCREEN = {c: load(os.path.join(WORK, c, "screen.json"), []) for c in CHAINS}
+SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
+LIVE = load(os.path.join(WORK, "live.json"), {})
+NOTES_PATH = os.path.join(WORK, "notes.md")
+notes = open(NOTES_PATH, encoding="utf8").read().strip() if os.path.exists(NOTES_PATH) else ""
 
 
-def usd(x):
+def usd(x, sign=False):
     if x is None:
         return "?"
     a = abs(x)
     v = f"{a/1e6:.2f}M" if a >= 1e6 else f"{a/1000:.1f}k" if a >= 1000 else f"{a:.0f}"
-    return ("-" if x < 0 else "") + "$" + v
+    return ("−" if x < 0 else "+" if sign and x > 0 else "") + "$" + v
 
 
-def bj(ts):
-    return time.strftime("%m-%d %H:%M", time.gmtime(ts + 8 * 3600))
-
-
-def nm(w):
-    n = w["name"] or w["wallet"][:6]
-    return n if len(n) <= 14 else n[:13] + "…"
-
-
-def short(n, k=16):
-    n = n.removeprefix("SM ") or "SM"  # every wallet in the SM tables is SM, so the prefix is dropped there
-    return n if len(n) <= k else n[:k - 1] + "…"
+def bj(ts, fmt="%m-%d %H:%M"):
+    return time.strftime(fmt, time.gmtime(ts + 8 * 3600))
 
 
 def pct(x):
     return "?" if x is None else f"{x*100:+.0f}%"
 
 
+def chain_of(addr):
+    return "bsc" if addr.startswith("0x") else "sol"
+
+
+def key(c, addr):
+    return c, (addr.lower() if addr.startswith("0x") else addr)
+
+
 ok = lambda b: "✅" if b else "❌"
 CN = {c: CHAIN_NAME[c] for c in CHAINS}
 first = S[CHAINS[0]]
 HRS = round((first["now"] - first["cutoff"]) / 3600)
+
+# ---- everything known about each coin, keyed by (chain, address) ----
+FLOW, MARKET, POS, SCR = {}, {}, {}, {}
+for c in CHAINS:
+    for lst in ("pool", "sm_buys", "sm_sells", "top_buy", "top_sell"):
+        for t in S[c].get(lst, []):
+            k = key(c, t["address"])
+            if k not in FLOW or ("wallets" in t and "wallets" not in FLOW[k]):
+                FLOW[k] = t
+    for x in SCREEN[c]:
+        SCR[key(c, x["address"])] = x
+        MARKET[key(c, x["address"])] = x
+    for p in (SMJ[c] or {}).get("positions", []):
+        POS[key(c, p["address"])] = p
+        MARKET.setdefault(key(c, p["address"]), p)
+for v in LIVE.values():
+    if isinstance(v, dict) and v.get("address") and not v.get("not_meme"):
+        MARKET[key(v.get("chain") or chain_of(v["address"]), v["address"])] = v   # the latest live check wins
+ALL = {c: {key(c, a)[1]: f for a, f in S[c].get("all_flows", {}).items()} for c in CHAINS}
+
+# the previous report's numbers, for "then → now"
+PREV, PREV_STAMP = {}, None
+prev_files = sorted(p for p in glob.glob(os.path.join(HERE, "data", "20??-??-??-????.json")) if os.path.basename(p)[:-5] < STAMP)
+if prev_files:
+    d = load(prev_files[-1])
+    PREV_STAMP = d.get("stamp")
+    for c in CHAINS:
+        dc = d.get(c) or {}
+        for lst in ("top_buy", "top_sell", "sm_buys", "sm_sells"):
+            for t in dc.get(lst, []):
+                if t.get("approx_mcap"):
+                    PREV.setdefault(key(c, t["address"]), t["approx_mcap"])
+        for x in dc.get("screen", []) + (dc.get("sm_positions") or {}).get("positions", []):
+            PREV[key(c, x["address"])] = x["mcap"]
+    for x in (d.get("live") or {}).values():
+        if isinstance(x, dict) and x.get("address") and x.get("mcap"):
+            PREV[key(x.get("chain") or chain_of(x["address"]), x["address"])] = x["mcap"]
+
+# ---- the notes: intro, then one block per coin ----
+intro, _, coin_part = notes.partition("\n## Coins")
+NOTE = {}
+for block in re.split(r"^### ", coin_part, flags=re.M)[1:]:
+    head, _, body = block.partition("\n")
+    addr, _, call = (s.strip() for s in head.partition("|"))
+    NOTE[key(chain_of(addr), addr)] = (call, body.strip())
+NOTE = {k: v for k, v in NOTE.items() if k[0] in CHAINS}
+
+def mcap_of(k):
+    m, f = MARKET.get(k), FLOW.get(k)
+    return (m or {}).get("mcap") or (f or {}).get("approx_mcap")
+
+
+# ---- which coins get an entry, in what order ----
+MIN_TRADED = 1000   # a coin from the most bought / sold lists needs at least this much bought or sold to get an entry
+cands = []          # (group, rank, key): group 0 = SM signal, 1 = screen, 2 = most bought / sold
+for c in CHAINS:
+    for p in (SMJ[c] or {}).get("positions", []):
+        cands.append((0, -p["sm_holding"] * 1e9 - p["sm_net_usd_7d"], key(c, p["address"])))
+    for t in S[c].get("sm_buys", []) + S[c].get("sm_sells", []):
+        cands.append((0, 1e12 - abs(t["sm_net_usd"]), key(c, t["address"])))
+    for x in SCREEN[c]:
+        cands.append((1, -x.get("flow_net_usd", 0), key(c, x["address"])))
+    for t in S[c].get("top_buy", [])[:TOP] + S[c].get("top_sell", [])[:TOP]:
+        if max(t["buy_usd"], t["sell_usd"]) >= MIN_TRADED:
+            cands.append((2, -abs(t["net_usd"]), key(c, t["address"])))
+best = {}
+for g, r, k in cands:
+    if k not in best or (g, r) < best[k]:
+        best[k] = (g, r)
+order = list(NOTE)
+for k, (g, r) in sorted(best.items(), key=lambda kv: ((mcap_of(kv[0]) or 0) > 500_000, kv[1])):
+    f = FLOW.get(k)
+    if k not in order and not (f and f.get("non_meme")):
+        order.append(k)
+
+
+def gate3(k):
+    if k in SCR:
+        return SCR[k]["gate_flow"]
+    a = ALL.get(k[0], {}).get(k[1])
+    if a:
+        return a["r6"] >= 300 and a["nb"] > a["ns"]
+    f = FLOW.get(k)
+    return bool(f and f["recent6h_net_usd"] >= 300 and f["net_buyers"] > f["net_sellers"])
+
+
+def auto_call(k):
+    m, f, mc = MARKET.get(k), FLOW.get(k), mcap_of(k)
+    if mc and mc > 500_000:
+        return "above $500k"
+    if m and m.get("gate_chart") and m.get("gate_structure") and gate3(k):
+        return "gates 2–4 pass"
+    if f and f["sm_net_buyers"] > f["sm_net_sellers"]:
+        return "SM buying"
+    if f and f["sm_net_sellers"] > f["sm_net_buyers"]:
+        return "SM selling"
+    if k in POS:
+        return "SM holding" if POS[k]["sm_holding"] else "SM sold out"
+    if f:
+        return "wallets buying" if f["net_usd"] > 0 else "wallets selling"
+    return "no call"
+
+
+def names_line(ws, sign, strip_sm=False):
+    picked = [w for w in ws if (w["net"] > 0) == (sign > 0)][:6]
+    nm = lambda n: (n.removeprefix("SM ") or "SM") if strip_sm else n
+    return ", ".join(f"{nm(w['name'])} {usd(w['net'], True)}" for w in picked)
+
+
+def plural(n, word):
+    return f"{n} {word}" + ("" if n == 1 else "s")
+
+
+def entry(i, k):
+    c, addr = k
+    m, p, f, a = MARKET.get(k), POS.get(k), FLOW.get(k), ALL.get(k[0], {}).get(k[1])
+    call, body = NOTE.get(k, (None, None))
+    sym = (m or p or f or {}).get("symbol") or addr[:6]
+    name = (m or p or {}).get("name") or ""
+    title = sym + (f" · {name}" if name and name.lower() != sym.lower() else "")
+    L = [f'<a id="coin-{i}"></a>', "", f"### {i}. {title} · {CN[c]} — {call or auto_call(k)}", "", f"**CA** `{addr}`", ""]
+
+    # market
+    mc = mcap_of(k)
+    if m:
+        bits = [f"[{usd(m['mcap'])}]({GMGN[c]}{addr}) market cap", f"ATH {usd(m.get('ath_mcap'))}"]
+        if m.get("hi24"):
+            bits.append(f"24h high {usd(m['hi24'])}")
+        if m.get("age_days") is not None:
+            bits.append(f"{m['age_days']} days old")
+        bits += [f"liquidity {usd(m.get('liquidity'))}", f"{m['holders']:,} holders" if m.get("holders") else "holders ?"]
+        mline = " · ".join(bits)
+        cs = (m.get("candles_4h") or [])[-6:]
+        if cs:
+            mline += "<br>4h closes (Beijing): " + " → ".join(f"{bj(x['t'], '%d %H:%M')} {usd(x['close'])}" for x in cs)
+    elif mc:
+        mline = f"[~{usd(mc)}]({GMGN[c]}{addr}) market cap, from the last trade price (not checked live)"
+    else:
+        mline = f"[GMGN]({GMGN[c]}{addr}) · not checked live"
+    if PREV.get(k) and mc:
+        mline += (f"<br>Last report ({PREV_STAMP[5:10]} {PREV_STAMP[11:13]}:{PREV_STAMP[13:]}): "
+                  f"{usd(PREV[k])} → now {usd(mc)} ({pct(mc / PREV[k] - 1)})")
+    L += [mline, ""]
+
+    # all followed wallets, this window
+    if a:
+        line = (f"**All followed wallets, last {HRS}h:** bought {usd(a['b'])} · sold {usd(a['s'])} · "
+                f"**net {usd(a['b'] - a['s'], True)}** · {plural(a['nb'], 'net buyer')} / {plural(a['ns'], 'net seller')} · last 6h {usd(a['r6'], True)}")
+    elif f:
+        line = (f"**All followed wallets, last {HRS}h:** bought {usd(f['buy_usd'])} · sold {usd(f['sell_usd'])} · "
+                f"**net {usd(f['net_usd'], True)}** · {plural(f['net_buyers'], 'net buyer')} / {plural(f['net_sellers'], 'net seller')} · "
+                f"last 6h {usd(f['recent6h_net_usd'], True)}")
+    else:
+        line = f"**All followed wallets, last {HRS}h:** no trades."
+    if f and f.get("wallets"):
+        b, s = names_line(f["wallets"], 1), names_line(f["wallets"], -1)
+        line += (f"<br>Buyers: {b}" if b else "") + (f"<br>Sellers: {s}" if s else "")
+    elif f and f.get("net_buyer_names"):
+        line += "<br>Net buyers: " + ", ".join(f["net_buyer_names"])
+    L += [line, ""]
+
+    # SM wallets, this window
+    smb, sms = (a["smb"], a["sms"]) if a else ((f["sm_buy_usd"], f["sm_sell_usd"]) if f else (0, 0))
+    if smb or sms:
+        line = f"**SM wallets, last {HRS}h:** bought {usd(smb)} · sold {usd(sms)} · net {usd(smb - sms, True)}"
+        if f and f.get("wallets"):
+            sw = [w for w in f["wallets"] if w["sm"]]
+            b, s = names_line(sw, 1, True), names_line(sw, -1, True)
+            line += (f"<br>SM buyers: {b}" if b else "") + (f"<br>SM sellers: {s}" if s else "")
+        elif f:
+            if f["sm_net_buyer_names"]:
+                line += "<br>SM net buyers: " + ", ".join(n.removeprefix("SM ") for n in f["sm_net_buyer_names"])
+            if f["sm_net_seller_names"]:
+                line += "<br>SM net sellers: " + ", ".join(n.removeprefix("SM ") for n in f["sm_net_seller_names"])
+    else:
+        line = f"**SM wallets, last {HRS}h:** none traded it."
+    L += [line, ""]
+
+    # SM wallets, last 7 days
+    if p:
+        hold = [w for w in p["wallets"] if w["still_holding"]]
+        gone = [w for w in p["wallets"] if not w["still_holding"]]
+        line = (f"**SM wallets, last 7 days:** {p['sm_holding']} of {p['sm_buyers']} still hold · net {usd(p['sm_net_usd_7d'], True)} · "
+                f"average entry {usd(p['sm_avg_entry_mcap'])} (now {pct(p['vs_sm_entry'])}) · "
+                f"first SM buy {bj(p['sm_first_buy']) if p['sm_first_buy'] else '?'}")
+        if hold:
+            line += "<br>Holding: " + ", ".join(f"{w['name'].removeprefix('SM ')} ({usd(w['net_usd'])}, {w['held_share']*100:.0f}% left)" for w in hold)
+        if gone:
+            line += "<br>Sold out or nearly: " + ", ".join(f"{w['name'].removeprefix('SM ')} ({usd(w['net_usd'])})" for w in gone)
+        if p.get("sm_seller_names"):
+            line += "<br>Net sold over the 7 days: " + ", ".join(n.removeprefix("SM ") for n in p["sm_seller_names"])
+        L += [line, ""]
+
+    # gates
+    g3 = gate3(k)
+    if m and "gate_chart" in m:
+        dev = {"creator_close": "dev sold out", "creator_hold": "dev still holds"}.get(m.get("dev_status") or "", "dev status unknown")
+        liq = (f", liquidity {m['liquidity'] / m['mcap'] * 100:.0f}% of market cap"
+               if m.get("mcap") and m.get("liquidity") is not None else "")
+        L += [f"**Gates:** 1 Catalyst: by hand · 2 Chart {ok(m['gate_chart'])} · 3 Flow {ok(g3)} · 4 Structure {ok(m['gate_structure'])} "
+              f"({dev}, top 10 {m.get('top10', 0)*100:.0f}%, bots {m.get('bots', 0)*100:.0f}%, "
+              f"bundlers {m.get('bundlers', 0)*100:.0f}%{liq})", ""]
+    else:
+        why = "above $500k, outside the book's range" if mc and mc > 500_000 else "not checked live"
+        L += [f"**Gates:** 3 Flow {ok(g3)} · 2 and 4 {why}.", ""]
+
+    if body:
+        L += [("**My read.** " + body) if not body.startswith(("**", "|", "-")) else ("**My read.**\n\n" + body), ""]
+    return L
+
+
+# ---- write the report ----
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
-     f"Window: Beijing {bj(first['cutoff'])} → {bj(first['now'])} ({HRS}h), both chains.", "",
+     f"Window: Beijing {bj(first['cutoff'])} → {bj(first['now'])} ({HRS}h), both chains. "
+     "Every coin has its own entry below, with all of its signals in one place.", "",
      "| | " + " | ".join(CN[c] for c in CHAINS) + " |", "|---|" + "---|" * len(CHAINS),
      "| Followed wallets scanned / traded | " + " | ".join(f"{S[c]['wallets_scanned']:,} / {S[c]['wallets_active']}" for c in CHAINS) + " |",
      "| Memecoins bought / sold | " + " | ".join(f"{usd(S[c]['total_buy_usd'])} / {usd(S[c]['total_sell_usd'])}" for c in CHAINS) + " |",
-     "| **Net** | " + " | ".join(f"**{usd(S[c]['total_buy_usd'] - S[c]['total_sell_usd'])}**" for c in CHAINS) + " |",
+     "| **Net** | " + " | ".join(f"**{usd(S[c]['total_buy_usd'] - S[c]['total_sell_usd'], True)}**" for c in CHAINS) + " |",
      "| SM wallets traded | " + " | ".join(f"{S[c]['sm_active']} of {S[c]['sm_total']}" for c in CHAINS) + " |",
      "| SM bought / sold | " + " | ".join(f"{usd(S[c]['sm_buy_usd'])} / {usd(S[c]['sm_sell_usd'])}" for c in CHAINS) + " |",
-     "| **SM net** | " + " | ".join(f"**{usd(S[c]['sm_buy_usd'] - S[c]['sm_sell_usd'])}**" for c in CHAINS) + " |", ""]
+     "| **SM net** | " + " | ".join(f"**{usd(S[c]['sm_buy_usd'] - S[c]['sm_sell_usd'], True)}**" for c in CHAINS) + " |", ""]
 for c in CHAINS:
     if S[c]["wallets_capped"]:
         L += [f"{CN[c]}: only the latest 6,000 trades were counted for {', '.join(S[c]['wallets_capped'])}.", ""]
     if S[c]["wallets_error"]:
         L += [f"{CN[c]}: {S[c]['wallets_error']} wallets could not be read.", ""]
-L += ["## Analyst notes", "", notes, ""]
+L += ["## Analyst notes", "", intro.strip() or "_No analyst notes for this run._", ""]
 
-# SM positions over 7 days, both chains in one table
-days = next((SMJ[c]["days"] for c in CHAINS if SMJ[c]), 7)
-L += [f"## SM positions, last {days} days", "",
-      "SM wallets hold for days, so one window of trades misses most of what they do. These are the coins that at least "
-      f"2 SM wallets net bought over the last {days} days (or 1 put in $5k+), checked live for whether they still hold. "
-      + " ".join(f"{CN[c]}: {SMJ[c]['sm_active']} of {SMJ[c]['sm_total']} SM wallets traded in the {days} days." for c in CHAINS if SMJ[c])
-      + " \"Holding\" means the wallet still has at least 20% of what it net bought. "
-      "\"vs SM entry\" compares today's market cap with the SM wallets' average buy price. "
-      "SM flow ✅ means at least 2 SM wallets still hold and more hold than net sold.", "",
-      "| Chain | Coin | MCap | SM entry MCap | vs SM entry | SM holding / bought | SM net sellers | SM net | First SM buy | SM wallets holding | Chart | SM flow | Structure | CA |",
-      "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
-n = 0
-for c in CHAINS:
-    for x in (SMJ[c] or {}).get("positions", []):
-        hold = [w["name"] for w in x["wallets"] if w["still_holding"]]
-        L.append(f"| {CN[c]} | {x['symbol']} | {usd(x['mcap'])} | {usd(x['sm_avg_entry_mcap'])} | {pct(x['vs_sm_entry'])} | "
-                 f"{x['sm_holding']}/{x['sm_buyers']} | {x['sm_sellers']} | {usd(x['sm_net_usd_7d'])} | "
-                 f"{bj(x['sm_first_buy']) if x['sm_first_buy'] else '?'} | {'、'.join(short(n_) for n_ in hold[:3]) or '—'} | "
-                 f"{ok(x['gate_chart'])} | {ok(x['gate_flow_sm'])} | {ok(x['gate_structure'])} | `{x['address']}` |")
-        n += 1
-if not n:
-    L.append("| — | | | | | | | | | | | | | |")
+L += [f"## Coins, one by one · {len(order)}", "",
+      "The coins I have a call on come first. Then the other coins under $500k: those with an SM signal first, then the "
+      "screen, then the most bought and sold. Coins above $500k come last. Tap a name to jump to it.", "",
+      "| # | Coin | Chain | MCap | Call |", "|---|---|---|---|---|"]
+for i, k in enumerate(order, 1):
+    m, p, f = MARKET.get(k), POS.get(k), FLOW.get(k)
+    sym = ((m or p or f or {}).get("symbol") or k[1][:6])[:16]
+    L.append(f"| {i} | [{sym}](#coin-{i}) | {CN[k[0]]} | {usd(mcap_of(k))} | {NOTE.get(k, (None,))[0] or auto_call(k)} |")
 L.append("")
-
-# SM net buying / selling in the window, both chains
-for key, title, sign in (("sm_buys", f"SM net buying, last {HRS}h", 1), ("sm_sells", f"SM net selling, last {HRS}h", -1)):
-    rows = [(c, t) for c in CHAINS for t in S[c].get(key, [])]
-    rows.sort(key=lambda r: ((r[1]["sm_net_buyers"] - r[1]["sm_net_sellers"]) * sign, r[1]["sm_net_usd"] * sign), reverse=True)
-    L += [f"## {title}", "",
-          "| # | Chain | Coin | SM net | SM buy/sell wallets | All wallets net | MCap | SM wallets | CA |",
-          "|---|---|---|---|---|---|---|---|---|"]
-    for i, (c, t) in enumerate(rows[:20], 1):
-        who = t["sm_net_buyer_names"] if sign > 0 else t["sm_net_seller_names"]
-        L.append(f"| {i} | {CN[c]} | {t['symbol'][:14]} | {usd(t['sm_net_usd'])} | {t['sm_net_buyers']}/{t['sm_net_sellers']} | "
-                 f"{usd(t['net_usd'])} | {usd(t['approx_mcap'])} | {'、'.join(short(n_) for n_ in who[:3])} | `{t['address']}` |")
-    if not rows:
-        L.append("| — | | | | | | | | |")
-    L.append("")
-
-L += ["## Sub-$500k screen", "",
-      "Coins under $500k that followed wallets are net buying, checked live against the gates. "
-      "Coins SM wallets net bought are checked first. "
-      "Gate 1 (catalyst still ahead) needs a human read; see the analyst notes.", "",
-      f"| Chain | Coin | MCap | ATH | Liq | Flow {HRS}h | Flow 6h | Net buy/sell wallets | SM buy/sell | Chart | Flow | Structure | CA |",
-      "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
-n = 0
-for c in CHAINS:
-    for x in SCREEN[c]:
-        L.append(f"| {CN[c]} | {x['symbol']} | {usd(x['mcap'])} | {usd(x['ath_mcap'])} | {usd(x['liquidity'])} | {usd(x['flow_net_usd'])} | "
-                 f"{usd(x['flow_6h_net_usd'])} | {x['net_buyers']}/{x['net_sellers']} | "
-                 f"{x.get('sm_net_buyers', 0)}/{x.get('sm_net_sellers', 0)} | {ok(x['gate_chart'])} | {ok(x['gate_flow'])} | "
-                 f"{ok(x['gate_structure'])} | `{x['address']}` |")
-        n += 1
-if not n:
-    L.append("| — | | | | | | | | | | | | |")
-L.append("")
-
-TOP = 30
-for key, title in (("top_buy", f"Top {TOP} bought"), ("top_sell", f"Top {TOP} sold")):
-    L += [f"## {title}", ""]
-    for c in CHAINS:
-        L += [f"### {CN[c]}", "",
-              "| # | Coin | Bought | Sold | Net | Buy/sell wallets | SM net buy/sell | Main wallets | CA |",
-              "|---|---|---|---|---|---|---|---|---|"]
-        for i, t in enumerate(S[c][key][:TOP], 1):
-            sym = t["symbol"][:14] + (" ⚠️ not a meme" if t.get("non_meme") else "")
-            L.append(f"| {i} | {sym} | {usd(t['buy_usd'])} | {usd(t['sell_usd'])} | {usd(t['net_usd'])} | "
-                     f"{t['buy_wallets']}/{t['sell_wallets']} | {t.get('sm_net_buyers', 0)}/{t.get('sm_net_sellers', 0)} | "
-                     f"{'、'.join(nm(w) for w in t['top_wallets'][:2])} | `{t['address']}` |")
-        if not S[c][key]:
-            L.append("| — | | | | | | | | |")
-        L.append("")
+for i, k in enumerate(order, 1):
+    L += entry(i, k)
 
 L += ["## Method", "",
       "- Source: GMGN `portfolio activity` for every wallet in "
@@ -150,20 +313,27 @@ L += ["## Method", "",
       + "; amounts are GMGN's USD value per trade. The window starts where the previous run ended.",
       "- Excluded as not memes: SOL and liquid-staked SOL, BNB and WBNB, stablecoins, wrapped BTC/ETH, tokenized stocks "
       "and pre-IPO shares, and tokens that were only a routing hop inside a swap.",
-      "- \"Main wallets\" are the biggest buyers in the bought tables and the biggest sellers in the sold tables.",
+      "- A wallet counts as a net buyer or seller of a coin when its net is more than $200 in the window, or $300 over 7 days. "
+      "Buyer and seller lists show the biggest wallets on each side, with their net.",
       "- SM wallets are the group picked in [smart-money/README.md](../../smart-money/README.md#sm-super-smart-wallets): "
-      "over $100K profit, fewer than 10 coins a day, average hold over 3 days. A wallet counts as a net buyer or seller "
-      "of a coin when its net is more than $200 (window tables) or $300 (7-day table).",
+      "over $100K profit, fewer than 10 coins a day, average hold over 3 days. Their last 7 days are scanned too; "
+      "\"still hold\" means the wallet has at least 20% of what it net bought, asked live per wallet.",
+      "- Gates: 1 catalyst still ahead (by hand, in my read). 2 chart: at least half the 24h high, and near the ATH or "
+      "making a higher 12h high. 3 flow: the wallets net bought at least $300 in the last 6h, with more net buyers than "
+      "sellers. 4 structure: dev sold out, top 10 under 30%, liquidity at least 10% of market cap, bots under 60%, "
+      "bundlers under 30%. Only a coin passing all four is a pick.",
+      "- Market data comes from the live check closest to the report time. Coins without one show the price of their last trade.",
       "- BSC: flap.sh contracts end in `7777` and four.meme contracts end in `4444`. Names repeat across contracts, so check the CA.",
       "- Wallet names are my own labels, not verified facts about anyone. Nothing here is financial advice.", ""]
 open(os.path.join(HERE, "reports", f"{STAMP}.md"), "w", encoding="utf8").write("\n".join(L))
 
 data = {"stamp": STAMP, "cutoff": first["cutoff"], "now": first["now"]}
 for c in CHAINS:
-    data[c] = {k: v for k, v in S[c].items() if k != "pool"}
+    data[c] = {k_: v for k_, v in S[c].items() if k_ != "pool"}
     data[c]["screen"] = SCREEN[c]
     if SMJ[c] is not None:
         data[c]["sm_positions"] = SMJ[c]
+data["live"] = LIVE
 json.dump(data, open(os.path.join(HERE, "data", f"{STAMP}.json"), "w"), ensure_ascii=False, indent=1)
 
 # index: combined runs first, then the older one-report-per-chain days
@@ -181,4 +351,4 @@ if old:
                    + (f"[BSC]({d}-bsc.md) · [PDF](pdf/{d}-bsc.pdf)" if f"{d}-bsc" in names else "—") + " |")
 idx.append("")
 open(os.path.join(HERE, "reports", "README.md"), "w", encoding="utf8").write("\n".join(idx))
-print("wrote", STAMP)
+print("wrote", STAMP, len(order), "coins")

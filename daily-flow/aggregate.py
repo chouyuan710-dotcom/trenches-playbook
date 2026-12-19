@@ -81,7 +81,10 @@ def fmt(a, side):
             "sm_buy_usd": round(sm_buy, 2), "sm_sell_usd": round(sm_sell, 2), "sm_net_usd": round(sm_buy - sm_sell, 2),
             "sm_net_buyers": len(smb), "sm_net_sellers": len(sms),
             "sm_net_buyer_names": [names.get(w, "") or w[:6] for w in sorted(smb, key=lambda w: -a["net_by_wallet"][w])],
-            "sm_net_seller_names": [names.get(w, "") or w[:6] for w in sorted(sms, key=lambda w: a["net_by_wallet"][w])]}
+            "sm_net_seller_names": [names.get(w, "") or w[:6] for w in sorted(sms, key=lambda w: a["net_by_wallet"][w])],
+            # every wallet's net on this coin (biggest first), for the coin-by-coin report
+            "wallets": [{"name": names.get(w, "") or w[:6], "net": round(v, 2), "sm": w in sm}
+                        for w, v in sorted(a["net_by_wallet"].items(), key=lambda x: -abs(x[1])) if abs(v) >= 50][:16]}
 
 
 vals = list(agg.values())
@@ -109,9 +112,15 @@ summary = {
                       key=lambda t: (t["sm_net_buyers"] - t["sm_net_sellers"], t["sm_net_usd"]), reverse=True)[:30],
     "sm_sells": sorted([t for t in (fmt(a, "sell") for a in vals) if t["sm_net_sellers"] > 0],
                        key=lambda t: (t["sm_net_sellers"] - t["sm_net_buyers"], -t["sm_net_usd"]), reverse=True)[:30],
+    # compact flow for every coin traded, so the report can say exactly what the wallets did on any coin
+    "all_flows": {a["address"]: {"b": round(a["buy_usd"], 2), "s": round(a["sell_usd"], 2), "r6": round(a["recent_net"], 2),
+                                 "nb": sum(1 for v in a["net_by_wallet"].values() if v > 200),
+                                 "ns": sum(1 for v in a["net_by_wallet"].values() if v < -200),
+                                 "smb": round(sum(u for w, u in a["buy_wallets"].items() if w in sm), 2),
+                                 "sms": round(sum(u for w, u in a["sell_wallets"].items() if w in sm), 2)} for a in vals},
     # wider pool for the sub-$500k screen; any coin an SM wallet net bought is in it
     "pool": [fmt(a, "buy") for a in vals if a["buy_usd"] >= 1500 or any(
         w in sm and v > 200 for w, v in a["net_by_wallet"].items())],
 }
 json.dump(summary, open(os.path.join(WORK, "summary.json"), "w"), ensure_ascii=False, indent=1)
-print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells")})
+print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells", "all_flows")})

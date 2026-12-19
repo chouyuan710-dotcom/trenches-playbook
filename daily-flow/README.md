@@ -6,15 +6,21 @@ Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`]
 
 ## What each report has
 
-1. **Analyst notes.** Whether anything is worth acting on today, how the previous picks did, and a watchlist with triggers. After the opening call, include a [short review of what changed and what to test next](CLAUDE.md) in every report, including no-pick runs.
-2. **SM positions, last 7 days.** SM wallets hold for days, so their 7-day trades are scanned too. Coins that at least 2 SM wallets net bought (or 1 put in $5k+) are listed with how many still hold today (asked live, per wallet), their average entry market cap against today's, and the chart and structure gates. SM flow passes when at least 2 SM wallets still hold and more hold than net sold.
-3. **SM net buying and net selling in the window,** with the SM wallets by name.
-4. **Sub-$500k screen.** Coins the wallets are net buying, checked live. Coins SM wallets net bought are checked first, and an SM column shows how many SM wallets net bought and net sold each one:
-   - **Chart:** not fading, and either near its ATH or making a higher 12h high.
-   - **Flow:** the wallets are net buying at least $300 in the last 6h, with more net buyers than net sellers.
-   - **Structure:** the dev has sold out, the top 10 hold under 30%, liquidity is at least 10% of market cap, bots under 60%, bundlers under 30%.
-   - Gate 1, catalyst still ahead, is judged by hand in the notes.
-5. **Top 30 bought and top 30 sold per chain,** with the main wallets by name, how many SM wallets were on each side, and the CA.
+1. **Summary table** for both chains: wallets that traded, bought, sold and net, for all followed wallets and for the SM wallets.
+2. **Analyst notes.** The opening call (is anything worth acting on), then a [short review of the previous call](CLAUDE.md) in Chinese, then an overview of the window.
+3. **Coins, one by one.** Every coin gets its own numbered entry with all of its signals in one place, so nothing about a coin is spread across sections. A short table at the top lists them all; tap a name to jump to it. Each entry has:
+   - **CA** and market data: market cap, ATH, 24h high, age, liquidity, holders, the last 4h closes, and the change since the last report.
+   - **All followed wallets in the window:** bought, sold, net, net buyers and sellers, the last 6h, and the biggest buyers and sellers by name.
+   - **SM wallets in the window:** the same for SM wallets only.
+   - **SM wallets over 7 days:** how many still hold (asked live, per wallet), their average entry against today's market cap, and who sold.
+   - **Gates:**
+     - **Chart:** not fading, and either near its ATH or making a higher 12h high.
+     - **Flow:** the wallets net bought at least $300 in the last 6h, with more net buyers than net sellers.
+     - **Structure:** the dev has sold out, the top 10 hold under 30%, liquidity is at least 10% of market cap, bots under 60%, bundlers under 30%.
+     - Gate 1, catalyst still ahead, is judged by hand.
+   - **My read:** the call and its trigger or exit, for the coins I have a view on.
+
+   Order: the coins I have a call on first; then coins under $500k with an SM signal; then the rest of the sub-$500k screen and the most bought and sold coins (at least $1k traded); coins above $500k last.
 
 Raw machine-readable output for each day is in [`data/`](data).
 
@@ -23,7 +29,17 @@ Raw machine-readable output for each day is in [`data/`](data).
 ```bash
 cd daily-flow
 GMGN_API_KEY=... ./run.sh      # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
+python3 recheck.py work/STAMP --prev   # re-check last report's called coins live (saved to work/STAMP/live.json)
 ./run.sh report                # re-render the latest report after writing work/STAMP/notes.md
+```
+
+`work/STAMP/notes.md` holds the opening call, the review and the overview, then a `## Coins` section with one block per coin I have a call on:
+
+```markdown
+## Coins
+
+### 97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH | Watch #1
+My read of the coin, the trigger and the exit.
 ```
 
 The window starts where the previous run ended (or covers the last 12 hours if there was no run in the last 36). It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.

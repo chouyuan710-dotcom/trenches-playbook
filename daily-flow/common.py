@@ -58,6 +58,80 @@ NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC",
                   "ANTBTZ": "Anthropic pre-IPO share", "PreweJ": "OpenAI pre-IPO share"}  # flagged, not removed
 
 
+# what a meme was bought or sold against (its pool's quote token), for "what they pay with"
+QUOTE_CLASS = {"native": "SOL / BNB", "stable": "Stablecoins", "stock": "Tokenized stocks and pre-IPO shares",
+               "btc": "Wrapped BTC", "gold": "Gold token", "alt": "Other coins (PUMP, ZEC, JTO ...)", "meme": "Other memes"}
+_NATIVE = {"SOL", "WSOL", "BNB", "WBNB"}
+_STABLE = {"USDC", "USDT", "USD1", "PYUSD", "USDG", "USDS", "USDE", "FDUSD", "BUSD", "U"}
+_BTC = {"WBTC", "BTCB", "CBBTC", "ZBTC", "TBTC"}
+_GOLD = {"XAUT", "XAUT0", "PAXG"}
+_ALT = {"PUMP", "ZEC", "JTO", "DOGE", "ETH", "WETH", "JUP", "KMNO", "JLP", "JITOSOL", "MSOL", "JUPSOL", "INF"}
+_STOCK_SYM = {"SPCX", "SPCXB", "ANT", "ANTB", "HOODB", "BNCB", "QQQB", "POPMARTB", "OOPENAI", "OPENAI", "XOPAI", "METAB",
+              "IBM", "IBMB", "MRNA", "MRNAB", "EWJB", "EWYB", "FXION", "SGOVON", "DKNG", "TTWO", "AMD", "WTCENTX"}
+_STOCK_NAME = re.compile(r"xStock|Backpack Securities|PreStocks|Tokenized|\bETF\b|\bSPV\b", re.I)
+
+
+def quote_class(sym, name=""):
+    """Class of a pool's quote token: native, stable, stock, btc, gold, alt or meme."""
+    u = (sym or "").upper()
+    if u in _NATIVE:
+        return "native"
+    if u in _STABLE:
+        return "stable"
+    if u in _BTC:
+        return "btc"
+    if u in _GOLD:
+        return "gold"
+    if u in _STOCK_SYM or XSTOCK.match(sym or "") or _STOCK_NAME.search(name or ""):
+        return "stock"
+    if u in _ALT:
+        return "alt"
+    return "meme"
+
+
+# topic of each coin, set by hand in data/about.json ("theme"), summed in the report's theme table
+THEMES = {
+    "ai": "AI and tech",
+    "btc": "Bitcoin runes and Bitcoin culture (Etchy)",
+    "goat": "Goat and sheep wave (BSC, Year of the Goat)",
+    "cz": "CZ and Binance",
+    "stocks": "Stocks and trading jokes",
+    "animals": "Animals and characters",
+    "culture": "Internet culture and slang",
+    "famous": "Famous people and single posts",
+    "platform": "Platforms, launchpads and projects",
+    "xmas": "Christmas and the holidays",
+    "unclear": "Unclear (only a name and links)",
+}
+
+
+# rough guess from the ticker alone, for the many small coins that have no hand-written entry (shown as "guessed")
+THEME_GUESS = [
+    ("famous", r"ELON|MUSK|TRUMP|SAYLOR|VITALIK|KANYE|DRAKE|SAMA|ALTMAN|LUIGI|XQC"),
+    ("xmas", r"SANTA|XMAS|CHRISTMAS|JESUS|GRINCH|^ELF|REINDEER|SNOW|NOEL|GIFT|圣诞"),
+    ("goat", r"GOAT|SHEEP|LAMB|羊"),
+    ("cz", r"^CZ|BINANCE|BNB|BIBI|币安|何一"),
+    ("stocks", r"STONK|STOCK|股|IPO|NASDAQ|WALLST"),
+    ("ai", r"(^|[^A-Z])AI([^A-Z]|$)|AGI|GPT|CLAUDE|OPENAI|ANTHROP|NEURO|AGENT|KLING|GROK|LLM|DEEPSEEK|ROBO|SKYNET|SINGULAR"),
+    ("btc", r"BTC|BITCOIN|SATS$|RUNE|ORDI|HODL|SATOSHI|ETCH"),
+    ("animals", r"CAT|DOG|INU|PEPE|FROG|HARE|BUNNY|RABBIT|PELICAN|CRAB|MONKEY|PUNCH|SHIBA|WIF$|PIG|DUCK|PENGU|HAMSTER|FOX|"
+                r"WOLF|LION|TIGER|PANDA|BIRD|FISH|SHARK|WHALE|蚂蚁|猫|狗|猪|兔|鸡|鸭|鱼|熊"),
+    ("culture", r"SLOP|GYAT|NEET|UNC$|RAGEBAIT|VIBE|^BRO$|LOOKSMAX|MOG|SIGMA|RIZZ|BASED|COPE|JOB|CHAD|GIGA|WOJAK|NPC|SKIBIDI|"
+                r"^GM$|WAGMI|NGMI|BUTT"),
+]
+_GUESS = [(t, re.compile(p_, re.I)) for t, p_ in THEME_GUESS]
+
+
+def guess_theme(sym, addr=""):
+    """Theme guessed from a ticker (and an Etchy CA ending in ETCH), or None."""
+    if addr.endswith("ETCH"):
+        return "btc"
+    for t, rx in _GUESS:
+        if rx.search(sym or ""):
+            return t
+    return None
+
+
 def excluded(addr, sym):
     """True for coins that are not memes (stables, SOL/BNB and wrapped majors, tokenized stocks)."""
     key = addr.lower() if addr.startswith("0x") else addr

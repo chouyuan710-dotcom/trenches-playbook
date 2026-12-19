@@ -4,14 +4,15 @@
 usage: about.py WORKDIR [--all] [--fetch]   writes WORKDIR/about-todo.json and prints it
   --fetch  ask GMGN for the name, X link and website of coins the run has no details for (cached in data/coin-info.json;
            one call per coin, so run it only when no scan is running)
-Descriptions live in data/about.json ("chain:address" -> {"text", "basis", "date"}) and are written by hand
+Descriptions live in data/about.json ("chain:address" -> {"text", "basis", "date", "theme"}; theme is a key of
+common.THEMES) and are written by hand
 (2 or 3 sentences: what the coin is about, what it wants to express, why it caught on). They are kept across
 runs, so each coin needs one only once; --all lists every coin, described or not.
 Facts come from the run's own data (name, X link, website, launchpad, age) and from the Social News Diary's
 tokens.csv files, whose 叙事 column has a researched one-line narrative for the coins it covers.
 """
 import csv, glob, json, os, sys, time
-from common import HERE
+from common import HERE, THEMES
 
 WORK = sys.argv[1]
 ALLC = "--all" in sys.argv
@@ -94,8 +95,10 @@ for kk, e in coins.items():
     e.update(diary.get(kk, {}))
     if kk in ABOUT:
         e["about"] = ABOUT[kk]["text"]
+        e["theme"] = ABOUT[kk].get("theme")
     todo.append(e)
 json.dump(todo, open(os.path.join(WORK, "about-todo.json"), "w"), ensure_ascii=False, indent=1)
 print(f"{len(todo)} coins without a description" if not ALLC else f"{len(todo)} coins")
+print("themes:", ", ".join(f"{k} = {v}" for k, v in THEMES.items()))
 for e in todo:
     print(json.dumps(e, ensure_ascii=False))

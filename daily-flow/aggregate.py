@@ -4,7 +4,7 @@
 usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX [CHAIN]
 """
 import collections, json, os, sys
-from common import load_wallets, sm_wallets, EXCLUDE, EXCLUDE_SYMBOLS, XSTOCK, NONMEME_PREFIX
+from common import load_wallets, sm_wallets, EXCLUDE, EXCLUDE_SYMBOLS, XSTOCK, NONMEME_PREFIX, quote_class
 
 WORK, CUTOFF, END = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
 CHAIN = sys.argv[4] if len(sys.argv) > 4 else "sol"
@@ -28,6 +28,7 @@ for r in rows:
     hop[r["tx_hash"]].add(r.get("quote_address") or "")
 
 agg, excluded_usd = {}, 0.0
+quote_sym = collections.Counter()   # meme volume by the quote token it traded against: (symbol, class) -> usd
 for r in rows:
     t = r["token"]
     addr, sym = t["address"], (t.get("symbol") or "")
@@ -41,7 +42,11 @@ for r in rows:
                               "buy_usd": 0.0, "sell_usd": 0.0, "buys": 0, "sells": 0, "recent_net": 0.0,
                               "buy_wallets": collections.Counter(), "sell_wallets": collections.Counter(),
                               "net_by_wallet": collections.Counter(), "last_ts": 0, "last_price": 0.0,
-                              "total_supply": t.get("total_supply")})
+                              "total_supply": t.get("total_supply"), "quote": collections.Counter()})
+    qt = r.get("quote_token") or {}
+    qcls = quote_class(qt.get("symbol"), qt.get("name"))
+    a["quote"][qcls] += usd
+    quote_sym[(qt.get("symbol") or "?", qcls)] += usd
     sign = 1 if r["event_type"] == "buy" else -1 if r["event_type"] == "sell" else 0
     if sign > 0:
         a["buy_usd"] += usd; a["buys"] += 1; a["buy_wallets"][r["wallet"]] += usd
@@ -117,10 +122,15 @@ summary = {
                                  "nb": sum(1 for v in a["net_by_wallet"].values() if v > 200),
                                  "ns": sum(1 for v in a["net_by_wallet"].values() if v < -200),
                                  "smb": round(sum(u for w, u in a["buy_wallets"].items() if w in sm), 2),
-                                 "sms": round(sum(u for w, u in a["sell_wallets"].items() if w in sm), 2)} for a in vals},
+                                 "sms": round(sum(u for w, u in a["sell_wallets"].items() if w in sm), 2),
+                                 "sym": a["symbol"],
+                                 "q": {k: round(v, 2) for k, v in a["quote"].items() if v >= 1}} for a in vals},
+    # meme volume (bought + sold) by what it was paired against
+    "quote_mix": {k: round(sum(v for (_, c), v in quote_sym.items() if c == k), 2) for k in {c for _, c in quote_sym}},
+    "quote_top": [[s_, c, round(v, 2)] for (s_, c), v in quote_sym.most_common() if c != "native"][:20],
     # wider pool for the sub-$500k screen; any coin an SM wallet net bought is in it
     "pool": [fmt(a, "buy") for a in vals if a["buy_usd"] >= 1500 or any(
         w in sm and v > 200 for w, v in a["net_by_wallet"].items())],
 }
 json.dump(summary, open(os.path.join(WORK, "summary.json"), "w"), ensure_ascii=False, indent=1)
-print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells", "all_flows")})
+print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells", "all_flows", "quote_top")})

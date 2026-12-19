@@ -17,7 +17,7 @@ Coins in the notes come first, in the notes' order, each with every signal found
 with an SM signal, then the rest of the sub-$500k screen and the most bought and sold coins.
 """
 import glob, json, os, re, sys, time
-from common import HERE, CHAIN_NAME
+from common import HERE, CHAIN_NAME, THEMES, QUOTE_CLASS, NONMEME_PREFIX, guess_theme
 
 WORK, STAMP = sys.argv[1], sys.argv[2]
 CHAINS = [c for c in ("sol", "bsc") if os.path.exists(os.path.join(WORK, c, "summary.json"))]
@@ -89,13 +89,19 @@ for v in LIVE.values():
 ALL = {c: {key(c, a)[1]: f for a, f in S[c].get("all_flows", {}).items()} for c in CHAINS}
 
 # the previous report's numbers, for "then → now"
-PREV, PREV_STAMP = {}, None
+PREV, PREV_STAMP, PREV_FLOWS = {}, None, {}
 prev_files = sorted(p for p in glob.glob(os.path.join(HERE, "data", "20??-??-??-????.json")) if os.path.basename(p)[:-5] < STAMP)
 if prev_files:
     d = load(prev_files[-1])
     PREV_STAMP = d.get("stamp")
     for c in CHAINS:
         dc = d.get(c) or {}
+        PREV_FLOWS[c] = {key(c, a_)[1]: f_ for a_, f_ in (dc.get("all_flows") or {}).items()}
+        for lst in ("top_buy", "top_sell", "sm_buys", "sm_sells", "screen"):   # older runs have no ticker in all_flows
+            for t in dc.get(lst, []):
+                f_ = PREV_FLOWS[c].get(key(c, t["address"])[1])
+                if f_ is not None and not f_.get("sym"):
+                    f_["sym"] = t.get("symbol")
         for lst in ("top_buy", "top_sell", "sm_buys", "sm_sells"):
             for t in dc.get(lst, []):
                 if t.get("approx_mcap"):
@@ -302,6 +308,100 @@ def entry(i, k):
     return L
 
 
+def theme_of(c, addr, sym=""):
+    """(theme, guessed): the hand tag from data/about.json, else a guess from the ticker, else _untagged."""
+    if NONMEME_PREFIX.get(addr[:6]):
+        return "_notmeme", False
+    th = (ABOUT.get(f"{c}:{addr}") or {}).get("theme")
+    if th:
+        return th, False
+    g = guess_theme(sym, addr)
+    return (g, True) if g else ("_untagged", False)
+
+
+THEME_ROW = dict(THEMES, _untagged="No tag (small coins, ticker says nothing)",
+                 _notmeme="Not memes (pre-IPO shares, PUMP, ZEC)")
+
+
+def sym_of(c, addr, f):
+    k = (c, addr)
+    return f.get("sym") or (ALL.get(c, {}).get(addr) or {}).get("sym") or (MARKET.get(k) or FLOW.get(k) or {}).get("symbol") or ""
+
+
+def theme_totals(flows):
+    """flows: {chain: {addr: flow}} -> {theme: {"vol", "net", "sm", "coins": [(vol, chain, addr)]}}"""
+    t = {}
+    for c, fl in flows.items():
+        for addr, f in fl.items():
+            th, guessed = theme_of(c, addr, sym_of(c, addr, f))
+            x = t.setdefault(th, {"vol": 0.0, "net": 0.0, "sm": 0.0, "coins": [], "guessed": 0.0})
+            v = f["b"] + f["s"]
+            x["guessed"] += v if guessed else 0
+            x["vol"] += v; x["net"] += f["b"] - f["s"]; x["sm"] += f["smb"] - f["sms"]
+            x["coins"].append((v, c, addr))
+    return t
+
+
+def themes_section():
+    """What the wallets are trading: volume by theme (tags in data/about.json) and by what each meme is paired against."""
+    pos = {k: i for i, k in enumerate(order, 1)}
+    t = theme_totals(ALL)
+    tot = sum(x["vol"] for x in t.values()) or 1
+    pt = theme_totals(PREV_FLOWS) if PREV_FLOWS else {}
+    ptot = sum(x["vol"] for x in pt.values())
+    ranked = sorted(t, key=lambda th: (th.startswith("_"), -t[th]["vol"]))
+    top3 = [th for th in ranked if not th.startswith("_") and th != "unclear"][:3]
+    L = ["## What they are trading · themes", "",
+         "Everything the followed wallets traded on both chains in the window, bought plus sold, by topic. Coins with an "
+         "entry below are tagged by hand (`data/about.json`); the many small coins without one are guessed from the ticker, "
+         "shown in the Guessed column. Treat the guessed part as rough.", ""]
+    if top3:
+        L += ["**Biggest themes:** " + ", then ".join(f"{THEME_ROW[th]} ({t[th]['vol'] / tot * 100:.0f}%)" for th in top3) + ".", ""]
+    L += ["| Theme | Coins | Traded | Share | Guessed | Net | SM net | Share last report | Biggest coins |", "|---|---|---|---|---|---|---|---|---|"]
+    for th in ranked:
+        x = t[th]
+        big = []
+        for v, c, addr in sorted(x["coins"], reverse=True)[:3]:
+            k = (c, addr)
+            sym = (ALL[c][addr].get("sym") or (MARKET.get(k) or FLOW.get(k) or {}).get("symbol") or addr[:6]).strip()[:14]
+            sym = f"[{sym}](#coin-{pos[k]})" if k in pos else sym
+            big.append(sym + (" (BSC)" if c == "bsc" else ""))
+        last = f"{pt[th]['vol'] / ptot * 100:.0f}%" if ptot and th in pt else "—"
+        gs = f"{x['guessed'] / x['vol'] * 100:.0f}%" if x["vol"] and x["guessed"] else "—"
+        L.append(f"| {THEME_ROW[th]} | {len(x['coins'])} | {usd(x['vol'])} | {x['vol'] / tot * 100:.0f}% | {gs} | {usd(x['net'], True)} | "
+                 f"{usd(x['sm'], True)} | {last} | {', '.join(big)} |")
+    L += [""]
+
+    # what the memes were paired against
+    mix = {c: S[c].get("quote_mix") or {} for c in CHAINS}
+    if any(mix.values()):
+        L += ["### What they pay with", "",
+              "Each trade's pool pairs the meme with something: SOL or BNB, a stablecoin, or a tokenized stock. "
+              "A meme whose pool is paired with a stock (an xStock like NVDAx, or a pre-IPO share like SpaceX or Anthropic) "
+              "is a stock-paired meme. Share of each chain's meme volume:", "",
+              "| Paired against | " + " | ".join(CN[c] for c in CHAINS) + " |", "|---|" + "---|" * len(CHAINS)]
+        ctot = {c: sum(mix[c].values()) or 1 for c in CHAINS}
+        for q in sorted(QUOTE_CLASS, key=lambda q: -sum(mix[c].get(q, 0) for c in CHAINS)):
+            if any(mix[c].get(q) for c in CHAINS):
+                L.append(f"| {QUOTE_CLASS[q]} | " + " | ".join(
+                    f"{usd(mix[c].get(q, 0))} ({mix[c].get(q, 0) / ctot[c] * 100:.0f}%)" for c in CHAINS) + " |")
+        L += [""]
+        st = sorted(((v, s_, c) for c in CHAINS for s_, q, v in S[c].get("quote_top", []) if q == "stock"), reverse=True)[:10]
+        if st:
+            L += ["Stock pairs used most: " + ", ".join(f"{s_} {usd(v)}" + (" (BSC)" if c == "bsc" else "") for v, s_, c in st) + ".", ""]
+        sc = sorted(((f.get("q", {}).get("stock", 0), c, addr) for c in CHAINS for addr, f in ALL[c].items()), reverse=True)
+        sc = [x for x in sc if x[0] >= 500][:8]
+        if sc:
+            bits = []
+            for v, c, addr in sc:
+                k, f = (c, addr), ALL[c][addr]
+                sym = (f.get("sym") or addr[:6]).strip()[:14]
+                sym = f"[{sym}](#coin-{pos[k]})" if k in pos else sym
+                bits.append(f"{sym}{' (BSC)' if c == 'bsc' else ''} {usd(v)} ({v / ((f['b'] + f['s']) or 1) * 100:.0f}% of its volume)")
+            L += ["Memes traded most against stocks: " + ", ".join(bits) + ".", ""]
+    return L
+
+
 # ---- write the report ----
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
      f"Window: Beijing {bj(first['cutoff'])} → {bj(first['now'])} ({HRS}h), both chains. "
@@ -318,6 +418,7 @@ for c in CHAINS:
         L += [f"{CN[c]}: only the latest 6,000 trades were counted for {', '.join(S[c]['wallets_capped'])}.", ""]
     if S[c]["wallets_error"]:
         L += [f"{CN[c]}: {S[c]['wallets_error']} wallets could not be read.", ""]
+L += themes_section()
 L += ["## Analyst notes", "", intro.strip() or "_No analyst notes for this run._", ""]
 
 L += [f"## Coins, one by one · {len(order)}", "",
@@ -349,6 +450,10 @@ L += ["## Method", "",
       "making a higher 12h high. 3 flow: the wallets net bought at least $300 in the last 6h, with more net buyers than "
       "sellers. 4 structure: dev sold out, top 10 under 30%, liquidity at least 10% of market cap, bots under 60%, "
       "bundlers under 30%. Only a coin passing all four is a pick.",
+      "- Themes: each coin with an entry gets one topic tag by hand, from what its name, links and the Social News Diary show. "
+      "The theme table sums all trades of the window by tag; coins too small for an entry are not tagged. "
+      "\"What they pay with\" groups trades by the pool's quote token: tokenized stocks are xStocks, Backpack and PreStocks "
+      "pre-IPO shares on Solana, and the tokenized stocks and ETFs paired on BSC (SPCXB, ANTB, HOODB, FXIon ...).",
       "- Age is the time from the coin's creation (GMGN) to the end of the window: new is under 3 days, young is 3 to 15 days, "
       "old is over 15 days.",
       "- Market data comes from the live check closest to the report time. Coins without one show the price of their last trade.",

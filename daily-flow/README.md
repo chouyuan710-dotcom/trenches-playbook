@@ -10,6 +10,7 @@ Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`]
 2. **Analyst notes.** The opening call (is anything worth acting on), then a [short review of the previous call](CLAUDE.md) in Chinese, then an overview of the window.
 3. **Coins, one by one.** Every coin gets its own numbered entry with all of its signals in one place, so nothing about a coin is spread across sections. A short table at the top lists them all; tap a name to jump to it. Each entry has:
    - **Created:** when the coin was created (Beijing time), how long it has been alive, and whether it is a **new** (under 3 days), **young** (3 to 15 days) or **old** coin (over 15 days). The table at the top shows the age too.
+   - **About:** two or three sentences on what the coin is, what it wants to say, and why it caught on. Written by hand once per coin and kept in [`data/about.json`](data/about.json). Sources: the coin's name, X link and website (from GMGN), the Social News Diary's researched narrative when it covers the coin, and general knowledge. When only the name and links were available, the text says so.
    - **CA** and market data: market cap, ATH, 24h high, age, liquidity, holders, the last 4h closes, and the change since the last report.
    - **All followed wallets in the window:** bought, sold, net, net buyers and sellers, the last 6h, and the biggest buyers and sellers by name.
    - **SM wallets in the window:** the same for SM wallets only.
@@ -31,6 +32,7 @@ Raw machine-readable output for each day is in [`data/`](data).
 cd daily-flow
 GMGN_API_KEY=... ./run.sh      # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
 python3 recheck.py work/STAMP --prev   # re-check last report's called coins live (saved to work/STAMP/live.json)
+python3 about.py work/STAMP --fetch     # coins with no "About" text yet, with their name, links and diary narrative
 ./run.sh report                # re-render the latest report after writing work/STAMP/notes.md
 ```
 

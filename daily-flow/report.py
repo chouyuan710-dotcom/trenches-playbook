@@ -35,6 +35,7 @@ SCREEN = {c: load(os.path.join(WORK, c, "screen.json"), []) for c in CHAINS}
 SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
 LIVE = load(os.path.join(WORK, "live.json"), {})
 CREATED = load(os.path.join(HERE, "data", "created.json"), {})   # "chain:address" -> unix time, from created.py
+ABOUT = load(os.path.join(HERE, "data", "about.json"), {})       # "chain:address" -> {"text", ...}, written by hand (about.py)
 NOTES_PATH = os.path.join(WORK, "notes.md")
 notes = open(NOTES_PATH, encoding="utf8").read().strip() if os.path.exists(NOTES_PATH) else ""
 
@@ -211,6 +212,8 @@ def entry(i, k):
         L += [f"**Created** {time.strftime('%Y-%m-%d %H:%M', time.gmtime(ts + 8 * 3600))} Beijing · alive {alive} · **{a_label} coin**", ""]
     else:
         L += ["**Created** unknown (GMGN gave no creation time)", ""]
+    about = (ABOUT.get(f"{c}:{k[1]}") or {}).get("text")
+    L += [f"**About:** {about}" if about else "**About:** not written yet.", ""]
 
     # market
     mc = mcap_of(k)

@@ -4,6 +4,7 @@ Newest first. Every 12 hours, one report covers both chains. On a phone, the PDF
 
 | Run (Beijing) | Report | PDF |
 |---|---|---|
+| 2026-12-21 05:13 | [Solana + BSC](2026-12-21-0513.md) | [PDF](pdf/2026-12-21-0513.pdf) |
 | 2026-12-20 17:13 | [Solana + BSC](2026-12-20-1713.md) | [PDF](pdf/2026-12-20-1713.pdf) |
 | 2026-12-20 05:13 | [Solana + BSC](2026-12-20-0513.md) | [PDF](pdf/2026-12-20-0513.pdf) |
 | 2026-12-19 17:13 | [Solana + BSC](2026-12-19-1713.md) | [PDF](pdf/2026-12-19-1713.pdf) |

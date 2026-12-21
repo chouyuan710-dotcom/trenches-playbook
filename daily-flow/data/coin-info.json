@@ -55,6 +55,14 @@
 "twitter": "AaronOnecallpe/status/2134192387211817470",
 "website": "https://www.bridgememe.com/"
 },
+"bsc:0x2493229a15f0b07b10c7d21fa6d6a517ee557777": {
+"launchpad_platform": "flap",
+"name": "NAIROBI",
+"symbol": "NAIROBI",
+"telegram": "",
+"twitter": "BinanceAfrica/status/2133132116648931815",
+"website": ""
+},
 "bsc:0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777": {
 "launchpad_platform": "flap",
 "name": "活出个样来给自己看",
@@ -67,6 +75,22 @@
 "launchpad_platform": "",
 "name": "CoinMarketCap 20 Index DTF",
 "symbol": "CMC20",
+"telegram": "",
+"twitter": "",
+"website": ""
+},
+"bsc:0x33d08d8c7a168333a85285a68c0042b39fc3741d": {
+"launchpad_platform": "",
+"name": "AIOZ Network",
+"symbol": "AIOZ",
+"telegram": "",
+"twitter": "AIOZNetwork",
+"website": "https://aioz.network/"
+},
+"bsc:0x37833ccf68cfec89d80efe647a9d194bd4437777": {
+"launchpad_platform": "flap_pool_launch",
+"name": "Post-Quantum Security",
+"symbol": "PQS",
 "telegram": "",
 "twitter": "",
 "website": ""
@@ -159,6 +183,22 @@
 "twitter": "CZCARBSC/status/2132119566050586731",
 "website": "https://www.instagram.com/p/CqA4c0FIL68/"
 },
+"bsc:0x7743f834d4e4150349707881ce097e09c6537777": {
+"launchpad_platform": "flap",
+"name": "Nietzschean Binancian",
+"symbol": "BINANCIAN",
+"telegram": "",
+"twitter": "binance/status/2134921816846020849",
+"website": ""
+},
+"bsc:0x7e2319a09206b63e22333e9d3d8053b9c2d47777": {
+"launchpad_platform": "flap",
+"name": "表弟",
+"symbol": "表弟",
+"telegram": "",
+"twitter": "cz_binance/status/2134868794934022497",
+"website": ""
+},
 "bsc:0x80da246bb2a6ae7b8dd02646c0fe9aa0a8847777": {
 "launchpad_platform": "flap",
 "name": "Soyjak",
@@ -215,6 +255,14 @@
 "twitter": "",
 "website": "https://agoat.pages.dev"
 },
+"bsc:0x939a29fdda887e03b1de78644fa2eb47364e7777": {
+"launchpad_platform": "flap",
+"name": "领头羊",
+"symbol": "领头羊",
+"telegram": "",
+"twitter": "heyibinance/status/2072225619799109844",
+"website": ""
+},
 "bsc:0x9405e8b416b44f754b879a56147365c824267777": {
 "launchpad_platform": "flap",
 "name": "LABUBU",
@@ -230,6 +278,14 @@
 "telegram": "",
 "twitter": "cz_binance/status/2134150753350799380",
 "website": ""
+},
+"bsc:0x9d74ec030bd14e1de82e1564c8732328989d7777": {
+"launchpad_platform": "flap",
+"name": "宫百万",
+"symbol": "宫百万",
+"telegram": "",
+"twitter": "kk07238/status/2133047479776297187",
+"website": "https://x.com/kk07238/status/2133047479776297187?a=T0xTkWJTmw65NtOamnA&s=20"
 },
 "bsc:0xa7759cb35cdc7c021b4788da2576b819cea67777": {
 "launchpad_platform": "flap",
@@ -247,6 +303,14 @@
 "twitter": "binancezh/status/2130333732049764539",
 "website": "https://flap.sh/bnb/0xceb41a3016c1f9a6ac5c8fe1cfc7647f60da7777"
 },
+"bsc:0xaa55fac553e9dc29d9b66c9044470574df337777": {
+"launchpad_platform": "flap",
+"name": "EIM1",
+"symbol": "DAUGHTER",
+"telegram": "",
+"twitter": "",
+"website": ""
+},
 "bsc:0xabc737c13d38704e2a4f858cc1dd2a664e867777": {
 "launchpad_platform": "flap",
 "name": "LMAO",
@@ -262,6 +326,14 @@
 "telegram": "",
 "twitter": "unigamev4",
 "website": "https://unigame.pro/"
+},
+"bsc:0xc5b62b8f162a40f508f0958af3b30851c6ca7777": {
+"launchpad_platform": "flap",
+"name": "YOUR VOYAGE",
+"symbol": "VOYAGE",
+"telegram": "",
+"twitter": "binance/status/2134921816846020849",
+"website": ""
 },
 "bsc:0xc5f5ce9a0934cc2a32250745b9b18e04b0ef7777": {
 "launchpad_platform": "flap",
@@ -309,6 +381,14 @@
 "symbol": "RIVER",
 "telegram": "",
 "twitter": "RiverdotInc",
+"website": ""
+},
+"bsc:0xdcf1766fd45dd425aa71c7fb1314423d3f527777": {
+"launchpad_platform": "flap",
+"name": "Nietzschean Binancian",
+"symbol": "NB",
+"telegram": "",
+"twitter": "binance/status/2134921816846020849",
 "website": ""
 },
 "bsc:0xe2e78cf258aee32577f60725737cccd6f9847777": {
@@ -415,6 +495,14 @@
 "twitter": "Peerswapproject/status/2133950616573468949",
 "website": "https://peerswap.ai/"
 },
+"sol:2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": {
+"launchpad_platform": "Pump.fun",
+"name": "Ginnancoin",
+"symbol": "Ginnan",
+"telegram": "",
+"twitter": "search?q=$Ginnan",
+"website": "https://auraboxs.com"
+},
 "sol:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
 "launchpad_platform": "Pump.fun",
 "name": "Claudia",
@@ -495,6 +583,14 @@
 "twitter": "iamnihaocat",
 "website": "https://mihaopfps.com/"
 },
+"sol:4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump": {
+"launchpad_platform": "Pump.fun",
+"name": "ragebait",
+"symbol": "ragebait",
+"telegram": "",
+"twitter": "search?q=2133547921291301078&src=typed_query&f=live",
+"website": "https://x.com/Ib_Regista_/status/2133547921291301078"
+},
 "sol:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": {
 "launchpad_platform": "Pump.fun",
 "name": "testicle",
@@ -535,6 +631,14 @@
 "twitter": "IBM/status/2102117800693129446",
 "website": ""
 },
+"sol:5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u": {
+"launchpad_platform": "Pump.fun",
+"name": "Classic Cat",
+"symbol": "CCAT",
+"telegram": "",
+"twitter": "toly/status/2134836821217669425",
+"website": "https://solanaclassic.io"
+},
 "sol:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
 "launchpad_platform": "Pump.fun",
 "name": "TROLL",
@@ -567,6 +671,14 @@
 "twitter": "swordcatsolana",
 "website": "https://www.catwifsword.xyz"
 },
+"sol:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": {
+"launchpad_platform": "Pump.fun",
+"name": "AgenC",
+"symbol": "AgenC",
+"telegram": "https://t.me/agenc_community",
+"twitter": "a_g_e_n_c",
+"website": "https://agenc.ag/"
+},
 "sol:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": {
 "launchpad_platform": "",
 "name": "PONKE",
@@ -590,6 +702,22 @@
 "telegram": "https://t.me/gigachadsol",
 "twitter": "gigachad",
 "website": "https://gigachadsolana.com/"
+},
+"sol:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": {
+"launchpad_platform": "meteora_virtual_curve",
+"name": "Rings",
+"symbol": "Rings",
+"telegram": "",
+"twitter": "ringssol",
+"website": "https://rings.run/"
+},
+"sol:69LjZUUzxj3Cb3Fxeo1X4QpYEQTboApkhXTysPpbpump": {
+"launchpad_platform": "Pump.fun",
+"name": "Codec Flow",
+"symbol": "CODEC",
+"telegram": "https://t.me/codecflow",
+"twitter": "codecopenflow",
+"website": "https://codecflow.ai/"
 },
 "sol:6FhVPctYg363pQbs4iSvqyHe2cJzfsvFD96gePy6pump": {
 "launchpad_platform": "Pump.fun",
@@ -615,6 +743,14 @@
 "twitter": "SirBonder/status/2134120768984514793",
 "website": ""
 },
+"sol:6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump": {
+"launchpad_platform": "Pump.fun",
+"name": "OpenFace",
+"symbol": "OPENFACE",
+"telegram": "",
+"twitter": "esotericpigeon/status/2131197978169991169",
+"website": "https://openface.co/#contribute"
+},
 "sol:6NDJtvGXBgsPE5xBDRYjoePkWxNrR5nm36cspjkMpump": {
 "launchpad_platform": "Pump.fun",
 "name": "RatX",
@@ -622,6 +758,14 @@
 "telegram": "",
 "twitter": "RatXspace/status/2134373532570403089",
 "website": "https://x.com/RatXspace"
+},
+"sol:6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump": {
+"launchpad_platform": "Pump.fun",
+"name": "ProbeBot",
+"symbol": "PROBE",
+"telegram": "",
+"twitter": "linxinheng/status/2134819030875672976",
+"website": "https://x.com/orangie/status/2134567461735522331"
 },
 "sol:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
 "launchpad_platform": "Pump.fun",
@@ -735,6 +879,14 @@
 "twitter": "xyzsdfgsdfsdf/status/2128145325961379855",
 "website": "https://github.com/anthropics/evals"
 },
+"sol:85PRHH3u46AbMake4jLF4rq1zesQaXH5BAoenUzLpump": {
+"launchpad_platform": "Pump.fun",
+"name": "EIM1",
+"symbol": "EIM1",
+"telegram": "",
+"twitter": "dummerspast39/status/2134784769401422310",
+"website": ""
+},
 "sol:89bVQPQfTsvNKVVdtjHUxw7NhkfdqgSwku5v4jH2pump": {
 "launchpad_platform": "Pump.fun",
 "name": "Poseidon's Kiss",
@@ -750,6 +902,22 @@
 "telegram": "",
 "twitter": "ordinalOS/status/2134013943865598104",
 "website": "https://x.com/noshilabs"
+},
+"sol:8Wd1gav9FFyXdwgDUD11mQt9S6rU6LHkgTUxLD1k2R8W": {
+"launchpad_platform": "stonkfun",
+"name": "The Promptoor",
+"symbol": "Promptoor",
+"telegram": "",
+"twitter": "gunsnsoni/status/2131784346189111506",
+"website": "https://trade.padre.gg/trade/solana/ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe?tpo=quotePill"
+},
+"sol:8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu": {
+"launchpad_platform": "Pump.fun",
+"name": "Office Noun",
+"symbol": "OFFICENOUN",
+"telegram": "",
+"twitter": "officenoun",
+"website": "https://officenoun.xyz/"
 },
 "sol:8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz": {
 "launchpad_platform": "Pump.fun",
@@ -799,6 +967,14 @@
 "twitter": "",
 "website": ""
 },
+"sol:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
+"launchpad_platform": "Pump.fun",
+"name": "Solana Classic",
+"symbol": "SOLC",
+"telegram": "",
+"twitter": "toly/status/2134836821217669425",
+"website": "https://solanaclassic.io"
+},
 "sol:9EQbGTfud1wELEndcU92G4xabRrPNSqxijrA5o3ipump": {
 "launchpad_platform": "Pump.fun",
 "name": "Aura Final Boss",
@@ -806,6 +982,14 @@
 "telegram": "",
 "twitter": "Supermanonchain/status/2112685601418105261",
 "website": "https://pump.fun/profile/Kimchi"
+},
+"sol:9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9UsaSfLxpump": {
+"launchpad_platform": "Pump.fun",
+"name": "KET",
+"symbol": "KET",
+"telegram": "",
+"twitter": "ket_on_solana",
+"website": "https://ketonsolana.com"
 },
 "sol:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
 "launchpad_platform": "Pump.fun",
@@ -838,6 +1022,14 @@
 "telegram": "",
 "twitter": "beffjezos/status/2134206435428819357",
 "website": ""
+},
+"sol:9cU7LhuH96jhzHArT4W5bFu8TG7VmbkgvsktQohdpump": {
+"launchpad_platform": "Pump.fun",
+"name": "Self-Adapting Knowledge Unit",
+"symbol": "SAKU",
+"telegram": "",
+"twitter": "Zzzzzinu/status/2134882589236175193",
+"website": "https://github.com/omohikane/saku?utm_"
 },
 "sol:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": {
 "launchpad_platform": "Pump.fun",
@@ -983,6 +1175,14 @@
 "twitter": "bigtittybtc",
 "website": "https://www.bigtittycoin.fun/"
 },
+"sol:CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": {
+"launchpad_platform": "",
+"name": "Collector Crypt",
+"symbol": "CARDS",
+"telegram": "",
+"twitter": "Collector_Crypt",
+"website": "https://collectorcrypt.com/marketplace/cards"
+},
 "sol:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
 "launchpad_platform": "Pump.fun",
 "name": "Laura Sats",
@@ -1015,6 +1215,14 @@
 "twitter": "floatdotxyz/status/2134737534043172957",
 "website": "https://www.floatlaunch.xyz/robinhood/tokens/0xe46fd6dca2dee718785d0936e2839ebd0da2c6eb"
 },
+"sol:Cj3DMHo56qCkfqLxtcG1ctpFcU8ZHigir9CXKdHSpump": {
+"launchpad_platform": "Pump.fun",
+"name": "Hibidi Skibidi",
+"symbol": "hibidi",
+"telegram": "",
+"twitter": "mudtrout00/status/2133756864445731327",
+"website": ""
+},
 "sol:Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": {
 "launchpad_platform": "Pump.fun",
 "name": "Buttcoin",
@@ -1022,6 +1230,14 @@
 "telegram": "https://t.me/buttcoinonpf",
 "twitter": "buttcoin",
 "website": "https://www.buttcoin.money"
+},
+"sol:CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko": {
+"launchpad_platform": "Pump.fun",
+"name": "SHARKI",
+"symbol": "SHARKI",
+"telegram": "",
+"twitter": "sharki_sol",
+"website": "https://sharki.club/"
 },
 "sol:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": {
 "launchpad_platform": "ray_launchpad",
@@ -1047,6 +1263,14 @@
 "twitter": "HousecoinOnSol",
 "website": "https://housecoin.meme/"
 },
+"sol:Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump": {
+"launchpad_platform": "Pump.fun",
+"name": "updog",
+"symbol": "updog",
+"telegram": "",
+"twitter": "elonmusk/status/2134918540687749493",
+"website": ""
+},
 "sol:Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": {
 "launchpad_platform": "Pump.fun",
 "name": "The Roblox Dev",
@@ -1054,6 +1278,14 @@
 "telegram": "",
 "twitter": "RobloxDevSOLANA/status/2134038194706374967",
 "website": "https://therobloxdev.fun/"
+},
+"sol:EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump": {
+"launchpad_platform": "Pump.fun",
+"name": "daughter",
+"symbol": "daughter",
+"telegram": "",
+"twitter": "peterbarnett_/status/2134786920500834431",
+"website": ""
 },
 "sol:EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump": {
 "launchpad_platform": "Pump.fun",
@@ -1151,6 +1383,14 @@
 "twitter": "1DollarSol",
 "website": "https://1dollarsol.com/"
 },
+"sol:GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump": {
+"launchpad_platform": "Pump.fun",
+"name": "Monchy",
+"symbol": "Monchy",
+"telegram": "",
+"twitter": "Monchyfun",
+"website": "https://monchy.fun/"
+},
 "sol:GYPcyLvvNdKSXv6JZN1QkQBKgdHd51wbEnAJFFcBBagc": {
 "launchpad_platform": "Pump.fun",
 "name": "Soyalb3rT",
@@ -1166,6 +1406,14 @@
 "telegram": "https://t.me/addstickers/gnomefloyd",
 "twitter": "i/communities/1979914728622211303",
 "website": "https://loserdad.store/"
+},
+"sol:H15WCZMYPsAxsPykhsU6dA2kcQhBFmkLwpL2cQdwpump": {
+"launchpad_platform": "Pump.fun",
+"name": "Updog",
+"symbol": "Updog",
+"telegram": "",
+"twitter": "captain__crunch/status/2125710045665206363",
+"website": ""
 },
 "sol:H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME": {
 "launchpad_platform": "Pump.fun",
@@ -1190,6 +1438,14 @@
 "telegram": "",
 "twitter": "sloptokme",
 "website": "https://sloptok.me/"
+},
+"sol:HAy5TShCdDhyqaapBDNBBS6Tq3caQfCRJseGZgxsBAGS": {
+"launchpad_platform": "bags",
+"name": "Grant Cardone",
+"symbol": "GRANT",
+"telegram": "",
+"twitter": "patrickonchainn/status/2134768429286515190",
+"website": "https://bags.fm/HAy5TShCdDhyqaapBDNBBS6Tq3caQfCRJseGZgxsBAGS"
 },
 "sol:HDFCQZVp59MNJrC6Eq6mXzFgDAGJHPqLDHDcyUFzpump": {
 "launchpad_platform": "Pump.fun",
@@ -1271,6 +1527,14 @@
 "twitter": "ethchmeme",
 "website": "https://www.ethch.meme/"
 },
+"sol:J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": {
+"launchpad_platform": "Pump.fun",
+"name": "Nigga Were Back",
+"symbol": "NWB",
+"telegram": "",
+"twitter": "MissionGains/status/2121805437368701331",
+"website": ""
+},
 "sol:LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump": {
 "launchpad_platform": "Pump.fun",
 "name": "Bobcoin",
@@ -1334,6 +1598,14 @@
 "telegram": "",
 "twitter": "Zebec_HQ",
 "website": "https://zebec.io/"
+},
+"sol:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": {
+"launchpad_platform": "Pump.fun",
+"name": "pearl",
+"symbol": "PEARL",
+"telegram": "https://t.me/pearlcomputerportal",
+"twitter": "_pearlcomputer",
+"website": "https://pearl.computer/home"
 },
 "sol:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": {
 "launchpad_platform": "",

@@ -2,12 +2,35 @@
  "bets": [
   {
    "id": "2026-12-21-adam-vs-shanmianmian",
-   "status": "open",
+   "status": "settled",
    "rule": "Higher % change in market cap from the start price to the live check in the next routine report wins.",
    "start": "2026-12-21 21:34 Beijing (live check)",
    "settle_in_report": "2026-12-22-0513",
-   "user": {"symbol": "ADAM", "chain": "sol", "address": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH", "start_mcap": 191814},
-   "claude": {"symbol": "善绵绵", "chain": "bsc", "address": "0x5384d176485abf7bfa98c97092771c6db24e7777", "start_mcap": 5361247}
+   "user": {
+    "symbol": "ADAM",
+    "chain": "sol",
+    "address": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+    "start_mcap": 191814
+   },
+   "claude": {
+    "symbol": "善绵绵",
+    "chain": "bsc",
+    "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+    "start_mcap": 5361247
+   },
+   "result": {
+    "checked": "2026-12-22 06:26 Beijing (live check, run 2026-12-22-0513)",
+    "user": {
+     "live_mcap": 113222,
+     "pct_change": -41.0
+    },
+    "claude": {
+     "live_mcap": 4364360,
+     "pct_change": -18.6
+    },
+    "winner": "claude",
+    "note": "Both coins fell; 善绵绵 fell less."
+   }
   }
  ]
 }

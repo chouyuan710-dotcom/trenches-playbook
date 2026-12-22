@@ -40,8 +40,11 @@ EXCLUDE = {
     "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",  # JitoSOL
     "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",   # mSOL
     "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",   # JupSOL
+    "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",   # LST (marginfi staked SOL)
     # BSC (lower case)
     "0x0000000000000000000000000000000000000000",    # BNB
+    "0x205812cdbed920aff76c6580abd681a46d11efc7",    # QQQB (tokenized QQQ)
+    "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",    # FXIon (tokenized China large-cap ETF)
     "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",    # WBNB
     "0x55d398326f99059ff775485246999027b3197955",    # USDT
     "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",    # USDC
@@ -93,6 +96,7 @@ def quote_class(sym, name=""):
 THEMES = {
     "ai": "AI and tech",
     "btc": "Bitcoin runes and Bitcoin culture (Etchy)",
+    "zcash": "Zcash and privacy coins",
     "goat": "Goat and sheep wave (BSC, Year of the Goat)",
     "cz": "CZ and Binance",
     "stocks": "Stocks and trading jokes",
@@ -109,6 +113,7 @@ THEMES = {
 THEME_GUESS = [
     ("famous", r"ELON|MUSK|TRUMP|SAYLOR|VITALIK|KANYE|DRAKE|SAMA|ALTMAN|LUIGI|XQC"),
     ("xmas", r"SANTA|XMAS|CHRISTMAS|JESUS|GRINCH|^ELF|REINDEER|SNOW|NOEL|GIFT|圣诞"),
+    ("zcash", r"ZCASH|^(ZCAT|ZANT|BCAT|TCAT|NOTE|SAPLING|ZGOAT|PQC|QZEC|ZETCH|隐私狗|SOPHISTICAT)$"),
     ("goat", r"GOAT|SHEEP|LAMB|羊"),
     ("cz", r"^CZ|BINANCE|BNB|BIBI|币安|何一"),
     ("stocks", r"STONK|STOCK|股|IPO|NASDAQ|WALLST"),

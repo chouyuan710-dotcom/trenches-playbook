@@ -1,0 +1,52 @@
+[
+ {
+  "rank": 1,
+  "symbol": "bun",
+  "chain": "sol",
+  "address": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+  "start_mcap": 419926,
+  "checked_beijing": "2026-12-22 19:41",
+  "buy_signal": "a 4-hour candle closes above $421k and a new SM wallet buys",
+  "exit": "a 4-hour close below $280k"
+ },
+ {
+  "rank": 2,
+  "symbol": "GOAT",
+  "chain": "bsc",
+  "address": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
+  "start_mcap": 155081,
+  "checked_beijing": "2026-12-22 19:41",
+  "buy_signal": "a 4-hour candle closes above $153k with followed wallets net buying, or any SM wallet buys",
+  "exit": "a 4-hour close below $95k"
+ },
+ {
+  "rank": 3,
+  "symbol": "pixel",
+  "chain": "sol",
+  "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+  "start_mcap": 295519,
+  "checked_beijing": "2026-12-22 19:41",
+  "buy_signal": "a 4-hour candle closes above $340k and the 3 SM wallets still hold",
+  "exit": "a 4-hour close below $250k"
+ },
+ {
+  "rank": 4,
+  "symbol": "QUOTA",
+  "chain": "sol",
+  "address": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
+  "start_mcap": 76259,
+  "checked_beijing": "2026-12-22 19:41",
+  "buy_signal": "a 4-hour candle closes above $97k and a second followed wallet buys, before the snapshot",
+  "exit": "a 4-hour close below $55k, or when the snapshot happens"
+ },
+ {
+  "rank": 5,
+  "symbol": "PQC",
+  "chain": "sol",
+  "address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+  "start_mcap": 54217,
+  "checked_beijing": "2026-12-22 19:41",
+  "buy_signal": "a second SM wallet buys, or a 4-hour candle closes above $70.5k",
+  "exit": "a 4-hour close below $40k"
+ }
+]

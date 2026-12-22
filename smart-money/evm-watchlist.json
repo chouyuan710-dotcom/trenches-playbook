@@ -7496,8 +7496,11 @@
   },
   {
     "address": "0xc70352ccd1c3bbb87ef9794b6e29b3098527e81f",
-    "name": "Doyr4",
+    "name": "SM Doyr4",
     "emoji": "",
+    "groups": [
+      "SM"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,

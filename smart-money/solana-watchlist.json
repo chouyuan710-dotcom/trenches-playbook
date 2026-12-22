@@ -2514,11 +2514,12 @@
   },
   {
     "address": "Bv7PgZGvCuCuEeETmkd9qDK2PPZQShtiGjhjnBnJUqs4",
-    "name": "mask10",
+    "name": "SM mask10",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -3234,11 +3235,12 @@
   },
   {
     "address": "DyXg3Xp6BoMq5K6Nmdb7hEzPMpkRWH2aXHHZhUgN1gd6",
-    "name": "paid名人币庄4",
+    "name": "SM paid名人币庄4",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "SM"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,

@@ -41,6 +41,12 @@
   "text": "币生, named \"every dreamer deserves to be heard\", off a reply from Binance's Chinese account. The launch post asks if it is the next 币安人生, a coin that did very well on the same kind of phrase. Hours old.",
   "theme": "cz"
  },
+ "bsc:0x08e558abd73de72ba3ce7151f99ff5b8a3807777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "大佬 (Big Boss), a third contract. It links an old dog photo post instead of the one the other two use.",
+  "theme": "cz"
+ },
  "bsc:0x0a43fc31a73013089df59194872ecae4cae14444": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-20",
@@ -125,6 +131,12 @@
   "text": "活出个样来给自己看 ('live well and show yourself'); the ticker 活出个羊 swaps in 羊 (goat), so it joins the Year of the Goat wave. Hours old.",
   "theme": "goat"
  },
+ "bsc:0x262051be83a2f8faa363476b846214de01be7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Launcher VI, a community launcher made by a Chinese developer for playing GTA 6 on a PC before an official PC version exists. The launch post says it has over 40,000 users and was built with a huge amount of AI tokens.",
+  "theme": "ai"
+ },
  "bsc:0x265f9e7c4f66611a6f1b3f147f685c98a1c27777": {
   "basis": "linked post",
   "date": "2026-12-23",
@@ -171,6 +183,12 @@
   "date": "2026-12-21",
   "text": "AIOZ Network, an old decentralized storage and streaming project (about 5.7 years old). A project token, not a meme."
  },
+ "bsc:0x356bb6bded8f1a9e7d8a334542b635449feb7777": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "币圈女王何一 (crypto queen Yi He), from the new long interview with Binance co-founder Yi He that the coin links.",
+  "theme": "cz"
+ },
  "bsc:0x37833ccf68cfec89d80efe647a9d194bd4437777": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -182,6 +200,12 @@
   "date": "2026-12-20",
   "text": "我是一只叫屁屁的杏鲍喵 ('I'm a cat called Pipi'), a pet cat from a Douyin account. A Chinese pet-video coin. Hours old.",
   "theme": "animals"
+ },
+ "bsc:0x39910c31b1b4a9ade424ac65a6bc162f52ab7777": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "Binance Quantum Cat, a cat for the post-quantum idea: coins that a quantum computer could not break. It has a small one-page site. One of at least three quantum-cat coins launched on BSC the same evening.",
+  "theme": "zcash"
  },
  "bsc:0x39f2c052324c9a5a440e2273e69e975159527777": {
   "basis": "name and links",
@@ -249,6 +273,12 @@
   "text": "蝴蝶股票 ('butterfly stock'), a Chinese meme coin with its own site (gupiao.sh) and an English Telegram. 98 days old.",
   "theme": "stocks"
  },
+ "bsc:0x4ca3cebc7efbe6d8320c41d7aca41dd7921f4444": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "大佬 (Big Boss), a second contract off the same post about the dog of four.meme's boss.",
+  "theme": "cz"
+ },
  "bsc:0x4ff46e8b9e221774b111ba87afbb12bca5b97777": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -273,11 +303,29 @@
   "text": "善绵绵, named after the sheep mascot of CCTV's 2027 Spring Festival Gala (announced on a CCTV page on 12-17, tied to Pop Mart's 星星人 line), linked to a post by the account MGGA_BSC. The leader of the goat and sheep wave; the Gala airs on Feb 5, 2027. Most of its trading is against POPMARTB, the tokenized Pop Mart share.",
   "theme": "goat"
  },
+ "bsc:0x57395d2058d1c58f5a622217890f65363eb47777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "大睡理论 (the Big Sleep theory), a Douyin joke that sleeping all day is the road to success, with Elon Musk as the proof. From October.",
+  "theme": "culture"
+ },
+ "bsc:0x58f04b09c3199156d31787227c86da689c6c7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Bsc Post Quantum Cat, launched by a user who says they tested a quantum-safe token on BSC's test network. The post had under 1,000 views.",
+  "theme": "zcash"
+ },
  "bsc:0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff": {
   "basis": "name and links",
   "date": "2026-12-20",
   "text": "Privacycat, a four.meme cat coin whose X link is a post by Zcash. Privacy coins are a theme this month. I could only see its name and links.",
   "theme": "zcash"
+ },
+ "bsc:0x5c2c6bead077aa13dcec17bf97a7bf4e0f0affff": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "大佬 (Big Boss), said to be the dog of four.meme's boss. The linked post has only those words, so nothing more is known. One of three contracts with the name.",
+  "theme": "cz"
  },
  "bsc:0x5c2ca49d68d9de0075d2d2899150aababa3f7777": {
   "basis": "name, links and general knowledge",
@@ -290,6 +338,12 @@
   "date": "2026-12-20",
   "text": "BEM, with a website (tapeout.net), 120 days old. I could only see its name and links.",
   "theme": "unclear"
+ },
+ "bsc:0x60175e49155720c9bb229fdf366bd73fadca7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "无为 (doing nothing), from a new CZ interview in which he says you can get rich by doing nothing. Traders see it as a CZ version of USELESS.",
+  "theme": "cz"
  },
  "bsc:0x6126a0b0136e387fd58a89a5f359115d2c947777": {
   "basis": "linked post",
@@ -405,6 +459,12 @@
   "text": "你的轨迹 ('your trajectory'), a coin from a Douyin video. I could only see its name and links.",
   "theme": "culture"
  },
+ "bsc:0x7cf8f5c4c1453285d078d7567c14c850565e7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "BIBIGOAT, off the same Binance community feedback campaign with its sheep-sound slogan. The post it links had about 190 views.",
+  "theme": "goat"
+ },
  "bsc:0x7e2319a09206b63e22333e9d3d8053b9c2d47777": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -441,6 +501,12 @@
   "text": "FROGCOIN, a four.meme frog coin linked to a post by Four_FORM_. I could only see its name and links.",
   "theme": "animals"
  },
+ "bsc:0x85e39fb8aa623d8539fa8e126ac80eb00beb7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Post Quantum Cat, launched by a user who says they put the first quantum-safe cat token on another new test chain. The post had about 400 views.",
+  "theme": "zcash"
+ },
  "bsc:0x86bff3afa86695072a7166ba3d38f54d4df57777": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -452,6 +518,12 @@
   "date": "2026-12-22",
   "text": "Collapse Launch, the token of a flap.sh app launchpad (collapsepad). A platform coin. Hours old.",
   "theme": "platform"
+ },
+ "bsc:0x880d732e10841beda38f8b7e3376331080f17777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "胖五 (Fat Five), the nickname of China's Long March 5 rocket. A plush toy of it went viral because of its shape; the post it quotes has about 557,000 views. Some traders call it the Chinese version of ASTEROID.",
+  "theme": "culture"
  },
  "bsc:0x8853c669311ed655ab1a16ecaaa75a32d4a57777": {
   "basis": "name and links",
@@ -492,6 +564,12 @@
   "date": "2026-12-23",
   "text": "吉羊 ('lucky goat', a pun on 吉祥, 'auspicious'), linking a Weibo post. Part of the Year of the Goat wave, and paired with a tokenized China stock fund. I could only see its name and links.",
   "theme": "goat"
+ },
+ "bsc:0x8e5f4a47e61ae637d3c7333663ae1b238d6a7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "The BSC copy of Shoggoth, made off the same post at the same minute as the Solana one. Shoggoth is the AI researchers' joke of a monster behind a smiley mask.",
+  "theme": "ai"
  },
  "bsc:0x8f931cc8527c2ff31c389d1b17b4e9199dac7777": {
   "basis": "name and links",
@@ -577,11 +655,23 @@
   "text": "宫百万 ('Gong Million'), launched off a post by the account kk07238 five days ago. I could only see its name and links.",
   "theme": "famous"
  },
+ "bsc:0x9df651b4c6fce5122df953fd9771f396542d7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Trumpcoin. A ProPublica report looked into Donald Trump's crypto dealings, and the launch post claims it identifies his own wallet. That claim is the launcher's reading.",
+  "theme": "famous"
+ },
  "bsc:0x9f7add2a82b6c510c4ea076a386261b3e37b7777": {
   "basis": "linked post",
   "date": "2026-12-23",
   "text": "bnb goat, from an influencer asking Binance.US for an official goat plushie for the Year of the Goat.",
   "theme": "goat"
+ },
+ "bsc:0x9fde3b850b660964839e10806e774d27e2c0ffff": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "咯咯优学, a second contract with the same name, launched one minute later. A play on Giggle Academy, CZ's free education project.",
+  "theme": "cz"
  },
  "bsc:0xa1496185ccd9618b35531f48a205488a5683ffff": {
   "basis": "name, links and general knowledge",
@@ -595,11 +685,29 @@
   "text": "奶蛙 (milk frog), a flap.sh frog coin with a site and Telegram. About four months old.",
   "theme": "animals"
  },
+ "bsc:0xa3005b198e5cfff4f89c22db48f591981b4c7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "你 (You), from a line in the Yi He interview: 'you are the one who was chosen'.",
+  "theme": "cz"
+ },
+ "bsc:0xa4197c2d6398cad7bbfee34787eef24147fa7777": {
+  "basis": "name; the linked X post is no longer available",
+  "date": "2026-12-24",
+  "text": "Binance Bringer. The X post it links is no longer available, so I cannot tell what it is about.",
+  "theme": "unclear"
+ },
  "bsc:0xa5f94f5dd415daa1214aaf1feddf86a3a3a26666": {
   "basis": "linked post",
   "date": "2026-12-23",
   "text": "大股东 ('big shareholder'), the follow-up joke to 小股东 ('small shareholder'), a phrase CZ once used. One of two copies, paired with the BNC stock token.",
   "theme": "stocks"
+ },
+ "bsc:0xa64ccc229f0798ee328ad23c69e2b557557d7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "美美 (Meimei), a small sheep that Shanghai Wild Animal Park presents as its star for the Year of the Goat, based on an article the coin links. The launch post says plush toys will follow; that part is the launcher's claim.",
+  "theme": "goat"
  },
  "bsc:0xa74d45ec5d25c36f9664a9df69f60a32ed207777": {
   "basis": "name and links",
@@ -631,6 +739,12 @@
   "text": "DAUGHTER, named EIM1, the BSC copy of the Solana DAUGHTER coin from the same AI-researcher posts. Hours old.",
   "theme": "ai"
  },
+ "bsc:0xaaec3e55e1616f6b1b9a8839b478ae7513d47777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "币咩咩, a sheep pun from Binance's Chinese community account, which used the slogan '咩有客套，有咩说咩' for its year-end feedback campaign.",
+  "theme": "goat"
+ },
  "bsc:0xabc737c13d38704e2a4f858cc1dd2a664e867777": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -655,11 +769,23 @@
   "text": "GALAXYCOIN, with an X account; its pool trades against a tokenized stock. Five days old. I could only see its name and links.",
   "theme": "unclear"
  },
+ "bsc:0xb3ca916a2b92718fb9cbf3cd0b117c6153937777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "侠女 (heroine), a new nickname for Yi He taken from minute 15 of the same interview. The launch post had about 230 views.",
+  "theme": "cz"
+ },
  "bsc:0xb4230d77bc9b3c520e7fe7dbf6144832c19a7777": {
   "basis": "linked post",
   "date": "2026-12-23",
   "text": "恩皮西 (\"NPC\" written with Chinese sounds). It links a post saying BNB Chain is building private transactions like Zcash, so it belongs to the privacy theme on BSC.",
   "theme": "zcash"
+ },
+ "bsc:0xb50dabb4f77ae62d83f4e6d9c29c8d9126c47777": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "顺阳阳, a sheep name for the Year of the Goat that links a Weibo post. I could only see its name and links.",
+  "theme": "goat"
  },
  "bsc:0xb5a998660a84410889e96dd252b0b40c41577777": {
   "basis": "name, links and general knowledge",
@@ -739,6 +865,12 @@
   "text": "Gstock, a stock-themed coin from the geniusfun launchpad, about three months old. It links only an X search. I could only see its name and links.",
   "theme": "stocks"
  },
+ "bsc:0xce9f5d7ddaac59e159f6bcecd92e638580cc7777": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "咯咯优学, a play on Giggle Academy, CZ's free education project; it links the project's Chinese site. I saw no sign that the project made the coin.",
+  "theme": "cz"
+ },
  "bsc:0xcf8863f25a6c864743930d47639f2781b5327777": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -763,11 +895,29 @@
   "text": "We Are Jacky, linked to an article about a person named Jacky. Hours old. I could only see its name and links.",
   "theme": "unclear"
  },
+ "bsc:0xd5f6ef5deabe61e6d5cdb49bfb6f156f2c1ca715": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "Arcium, a network for computing on encrypted data. A real project token, not a meme.",
+  "theme": "platform"
+ },
+ "bsc:0xd701772608e49b9e51e3ed51e9748222a1e87777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "责任 (Responsibility), from the same Yi He interview: a post sums it up as 'the final answer to wealth is responsibility'.",
+  "theme": "cz"
+ },
  "bsc:0xd79860bb68427d4d67755a94deca175a7a787777": {
   "basis": "name and links",
   "date": "2026-12-19",
   "text": "Apartmentcoin, an older CZ-apartment meme (czapartbtc.com). 140 days old.",
   "theme": "cz"
+ },
+ "bsc:0xd9f82b3c30f2d349f094a099c7f4a9d9bb4c7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "An older coin on the same Shanghai zoo sheep, 美美. The joke: her face is so dark that you cannot see her eyes, so take the two i's out of MEIMEI and you get MEME.",
+  "theme": "goat"
  },
  "bsc:0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
   "basis": "name and links",
@@ -859,6 +1009,12 @@
   "text": "HOUSECOIN, on a Binance post saying you can start buying bitcoin from $5 for a big goal. One of two copies, paired with bitcoin.",
   "theme": "cz"
  },
+ "bsc:0xf4216435955b6d9d1f05e8194b34a6e6ba7d7777": {
+  "basis": "name; the linked X post is no longer available",
+  "date": "2026-12-24",
+  "text": "Binance Bringer, a second contract launched the same minute as the other one. The X post it links is no longer available.",
+  "theme": "unclear"
+ },
  "bsc:0xf4782820688b8a84a696c21b951df601a0707777": {
   "basis": "linked post",
   "date": "2026-12-23",
@@ -876,6 +1032,12 @@
   "date": "2026-12-22",
   "text": "空气币 (\"air coin\", slang for a worthless token), a flap.sh coin on a post by He Yi of Binance. One of two copies. Hours old.",
   "theme": "cz"
+ },
+ "bsc:0xf82200fd4b9c5f24040ee8d42feec0a5d4e17777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "ARTEX, named after the Chinese group or tool that a New York Post report links to break-ins on 81 US government servers. A news-headline coin.",
+  "theme": "ai"
  },
  "bsc:0xf88e0a4525dcc555d79fb4d8b19471f4376dffff": {
   "basis": "name and links",
@@ -979,6 +1141,12 @@
   "text": "Gnome Kirk, a pump.fun character coin with an X community. Five days old.",
   "theme": "culture"
  },
+ "sol:2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Ollie, a cartoon dog that a charity called Invest America Charitable Foundation uses to explain Trump Accounts. The charity's posts I saw do not mention a coin.",
+  "theme": "animals"
+ },
  "sol:2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -1003,17 +1171,47 @@
   "text": "Doom Cat, a pump.fun coin on the \"doomcat\" internet meme, linking its Know Your Meme page. About a day old.",
   "theme": "animals"
  },
+ "sol:2MaFszzCmpJqYPjVXsNytmiHfgckWbtBVq4WSoxjVGkf": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "Sci-Hub, a coin on the free science-paper site that publishers have fought in court for years. It links the site and the X name of its founder; I could not confirm that the site backs the coin.",
+  "theme": "culture"
+ },
  "sol:2NDFoacJwAiQVVf3GJ6JhRkg5cee6vDGsCpaL5VPjKY5": {
   "basis": "name and links",
   "date": "2026-12-20",
   "text": "Crust, launched off an X post and linking an article about George Katamadze. Hours old. I could not tell what it is about.",
   "theme": "unclear"
  },
+ "sol:2Nt4BHCFoKgR6t7UsfnjAb3GusNtPvn3VTxdw4D1pump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Tobi, the GoPro Bull, a side coin of the GoPro joke that spread after Shane Stoffer posted about turning GoPro around. The post it links has only about 1,000 views.",
+  "theme": "famous"
+ },
+ "sol:2PFUzr8a1hZvGBDKp4DZQdzq8Ut2b38QZnapqVospump": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "Hiroo Onoda, the Japanese soldier who held out in the jungle until 1974. An older coin on the same story as ONODA.",
+  "theme": "culture"
+ },
  "sol:2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH": {
   "basis": "diary",
   "date": "2026-12-19",
   "text": "PeerSwap. Adam Back asked for maintainers of the open-source PeerSwap tool, and the community wants the coin's fees to fund that work. Its fee address overlaps ADAM's, and no maintainer has claimed the coin (Social News Diary).",
   "theme": "btc"
+ },
+ "sol:2T7JCN57FrKQK9wjw4ECuDKmDk86tnwxtv4C69dqpump": {
+  "basis": "diary",
+  "date": "2026-12-24",
+  "text": "LICET, an uncensored AI chat whose messages nobody else can read; the web page already works. It says messages are encrypted on your own device and handled on a server that can be verified. The team admits there is no outside audit yet (Social News Diary).",
+  "theme": "ai"
+ },
+ "sol:2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "ELO PROS, a coin from October with its own site (elopros.com). It slept near $3k until Dec 23. I could only see its name and links.",
+  "theme": "platform"
  },
  "sol:2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3": {
   "basis": "name, links and general knowledge",
@@ -1026,6 +1224,12 @@
   "date": "2026-12-22",
   "text": "stan, a pump.fun coin with only a name and an X account. Hours old.",
   "theme": "unclear"
+ },
+ "sol:2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Netchy, a new launch platform for Bitcoin runes that says it works with Solana, Ethereum and BNB. It looks like a copy of the Etchy idea. Hours old, about 350 X followers.",
+  "theme": "btc"
  },
  "sol:2g23GpSneyx7Uqb25YKA6i66m8f1VDYwpGCVGXhdwK8h": {
   "basis": "X account",
@@ -1081,6 +1285,12 @@
   "text": "Etchy Balls, a joke coin launched on Etchy. Part of the Etchy runes wave.",
   "theme": "btc"
  },
+ "sol:2x3kudsxqCWdWeZA1vSNr9uKkHUBQG81m5mBGRAPpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Paws, a cat that the campaign group PauseAI posted on its Instagram. Traders call it the anti-AI mascot. The coin is from October; the group has not said it backs the coin, as far as I can see.",
+  "theme": "animals"
+ },
  "sol:2xWbVpcYG8UE6cnTHR42WnpmD4BcXMAUJxhqzAXFpump": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -1110,6 +1320,12 @@
   "date": "2026-12-21",
   "text": "Mog Battles, from a TikTok trend where people 'mog' (out-look) each other in face-offs; it links a TikTok search. A day old.",
   "theme": "culture"
+ },
+ "sol:32xwe7CZNfewoeu2ci7Kkpa7uCux5Qgj3poLiJUKpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Tori, a baby-tiger robot. A Korea Times story says the South Korean company Galaxy Corp turns endangered animals into robots for a robot zoo, and the launch post says Tori is the first one.",
+  "theme": "animals"
  },
  "sol:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
   "basis": "name and links",
@@ -1195,6 +1411,12 @@
   "text": "vivarium, an AI project (vivariumllm.com); the name suggests AI agents living in a simulated world. Hours old.",
   "theme": "ai"
  },
+ "sol:48ym76vL9wfnSLaxYxuS8Qfqi7DF6FE8bxABVZFspump": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "Trump Accounts, named after the US government's investment accounts for children. No X link or website on its token page.",
+  "theme": "famous"
+ },
  "sol:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -1242,6 +1464,12 @@
   "date": "2026-12-21",
   "text": "testicle, a crude joke coin with a meme page. 365 days old.",
   "theme": "culture"
+ },
+ "sol:4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump": {
+  "basis": "name only",
+  "date": "2026-12-24",
+  "text": "Harvo. No X link and no website on its token page, so I cannot tell what it is about.",
+  "theme": "unclear"
  },
  "sol:4h1iVT9XwcprofPabBCH39JcyanKxZ3PYByifnDfpump": {
   "basis": "name and links",
@@ -1309,6 +1537,18 @@
   "text": "Afterparty, with its own site (afterparty.world) and X account. I could only see its name and links.",
   "theme": "unclear"
  },
+ "sol:5UNVtAhudJmgubijHY6SXbkUzmym9ebTbVAwYhtpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "TimeGPT, an AI tool that forecasts crypto prices, with its own site and an X account from 2025.",
+  "theme": "ai"
+ },
+ "sol:5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Playmint, a site where people launch their own multiplayer game, with or without a token. It says it was built after the game tool Spawn chose to stay out of crypto, and it rides the wave of streamers making games with AI. It announced its first token buybacks at 06:12 Beijing on Dec 24.",
+  "theme": "platform"
+ },
  "sol:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -1331,6 +1571,12 @@
   "basis": "posts on X; the register itself was not opened",
   "date": "2026-12-22",
   "text": "Pilly, a pump.fun coin on a UK design registration (no. 6575016) listed under Baton Corporation, pump.fun's parent company, that shows a character with a Pilly name tag. Buyers hope it is the official mascot; pump.fun has not said so. One of several Pilly coins.",
+  "theme": "famous"
+ },
+ "sol:5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "A new copy of Kekius Maximus, launched off a one-word 'Ok' reply by Elon Musk. It trades against a tokenized stock.",
   "theme": "famous"
  },
  "sol:5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump": {
@@ -1379,6 +1625,12 @@
   "basis": "diary",
   "date": "2026-12-21",
   "text": "AgenC, the AI-agent project coin of the Tetsuo circle (agenc.ag), about 300 days old. The Social News Diary cited it only as an old example, not a new recommendation.",
+  "theme": "ai"
+ },
+ "sol:5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "vibe, a coin on 'vibe coding', which means letting an AI write the code. The launch post points to big streamers such as xQc making Roblox games this way.",
   "theme": "ai"
  },
  "sol:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": {
@@ -1489,6 +1741,12 @@
   "text": "ZKOIN, linked to an X post by @zkpodai, which suggests a zero-knowledge and AI theme. I could only see its name and links.",
   "theme": "ai"
  },
+ "sol:6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "supercoin, an Etchy rune whose X account says it was 'prophesied by Satoshi Nakamoto est 2008'. The account has about 60 followers.",
+  "theme": "btc"
+ },
  "sol:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -1507,6 +1765,12 @@
   "text": "Chuddy, a play on 'chud', internet slang for a socially awkward guy. A stonkfun coin with its own site, 86 days old.",
   "theme": "culture"
  },
+ "sol:6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Obtain Bitcorn, an Etchy rune that turns Bitcoin into a corn-farming joke ('Harvest $BITCORN, Earn $BTC'). Its X account says 14% of supply is bridged to Bitcoin and $6.77k has been paid to holders. I found no single post that explains its jump on Dec 23.",
+  "theme": "btc"
+ },
  "sol:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -1517,6 +1781,12 @@
   "basis": "name and links",
   "date": "2026-12-22",
   "text": "Goonman, a pump.fun internet-slang coin linking one X post. Hours old.",
+  "theme": "culture"
+ },
+ "sol:6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "A crude sex-slang joke coin. It links an X community and a search page, nothing more. The book skips coins like this.",
   "theme": "culture"
  },
  "sol:6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga": {
@@ -1597,6 +1867,12 @@
   "text": "'The Creator', listed with no site or X link. I could not find what it is about.",
   "theme": "unclear"
  },
+ "sol:7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Uses the name of human social, an app for videos made only by humans, no AI. It is not the app's own coin: the app's X account says people kept launching fake tokens, and at 05:12 Beijing on Dec 24 it posted a different CA (7oWsGX1p…) as the only official one.",
+  "theme": "platform"
+ },
  "sol:7hCjQdPdMjqK8oNsJ9WkwVcVddx2LdXCd1JzH4DWpump": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -1626,6 +1902,12 @@
   "date": "2026-12-19",
   "text": "AICOIN, whose website points to Anthropic's 'evals' repository on GitHub. An AI-themed coin; the link does not mean any connection to Anthropic.",
   "theme": "ai"
+ },
+ "sol:7voKerVHPvbXde3bEpyNcdodVEufq17tW6eZLUUkpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Dotcom (Y2K), a nostalgia coin about the internet of the year 2000. Its X account has about 34,000 followers.",
+  "theme": "culture"
  },
  "sol:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": {
   "basis": "diary",
@@ -1747,6 +2029,12 @@
   "text": "Timothée (name: Lisan AI-Gaib), a pump.fun coin on an Elon Musk post, mixing Dune (Timothée Chalamet, Lisan al-Gaib) with AI. Rides a single famous post. Hours old.",
   "theme": "famous"
  },
+ "sol:8sWe4GzK1YqG3vyzKHf8ZyB1WB5asofw2o6TqgFePtPo": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Loadout, a launchpad for games that says it comes from the creators of Illuvium. People back a game with SOL before it has a token. It said it bought back and burned 500 SOL of LOAD on Nov 30. I found no new post from the project that explains the jump on Dec 24.",
+  "theme": "platform"
+ },
  "sol:8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump": {
   "basis": "name and links",
   "date": "2026-12-20",
@@ -1801,6 +2089,18 @@
   "text": "HYPE, a Solana token with no site or X link on GMGN, 437 days old. Not Hyperliquid's HYPE. I could not see what it is about.",
   "theme": "unclear"
  },
+ "sol:9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "The Official 67 Coin, on the '6-7' joke that kids shouted everywhere in 2025. More than a year old.",
+  "theme": "culture"
+ },
+ "sol:9CWNf5QhmBWb5PWX4gn2pXtJMpKvXhkYQuVBtnWpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "'Grinding All Year', a 2027 gym and motivation trend shortened to a crude acronym. The launch post says the videos have millions of views and calls it the first trend of 2027, to replace NEET. That is the launcher's own claim.",
+  "theme": "culture"
+ },
  "sol:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -1835,6 +2135,12 @@
   "basis": "name and links",
   "date": "2026-12-20",
   "text": "'i hope solana comes back', a 4chan thread turned into a coin, about the weak Solana meme market. Hours old.",
+  "theme": "culture"
+ },
+ "sol:9RwgXot2AqAEDuA75q7ASD4Lijtg1LcFAUUX2Wvxpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Pillino Memerino, a made-up mascot for AI slop videos. The launch post says pump.fun added a video section full of them. The name plays on Pilly and on Italian brainrot names.",
   "theme": "culture"
  },
  "sol:9TfAEHC3qsAMrUU8KPGmEFzLQa3BJ4ZkE7TwZz12ETCH": {
@@ -1963,11 +2269,23 @@
   "text": "CATE, an older cat coin. Discussion compared its attention with how far it fell from its high, and included criticism (Social News Diary).",
   "theme": "animals"
  },
+ "sol:AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "Groyper, a fat-frog cousin of Pepe that is tied to a far-right online group. An old coin, from May 2025.",
+  "theme": "culture"
+ },
  "sol:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": {
   "basis": "name and links",
   "date": "2026-12-19",
   "text": "nova popstar, a pop-star character called Nova with its own site (therealnova.com). Its two runs came from buyers outside our wallet list. I could only see its name and links.",
   "theme": "animals"
+ },
+ "sol:AoQGnPGXWHo9FfSVhPTmhJGvGXisEDwfaRPnDHHRpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "SVM Chain, a small tech project about Solana's virtual machine and AI, with a site and an X account of about 1,000 followers.",
+  "theme": "platform"
  },
  "sol:Aon8cZqmf1uamYswqCM5mxc3MYYn2gVqhxrTCvxtLVWk": {
   "basis": "linked post",
@@ -2177,6 +2495,18 @@
   "text": "Lunacoin, in memory of Luna, a pet lynx whose owner posted that she had died.",
   "theme": "animals"
  },
+ "sol:CLWT27jMG8swFfzD7KyECfXngreVMpbByhtHHBBXpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Shoggoth, the AI researchers' joke of a tangled monster wearing a smiley mask, meaning nobody sees what an AI really is. A post about a new METR report on Anthropic's AI brought it back, and this coin's pool is paired with tokenized Anthropic shares. Many coins share the name.",
+  "theme": "ai"
+ },
+ "sol:CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "A joke on GoPro, the camera company. Shane Stoffer posted that they could turn the company around with 'big dreams and even bigger schemes', and it got about 249,000 views in under three hours. The coin is not GoPro and gives no share in it.",
+  "theme": "famous"
+ },
  "sol:CXxNgufxh16CJ7qHv4GR2dVSYahbD65UjsQBLeUKpump": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-21",
@@ -2194,6 +2524,12 @@
   "date": "2026-12-19",
   "text": "NEET (not in employment, education or training), a long-running culture coin about opting out of work. Its fans say it reaches people outside crypto (Social News Diary).",
   "theme": "culture"
+ },
+ "sol:CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Stonkbox, a gacha game on Solana where people pull random tokenized stocks from a box. Its X account has only about 60 followers.",
+  "theme": "stocks"
  },
  "sol:Cj3DMHo56qCkfqLxtcG1ctpFcU8ZHigir9CXKdHSpump": {
   "basis": "name and links",
@@ -2236,6 +2572,12 @@
   "date": "2026-12-21",
   "text": "Pawse, a paw and 'pause' pun, so most likely a cat or dog meme, launched off an X post hours ago. I could only see its name and links.",
   "theme": "animals"
+ },
+ "sol:CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "PUMP Classic, one more 'Classic' copy of pump.fun with its own site. It is not the PUMPC from Dec 22, which is a different contract.",
+  "theme": "platform"
  },
  "sol:D3LovQJh6rwsxtSUvRs4Y1cUpVnQM3ujvyA4NmAdBAGS": {
   "basis": "name, links and general knowledge",
@@ -2357,6 +2699,12 @@
   "text": "daughter, launched off a post by Peter Barnett, an AI-safety researcher, hours ago; one of the 'daughter' and EIM1 coins from the same AI posts. All of its trading was against a stock pair.",
   "theme": "ai"
  },
+ "sol:EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "ChooChoo, a rescue dog described as 'the most measured dog alive', on a mission to help dogs live longer. The project's X account posts this CA.",
+  "theme": "animals"
+ },
  "sol:EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -2454,9 +2802,9 @@
   "theme": "ai"
  },
  "sol:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
-  "basis": "name and links",
-  "date": "2026-12-23",
-  "text": "Qavvi, a project coin with its own site (qavvi.xyz) and X account. Hours old. I could only see its name and links.",
+  "basis": "diary, name and links",
+  "date": "2026-12-24",
+  "text": "Qavvi, a project that says it builds post-quantum (quantum-safe) tools for Solana developers. Its site and code are being updated, and it finished the quantum-safe exercises on Solana's own site (Social News Diary). It rides the same fear of quantum computers that lifted Zcash coins.",
   "theme": "platform"
  },
  "sol:F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": {
@@ -2537,6 +2885,12 @@
   "text": "Suzy, a character coin with an X account and Telegram. 17 days old. I could only see its name and links.",
   "theme": "animals"
  },
+ "sol:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "Kekius Maximus, the Pepe gladiator that Elon Musk used as his X name at the end of 2024. The old contract, two years old.",
+  "theme": "famous"
+ },
  "sol:FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -2579,6 +2933,12 @@
   "text": "Zatoshi, the name of the smallest unit of Zcash (like a satoshi for Bitcoin), turned into a character. Launched on stonkfun two hours after the Zcash news.",
   "theme": "zcash"
  },
+ "sol:Fz1ejq4dUs2nZhicrYN1C4FiVNTduY2dvN6EjZHppump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "'Cry Harder': Argentina's president Javier Milei pretended to cry at opposition lawmakers in Congress. One post of the clip had about 4 million views, and people use it as a reaction GIF.",
+  "theme": "famous"
+ },
  "sol:G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -2615,6 +2975,12 @@
   "text": "'just buy $1 worth of this coin', an old joke coin (756 days) built on the idea that everyone buys one dollar.",
   "theme": "culture"
  },
+ "sol:GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "The American Dream, a side coin of Trump Accounts, the US investment accounts for children. The launch post had under 1,000 views.",
+  "theme": "famous"
+ },
  "sol:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": {
   "basis": "diary",
   "date": "2026-12-19",
@@ -2626,6 +2992,12 @@
   "date": "2026-12-23",
   "text": "quackd (quackd.org), a project coin. Its team said a mobile app is about to launch; the Social News Diary was still waiting for a store link that can be checked.",
   "theme": "platform"
+ },
+ "sol:GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "Daydreams, a coin tied to Daydreams Labs, which builds Taskmarket, a market where AI agents compete for paid tasks. Almost two years old, from the first AI-agent wave.",
+  "theme": "ai"
  },
  "sol:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": {
   "basis": "name, links and general knowledge",
@@ -2825,6 +3197,12 @@
   "text": "Trump Accounts, a pump.fun coin named after the US \"Trump Accounts\" savings plan for children, with its own X account. Ten days old.",
   "theme": "famous"
  },
+ "sol:HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD": {
+  "basis": "diary",
+  "date": "2026-12-24",
+  "text": "zpad, the coin of a launchpad and trading terminal where launches and trades are paid in ZEC. One account said it had tested the site and called the coin undervalued (Social News Diary).",
+  "theme": "zcash"
+ },
  "sol:HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump": {
   "basis": "name and links",
   "date": "2026-12-20",
@@ -2836,6 +3214,12 @@
   "date": "2026-12-23",
   "text": "Nullmask, a privacy-themed project (nullmask.io), about three months old. More than half of what our wallets traded in it was paired with ZEC, so it moves with the Zcash theme.",
   "theme": "zcash"
+ },
+ "sol:HuqYFEManPUPQYXRmYrdg4pmnBQhXp4KQJCDd6Nkpump": {
+  "basis": "name, links and its X account",
+  "date": "2026-12-24",
+  "text": "DONKEH, a misspelled donkey character with its own site and a small X account (about 140 followers).",
+  "theme": "animals"
  },
  "sol:Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": {
   "basis": "name and links",
@@ -2987,6 +3371,12 @@
   "date": "2026-12-20",
   "text": "Clanker Terminal, with its own site, X and Telegram. 'Clanker' is internet slang for robots and AI. 5 days old. I could only see its name and links.",
   "theme": "ai"
+ },
+ "sol:nevGs9Yyuu1UvvDCZkDgBjzVVxgCMjsB8t6jLekpump": {
+  "basis": "name, links and general knowledge",
+  "date": "2026-12-24",
+  "text": "Japanese Soldier: Hiroo Onoda, the soldier who kept fighting in the Philippine jungle until 1974 because he did not believe the war was over. Traders use him as a joke about never selling.",
+  "theme": "culture"
  },
  "sol:nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7": {
   "basis": "name, links and general knowledge",

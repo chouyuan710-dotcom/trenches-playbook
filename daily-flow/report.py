@@ -128,7 +128,8 @@ NOTE = {k: v for k, v in NOTE.items() if k[0] in CHAINS}
 
 def mcap_of(k):
     m, f = MARKET.get(k), FLOW.get(k)
-    return (m or {}).get("mcap") or (f or {}).get("approx_mcap")
+    mc = (m or {}).get("mcap") or (f or {}).get("approx_mcap")
+    return mc if mc and mc < 1e12 else None   # a broken price can give an impossible market cap: show none
 
 
 def created_of(k):

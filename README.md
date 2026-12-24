@@ -999,6 +999,14 @@ Your background shifts your weak spot: someone raised with scarcity may need to 
 - @rvttrades: not now; these are not the conditions to risk money on-chain.
 - @kyle: look for the next chain or the next big new idea, not the old coin.
 
+**Where could the next wave start?** Nobody named a new small coin to buy, but they did name places to watch:
+
+- **Elysium, a new chain on Hyperliquid:** @kyle waits for apps there that can trade on Hyperliquid directly. Building starts on Jan 21, 2027.
+- **Stocks on-chain:** @kyle, @shillcapital, JC Parets and Matthew Osofisan.
+- **AI or quantum computers breaking crypto:** @rvttrades. This story moves in short bursts.
+- **How to bet on a new chain (@kyle):** find the one token people use for it, often the chain's own launchpad.
+- **Not in the talks, but moving on Dec 24:** Ink, the chain started by Kraken. Numbers and warnings are on the [full page](fomo-videos/2026-12-24.md#what-could-be-next).
+
 **How this fits the rules of this book:**
 
 - **Supported by several guests:** write the sell before the buy (Daily Card 9), cash is a position (14), cut losses and compound cash (15), and stop after a run of failed setups (perps module, P5).

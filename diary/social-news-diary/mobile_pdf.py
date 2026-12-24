@@ -47,6 +47,7 @@ ul { padding: 0; list-style: none; margin: 4px 0; }
 li { padding: 5px 0 0; border-top: 1px dotted #bccad2; }
 li span { font-weight: bold; }
 .sources { color: #465b6c; }
+.sm, .sm a { color: #c8102e !important; }
 .screen-only, .finder, #catalog { display: none; }
 """
 

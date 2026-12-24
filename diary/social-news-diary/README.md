@@ -2,9 +2,11 @@
 
 **[手机阅读 · 打开最新一期 PDF](latest.pdf)**
 
-[返回 Trench diary](../README.md) · [60 个观察账号](accounts.txt)
+[返回 Trench diary](../README.md) · [60 个观察账号](accounts.txt) · [SM 账号](sm_accounts.csv)
 
 每天北京时间 08:00 和 20:00 启动独立检索，覆盖此前 24 小时。下表按北京时间倒序。相邻报告有重叠，新增记录分为上次截止后发布的原帖和后补检出的旧帖。转发时间不可核时使用被转发原帖的时间。
+
+**SM 账号用红色显示。** 名单在 [sm_accounts.csv](sm_accounts.csv)，目前为 @anh_to_mi。从 2026-12-25 07:31 一期起，报告写好后、生成 PDF 前运行 `python sm_red.py YYYY-MM-DD-HHMM`：网页、PDF 和 Excel 中这些账号的内容为红色；GitHub 页面不能显示彩色文字，改用 🔴 SM 标记。SM 只表示该账号曾较早提到大涨的币，不代表其持仓或买入。
 
 | 截止时间 | 可读时间线 | 检出本人发帖的账号 | 原帖 ID | 资产及线索 | 完整 CA | 阅读与数据 |
 | --- | --- | --- | --- | --- | --- | --- |

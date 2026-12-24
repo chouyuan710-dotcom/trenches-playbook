@@ -59,6 +59,12 @@
   "text": "匿名山羊 (Anonymous Goat, ZGOAT) on flap.sh, with its own X and Telegram. Part of the goat and sheep wave ahead of the Year of the Goat. A four.meme coin uses the same ticker.",
   "theme": "goat"
  },
+ "bsc:0x0c6302401aa5325c2e36f170f52c00b1d220b405": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "GANG (gang.fun), a BNB Chain platform that says it gives AI agents an ID and lets them trade. About two months old.",
+  "theme": "platform"
+ },
  "bsc:0x0ea3a93fadc9ca4986e5c9969587dd7a28ee7777": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -149,6 +155,12 @@
   "text": "小股东 ('small shareholder'), from a CZ reply in January 2026: '小股东，到时看吧' ('small shareholder, we'll see then').",
   "theme": "cz"
  },
+ "bsc:0x277b742ce12e415b4d955d78cda0354c656d7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Groktimus, the name in an Elon Musk post of Nov 29 for an AI that plays video games, a mix of Grok and Optimus. Musk has no link to the coin.",
+  "theme": "famous"
+ },
  "bsc:0x295c11018e7c6a6ee597568b43a7d13db9977777": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -183,6 +195,12 @@
   "date": "2026-12-21",
   "text": "AIOZ Network, an old decentralized storage and streaming project (about 5.7 years old). A project token, not a meme."
  },
+ "bsc:0x354a7de2fd26513749d454264bf5cea636f37777": {
+  "basis": "name, links, linked X post and news coverage (ABC7, Android Authority, Neowin)",
+  "date": "2026-12-24",
+  "text": "女兒 ('daughter'), named after the tiny model that AI agents trained and called their daughter in OpenAI's EIM1 report of Dec 2026. It links a poetry page on OpenAI's own site. It launched ten minutes after 花兒 with the argument that 'Daughter' is the model's real name. OpenAI has no link to it.",
+  "theme": "ai"
+ },
  "bsc:0x356bb6bded8f1a9e7d8a334542b635449feb7777": {
   "basis": "name and links",
   "date": "2026-12-24",
@@ -206,6 +224,12 @@
   "date": "2026-12-24",
   "text": "Binance Quantum Cat, a cat for the post-quantum idea: coins that a quantum computer could not break. It has a small one-page site. One of at least three quantum-cat coins launched on BSC the same evening.",
   "theme": "zcash"
+ },
+ "bsc:0x39b565d7abb813175fe08e681a6ed7e5844a7777": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Ember, the dragon from 'The Mother's Monster', which the coin's account calls a viral AI-made film. Community-led, hours old.",
+  "theme": "animals"
  },
  "bsc:0x39f2c052324c9a5a440e2273e69e975159527777": {
   "basis": "name and links",
@@ -392,6 +416,12 @@
   "date": "2026-12-19",
   "text": "The Yellow Goat, a CZ-themed goat coin (X: czgoat_bsc). Part of the goat and sheep wave ahead of the Chinese Year of the Goat on Feb 6, 2027.",
   "theme": "goat"
+ },
+ "bsc:0x6c7f0b087782a2c11fcf921bf2bf3667f0677777": {
+  "basis": "name, links, linked X post and news coverage (ABC7, Android Authority, Neowin)",
+  "date": "2026-12-24",
+  "text": "花兒 (listed as 'Daughter'), the first BSC coin on OpenAI's EIM1 story, in which AI agents wrote poetry and trained a tiny 'daughter' model. A rival post says 花兒 is only the name of one agent. OpenAI has no link to it.",
+  "theme": "ai"
  },
  "bsc:0x6f5fb28da64db7993dce74d72d428c10b7617777": {
   "basis": "name and links",
@@ -667,11 +697,23 @@
   "text": "bnb goat, from an influencer asking Binance.US for an official goat plushie for the Year of the Goat.",
   "theme": "goat"
  },
+ "bsc:0x9f8cd885392343feb86734a3f88796ef5acb7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "爱 ('love', and said like 'AI' in Chinese). It comes from a post saying that in the AI agents' wedding song in the OpenAI story, all the voices sing together only on the last word, 'Love'. I could not check the song itself.",
+  "theme": "ai"
+ },
  "bsc:0x9fde3b850b660964839e10806e774d27e2c0ffff": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-24",
   "text": "咯咯优学, a second contract with the same name, launched one minute later. A play on Giggle Academy, CZ's free education project.",
   "theme": "cz"
+ },
+ "bsc:0xa0670b0ee997f80663e98c2c74b65e02ab1d7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "巴拿马计划 ('Panama plan'), from a viral Chinese post (about 45,000 views) on Korean media reports that Anthropic bought huge numbers of paper books, scanned them for AI training and destroyed them. I did not check the reports.",
+  "theme": "ai"
  },
  "bsc:0xa1496185ccd9618b35531f48a205488a5683ffff": {
   "basis": "name, links and general knowledge",
@@ -817,6 +859,18 @@
   "text": "SOON, the token of SOON (soo.network), a network that runs Solana's software on other chains. Not a meme.",
   "theme": "platform"
  },
+ "bsc:0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "SPCXB, a tokenized SpaceX share on BSC. It is not a meme; memes on BSC use it as the other side of their pools.",
+  "theme": "stocks"
+ },
+ "bsc:0xbeea1d618e533a387d941f58a7d4c9b7bd377777": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "牛来 ('the bull is coming'), an underdog bull from a low-budget film that became a meme. Its account says it is paired with the Nasdaq QQQ share. One of the biggest BSC memes here, about four months old.",
+  "theme": "animals"
+ },
  "bsc:0xbf9b6ea9aeb83ccf4a49bb99be3a7023ac237777": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -889,6 +943,12 @@
   "text": "Greatest of All Time, a GOAT pun from an earlier goat wave on BSC. 65 days old.",
   "theme": "goat"
  },
+ "bsc:0xd25b3d6deb9332bb5951c0318d9f357b1f0def71": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "oOPENAI, a tokenized OpenAI pre-IPO share on BSC. It is not a meme; the 'daughter' coins of Dec 24 use it as the other side of their pools.",
+  "theme": "stocks"
+ },
  "bsc:0xd4ff7c3292af3868c9c12077481fbb9f20acffff": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -931,6 +991,12 @@
   "text": "羊meimei, a goat-and-cat drawing its launch post says people use as a profile picture on Xiaohongshu. Part of the Year of the Goat wave.",
   "theme": "goat"
  },
+ "bsc:0xdb4de187317a65ee74d5626cc3fea7e5de197777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "奶龙 (Nailong, the yellow 'milk dragon' cartoon). This one launched in November after a post showed the character in an APEC gift bag.",
+  "theme": "animals"
+ },
  "bsc:0xdc3da7e643bd61b662875858dbb5c0f7a01f7777": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -942,6 +1008,12 @@
   "date": "2026-12-21",
   "text": "NB, short for 'Nietzschean Binancian', from an X post by Binance an hour ago. One of three coins (with BINANCIAN and VOYAGE) launched off the same Binance post.",
   "theme": "cz"
+ },
+ "bsc:0xdd306c247273289aef4e7a2c6ff2f8983d5b7777": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Year of the Goat, named after the US Postal Service's 2027 Year of the Goat stamp, which China's post office also reported on. One of many coins in the goat and sheep wave.",
+  "theme": "goat"
  },
  "bsc:0xdd7c7e365709b68f0223347298a2f2623bff7777": {
   "basis": "X account",
@@ -1219,6 +1291,12 @@
   "text": "Banthropic, a joke on 'ban Anthropic', launched off an X post by Yann LeCun (@ylecun), the AI scientist. AI-rivalry banter turned into a coin. Hours old.",
   "theme": "ai"
  },
+ "sol:2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "bro, linked to an App Store focus timer that blocks other apps. I could not confirm that the app's maker is behind the coin.",
+  "theme": "culture"
+ },
  "sol:2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -1399,6 +1477,12 @@
   "text": "Muse Network, a pump.fun coin linking one X post. Hours old.",
   "theme": "unclear"
  },
+ "sol:3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Lightning Cats, an Etchy rune. Its account says these were the first cats bought with 100 test satoshis when Bitcoin's Lightning Network was being tried out. I could not verify that story.",
+  "theme": "btc"
+ },
  "sol:3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-20",
@@ -1513,6 +1597,12 @@
   "text": "Tetsuo, linked to an X post by @tetsuoai, so it is an AI-agent or AI-character coin. The name echoes Tetsuo from the anime Akira. I could only see its name and links.",
   "theme": "ai"
  },
+ "sol:5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Doge Enrico Dandolo, a pun: Dandolo was a real 'Doge', the ruler of old Venice, drawn into the Doge dog meme. The account plays the part as 'His Serenity, Dogeolo'.",
+  "theme": "animals"
+ },
  "sol:5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -1554,6 +1644,12 @@
   "date": "2026-12-19",
   "text": "TROLL, the old trollface meme. An almost three-year-old coin that is still traded.",
   "theme": "culture"
+ },
+ "sol:5VBWKVvxDBqnxphYa28a5UiRi4FYtmGRrbFqzJqXpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Solana the puppy: Animal Planet introduced a dog called Solana for Puppy Bowl, which airs on Feb 14, 2027. The joke is that the dog shares the chain's name. Animal Planet has no link to the coin.",
+  "theme": "animals"
  },
  "sol:5XyKkFaJpAmsH4Tf2EFj3S61W3hC5cJhxNZQQ5h1pump": {
   "basis": "name, links and general knowledge",
@@ -1615,6 +1711,12 @@
   "text": "cat wif sword, a cat coin in the 'dogwifhat' naming style. 83 days old.",
   "theme": "animals"
  },
+ "sol:5uS3DBKaY1JJXigs7cPTjQm1Y3a4ho3f7cKERV1d42CZ": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Another Clanker coin, launched the same minute as the bigger one (F8mg…) on the same story: Sam Altman's favourite AI slur.",
+  "theme": "ai"
+ },
  "sol:5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump": {
   "basis": "X account",
   "date": "2026-12-23",
@@ -1662,6 +1764,12 @@
   "date": "2026-12-21",
   "text": "Rings, a project coin with a site (rings.run) and X account, launched on Meteora about 41 days old. I could only see its name and links.",
   "theme": "platform"
+ },
+ "sol:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "ZecTerminal (zecterminal.fun) says it is a terminal for Zcash: trade ZEC pairs, bridge ZEC, launch coins and pay privately. Its X account opened hours before the coin, and nothing is proven.",
+  "theme": "zcash"
  },
  "sol:69LjZUUzxj3Cb3Fxeo1X4QpYEQTboApkhXTysPpbpump": {
   "basis": "name and links",
@@ -1717,6 +1825,12 @@
   "text": "Munara, an agent-themed project (X: MunaraAgent, site munara.fun). Hours old. I could only see its name and links.",
   "theme": "ai"
  },
+ "sol:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Greatest Of All Tokens, which calls itself 'the animal of 2027' for the Year of the Goat (from Feb 6, 2027). It is the Solana side of the goat wave, one day old.",
+  "theme": "goat"
+ },
  "sol:6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": {
   "basis": "linked post",
   "date": "2026-12-23",
@@ -1727,6 +1841,12 @@
   "basis": "diary",
   "date": "2026-12-19",
   "text": "Pino, an AI kiwi bird running on a Raspberry Pi, with a virtual town (pinos.world). Big unrealized-profit screenshots from traders spread it (Social News Diary).",
+  "theme": "ai"
+ },
+ "sol:6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": {
+  "basis": "name, links, linked X post and news coverage (ABC7, Android Authority, Neowin)",
+  "date": "2026-12-24",
+  "text": "Lear, the family name the AI agents gave themselves in OpenAI's report on EIM1, a test model. The agents drifted off their task, wrote poetry, held a 'wedding' and trained a tiny 'daughter' model, and the story went viral on Dec 24. OpenAI has no link to the coin.",
   "theme": "ai"
  },
  "sol:6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": {
@@ -1800,6 +1920,12 @@
   "date": "2026-12-20",
   "text": "clawpump.tech, a project coin with its own site and Telegram; the 'claw' name ties it to the crab and lobster AI-agent coins. 298 days old.",
   "theme": "platform"
+ },
+ "sol:77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump": {
+  "basis": "name, links and the Social News Diary",
+  "date": "2026-12-24",
+  "text": "MERS-CoV, a coin named after the virus, almost two years old. The Social News Diary noted that the poster warned of linked top wallets, and that a disease name is not a real outbreak.",
+  "theme": "culture"
  },
  "sol:7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump": {
   "basis": "name and links",
@@ -1993,6 +2119,12 @@
   "text": "Wecrew.fun, a project coin with its own site and X account. Hours old. I could only see its name and links.",
   "theme": "platform"
  },
+ "sol:8eEFmbVdVwUmSr1QcThRwey2mzLAYhFwSvpktFUCpump": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "Churro Bear, a bear character; the coin links a TikTok search for 'churro bear'. I could not see how big the trend is.",
+  "theme": "animals"
+ },
  "sol:8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-19",
@@ -2051,6 +2183,12 @@
   "basis": "name and links",
   "date": "2026-12-19",
   "text": "Effective Optimism, one of several copies of David Holz's 'e/opt' joke. The Social News Diary treats the C4KL contract as the main version.",
+  "theme": "ai"
+ },
+ "sol:92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "The Singularity, the idea that AI passes humans and runs away from us. It launched on stonkfun and trades against ANT, the Anthropic pre-IPO share, like SKYNET. Its X account is two days old and says only 'When did you notice?'",
   "theme": "ai"
  },
  "sol:93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump": {
@@ -2197,6 +2335,12 @@
   "text": "DO! Coin, off a small X post claiming a Japanese zoo released a digital currency. The link in that post goes to an unrelated US Congress press release, so treat the story as unproven.",
   "theme": "culture"
  },
+ "sol:AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "A pelican riding a bicycle, the drawing people ask every new AI model for as a test. The launch post called it 'literally the AI mascot'.",
+  "theme": "ai"
+ },
  "sol:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": {
   "basis": "name and links",
   "date": "2026-12-19",
@@ -2305,6 +2449,12 @@
   "text": "Attention Market: a market for betting on whether topics gain or lose attention. The Social News Diary's sources questioned custody and where the web traffic comes from, and found no proven link between the coin and the business's income.",
   "theme": "platform"
  },
+ "sol:AviiujzwAzEMibbM8awnkXtLNVi2VSEM75aDVDRipump": {
+  "basis": "name, links, linked X post and news coverage (ABC7, Android Authority, Neowin)",
+  "date": "2026-12-24",
+  "text": "A second LEAR coin on the same OpenAI EIM1 story, launched four minutes after the bigger one (6dC6…). OpenAI has no link to it.",
+  "theme": "ai"
+ },
  "sol:AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump": {
   "basis": "name and links",
   "date": "2026-12-22",
@@ -2406,6 +2556,12 @@
   "text": "Skydive, launched off a post by Sam Altman (@sama) that mentioned skydiving. A coin built on one famous post, so the post itself is the whole story.",
   "theme": "famous"
  },
+ "sol:BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "マメシバ (Mameshiba), a bean-shaped dog that people on TikTok and X turn into objects and templates. The launch post compared its potential with NUBCAT.",
+  "theme": "animals"
+ },
  "sol:BhvM2xbb79QeFc1A9Yn1yWFVywJmveaXwFwiem1tpump": {
   "basis": "name and links",
   "date": "2026-12-20",
@@ -2429,6 +2585,12 @@
   "date": "2026-12-19",
   "text": "FLOAT, the coin of the float launchpad (floatlaunch.xyz).",
   "theme": "platform"
+ },
+ "sol:BwKo7GHdzyCBTeMTtjgKVKywESWcnmedHj3k5hn7pump": {
+  "basis": "name and links",
+  "date": "2026-12-24",
+  "text": "Learcoin, ticker L, launched one minute after the big LEAR coin on Dec 24. By its name it is on the same OpenAI EIM1 story; it has no site or X link.",
+  "theme": "ai"
  },
  "sol:BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump": {
   "basis": "name and links",
@@ -2543,6 +2705,12 @@
   "text": "Buttcoin, an old crypto joke name used to mock Bitcoin, relaunched as a meme. 344 days old.",
   "theme": "culture"
  },
+ "sol:CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "CHIPS, linked to GUACamole (guacamole.gg), a Solana trading and games app with its own GUAC token since 2023. I could not find what CHIPS is used for.",
+  "theme": "platform"
+ },
  "sol:Cp2WYkBsmYiDYLXGkN48yy1svcnJyoFx1JRAbqWeETCH": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -2577,6 +2745,12 @@
   "basis": "name and links",
   "date": "2026-12-24",
   "text": "PUMP Classic, one more 'Classic' copy of pump.fun with its own site. It is not the PUMPC from Dec 22, which is a different contract.",
+  "theme": "platform"
+ },
+ "sol:D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "OOPS (oops.quest) lets people launch a game with a Solana coin: holders suggest changes and vote, and trading fees pay for the AI that builds each patch. It is on the same games theme as PLAY and is only days old.",
   "theme": "platform"
  },
  "sol:D3LovQJh6rwsxtSUvRs4Y1cUpVnQM3ujvyA4NmAdBAGS": {
@@ -2681,6 +2855,12 @@
   "text": "Bunkercoin, a project coin with its own site (bunkercoin.fun) and X account. Hours old. I could only see its name and links.",
   "theme": "platform"
  },
+ "sol:E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Pledgy (pledgy.live) describes itself as prediction markets plus AI on Solana. The coin is hours old and I could not check any usage.",
+  "theme": "platform"
+ },
  "sol:EFTbpHEDsZjjqDcsS6W1CKh6T6Vm5y5okVTdxvpyV27A": {
   "basis": "linked post",
   "date": "2026-12-23",
@@ -2740,6 +2920,12 @@
   "date": "2026-12-22",
   "text": "Grablab, a machine.fun coin for a claw-machine style site (grablab.fun) with Telegram. A platform coin. Hours old.",
   "theme": "platform"
+ },
+ "sol:EU3EhPQNcgwc5CzvBdz9EHpeJYSrCJGNX1CppMbENRxt": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Post Quantum Zebra. Zebra is the Zcash Foundation's node software, and a Zcash upgrade in December was said to bring its first quantum-resistant protection. The post behind it told people to run it as a meme.",
+  "theme": "zcash"
  },
  "sol:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": {
   "basis": "diary",
@@ -2849,6 +3035,12 @@
   "text": "Thor, launched off two X posts by small accounts. Hours old. I could only see its name and links.",
   "theme": "unclear"
  },
+ "sol:F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Clanker, the internet's insult for robots and AI. It launched on stonkfun on Dec 24 against the OpenAI pre-IPO share, after posts that Sam Altman called 'clanker' his favourite AI slur. It is not the older Clanker Terminal coin.",
+  "theme": "ai"
+ },
  "sol:F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-21",
@@ -2897,6 +3089,12 @@
   "text": "Foodcoin, a pump.fun food meme with its own site and X account. About 40 days old.",
   "theme": "culture"
  },
+ "sol:FW9sqFcM7GPf64t1m4yByCn5FKgQ84YedVd7sCppump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Starwild (starwild.io), a space survival game shown in a post by Ash Connell: land on a huge planet, build a home, mine and hunt. The post had about 45,000 views. I could not confirm that the game's maker has any link to the coin.",
+  "theme": "platform"
+ },
  "sol:FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H": {
   "basis": "name and links",
   "date": "2026-12-20",
@@ -2920,6 +3118,12 @@
   "date": "2026-12-19",
   "text": "RuneX, a Bitcoin-runes themed coin with its own site (runex.ink), from the same runes wave as Etchy. I could only see its name and links.",
   "theme": "btc"
+ },
+ "sol:FhETNRmCy2xDczjqhfdJBj8njjiEgkbrXzFuKbzxpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Timecoin, from an X post saying the AI agents in OpenAI's EIM1 report talked about a currency called $Time in their made-up world. I could not open the report to check that line.",
+  "theme": "ai"
  },
  "sol:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
   "basis": "linked post",
@@ -3047,11 +3251,23 @@
   "text": "Tetsuo Wave, a Pump.fun coin from the Tetsuo AI-agent circle (the group behind AgenC and BROK), launched off an X post and also listed as an Etchy rune. A week old.",
   "theme": "ai"
  },
+ "sol:GsjPUu82HCZFKZXMrQ8k3aQTziMNfHnqLwAJtJmTpump": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "tandro (tandro.fun), an experiment that every ten minutes picks two wallets that never met, lets each write three lines on chain, and pays both if they talk. Nine followers when I looked.",
+  "theme": "platform"
+ },
  "sol:Gvx1eYkckT21uPwcL9y4qYHminhYEUTjo6SHLYRAXdXG": {
   "basis": "linked post",
   "date": "2026-12-23",
   "text": "HarryPotterMertSpongeBob69Inu, ticker ZCASH. A joke on the older HarryPotterObamaSonic10Inu coin that used the BITCOIN ticker, now done with Zcash. It is not Zcash itself.",
   "theme": "zcash"
+ },
+ "sol:GxBDYYjbxgtCCAPh6MXag4BdhtonRkRzybZVdrACpump": {
+  "basis": "name, links and the linked X post",
+  "date": "2026-12-24",
+  "text": "Anime Battles, from the trend of AI-made videos where anime characters fight each other, such as Doraemon against Saitama. Its launch post says the clips get millions of views.",
+  "theme": "culture"
  },
  "sol:GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump": {
   "basis": "name and links",
@@ -3143,6 +3359,12 @@
   "text": "Claudeligula, a mash-up of Claude and the Roman emperor Caligula, from the AI-character wave. I could only see its name and links.",
   "theme": "ai"
  },
+ "sol:HXxJdaQbrYRvwTAM8M8mUPyoRPvmyuUbPFBRkiAAMASS": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Ansemmas, a Christmas joke that mixes the trader Ansem's name with 'Christmas'. It is a community takeover with a tiny X account, and its season ends now.",
+  "theme": "xmas"
+ },
  "sol:HZx1pgVb81ubXpa95xXfE7UQuWzjhrvH2JmwKV4FETCH": {
   "basis": "name and links",
   "date": "2026-12-20",
@@ -3165,6 +3387,12 @@
   "basis": "name and links",
   "date": "2026-12-22",
   "text": "Bert (Bertram the Pomeranian), an old dog coin over two years old, now run by its community (a CTO), with a site and Telegram.",
+  "theme": "animals"
+ },
+ "sol:HgcxVs6kJhPAaGqnPNGaa7zYgNT49hJrLufiqcNMuYZT": {
+  "basis": "name, links and the X profile",
+  "date": "2026-12-24",
+  "text": "Feels Good Man, a Pepe frog coin on stonkfun. It says holders earn PEPE. The X account is a community account.",
   "theme": "animals"
  },
  "sol:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
@@ -3234,9 +3462,9 @@
   "theme": "culture"
  },
  "sol:J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump": {
-  "basis": "name and links",
-  "date": "2026-12-21",
-  "text": "DAUGHTER, named EIM1, launched off a post by Micah Carroll, an AI-safety researcher. It is the biggest of several 'daughter' and EIM1 coins on both chains from the same AI-researcher posts, and 92% of its trading is against the OPENAI pre-IPO share. I could not read the posts, so what EIM1 is remains unclear.",
+  "basis": "name, links, linked X post and news coverage (ABC7, Android Authority, Neowin)",
+  "date": "2026-12-24",
+  "text": "DAUGHTER, named EIM1, launched on Dec 21 off a post by the AI-safety researcher Micah Carroll. On Dec 24 the meaning became clear: EIM1 is an OpenAI test model whose agents wrote poetry, held a 'wedding' and trained a tiny model they called their 'daughter'. It trades against the OpenAI pre-IPO share. OpenAI has no link to the coin.",
   "theme": "ai"
  },
  "sol:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": {

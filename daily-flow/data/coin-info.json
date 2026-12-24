@@ -847,6 +847,14 @@
 "twitter": "",
 "website": ""
 },
+"bsc:0xaae33b1a0a94ed63031aa1f44d4e396c65967777": {
+"launchpad_platform": "flap",
+"name": "TREE TOKEN",
+"symbol": "TREE",
+"telegram": "",
+"twitter": "Oringold_/status/2136108658446762024",
+"website": ""
+},
 "bsc:0xaaec3e55e1616f6b1b9a8839b478ae7513d47777": {
 "launchpad_platform": "flap",
 "name": "BIBIGOAT",
@@ -951,6 +959,14 @@
 "twitter": "lifan690/status/2134181111328825497",
 "website": "https://chatgpt.com/share/6b2628c9-facc-83ee-88de-347e6c561020"
 },
+"bsc:0xc7afea606c477c6c7ad4c5335bd78b85b2e27777": {
+"launchpad_platform": "flap",
+"name": "Tree Token",
+"symbol": "TREE",
+"telegram": "",
+"twitter": "BinanceBCF/status/1385101023476293636",
+"website": ""
+},
 "bsc:0xc89b4371747a0d2457727b3a4c17515a5b257777": {
 "launchpad_platform": "flap",
 "name": "Out of Office (Literally)",
@@ -1011,6 +1027,14 @@
 "launchpad_platform": "",
 "name": "OpenAI",
 "symbol": "oOPENAI",
+"telegram": "",
+"twitter": "",
+"website": ""
+},
+"bsc:0xd2bc96fe863b19cdd03cfeca547f63343bf17777": {
+"launchpad_platform": "flap",
+"name": "TrumpAccounts",
+"symbol": "TA",
 "telegram": "",
 "twitter": "",
 "website": ""
@@ -2863,6 +2887,14 @@
 "twitter": "runexmoney",
 "website": "https://runex.ink/"
 },
+"sol:FhNJb3c3rAGp7e5uZdaScWwTwAdwt71siCgTTJ6wpump": {
+"launchpad_platform": "Pump.fun",
+"name": "Clanker",
+"symbol": "Clanker",
+"telegram": "",
+"twitter": "gunsnsoni/status/2136125352527139210",
+"website": ""
+},
 "sol:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
 "launchpad_platform": "Pump.fun",
 "name": "The Last Polar Bear",
@@ -3071,6 +3103,14 @@
 "twitter": "PerpsFun_",
 "website": "https://perpsfun.live/"
 },
+"sol:HSg428sinDGdp1LyEvDUdPypKEMCRWq6QG9LvRsRMkXS": {
+"launchpad_platform": "Pump.fun",
+"name": "Yobu",
+"symbol": "Yobu",
+"telegram": "",
+"twitter": "i/status/2136155847801913690",
+"website": "https://axiom.trade/pulse?chains=sol&pulseChains=sol&trackerChains=sol&discoverChains=sol"
+},
 "sol:HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": {
 "launchpad_platform": "Pump.fun",
 "name": "Claudeligula",
@@ -3238,6 +3278,14 @@
 "telegram": "",
 "twitter": "",
 "website": ""
+},
+"sol:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw": {
+"launchpad_platform": "",
+"name": "Anthropic PreStocks",
+"symbol": "ANTHROPIC",
+"telegram": "https://telegram.me/PreStocksFi",
+"twitter": "PreStocks",
+"website": "https://prestocks.com/anthropic"
 },
 "sol:SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
 "launchpad_platform": "",

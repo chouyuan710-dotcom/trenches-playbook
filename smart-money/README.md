@@ -9,6 +9,7 @@
 | [evm-watchlist.json](evm-watchlist.json) | EVM | 966 | Re-import into a wallet tracker (original export format) |
 | [solana-watchlist.json](solana-watchlist.json) | Solana | 1,161 | Re-import into a wallet tracker (original export format) |
 | [sm-screen.csv](sm-screen.csv) | Both | 733 | The numbers behind the SM label, one row per wallet that passed the profit rule |
+| [fomo-guests.md](fomo-guests.md) | fomo app | 114 people | The fomo accounts of the *in the trenches* guests, with links ([table file](fomo-guests.csv)) |
 
 ## Groups
 

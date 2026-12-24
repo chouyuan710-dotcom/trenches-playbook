@@ -1323,6 +1323,8 @@ Most traders lose for five reasons: they size too big, so one rug erases a week;
 
 The wallets I follow for alerts are in [`smart-money/`](smart-money/): 2,127 addresses, 966 on EVM and 1,161 on Solana. Each one has my label and group (车头 lead wallets, 默认 default, Kol). Use them as discovery signals for Part II (chapter 13, "Holders, bundles and wallet clusters"), not as buy signals. Recheck a wallet's recent trades before you trust it.
 
+The fomo app accounts of the *in the trenches* guests are listed in [`smart-money/fomo-guests.md`](smart-money/fomo-guests.md): 73 confirmed accounts, and 21 names to check.
+
 ### F. Trench diary
 
 Daily entries that apply this book to live coins are in [`diary/`](diary/), newest first.

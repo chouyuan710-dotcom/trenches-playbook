@@ -10,6 +10,8 @@ The show [in the trenches by fomo](https://www.youtube.com/@trenchesbyfomo) had 
 
 The same list as a table file: [fomo-guests.csv](fomo-guests.csv).
 
+Public wallets of 45 of them: [fomo-wallets.csv](fomo-wallets.csv). From 2026-12-25 on, every [wallet report](../daily-flow/reports/README.md) shows what they traded and why.
+
 ## ✅ Confirmed · 73
 
 The account link comes from the show's own notes, the guest's own X page, or fomo's blog. The CSV says which one. Newest episode first.

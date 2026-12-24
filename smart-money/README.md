@@ -10,6 +10,7 @@
 | [solana-watchlist.json](solana-watchlist.json) | Solana | 1,161 | Re-import into a wallet tracker (original export format) |
 | [sm-screen.csv](sm-screen.csv) | Both | 733 | The numbers behind the SM label, one row per wallet that passed the profit rule |
 | [fomo-guests.md](fomo-guests.md) | fomo app | 114 people | The fomo accounts of the *in the trenches* guests, with links ([table file](fomo-guests.csv)) |
+| [fomo-wallets.csv](fomo-wallets.csv) | Both | 104 | The public wallets of 45 of those guests, and where each address comes from; the daily flow's fomo section reads it |
 
 ## Groups
 

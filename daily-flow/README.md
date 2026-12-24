@@ -10,7 +10,8 @@ Every 12 hours this scans the 1,161 Solana wallets in [`smart-money/solana.csv`]
 2. **Summary table** for both chains: wallets that traded, bought, sold and net, for all followed wallets and for the SM wallets.
 3. **What they are trading · themes.** Everything the wallets traded in the window, bought plus sold, summed by topic (AI and tech, animals and characters, Bitcoin runes, Zcash and privacy coins, the BSC goat wave, CZ and Binance, internet culture, famous people, stocks, Christmas ...), with each theme's share, net, SM net, share in the last report and biggest coins. Coins with an entry are tagged by hand in [`data/about.json`](data/about.json); small coins without one are guessed from the ticker, and the Guessed column shows how much. Then **What they pay with**: each chain's meme volume by what the pool pairs the meme with (SOL or BNB, stablecoins, tokenized stocks and pre-IPO shares, BTC, gold, other coins), the stocks used most as pairs, and the memes traded most against stocks.
 4. **Analyst notes.** The opening call (is anything worth acting on), then a [short review of the previous call](CLAUDE.md) in Chinese, then an overview of the window, then **What they are trading**: a short paragraph naming the main topic and pair of the window.
-5. **Coins, one by one.** Every coin gets its own numbered entry with all of its signals in one place, so nothing about a coin is spread across sections. A short table at the top lists them all; tap a name to jump to it. Each entry has:
+5. **fomo guests · trades and thesis** (from 2026-12-25). What the guests of *in the trenches* did in the window: the [94 fomo accounts](../smart-money/fomo-guests.md) on my list, 45 of them with a [public wallet](../smart-money/fomo-wallets.csv). For each guest who traded: the coins bought and sold, at what market cap, what was made or lost, and the reason in their own words, with a link. Then guests who only wrote about a coin, and a table with everyone's last 7 and 30 days. Trades come from the chain through GMGN; reasons come from public X posts and GMGN call-outs. The fomo app itself is not read, because its terms do not allow automated tools.
+6. **Coins, one by one.** Every coin gets its own numbered entry with all of its signals in one place, so nothing about a coin is spread across sections. A short table at the top lists them all; tap a name to jump to it. Each entry has:
    - **Created:** when the coin was created (Beijing time), how long it has been alive, and whether it is a **new** (under 3 days), **young** (3 to 15 days) or **old** coin (over 15 days). The table at the top shows the age too.
    - **About:** two or three sentences on what the coin is, what it wants to say, and why it caught on. Written by hand once per coin and kept in [`data/about.json`](data/about.json). Sources: the coin's name, X link and website (from GMGN), the Social News Diary's researched narrative when it covers the coin, and general knowledge. When only the name and links were available, the text says so.
    - **CA** and market data: market cap, ATH, 24h high, age, liquidity, holders, the last 4h closes, and the change since the last report.
@@ -35,6 +36,7 @@ cd daily-flow
 GMGN_API_KEY=... ./run.sh      # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
 python3 recheck.py work/STAMP --prev   # re-check last report's called coins live (saved to work/STAMP/live.json)
 python3 about.py work/STAMP --fetch     # coins with no "About" text or theme yet, with their name, links and diary narrative
+python3 fomo.py work/STAMP --show       # what the fomo guests traded and wrote (run.sh collects it first, in about 5 minutes)
 ./run.sh report                # re-render the latest report after writing work/STAMP/notes.md
 ```
 
@@ -51,6 +53,8 @@ Two or three sentences on market meta and narrative rotation.
 ### 97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH | Watch #1
 My read of the coin, the trigger and the exit.
 ```
+
+`work/STAMP/fomo-notes.md` is optional and works the same way for the fomo guests: a short summary first, then one `### <fomo handle>` block per guest with the thesis in one or two plain sentences and a link to the post. Without it, the section quotes the posts directly.
 
 The window starts where the previous run ended (or covers the last 12 hours if there was no run in the last 36). It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.
 

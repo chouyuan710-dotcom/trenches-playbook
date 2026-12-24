@@ -4,7 +4,7 @@
 usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the window ends
 
 WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, an optional live.json
-(from recheck.py) and an optional notes.md:
+(from recheck.py), an optional fomo.json and fomo-notes.md (from fomo.py) and an optional notes.md:
 
     Opening call, the review of the previous call, and an overview (any markdown).
 
@@ -429,6 +429,11 @@ for c in CHAINS:
         L += [f"{CN[c]}: {S[c]['wallets_error']} wallets could not be read.", ""]
 L += themes_section()
 L += ["## Analyst notes", "", intro.strip() or "_No analyst notes for this run._", ""]
+try:   # an extra section: a problem here must never cost the report
+    import fomo
+    L += fomo.section(WORK, {k: i for i, k in enumerate(order, 1)})
+except Exception as e:
+    print("fomo guests section left out:", repr(e))
 
 L += [f"## Coins, one by one · {len(order)}", "",
       "The coins I have a call on come first. Then the other coins under $500k: those with an SM signal first, then the "
@@ -477,6 +482,8 @@ for c in CHAINS:
     if SMJ[c] is not None:
         data[c]["sm_positions"] = SMJ[c]
 data["live"] = LIVE
+if os.path.exists(os.path.join(WORK, "fomo.json")):
+    data["fomo_guests"] = load(os.path.join(WORK, "fomo.json"))
 json.dump(data, open(os.path.join(HERE, "data", f"{STAMP}.json"), "w"), ensure_ascii=False, indent=1)
 
 # index: combined runs first, then the older one-report-per-chain days

@@ -54,7 +54,7 @@ Two or three sentences on market meta and narrative rotation.
 My read of the coin, the trigger and the exit.
 ```
 
-`work/STAMP/fomo-notes.md` is optional and works the same way for the fomo guests: a short summary first, then one `### <fomo handle>` block per guest with the thesis in one or two plain sentences and a link to the post. Without it, the section quotes the posts directly.
+`work/STAMP/fomo-notes.md` is optional and works the same way for the fomo guests: a short summary first, then one `### <fomo handle>` block per guest with the thesis in one or two plain sentences and a link to the post. Only a reason the guest gave counts: when there is none, write no block and never guess. Text or screenshots I send from the fomo app may be used too, and the block says so. Without the file, the section quotes the posts directly.
 
 The window starts where the previous run ended (or covers the last 12 hours if there was no run in the last 36). It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.
 

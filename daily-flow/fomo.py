@@ -32,7 +32,7 @@ MAX_LIVE = 18         # traded coins that get a live price
 MAX_NAMED = 12        # coins that are only named in a post, by contract address, and get their ticker looked up
 BUDGET = 900          # seconds; whatever is not done by then is left out and noted
 SHOW_COINS = 5        # coins listed per guest in the report
-QUOTE_LEN = 220       # characters of a post shown in the report
+QUOTE_LEN = 300       # characters of a post shown in the report
 MY_LABEL = "my label"   # wallet source: only my own follow list says whose it is
 T0 = time.time()
 FAILED = [0]          # GMGN calls that failed in a row
@@ -232,14 +232,17 @@ def read_x(handles, cutoff, posts, problems):
 
 CASHTAG = re.compile(r"\$([A-Za-z][A-Za-z0-9]{1,11})\b")
 CONTRACT = re.compile(r"(?<![A-Za-z0-9])(0x[a-fA-F0-9]{40}|[1-9A-HJ-NP-Za-km-z]{32,44})(?![A-Za-z0-9])")
-MARKET = re.compile(r"\b(longed|longing|shorted|shorting|(?<!a )(?<!so )(?<!as )(long|short)(?!-| time| term| lived| ago| way| run)|bought|buying|sold|selling|btc|bitcoin|eth|ethereum|solana|hype|zec|zcash|perps?|charts?|bullish|bearish|"
-                    r"m(arket )?cap|entry|bags?|coins?|memes?|memecoins?|alt(coin)?s?)\b", re.I)
+NATIVE = re.compile(r"\b([a-z]+):native\b")   # how the readers write Bitcoin, Zcash and other main coins
+# a view on the market, for posts that name no coin: a word about trading and a word about what is traded
+VIEW = re.compile(r"\b(bullish|bearish|bottom(ed)?|longed|longing|shorted|shorting|(?<!a )(?<!so )(?<!as )(long|short)(?!-| time| term| lived| ago| way| run)|bought|buying|sold|"
+                  r"selling|bids?|accumulat\w+|reclaim\w*|breakout|round ?tripp\w*|sizing|take profits?|stop loss(es)?|entry|entries|target(s|ing)?|dip)\b", re.I)
+TRADED = re.compile(r"\b(btc|bitcoin|eth|ethereum|sol|solana|hype|zec|zcash|ant|anthropic|spcx|spacex|perps?|charts?|market|coins?|memes?|memecoins?|alts?|altcoins?|stocks?)\b", re.I)
 
 
 def mentions(post):
-    """Contract addresses and $tickers in a post and in the post it quotes."""
+    """Contract addresses and $tickers (or main coins) in a post and in the post it quotes."""
     t = post["text"] + "\n" + post["quote"]
-    return list(dict.fromkeys(key(a) for a in CONTRACT.findall(t))), list(dict.fromkeys(s.upper() for s in CASHTAG.findall(t)))
+    return list(dict.fromkeys(key(a) for a in CONTRACT.findall(t))), list(dict.fromkeys([s.upper() for s in CASHTAG.findall(t)] + [s.title() for s in NATIVE.findall(t)]))
 
 
 def about_coin(post, coin):
@@ -250,8 +253,13 @@ def about_coin(post, coin):
 
 
 def letters(post):
-    """How much a post says: its letters without contract addresses, links and numbers."""
-    return sum(map(len, re.findall(r"[^\W\d_]{2,}", CONTRACT.sub(" ", re.sub(r"https?://\S+", " ", post["text"])))))
+    """How much a post says: the letters of its different words, without contract addresses, links and numbers."""
+    return sum(map(len, set(re.findall(r"[^\W\d_]{2,}", CONTRACT.sub(" ", re.sub(r"https?://\S+", " ", post["text"])).lower()))))
+
+
+def weight(post):
+    """How much a post looks like a thesis: it names a coin, speaks of a trade, and says something."""
+    return (2 * any(mentions(post)) + bool(VIEW.search(post["text"]))) * 1000 + min(letters(post), 999)
 
 
 def collect(work):
@@ -322,7 +330,7 @@ def collect(work):
         inside = [t for t in mine if t["ts"] >= cutoff]
         g["said"] = [t for t in mine if t["ts"] >= cutoff - 7 * 86400 and any(about_coin(t, c) for c in g["coins"])][:4]
         g["wrote"] = [t for t in inside if any(mentions(t)) and letters(t) >= 8]
-        g["other"] = [t for t in inside if not any(mentions(t)) and MARKET.search(t["text"])]
+        g["other"] = [t for t in inside if not any(mentions(t)) and VIEW.search(t["text"]) and TRADED.search(t["text"])]
     known = {key(c["address"]) for g in out.values() for c in g["coins"]}
     ask, named = list(dict.fromkeys(a for g in out.values() for t in g["said"] + g["wrote"] for a in mentions(t)[0][:2] if a not in known)), {}
     for a in ask[:MAX_NAMED]:
@@ -388,7 +396,7 @@ def tickers(f):
 
 
 def quote(post, sym):
-    t = re.sub(r"\b([a-z]+):native\b", lambda m: m.group(1).title(), post["text"])
+    t = NATIVE.sub(lambda m: m.group(1).title(), post["text"])
     t = re.sub(r"\b[a-z]+:(?=(?:0x)?[A-Za-z0-9]{32,})", "", t)
     t = CONTRACT.sub(lambda m: "$" + sym[key(m.group(1))].lstrip("$") if sym.get(key(m.group(1))) else m.group(1)[:6] + "…", t)
     t = re.sub(r"\s*\n\s*", " / ", t.strip())
@@ -417,7 +425,7 @@ def section(work, pos):
     summary, reasons = notes(work)
     sym = tickers(f)
     traded = sorted((h for h in G if G[h]["coins"]), key=lambda h: -sum(c["buy"] + c["sell"] for c in G[h]["coins"]))
-    wrote = [h for h in G if h not in traded and (G[h]["wrote"] or reasons.get(h.lower()))]
+    wrote = [h for h in G if h not in traded and (G[h]["wrote"] or G[h]["other"] or reasons.get(h.lower()))]
     name = lambda h: md(guests[h]["guest"])
     who = lambda h: f"[{name(h)}]({guests[h]['fomo_link']})"
 
@@ -443,7 +451,20 @@ def section(work, pos):
     L = ["## fomo guests · trades and thesis", "",
          f"What the guests of [in the trenches](../../smart-money/fomo-guests.md) traded in this window ({round((f['end'] - f['cutoff']) / 3600)}h) and why, in their own words. "
          f"The list has {f['accounts']} fomo accounts, {sum(g['status'] == 'confirmed' for g in guests.values())} of them confirmed. {f['with_wallet']} of these people have a [public wallet](../../smart-money/fomo-wallets.csv), and {len(traded) or 'none'} of them traded."
-         + (f" Another {len(wrote)} only wrote about a coin." if wrote else ""), ""]
+         + (f" Another {len(wrote)} only wrote about coins or the market." if wrote else ""), ""]
+    if traded:
+        spent = lambda h: sum(c["buy"] + c["sell"] for c in G[h]["coins"])
+        made = {h: sum(c["made"] for c in G[h]["coins"] if c["made"] is not None) for h in traded if any(c["made"] is not None for c in G[h]["coins"])}
+        top = collections.Counter()
+        for h in traded:
+            for c in G[h]["coins"]:
+                top[c["symbol"] or c["address"][:6]] += c["buy"]
+        line = f"**In short:** together they bought and sold {usd(sum(map(spent, traded)))}; the most active was {name(traded[0])} ({usd(spent(traded[0]))})."
+        line += f" Bought most: {', '.join(f'{md(s)} ({usd(v)})' for s, v in top.most_common(3) if v >= 1)}." if any(v >= 1 for v in top.values()) else ""
+        if made:
+            best, worst = max(made, key=made.get), min(made, key=made.get)
+            line += f" Best result on what was sold: {name(best)}, {usd(made[best], True)}." + (f" Worst: {name(worst)}, {usd(made[worst], True)}." if worst != best else "")
+        L += [line, ""]
     if summary:
         L += [summary, ""]
     both = collections.defaultdict(list)
@@ -473,18 +494,18 @@ def section(work, pos):
             continue
         said = [f"“{md(c['text'][:QUOTE_LEN])}” (GMGN call on {md(c['symbol'] or '?')}, {bj(c['ts'])})" for c in g["calls"][:2]] + [post(t) for t in g["said"][:2]]
         L += ["**In their words:** " + "<br>".join(said) if said else "**Thesis:** no public reason found for these trades.", ""]
-        also = [t for t in sorted(g["wrote"], key=letters, reverse=True) if t["url"] not in {p["url"] for p in g["said"]}]
+        also = sorted((t for t in g["wrote"] + g["other"] if t["url"] not in {p["url"] for p in g["said"]}), key=weight, reverse=True)
         if also:
             L += ["**Also wrote:** " + "<br>".join(map(post, also[:2])), ""]
     if wrote:
-        L += ["### Wrote about a coin, no trade seen", "", "Their wallet is not public, or it did not trade in this window.", ""]
-        for h in sorted(wrote, key=lambda h: -max([t["ts"] for t in G[h]["wrote"]] or [0])):
+        L += ["### What other guests wrote", "", "No trade seen: their wallet is not public, or it did not trade in this window." + (" The 15 clearest posts:" if len(wrote) > 15 else ""), ""]
+        views = {h: sorted(G[h]["wrote"] + G[h]["other"], key=weight, reverse=True) for h in wrote}
+        for h in sorted(wrote, key=lambda h: (not reasons.get(h.lower()), -weight(views[h][0]) if views[h] else 0))[:15]:
             if reasons.get(h.lower()):
                 L += [f"- **{who(h)}:** {reasons[h.lower()]}"]
                 continue
-            t = max(G[h]["wrote"], key=letters)
-            more = dict.fromkeys(s for p in G[h]["wrote"] if p is not t for s in mentions(p)[1] if s not in mentions(t)[1])
-            L += [f"- **{who(h)}:** {post(t)}" + (f"<br>Also named: {', '.join(map(md, list(more)[:6]))}" if more else "")]
+            more = dict.fromkeys(s for p in views[h][2:] for s in mentions(p)[1] if not any(s in mentions(q)[1] for q in views[h][:2]))
+            L += [f"- **{who(h)}:** " + "<br>".join(map(post, views[h][:2])) + (f"<br>Also named: {', '.join(map(md, list(more)[:6]))}" if more else "")]
         L += [""]
     rank = sorted((h for h in G if G[h]["d30"] and G[h]["d30"]["bought"] + G[h]["d30"]["sold"] >= 1000), key=lambda h: -(G[h]["d30"]["closed"] if G[h]["d30"]["closed"] is not None else -1e15))
     if rank:

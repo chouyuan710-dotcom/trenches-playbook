@@ -1321,9 +1321,9 @@ Most traders lose for five reasons: they size too big, so one rug erases a week;
 
 ### E. Smart money follow list
 
-The wallets I follow for alerts are in [`smart-money/`](smart-money/): 2,127 addresses, 966 on EVM and 1,161 on Solana. Each one has my label and group (车头 lead wallets, 默认 default, Kol). Use them as discovery signals for Part II (chapter 13, "Holders, bundles and wallet clusters"), not as buy signals. Recheck a wallet's recent trades before you trust it.
+The wallets I follow for alerts are in [`smart-money/`](smart-money/): 2,254 addresses, 1,031 on EVM and 1,223 on Solana. Each one has my label and group (车头 lead wallets, 默认 default, SM tested, fomo the show's guests, not tested yet, Kol). Use them as discovery signals for Part II (chapter 13, "Holders, bundles and wallet clusters"), not as buy signals. Recheck a wallet's recent trades before you trust it.
 
-The fomo app accounts of the *in the trenches* guests are listed in [`smart-money/fomo-guests.md`](smart-money/fomo-guests.md): 73 confirmed accounts, and 21 names to check.
+The fomo app accounts of the *in the trenches* guests are listed in [`smart-money/fomo-guests.md`](smart-money/fomo-guests.md): 79 confirmed accounts, 17 names to check, and the public wallets of 65 guests.
 
 ### F. Trench diary
 

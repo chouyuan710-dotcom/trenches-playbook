@@ -7,14 +7,30 @@ WALLETS_CSV = os.path.join(REPO, "smart-money", "solana.csv")
 # chain -> follow-list file. The EVM list holds the BSC wallets (same people as the Solana list, different addresses).
 CHAIN_CSV = {"sol": WALLETS_CSV, "bsc": os.path.join(REPO, "smart-money", "evm.csv")}
 CHAIN_NAME = {"sol": "Solana", "bsc": "BSC"}
+FOMO_CSV = os.path.join(REPO, "smart-money", "fomo-wallets.csv")
+
+
+def fomo_only():
+    """Wallets that are on the follow lists only because of their "fomo" label: I did not follow them before."""
+    try:
+        with open(FOMO_CSV, encoding="utf-8") as f:
+            return {(r.get("address") or "").strip().lower() for r in csv.DictReader(f) if r.get("followed_before") == "no"}
+    except OSError:
+        return set()
 
 
 def load_wallets(chain="sol", group=None):
-    """Return {address: name} from the chain's follow list (name,address,groups); only one group if given."""
-    out = {}
+    """Return {address: name} from the chain's follow list (name,address,groups); only one group if given.
+
+    Without a group, wallets that came onto the list only with the "fomo" label are left out. They are not tested yet, so they
+    are not scanned with the rest and count in no gate and no total; fomo.py reads them for the fomo guests section.
+    """
+    out, new = {}, fomo_only() if group is None else ()
     with open(CHAIN_CSV[chain], encoding="utf8") as f:
         for r in csv.DictReader(f):
             a = (r.get("address") or "").strip()
+            if r.get("groups") == "fomo" and a.lower() in new:
+                continue
             if a and (group is None or group in (r.get("groups") or "").split(";")):
                 out[a] = (r.get("name") or "").strip()
     return out

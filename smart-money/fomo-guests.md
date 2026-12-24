@@ -1,163 +1,167 @@
 # fomo accounts of the *in the trenches* guests
 
-The show [in the trenches by fomo](https://www.youtube.com/@trenchesbyfomo) had **114 guests** up to 2026-12-24 (113 on YouTube, and the newest one live on X). This page lists their accounts on the [fomo](https://fomo.family) app. Tap a name in the fomo column to open the account.
+The show [in the trenches by fomo](https://www.youtube.com/@trenchesbyfomo) had **114 guests** up to 2026-12-24 (113 on YouTube, and the newest one live on X). This page lists their accounts on the [fomo](https://fomo.family) app and their public wallets. Tap a name in the fomo column to open the account, and SOL or EVM to open the wallet on GMGN.
 
 | | Guests |
 |---|---|
-| ✅ Account confirmed by a link | 73 |
-| 🟡 Only the name is known, not checked | 21 |
-| — No fomo account found | 20 |
+| ✅ Account confirmed | 79 |
+| 🟡 Only the name is known, not checked | 17 |
+| — No fomo account found | 18 |
+| 👛 Public wallet found | 65 |
 
-The same list as a table file: [fomo-guests.csv](fomo-guests.csv).
+The same list as a table file: [fomo-guests.csv](fomo-guests.csv). The full addresses and where each one comes from: [fomo-wallets.csv](fomo-wallets.csv).
 
-Public wallets of 45 of them: [fomo-wallets.csv](fomo-wallets.csv). From 2026-12-25 on, every [wallet report](../daily-flow/reports/README.md) shows what they traded and why.
+The wallets have the label **fomo** on [my follow list](README.md#fomo-wallets-of-the-shows-guests). It says who they are, not that they trade well. From 2026-12-25 on, every [wallet report](../daily-flow/reports/README.md) shows what they traded and why.
 
-## ✅ Confirmed · 73
+## ✅ Confirmed · 79
 
-The account link comes from the show's own notes, the guest's own X page, or fomo's blog. The CSV says which one. Newest episode first.
+The account link comes from the show's own notes, the guest's own X account, fomo's blog, or a public list of fomo traders that shows the same name. The CSV says which one. Newest episode first.
 
-| Guest | fomo account | X | Episode |
-|---|---|---|---|
-| Pumponomics | [ThePumponomics](https://fomo.family/profile/ThePumponomics) | [@ThePumponomics](https://x.com/ThePumponomics) | [Ep 117](https://x.com/i/broadcasts/2dKMznyoyMpypN) |
-| IceSlayerMan | [IceSlayerMan](https://fomo.family/profile/IceSlayerMan) | [@IceSlayerMan](https://x.com/IceSlayerMan) | [Ep 116](https://www.youtube.com/watch?v=16R-qaSWSqM) |
-| HYNSAEWOO | [HYNSAEWOO](https://fomo.family/profile/HYNSAEWOO) | [@HYNSAEWOOO](https://x.com/HYNSAEWOOO) | [Ep 115](https://www.youtube.com/watch?v=NYpfNBc1zlo) |
-| shillcapital | [shillcapital](https://fomo.family/profile/shillcapital) | [@shillcapital](https://x.com/shillcapital) | [Ep 114](https://www.youtube.com/watch?v=i9tQ2do7B3w) |
-| Kyle | [kyle](https://fomo.family/profile/kyle) | [@kyle](https://x.com/kyle) | [Ep 113](https://www.youtube.com/watch?v=U2RGkH4-Slc) |
-| ProdigyNelson (Derek) | [ProdigyNelson](https://fomo.family/profile/ProdigyNelson) | [@ProdigyNelson](https://x.com/ProdigyNelson) | [Ep 112](https://www.youtube.com/watch?v=5WonR_xZb0o) |
-| Jrus (@savemejrus) | [jrus](https://fomo.family/profile/jrus) | [@savemejrus](https://x.com/savemejrus) | [Ep 110](https://www.youtube.com/watch?v=nvnjHWujJe0) |
-| Marvolo | [Marvolo\_hl](https://fomo.family/profile/Marvolo_hl) | [@marvolo\_hl](https://x.com/marvolo_hl) | [Ep 108](https://www.youtube.com/watch?v=WmtAEO49suw) |
-| Rev | [rvttrades](https://fomo.family/profile/rvttrades) | [@rvttrades](https://x.com/rvttrades) | [Ep 107](https://www.youtube.com/watch?v=CzNw2caIIWk) |
-| Dazzle Novak | [TheDazzleNovak](https://fomo.family/profile/TheDazzleNovak) | [@TheDazzleNovak](https://x.com/TheDazzleNovak) | [2026-11-24](https://www.youtube.com/watch?v=8lTcciP8KW4) |
-| Gooseman Jones | [goosemanjones1](https://fomo.family/profile/goosemanjones1) | [@goosemanjones1](https://x.com/goosemanjones1) | [Ep 103](https://www.youtube.com/watch?v=wX254PJCZv0) |
-| Magic Mo | [MagicMo](https://fomo.family/profile/MagicMo) | [@bigmoeycuz](https://x.com/bigmoeycuz) | [Ep 104](https://www.youtube.com/watch?v=Ol6YMLCy2R0) |
-| SolSwizzle | [SolSwizzle](https://fomo.family/profile/SolSwizzle) | [@SolSwizzle](https://x.com/SolSwizzle) | [Ep 8, 101](https://www.youtube.com/watch?v=aqc4cSu3D0A) |
-| OLED | [OLedsed](https://fomo.family/profile/OLedsed) | [@OLedsed](https://x.com/OLedsed) | [Ep 99](https://www.youtube.com/watch?v=uldU3OT3JTc) |
-| Early Burry | [EarlyBurry](https://fomo.family/profile/EarlyBurry) | [@EarlyBurry](https://x.com/EarlyBurry) | [Ep 98](https://www.youtube.com/watch?v=JBPPPeVph0M) |
-| Ton (Tonko) | [tontheneko](https://fomo.family/profile/tontheneko) | [@tontheneko](https://x.com/tontheneko) | [Ep 97](https://www.youtube.com/watch?v=pGDFij_odrY) |
-| Prevaile | [prevaile](https://fomo.family/profile/prevaile) | [@prevaile0](https://x.com/prevaile0) | [Ep 96](https://www.youtube.com/watch?v=O9Fe-S4HHpY) |
-| Memati | [Memati](https://fomo.family/profile/Memati) | — | [2026-10-28](https://www.youtube.com/watch?v=-NH-pX6J_IU) |
-| Qwerty | [Quanterty](https://fomo.family/profile/Quanterty) | [@Quanterty](https://x.com/Quanterty) | [Ep 94](https://www.youtube.com/watch?v=znA1gyRHyKM) |
-| Staticc | [staticc](https://fomo.family/profile/staticc) | [@staticctrades](https://x.com/staticctrades) | [2026-10-23](https://www.youtube.com/watch?v=kmnxBJZCrL4) |
-| Stefchefg | [stefchefg](https://fomo.family/profile/stefchefg) | [@stefchefg](https://x.com/stefchefg) | [video](https://www.youtube.com/watch?v=tJfFbNk4UZo) |
-| Jaymes Rosenthal | [skigod](https://fomo.family/profile/skigod) | [@JaymesRosenthal](https://x.com/JaymesRosenthal) | [Ep 91](https://www.youtube.com/watch?v=nOy-VDWBSUE) |
-| bystevenr | [bystevenr](https://fomo.family/profile/bystevenr) | [@bystevenr](https://x.com/bystevenr) | [Ep 90](https://www.youtube.com/watch?v=D8-2BlLkGvc) |
-| Latte | [latte](https://fomo.family/profile/latte) | — | [2026-10-09](https://www.youtube.com/watch?v=ZZ0iveml9-4) |
-| Lainy | [lainylainylny](https://fomo.family/profile/lainylainylny) | [@lainylainylny](https://x.com/lainylainylny) | [Ep 87](https://www.youtube.com/watch?v=rxh7pjbzU7M) |
-| Theo (0xdetweiler) | [0xdetweiler](https://fomo.family/profile/0xdetweiler) | [@0xdetweiler](https://x.com/0xdetweiler) | [Ep 84](https://www.youtube.com/watch?v=nbgtSomPO8o) |
-| cryptoklotz | [cryptoklotz](https://fomo.family/profile/cryptoklotz) | [@cryptoklotz](https://x.com/cryptoklotz) | [2026-09-25](https://www.youtube.com/watch?v=wOBjN66n7UI) |
-| Gotrilla Gorilla | [GotrillaGorilla](https://fomo.family/profile/GotrillaGorilla) | [@GotrillaGorilla](https://x.com/GotrillaGorilla) | [Ep 82](https://www.youtube.com/watch?v=m1uavMD4xAc) |
-| Tulip King | [tulipking](https://fomo.family/profile/tulipking) | [@tulipking](https://x.com/tulipking) | [Ep 81](https://www.youtube.com/watch?v=MnC4ZYUuwP4) |
-| Orangie | [orangie](https://fomo.family/profile/orangie) | [@orangie](https://x.com/orangie) | [2026-09-22](https://www.youtube.com/watch?v=OhBXnBUsLl8) |
-| Jay (letjaybuild) | [letjaybuild](https://fomo.family/profile/letjaybuild) | [@letjaybuild](https://x.com/letjaybuild) | [2026-09-09](https://www.youtube.com/watch?v=wZYByPjyTlY) |
-| econoar (eric.eth) | [econoar](https://fomo.family/profile/econoar) | [@econoar](https://x.com/econoar) | [2026-09-04](https://www.youtube.com/watch?v=Dp3Gcwyxvj0) |
-| Rodo | [rodotfun](https://fomo.family/profile/rodotfun) | [@rodotfun](https://x.com/rodotfun) | [2026-09-04](https://www.youtube.com/watch?v=sf0N3QZsvT4) |
-| DeeZe | [DeeZe](https://fomo.family/profile/DeeZe) | [@DeeZe](https://x.com/DeeZe) | [2026-08-21](https://www.youtube.com/watch?v=8iazlN99xeY) |
-| Trader Mayne | [tradermayne](https://fomo.family/profile/tradermayne) | [@TraderMayne](https://x.com/TraderMayne) | [2026-08-13](https://www.youtube.com/watch?v=gnm1xa3lh-o) |
-| rasmr | [rasmr](https://fomo.family/r/rasmr) | [@rasmr\_eth](https://x.com/rasmr_eth) | [Ep 66](https://www.youtube.com/watch?v=uAen5NqBb5U) |
-| Logan Lim | [loganlim\_x](https://fomo.family/profile/loganlim_x) | [@Loganlim\_x](https://x.com/Loganlim_x) | [Ep 65](https://www.youtube.com/watch?v=Llr853DrYYI) |
-| boosteryting | [boosteryting](https://fomo.family/profile/boosteryting) | [@boosteryting](https://x.com/boosteryting) | [video](https://www.youtube.com/watch?v=_iJS91tbb9o) |
-| Natan Benish | [Natan\_benish](https://fomo.family/profile/Natan_benish) | [@Natan\_benish](https://x.com/Natan_benish) | [2026-08-04](https://www.youtube.com/watch?v=SuhXga9uhzE) |
-| Nico | [nicodotfun](https://fomo.family/profile/nicodotfun) | [@nicodotfun](https://x.com/nicodotfun) | [2026-07-17](https://www.youtube.com/watch?v=Q-iUC-04Wq4) |
-| Matthew Paik | [PaikCapital](https://fomo.family/profile/PaikCapital) | [@PaikCapital](https://x.com/PaikCapital) | [Ep 56](https://www.youtube.com/watch?v=SpeiIkKsl5g) |
-| 0xLeo | [0xLeo](https://fomo.family/profile/0xLeo) | — | [Ep 5, 54](https://www.youtube.com/watch?v=BvNS2wq6r5g) |
-| Average Joe's Crypto (AJC) | [AverageJoesCrypto](https://fomo.family/profile/AverageJoesCrypto) | [@AvgJoesCrypto](https://x.com/AvgJoesCrypto) | [2026-07-07](https://www.youtube.com/watch?v=fJIKVNPVm_4) |
-| Fred Wilson | [fredwilson](https://fomo.family/profile/fredwilson) | [@fredwilson](https://x.com/fredwilson) | [2026-06-26](https://www.youtube.com/watch?v=v10xzeKbJeQ) |
-| Schoen | [schoen\_xyz](https://fomo.family/profile/schoen_xyz) | [@schoen\_xyz](https://x.com/schoen_xyz) | [Ep 49](https://www.youtube.com/watch?v=r9AnPtLVerM) |
-| Pingu Charts | [pingucharts](https://fomo.family/profile/pingucharts) | [@PinguCharts](https://x.com/PinguCharts) | [Ep 23](https://www.youtube.com/watch?v=hWSeGYf82h8) |
-| Minh (MINHxDYNASTY) | [MINHxDYNASTY](https://fomo.family/profile/MINHxDYNASTY) | [@MINHxDYNASTY](https://x.com/MINHxDYNASTY) | [video](https://www.youtube.com/watch?v=WVNpkrsayMo) |
-| Easy (NotSoEasyMoney) | [NotSoEasyMoney](https://fomo.family/profile/NotSoEasyMoney) | [@NotSoEasyMoney](https://x.com/NotSoEasyMoney) | [2026-06-09](https://www.youtube.com/watch?v=3I3u6m2pVbI) |
-| Bruce (DegenToDisciple) | [DegenToDisciple](https://fomo.family/profile/DegenToDisciple) | [@DegenToDisciple](https://x.com/DegenToDisciple) | [2026-06-04](https://www.youtube.com/watch?v=ExD9T-76gDo) |
-| Colby | [colby](https://fomo.family/profile/colby) | — | [2026-06-02](https://www.youtube.com/watch?v=R-weifWP60s) |
-| Thokani | [Thokani](https://fomo.family/profile/Thokani) | [@Thokani](https://x.com/Thokani) | [Ep 9, 42](https://www.youtube.com/watch?v=-rSLrNH8nCY) |
-| surveillor | [surveillor](https://fomo.family/profile/surveillor) | [@surveillor](https://x.com/surveillor) | [Ep 41](https://www.youtube.com/watch?v=OuEMMJNi1a0) |
-| Asta | [astaso1](https://fomo.family/profile/astaso1) | [@astaso1](https://x.com/astaso1) | [Ep 40](https://www.youtube.com/watch?v=DM_Nyvkdn7U) |
-| Insentos | [insentos](https://fomo.family/profile/insentos) | [@insentos](https://x.com/insentos) | [Ep 39](https://www.youtube.com/watch?v=rDYMOu_6jcs) |
-| Art of Conviction | [ArtofConviction](https://fomo.family/profile/ArtofConviction) | [@ArtofConviction](https://x.com/ArtofConviction) | [2026-05-22](https://www.youtube.com/watch?v=yxC2XGG8jvA) |
-| Keraunos | [Keraunos](https://fomo.family/profile/Keraunos) | — | [2026-05-20](https://www.youtube.com/watch?v=0G3TESvFoZo) |
-| doc | [doc](https://fomo.family/profile/doc) | — | [2026-05-14](https://www.youtube.com/watch?v=iU8bPZ7Ta0w) |
-| evening | [evening](https://fomo.family/profile/evening) | — | [Ep 35](https://www.youtube.com/watch?v=AU8t3XWm_24) |
-| fibonacki (fibs) | [fibonacki](https://fomo.family/profile/fibonacki) | [@fibonacki](https://x.com/fibonacki) | [2026-05-01](https://www.youtube.com/watch?v=ap-fcJq1vAo) |
-| andy8052 | [andy8052](https://fomo.family/profile/andy8052) | [@andy8052](https://x.com/andy8052) | [2026-04-28](https://www.youtube.com/watch?v=uBObQ0Kg5l4) |
-| vinnysos | [vinnysos](https://fomo.family/profile/vinnysos) | [@vinnysos](https://x.com/vinnysos) | [2026-04-22](https://www.youtube.com/watch?v=chLirp79SKM) |
-| Risk Anonymous | [riskanonymous](https://fomo.family/profile/riskanonymous) | [@riskanonymous](https://x.com/riskanonymous) | [2026-03-31](https://www.youtube.com/watch?v=FlKmPJOZU_0) |
-| DNS\_ERR | [DNS\_ERR](https://fomo.family/profile/DNS_ERR) | [@DNS\_ERR](https://x.com/DNS_ERR) | [2026-03-27](https://www.youtube.com/watch?v=-c-Xan8Nsfk) |
-| wpfomo | [wpfomo](https://fomo.family/profile/wpfomo) | — | [Ep 25](https://www.youtube.com/watch?v=JYIG9YnzA_A) |
-| Mio | [mi0\_sol](https://fomo.family/profile/mi0_sol) | [@mi0\_sol](https://x.com/mi0_sol) | [Ep 19](https://www.youtube.com/watch?v=SG6HAMksovo) |
-| Robert Chang | [chang\_defi](https://fomo.family/profile/chang_defi) | [@chang\_defi](https://x.com/chang_defi) | [Ep 15](https://www.youtube.com/watch?v=vNns13hYvLM) |
-| Foobius | [foobiusV](https://fomo.family/profile/foobiusV) | [@foobiusV](https://x.com/foobiusV) | [2026-01-27](https://www.youtube.com/watch?v=CSzlIpo8hbw) |
-| Leo (llonchain) | [llonchain](https://fomo.family/profile/llonchain) | [@llonchain](https://x.com/llonchain) | [Ep 13](https://www.youtube.com/watch?v=0RWkf0SlI8Y) |
-| Golden | [0xGolden](https://fomo.family/profile/0xGolden) | — | [2026-01-26](https://www.youtube.com/watch?v=6kIa9nGPvOY) |
-| coyote | [4pfcoyote](https://fomo.family/profile/4pfcoyote) | [@4pfcoyote](https://x.com/4pfcoyote) | [Ep 11](https://www.youtube.com/watch?v=o-Vdn_qUchU) |
-| BrazilZZ | [xbrazilzz](https://fomo.family/profile/xbrazilzz) | [@xbrazilzz](https://x.com/xbrazilzz) | [Ep 10](https://www.youtube.com/watch?v=qd5T7loriYY) |
-| Spyzer | [spyzer](https://fomo.family/profile/spyzer) | [@spyzer](https://x.com/spyzer) | [Ep 7](https://www.youtube.com/watch?v=MZVPulC1Zhs) |
-| Halibut | [HalibutCrypto](https://fomo.family/profile/HalibutCrypto) | [@HalibutCrypto](https://x.com/HalibutCrypto) | [Ep 6](https://www.youtube.com/watch?v=tqX9LbW70Cc) |
+| Guest | fomo account | X | Wallets | Episode |
+|---|---|---|---|---|
+| Pumponomics | [ThePumponomics](https://fomo.family/profile/ThePumponomics) | [@ThePumponomics](https://x.com/ThePumponomics) | [EVM](https://gmgn.ai/bsc/address/0xe1fc4bb91ff351818131d109099416fc435d41ae) | [Ep 117](https://x.com/i/broadcasts/2dKMznyoyMpypN) |
+| IceSlayerMan | [IceSlayerMan](https://fomo.family/profile/IceSlayerMan) | [@IceSlayerMan](https://x.com/IceSlayerMan) | — | [Ep 116](https://www.youtube.com/watch?v=16R-qaSWSqM) |
+| HYNSAEWOO | [HYNSAEWOOO](https://fomo.family/profile/HYNSAEWOOO) | [@HYNSAEWOOO](https://x.com/HYNSAEWOOO) | — | [Ep 115](https://www.youtube.com/watch?v=NYpfNBc1zlo) |
+| shillcapital | [shillcapital](https://fomo.family/profile/shillcapital) | [@shillcapital](https://x.com/shillcapital) | [SOL](https://gmgn.ai/sol/address/8MrpW1p1qwszV5KnAAdGdcXZvH9yibXz5jEGREdPiVyT) | [Ep 114](https://www.youtube.com/watch?v=i9tQ2do7B3w) |
+| Kyle | [kyle](https://fomo.family/profile/kyle) | [@kyle](https://x.com/kyle) | [SOL](https://gmgn.ai/sol/address/EJ1izM56eBS5baVLk7Q4iaQvsgCPa3W5bZgc44wwHz8U) · [EVM](https://gmgn.ai/robinhood/address/0x39b337121494b10cffe3e581ab3281b2d62c5b08) | [Ep 113](https://www.youtube.com/watch?v=U2RGkH4-Slc) |
+| ProdigyNelson (Derek) | [ProdigyNelson](https://fomo.family/profile/ProdigyNelson) | [@ProdigyNelson](https://x.com/ProdigyNelson) | — | [Ep 112](https://www.youtube.com/watch?v=5WonR_xZb0o) |
+| Jrus (@savemejrus) | [jrus](https://fomo.family/profile/jrus) | [@savemejrus](https://x.com/savemejrus) | [SOL 1](https://gmgn.ai/sol/address/FugGcc6e9bzLv7zuhMV8iPVfnB8jaN3f1XYgTmDy73rq) · [SOL 2](https://gmgn.ai/sol/address/951wq3qDowjKHaycrNaiRB5WpovYVKXnqhnrcKPh46zt) | [Ep 110](https://www.youtube.com/watch?v=nvnjHWujJe0) |
+| Marvolo | [Marvolo\_hl](https://fomo.family/profile/Marvolo_hl) | [@marvolo\_hl](https://x.com/marvolo_hl) | — | [Ep 108](https://www.youtube.com/watch?v=WmtAEO49suw) |
+| Rev | [rvttrades](https://fomo.family/profile/rvttrades) | [@rvttrades](https://x.com/rvttrades) | [EVM](https://gmgn.ai/eth/address/0x7a023823a1ae02864162d43fed6a4117b244bf51) | [Ep 107](https://www.youtube.com/watch?v=CzNw2caIIWk) |
+| Dazzle Novak | [TheDazzleNovak](https://fomo.family/profile/TheDazzleNovak) | [@TheDazzleNovak](https://x.com/TheDazzleNovak) | [SOL](https://gmgn.ai/sol/address/HspgvMUZf9AtZz6EiqL5wjFPaEDSDegGtqFqXE6MDNxm) · [EVM](https://gmgn.ai/robinhood/address/0x33e2230066c8665c525b1b5a25f857e243086ac2) | [2026-11-24](https://www.youtube.com/watch?v=8lTcciP8KW4) |
+| Gooseman Jones | [goosemanjones1](https://fomo.family/profile/goosemanjones1) | [@goosemanjones1](https://x.com/goosemanjones1) | [EVM](https://gmgn.ai/robinhood/address/0x59bd60d56bc7deb82d5fb35742638d92c07894b1) | [Ep 103](https://www.youtube.com/watch?v=wX254PJCZv0) |
+| Magic Mo | [MagicMo](https://fomo.family/profile/MagicMo) | [@bigmoeycuz](https://x.com/bigmoeycuz) | — | [Ep 104](https://www.youtube.com/watch?v=Ol6YMLCy2R0) |
+| SolSwizzle | [SolSwizzle](https://fomo.family/profile/SolSwizzle) | [@SolSwizzle](https://x.com/SolSwizzle) | [SOL](https://gmgn.ai/sol/address/CpKuhcFHogvrq7Fx3enu57xTRkh1WyzER1TVVBimC5mo) · [EVM](https://gmgn.ai/robinhood/address/0x44fbe0006661d6d17188f1f6d42b32b5577179f7) | [Ep 8, 101](https://www.youtube.com/watch?v=aqc4cSu3D0A) |
+| OLED | [OLedsed](https://fomo.family/profile/OLedsed) | [@OLedsed](https://x.com/OLedsed) | [SOL](https://gmgn.ai/sol/address/7ZLpeJUnNEgjUMaVyaZWLZsToV94D8zstuQ1pkiotSTU) | [Ep 99](https://www.youtube.com/watch?v=uldU3OT3JTc) |
+| Early Burry | [EarlyBurry](https://fomo.family/profile/EarlyBurry) | [@EarlyBurry](https://x.com/EarlyBurry) | — | [Ep 98](https://www.youtube.com/watch?v=JBPPPeVph0M) |
+| Ton (Tonko) | [tontheneko](https://fomo.family/profile/tontheneko) | [@tontheneko](https://x.com/tontheneko) | — | [Ep 97](https://www.youtube.com/watch?v=pGDFij_odrY) |
+| Prevaile | [prevaile](https://fomo.family/profile/prevaile) | [@prevaile0](https://x.com/prevaile0) | — | [Ep 96](https://www.youtube.com/watch?v=O9Fe-S4HHpY) |
+| Memati | [Memati](https://fomo.family/profile/Memati) | — | — | [2026-10-28](https://www.youtube.com/watch?v=-NH-pX6J_IU) |
+| Qwerty | [Quanterty](https://fomo.family/profile/Quanterty) | [@Quanterty](https://x.com/Quanterty) | [SOL 1](https://gmgn.ai/sol/address/8f39XhhZoRD8sYb6K5K9N7iSHXkL7BDmFFQNDF3TtsEr) · [SOL 2](https://gmgn.ai/sol/address/2FeZRZMcF6VXfRiSEtnoWVN9MQkaW3rF3rVQAdxHGnxE) · [EVM](https://gmgn.ai/bsc/address/0x0121525f755c9e7bbc525bba6672716ab46ced57) | [Ep 94](https://www.youtube.com/watch?v=znA1gyRHyKM) |
+| Staticc | [staticc](https://fomo.family/profile/staticc) | [@staticctrades](https://x.com/staticctrades) | [SOL](https://gmgn.ai/sol/address/9pgKiUsNHXMe5p4DoGwzT9i6of7XympnNJ5TgbrZVqk6) · [EVM 1](https://gmgn.ai/bsc/address/0xfc6e04d0a8748b194bcad8686f8786bec0e641e4) · [EVM 2](https://gmgn.ai/bsc/address/0x13507e924279957b3d4ba9f59bd7f0d0e47a6455) | [2026-10-23](https://www.youtube.com/watch?v=kmnxBJZCrL4) |
+| Stefchefg | [stefchefg](https://fomo.family/profile/stefchefg) | [@stefchefg](https://x.com/stefchefg) | — | [video](https://www.youtube.com/watch?v=tJfFbNk4UZo) |
+| Jaymes Rosenthal | [skigod](https://fomo.family/profile/skigod) | [@JaymesRosenthal](https://x.com/JaymesRosenthal) | [EVM](https://gmgn.ai/bsc/address/0xe800c15fef62f4decc41334f57998b449af6c8cb) | [Ep 91](https://www.youtube.com/watch?v=nOy-VDWBSUE) |
+| bystevenr | [bystevenr](https://fomo.family/profile/bystevenr) | [@bystevenr](https://x.com/bystevenr) | — | [Ep 90](https://www.youtube.com/watch?v=D8-2BlLkGvc) |
+| Latte | [latte](https://fomo.family/profile/latte) | — | — | [2026-10-09](https://www.youtube.com/watch?v=ZZ0iveml9-4) |
+| Lainy | [lainylainylny](https://fomo.family/profile/lainylainylny) | [@lainylainylny](https://x.com/lainylainylny) | — | [Ep 87](https://www.youtube.com/watch?v=rxh7pjbzU7M) |
+| Theo (0xdetweiler) | [0xdetweiler](https://fomo.family/profile/0xdetweiler) | [@0xdetweiler](https://x.com/0xdetweiler) | [SOL 1](https://gmgn.ai/sol/address/EC2f5DnHzuNRit1ExqghSifDbp1wgrzktsRRZCtU92MJ) · [SOL 2](https://gmgn.ai/sol/address/Gw4eZYJNpf7eqMk97tWx5XjnBQ9QzegLxwnsQPTfTAEU) · [EVM 1](https://gmgn.ai/base/address/0x838a336d19ae121a0ca754ebbdd57282de656dfa) · [EVM 2](https://gmgn.ai/bsc/address/0x2418166f42147c2014616a5031ed218a2496d3cb) | [Ep 84](https://www.youtube.com/watch?v=nbgtSomPO8o) |
+| cryptoklotz | [cryptoklotz](https://fomo.family/profile/cryptoklotz) | [@cryptoklotz](https://x.com/cryptoklotz) | — | [2026-09-25](https://www.youtube.com/watch?v=wOBjN66n7UI) |
+| Gotrilla Gorilla | [GotrillaGorilla](https://fomo.family/profile/GotrillaGorilla) | [@GotrillaGorilla](https://x.com/GotrillaGorilla) | [EVM](https://gmgn.ai/eth/address/0x9f7d3e1734afc507a4b240c00693006203a5f8e8) | [Ep 82](https://www.youtube.com/watch?v=m1uavMD4xAc) |
+| Tulip King | [tulipking](https://fomo.family/profile/tulipking) | [@tulipking](https://x.com/tulipking) | [SOL](https://gmgn.ai/sol/address/H3kyntFtWV7PPJt26ofouzSZyZv1HDGJHqnAemysjfmJ) | [Ep 81](https://www.youtube.com/watch?v=MnC4ZYUuwP4) |
+| Orangie | [orangie](https://fomo.family/profile/orangie) | [@orangie](https://x.com/orangie) | [SOL 1](https://gmgn.ai/sol/address/83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM) · [SOL 2](https://gmgn.ai/sol/address/DuQabFqdC9eeBULVa7TTdZYxe8vK8ct5DZr4Xcf7docy) · [SOL 3](https://gmgn.ai/sol/address/2dhubYdon8LVAjGN3NDJHzKgKdCLQ8CAru7UweGG74Zs) · [SOL 4](https://gmgn.ai/sol/address/EUuH8qkjRjtN388qJH9ybkB5wLqZRvWdXjUFEvWyriHM) · [SOL 5](https://gmgn.ai/sol/address/F1daPktJRmSeRjXrc9GVPWmxuX2feTtkRdxDPctqsGAY) · [EVM 1](https://gmgn.ai/robinhood/address/0x0eb6f8e5c8bc7d5c920d485b7b3d52e56cdef21f) · [EVM 2](https://gmgn.ai/eth/address/0xb3fd97526020fbf5560857b7dca5dd2f1652422f) · [EVM 3](https://gmgn.ai/robinhood/address/0x6a34590511e8d3027e48ab84f5ec2999997a7652) · [EVM 4](https://gmgn.ai/bsc/address/0x0fd94b02867a7311c87c5b995793e9a3dca5c565) · [EVM 5](https://gmgn.ai/eth/address/0xfbd827434b748bdb76119f069f004fc437cc9d40) | [2026-09-22](https://www.youtube.com/watch?v=OhBXnBUsLl8) |
+| Jay (letjaybuild) | [letjaybuild](https://fomo.family/profile/letjaybuild) | [@letjaybuild](https://x.com/letjaybuild) | [SOL](https://gmgn.ai/sol/address/bxh6vaUNWwvAmWJuPRgpco7EhzNwocqgWsYe5V2msUi) | [2026-09-09](https://www.youtube.com/watch?v=wZYByPjyTlY) |
+| econoar (eric.eth) | [econoar](https://fomo.family/profile/econoar) | [@econoar](https://x.com/econoar) | [SOL](https://gmgn.ai/sol/address/7sQJttJLutWjHkxbusTgE4GpSj5z4fegouv2USHDFN2H) · [EVM 1](https://gmgn.ai/robinhood/address/0x1605b59dfe3c1742c815d604aab6a2faa3a5c91f) · [EVM 2](https://gmgn.ai/eth/address/0x47b78acc6d29428f128eb04b467d316e548e4b89) | [2026-09-04](https://www.youtube.com/watch?v=Dp3Gcwyxvj0) |
+| Rodo | [rodotfun](https://fomo.family/profile/rodotfun) | [@rodotfun](https://x.com/rodotfun) | [SOL](https://gmgn.ai/sol/address/AxtZoNYhAxvpv416hW7yzpTdcJeY45t8JyGUYMJXL9G) · [EVM](https://gmgn.ai/base/address/0x609d52370d132d178a9c06c0b5028d35b653e858) | [2026-09-04](https://www.youtube.com/watch?v=sf0N3QZsvT4) |
+| DeeZe | [DeeZe](https://fomo.family/profile/DeeZe) | [@DeeZe](https://x.com/DeeZe) | [EVM 1](https://gmgn.ai/eth/address/0xf5d4a3b9fb77d1d5600a10e0e1c4efd12f9be751) · [EVM 2](https://gmgn.ai/eth/address/0xc46db2d89327d4c41eb81c43ed5e3dff111f9a8f) | [2026-08-21](https://www.youtube.com/watch?v=8iazlN99xeY) |
+| Trader Mayne | [tradermayne](https://fomo.family/profile/tradermayne) | [@TraderMayne](https://x.com/TraderMayne) | [EVM](https://gmgn.ai/eth/address/0xef18ae6977a92ad726868f22f555c7ee57f90cb9) | [2026-08-13](https://www.youtube.com/watch?v=gnm1xa3lh-o) |
+| rasmr | [rasmr](https://fomo.family/r/rasmr) | [@rasmr\_eth](https://x.com/rasmr_eth) | [SOL 1](https://gmgn.ai/sol/address/9CNyLECt2j8tnDhqxtjYk5HUhZ2b8Nwnyb7sfYN7vND2) · [SOL 2](https://gmgn.ai/sol/address/DtjZR9SdxUKbMyu4qeUVgjMJyGDhYg76BttXxfhf3z59) · [SOL 3](https://gmgn.ai/sol/address/5FB4yzbAAR1v2atXHVRHBA6YZVwB3vrAiqU1DqHLqCrQ) · [EVM](https://gmgn.ai/bsc/address/0x2fbd041a069bb3d7099d55179169091cfeec4221) | [Ep 66](https://www.youtube.com/watch?v=uAen5NqBb5U) |
+| Logan Lim | [loganlim\_x](https://fomo.family/profile/loganlim_x) | [@Loganlim\_x](https://x.com/Loganlim_x) | [EVM](https://gmgn.ai/bsc/address/0x8224c04a8f66557df682fd0581eb3724bd2bee07) | [Ep 65](https://www.youtube.com/watch?v=Llr853DrYYI) |
+| boosteryting | [boosteryting](https://fomo.family/profile/boosteryting) | [@boosteryting](https://x.com/boosteryting) | [SOL](https://gmgn.ai/sol/address/EVqxB3F6iUBeWsTpBFQqWwxpqUS8s4NrzgxBvQ2VRbTq) · [EVM](https://gmgn.ai/bsc/address/0x5b30d0e72d624e0717d038a1982c88062c97de9a) | [video](https://www.youtube.com/watch?v=_iJS91tbb9o) |
+| Crissy (sadcrissy) | [sadcrissy](https://fomo.family/profile/sadcrissy) | [@sadcrissy](https://x.com/sadcrissy) | [SOL 1](https://gmgn.ai/sol/address/7FJDJ1HaQfL3GAcMCzoBrJ9Accnf5GUYYwfEPCBCDcVK) · [SOL 2](https://gmgn.ai/sol/address/2GtmuqG31LuuWQmKzeK72YjH5iALPkJycuQaEQGsFzLw) · [EVM](https://gmgn.ai/base/address/0xfec1002223824973bcd7907d133b4c027beb40c0) | [video](https://www.youtube.com/watch?v=bQdgoQIN6n8) |
+| Natan Benish | [Natan\_benish](https://fomo.family/profile/Natan_benish) | [@Natan\_benish](https://x.com/Natan_benish) | [SOL](https://gmgn.ai/sol/address/DCeH3aCsstGUSxQqS72VBZwTydoor1nQ6dWaxrgGQk39) · [EVM](https://gmgn.ai/base/address/0x1890e719822bc704c4f117aa4109401c2bab6f79) | [2026-08-04](https://www.youtube.com/watch?v=SuhXga9uhzE) |
+| MEADGod (Ozzy) | [MEADGod](https://fomo.family/profile/MEADGod) | [@MEADGod](https://x.com/MEADGod) | [EVM](https://gmgn.ai/robinhood/address/0xf89f3858bc7bac05a83ec284e3e9acdb58bf892a) | [2026-07-29](https://www.youtube.com/watch?v=7OEo_pbttMA) |
+| Nico | [nicodotfun](https://fomo.family/profile/nicodotfun) | [@nicodotfun](https://x.com/nicodotfun) | — | [2026-07-17](https://www.youtube.com/watch?v=Q-iUC-04Wq4) |
+| Matthew Paik | [PaikCapital](https://fomo.family/profile/PaikCapital) | [@PaikCapital](https://x.com/PaikCapital) | [EVM 1](https://gmgn.ai/bsc/address/0xd5268aa859a0bd133df643e101e72ba8f60847d1) · [EVM 2](https://gmgn.ai/eth/address/0x70a122baf643f9e729de48c7589610e745238560) | [Ep 56](https://www.youtube.com/watch?v=SpeiIkKsl5g) |
+| 0xLeo | [0xLeo](https://fomo.family/profile/0xLeo) | — | [SOL](https://gmgn.ai/sol/address/3qBVJLMAWXCbW3nhz99T99in82zZeUHkbDeSDJThbN4Z) · [EVM](https://gmgn.ai/base/address/0xeb0f432beecf10dcc828fc1e36a3386caf634637) | [Ep 5, 54](https://www.youtube.com/watch?v=BvNS2wq6r5g) |
+| Average Joe's Crypto (AJC) | [AvgJoesCrypto](https://fomo.family/profile/AvgJoesCrypto) | [@AvgJoesCrypto](https://x.com/AvgJoesCrypto) | [SOL](https://gmgn.ai/sol/address/H2QSGECp13sFLJgdTsDtayX3dk18Dm6sQMSQKcew7Xzk) · [EVM](https://gmgn.ai/robinhood/address/0x06de9c48b1e639ed5c13ec8fbd4080a38e39f2d1) | [2026-07-07](https://www.youtube.com/watch?v=fJIKVNPVm_4) |
+| Fred Wilson | [fredwilson](https://fomo.family/profile/fredwilson) | [@fredwilson](https://x.com/fredwilson) | [SOL](https://gmgn.ai/sol/address/GPWwkKeh6K331mfuabXneTvYbnFcpsAy492zsVndSn2r) | [2026-06-26](https://www.youtube.com/watch?v=v10xzeKbJeQ) |
+| Schoen | [schoen\_xyz](https://fomo.family/profile/schoen_xyz) | [@schoen\_xyz](https://x.com/schoen_xyz) | [SOL](https://gmgn.ai/sol/address/FQGTpBW7SfUaadZX5cWZ2yc453nf5DA3dHDuZorjQRnM) · [EVM](https://gmgn.ai/bsc/address/0xd8258349325f5e46f35fd36f071f9578e73130bf) | [Ep 49](https://www.youtube.com/watch?v=r9AnPtLVerM) |
+| Pingu Charts | [pingucharts](https://fomo.family/profile/pingucharts) | [@PinguCharts](https://x.com/PinguCharts) | [EVM](https://gmgn.ai/robinhood/address/0x281d6b1de357372bcba4f190748a6cedc655f0fd) | [Ep 23](https://www.youtube.com/watch?v=hWSeGYf82h8) |
+| Minh (MINHxDYNASTY) | [MINHxDYNASTY](https://fomo.family/profile/MINHxDYNASTY) | [@MINHxDYNASTY](https://x.com/MINHxDYNASTY) | [SOL](https://gmgn.ai/sol/address/F1L9Hf4mXohaHuUr3idW4AMjSNrwB8MkPcJhQTCVjB34) · [EVM 1](https://gmgn.ai/robinhood/address/0xa984149da86ad9cc8d67a47e3d7b57adb1415502) · [EVM 2](https://gmgn.ai/bsc/address/0x363b85dfabc4837cf696e2d0b1c3606c8408fd53) | [video](https://www.youtube.com/watch?v=WVNpkrsayMo) |
+| Easy (NotSoEasyMoney) | [NotSoEasyMoney](https://fomo.family/profile/NotSoEasyMoney) | [@NotSoEasyMoney](https://x.com/NotSoEasyMoney) | [SOL](https://gmgn.ai/sol/address/AcwAvSD235D2uvweNkVM5XovgTJw2eFjvdTYaF83UM6E) | [2026-06-09](https://www.youtube.com/watch?v=3I3u6m2pVbI) |
+| Bruce (DegenToDisciple) | [DegenToDisciple](https://fomo.family/profile/DegenToDisciple) | [@DegenToDisciple](https://x.com/DegenToDisciple) | [SOL](https://gmgn.ai/sol/address/6Buy9uMErVDFZfMq7mGDfnY88wxt4FETcCx8g4xD6Gox) · [EVM](https://gmgn.ai/bsc/address/0xf783e4713f4f9663d1ef102fc38314f119a33bf7) | [2026-06-04](https://www.youtube.com/watch?v=ExD9T-76gDo) |
+| Colby | [colby](https://fomo.family/profile/colby) | — | [EVM](https://gmgn.ai/base/address/0x8347ca89c40b139e8e9b38d82d7b799a3db68605) | [2026-06-02](https://www.youtube.com/watch?v=R-weifWP60s) |
+| Thokani | [Thokani](https://fomo.family/profile/Thokani) | [@Thokani](https://x.com/Thokani) | [SOL 1](https://gmgn.ai/sol/address/CDL22EuTKoWeXpiStMWu9pLqLNSn5NkMG3nKoz1YRVUf) · [SOL 2](https://gmgn.ai/sol/address/6QoPL5L1xVN4uESorchjLcW6wMGeLcaKUKVHrUwF8udM) · [SOL 3](https://gmgn.ai/sol/address/CqKkAfaWHuMnszqBLcpN64VoifsEYQFFjjhj2PHnaG7d) · [EVM 1](https://gmgn.ai/base/address/0xe6a5f7f6de90d5693fac766fca4d0d3214f95083) · [EVM 2](https://gmgn.ai/robinhood/address/0x3dcc7c30cc73aa175e14c83cb70ef66186eac327) · [EVM 3](https://gmgn.ai/bsc/address/0x555c403d529fc25cc3e80281a364049a7a2249f2) | [Ep 9, 42](https://www.youtube.com/watch?v=-rSLrNH8nCY) |
+| surveillor | [surveillor](https://fomo.family/profile/surveillor) | [@surveillor](https://x.com/surveillor) | [SOL](https://gmgn.ai/sol/address/87LAffDgoMt6z48jk4ziPj1TSzULxcrannvuP18Y89mo) · [EVM 1](https://gmgn.ai/base/address/0x0cf1333e3bfaee903b9bef17fee5552d7a166539) · [EVM 2](https://gmgn.ai/bsc/address/0x7f623c7e7beff2397f1d2130b2ee4ff70f11c9aa) | [Ep 41](https://www.youtube.com/watch?v=OuEMMJNi1a0) |
+| Asta | [astaso1](https://fomo.family/profile/astaso1) | [@astaso1](https://x.com/astaso1) | [SOL 1](https://gmgn.ai/sol/address/AstaWuJuQiAS3AfqmM3xZxrJhkkZNXtW4VyaGQfqV6JL) · [SOL 2](https://gmgn.ai/sol/address/3FyBTtWvhzG5p1HuTDYUEFGu7eNCZAHvvRPweXWcZsiw) · [EVM 1](https://gmgn.ai/base/address/0x0895ce73ebbec6acdae7095854019ea3f2f83cb7) · [EVM 2](https://gmgn.ai/bsc/address/0xd66acda6255833ab877f1148368b81b7722ea440) | [Ep 40](https://www.youtube.com/watch?v=DM_Nyvkdn7U) |
+| Insentos | [insentos](https://fomo.family/profile/insentos) | [@insentos](https://x.com/insentos) | [SOL](https://gmgn.ai/sol/address/7SDs3PjT2mswKQ7Zo4FTucn9gJdtuW4jaacPA65BseHS) · [EVM](https://gmgn.ai/robinhood/address/0x93c006f2051cb72168cf8c27cafe0fb2d71682c8) | [Ep 39](https://www.youtube.com/watch?v=rDYMOu_6jcs) |
+| Art of Conviction | [ArtofConviction](https://fomo.family/profile/ArtofConviction) | [@ArtofConviction](https://x.com/ArtofConviction) | [SOL](https://gmgn.ai/sol/address/CxNbb41BpnvDKLWkDs3aiSZT7Q2wCpCC3eYHV62Ko8Up) · [EVM 1](https://gmgn.ai/robinhood/address/0xa3574fe7d01b9053387f940664751b66e27b833b) · [EVM 2](https://gmgn.ai/eth/address/0x863fd3c81606c3f89fba6c026d9171f3d0e12913) · [EVM 3](https://gmgn.ai/bsc/address/0x11d4743e1eef7d415b336a2d4001c1fce5b2ae0a) | [2026-05-22](https://www.youtube.com/watch?v=yxC2XGG8jvA) |
+| Keraunos | [Keraunos](https://fomo.family/profile/Keraunos) | — | — | [2026-05-20](https://www.youtube.com/watch?v=0G3TESvFoZo) |
+| doc | [doc](https://fomo.family/profile/doc) | — | — | [2026-05-14](https://www.youtube.com/watch?v=iU8bPZ7Ta0w) |
+| evening | [evening](https://fomo.family/profile/evening) | — | — | [Ep 35](https://www.youtube.com/watch?v=AU8t3XWm_24) |
+| fibonacki (fibs) | [fibonacki](https://fomo.family/profile/fibonacki) | [@fibonacki](https://x.com/fibonacki) | [SOL 1](https://gmgn.ai/sol/address/BXAWg4JbaeyvAHpiyYQ3Xr3bUh6FsyDHwwSkB5dmyGF) · [SOL 2](https://gmgn.ai/sol/address/7FmGJi94NvAhpzYDBi77otbbS9MHU7QwL33jKoJcvSEZ) · [EVM 1](https://gmgn.ai/eth/address/0xccb40dab31b1e8188e6bc93470b130b20caf03cb) · [EVM 2](https://gmgn.ai/bsc/address/0x756b390f25146c44b09bba3789e1393898189d28) · [EVM 3](https://gmgn.ai/bsc/address/0xaea497cee65bb1bd9fc0f6eedc024eb25f956479) | [2026-05-01](https://www.youtube.com/watch?v=ap-fcJq1vAo) |
+| andy8052 | [andy8052](https://fomo.family/profile/andy8052) | [@andy8052](https://x.com/andy8052) | [SOL](https://gmgn.ai/sol/address/6BHD5nmPP9i4ycTqdAVXZLg79dddwPfPu9JaH7mNv4DC) · [EVM 1](https://gmgn.ai/robinhood/address/0x3b6b2a0cc5be24f04e9239e3340e2019c2b5af88) · [EVM 2](https://gmgn.ai/eth/address/0x90e5aa59a9df2add394df81521dbbed5f3c4a1a3) | [2026-04-28](https://www.youtube.com/watch?v=uBObQ0Kg5l4) |
+| 0xuberM | [0xuberM](https://fomo.family/profile/0xuberM) | [@0xuberM](https://x.com/0xuberM) | [SOL](https://gmgn.ai/sol/address/C3fSePYEQgwiZ85ZPxy4hccjM4tX8bJDW4ADS6u3GQen) · [EVM 1](https://gmgn.ai/base/address/0xcf6cdf01acb524d8e53d1d13b1a89fcadbd7034c) · [EVM 2](https://gmgn.ai/bsc/address/0x2f46ee31ccb15aeecc9e27f56fcd0310d125f6d3) | [video](https://www.youtube.com/watch?v=qnt0eCSr-ps) |
+| vinnysos | [vinnysos](https://fomo.family/profile/vinnysos) | [@vinnysos](https://x.com/vinnysos) | — | [2026-04-22](https://www.youtube.com/watch?v=chLirp79SKM) |
+| Risk Anonymous | [riskanonymous](https://fomo.family/profile/riskanonymous) | [@riskanonymous](https://x.com/riskanonymous) | [SOL 1](https://gmgn.ai/sol/address/82ujqiohYqrdXDt5xqhaaSHkTJzE2FKko3U7aUxHZsoZ) · [SOL 2](https://gmgn.ai/sol/address/9g7T6sZXSviLei3QsNiqSUc99RJ6nCp6WMtG4x7wj2jV) · [SOL 3](https://gmgn.ai/sol/address/E9TB8WCE19dSyKY9keVhtyPfXgEqXYxXwUxTqnSeaTuJ) · [SOL 4](https://gmgn.ai/sol/address/J6YEZsmTdpKSnUoctCEfABuV1CdR27tmNwtSdT8oa4Lz) · [EVM](https://gmgn.ai/bsc/address/0x4b6f095b06e58f7f763c9356d96cbaca87d837bd) | [2026-03-31](https://www.youtube.com/watch?v=FlKmPJOZU_0) |
+| DNS\_ERR | [DNS\_ERR](https://fomo.family/profile/DNS_ERR) | [@DNS\_ERR](https://x.com/DNS_ERR) | [SOL](https://gmgn.ai/sol/address/8Vn5DGa7JdnLqKSCTobNFkvgunPEWFG9gzx8ZGLjA4VZ) · [EVM 1](https://gmgn.ai/bsc/address/0xbe1eaa605d3694639988dd4fcd7cee7ab8b1d74d) · [EVM 2](https://gmgn.ai/eth/address/0x55d07a9f073c27d18414f6ea531c0de48be2891d) | [2026-03-27](https://www.youtube.com/watch?v=-c-Xan8Nsfk) |
+| wpfomo | [wpfomo](https://fomo.family/profile/wpfomo) | — | — | [Ep 25](https://www.youtube.com/watch?v=JYIG9YnzA_A) |
+| Mio | [mi0\_sol](https://fomo.family/profile/mi0_sol) | [@mi0\_sol](https://x.com/mi0_sol) | — | [Ep 19](https://www.youtube.com/watch?v=SG6HAMksovo) |
+| logjam | [\_logjam](https://fomo.family/profile/_logjam) | [@\_logjam](https://x.com/_logjam) | [SOL 1](https://gmgn.ai/sol/address/5fkAwNVpT8A1UHEnY62VEFpqgagdoP8FYrv5ideiQp5c) · [SOL 2](https://gmgn.ai/sol/address/EdXWB2r64tNqogr1QnXeYVTpCnKSXowpbrvEXUxteLyX) · [SOL 3](https://gmgn.ai/sol/address/ExxadAeGwmrfS3NnHxEqWX3qmVTFNXhk7DmSScUpp1t3) · [EVM 1](https://gmgn.ai/base/address/0xdfa705fa2db5044e672d597e5eddcc11a9f2815c) · [EVM 2](https://gmgn.ai/bsc/address/0xbf7741d22ddc76c6bd162aa77e564c544c32cfe9) | [Ep 18](https://www.youtube.com/watch?v=mea49BQg-N0) |
+| Wood (notanicecat69) | [notanicecat69](https://fomo.family/profile/notanicecat69) | [@notanicecat69](https://x.com/notanicecat69) | [SOL](https://gmgn.ai/sol/address/7iPPqPyrqcmfenRs4xZ72ab4pyuUofXB5YaQB83WJmT9) · [EVM](https://gmgn.ai/robinhood/address/0xb02208d1b27811480cf6171bccc2b7af9513cddb) | [Ep 17](https://www.youtube.com/watch?v=NX9iwKSQIlE) |
+| Robert Chang | [chang\_defi](https://fomo.family/profile/chang_defi) | [@chang\_defi](https://x.com/chang_defi) | — | [Ep 15](https://www.youtube.com/watch?v=vNns13hYvLM) |
+| Foobius | [foobiusV](https://fomo.family/profile/foobiusV) | [@foobiusV](https://x.com/foobiusV) | — | [2026-01-27](https://www.youtube.com/watch?v=CSzlIpo8hbw) |
+| Leo (llonchain) | [llonchain](https://fomo.family/profile/llonchain) | [@llonchain](https://x.com/llonchain) | [SOL 1](https://gmgn.ai/sol/address/E1ba6cLZx5WftsJiXiEjpGTozort94GvFDy7MzL9Ns6j) · [SOL 2](https://gmgn.ai/sol/address/3ycQs8LWVVB4DeDe26qbaifECNVefMhQKuqMv4h97L2a) · [EVM 1](https://gmgn.ai/robinhood/address/0xf9c1b398cc1cc245509f0e36d513c9d984ba5527) · [EVM 2](https://gmgn.ai/bsc/address/0xb1112eb98ffcbba381d8c3b76ba69bf458a346f8) | [Ep 13](https://www.youtube.com/watch?v=0RWkf0SlI8Y) |
+| Golden | [0xGolden](https://fomo.family/profile/0xGolden) | — | — | [2026-01-26](https://www.youtube.com/watch?v=6kIa9nGPvOY) |
+| coyote | [4pfcoyote](https://fomo.family/profile/4pfcoyote) | [@4pfcoyote](https://x.com/4pfcoyote) | [SOL 1](https://gmgn.ai/sol/address/2g11s7fktsJnNMqboNyj1bUkuBLo7FTDfzJDbVsF8xGR) · [SOL 2](https://gmgn.ai/sol/address/3ddEEB1Jm1F2N4d5M6LFKzrX2eqD4obe1CX2tXY4bUuJ) · [EVM](https://gmgn.ai/bsc/address/0x88f0aa53340ef64c50724a40f7c351ec8daee5d2) | [Ep 11](https://www.youtube.com/watch?v=o-Vdn_qUchU) |
+| BrazilZZ | [xbrazilzz](https://fomo.family/profile/xbrazilzz) | [@xbrazilzz](https://x.com/xbrazilzz) | [EVM](https://gmgn.ai/eth/address/0x3b0d7abe0063d1ec51dea3836d8abbcbe5e1380e) | [Ep 10](https://www.youtube.com/watch?v=qd5T7loriYY) |
+| Spyzer | [spyzer](https://fomo.family/profile/spyzer) | [@spyzer](https://x.com/spyzer) | [SOL](https://gmgn.ai/sol/address/GhcqGABFUmgkmU7mc5DDCcFv2kKTjiyiZkBSsZHL7BtW) | [Ep 7](https://www.youtube.com/watch?v=MZVPulC1Zhs) |
+| Halibut | [HalibutCrypto](https://fomo.family/profile/HalibutCrypto) | [@HalibutCrypto](https://x.com/HalibutCrypto) | — | [Ep 6](https://www.youtube.com/watch?v=tqX9LbW70Cc) |
+| nosanityxbt | [nosanityxbt](https://fomo.family/profile/nosanityxbt) | [@nosanityxbt](https://x.com/nosanityxbt) | [SOL](https://gmgn.ai/sol/address/BaserSFmRTAh24rMb6vxcwYHwXc4pQkspY12fkSuXVTA) · [EVM 1](https://gmgn.ai/robinhood/address/0x32a8afff3e4197a5044f554149a2f2e946fcd0f0) · [EVM 2](https://gmgn.ai/bsc/address/0x0fd08c3ab3994a7bf54da997cb8090e26ddaef60) | [video](https://www.youtube.com/watch?v=zjZT4XjRldU) |
 
-## 🟡 Name only, please check · 21
+## 🟡 Name only, please check · 17
 
 The show writes these names with an @, but I could not read a link to the account. The name may be from X or YouTube instead of fomo. Open the link and check the profile before you follow it.
 
-| Guest | Possible fomo account | X | Episode |
-|---|---|---|---|
-| Jaqs | [jaqs](https://fomo.family/profile/jaqs) | — | [Ep 89](https://www.youtube.com/watch?v=mcCmDMs9Dzs) |
-| Vibhu | [vibhu](https://fomo.family/profile/vibhu) | [@vibhu](https://x.com/vibhu) | [video](https://www.youtube.com/watch?v=3DVfJXrORgk) |
-| baproll | [user\_baproll](https://fomo.family/profile/user_baproll) | [@user\_baproll](https://x.com/user_baproll) | [video](https://www.youtube.com/watch?v=KiwfpCsi55E) |
-| eveil | [eveil](https://fomo.family/profile/eveil) | [@eveil](https://x.com/eveil) | [video](https://www.youtube.com/watch?v=GdA35FSTUh0) |
-| Greeny | [greenytrades](https://fomo.family/profile/greenytrades) | [@greenytrades](https://x.com/greenytrades) | [video](https://www.youtube.com/watch?v=hRPMqmFkuCk) |
-| SimpleFarmer (Stonkbrokers) | [OxSimpleFarmer](https://fomo.family/profile/OxSimpleFarmer) | [@OxSimpleFarmer](https://x.com/OxSimpleFarmer) | [video](https://www.youtube.com/watch?v=j9Pk-5FNyFo) |
-| rektmando | [rektmando](https://fomo.family/profile/rektmando) | [@rektmando](https://x.com/rektmando) | [Ep 64](https://www.youtube.com/watch?v=-qK1lr16TQI) |
-| Crissy (sadcrissy) | [sadcrissy](https://fomo.family/profile/sadcrissy) | [@sadcrissy](https://x.com/sadcrissy) | [video](https://www.youtube.com/watch?v=bQdgoQIN6n8) |
-| Seyong | [seyong](https://fomo.family/profile/seyong) | [@seyong](https://x.com/seyong) | [Ep 50](https://www.youtube.com/watch?v=EArSXeKct-Y) |
-| shaams | [shaams](https://fomo.family/profile/shaams) | [@shaams](https://x.com/shaams) | [video](https://www.youtube.com/watch?v=tUKHP-U-tcA) |
-| Sonder | [sonder\_crypto](https://fomo.family/profile/sonder_crypto) | [@sonder\_crypto](https://x.com/sonder_crypto) | [video](https://www.youtube.com/watch?v=epUNW71Dy40) |
-| 0xuberM | [0xuberM](https://fomo.family/profile/0xuberM) | [@0xuberM](https://x.com/0xuberM) | [video](https://www.youtube.com/watch?v=qnt0eCSr-ps) |
-| hyperdialect | [hyperdialect](https://fomo.family/profile/hyperdialect) | [@hyperdialect](https://x.com/hyperdialect) | [video](https://www.youtube.com/watch?v=rrGzW7MDBRQ) |
-| aoulss | [aoulss](https://fomo.family/profile/aoulss) | [@aoulss](https://x.com/aoulss) | [Ep 29](https://www.youtube.com/watch?v=5FzHVUQuwek) |
-| cxnversion | [cxnversion](https://fomo.family/profile/cxnversion) | [@cxnversion](https://x.com/cxnversion) | [video](https://www.youtube.com/watch?v=leY7jN4nnH4) |
-| logjam | [\_logjam](https://fomo.family/profile/_logjam) | [@\_logjam](https://x.com/_logjam) | [Ep 18](https://www.youtube.com/watch?v=mea49BQg-N0) |
-| Wood (notanicecat69) | [notanicecat69](https://fomo.family/profile/notanicecat69) | [@notanicecat69](https://x.com/notanicecat69) | [Ep 17](https://www.youtube.com/watch?v=NX9iwKSQIlE) |
-| Satsdats | [Satsdats](https://fomo.family/profile/Satsdats) | [@Satsdats](https://x.com/Satsdats) | [Ep 16](https://www.youtube.com/watch?v=8PbeW1YoQPc) |
-| washed (notwashed) | [notwashed](https://fomo.family/profile/notwashed) | [@notwashed](https://x.com/notwashed) | [Ep 3](https://www.youtube.com/watch?v=pQmX3vQpyVw) |
-| lindy | [lindy](https://fomo.family/profile/lindy) | — | [video](https://www.youtube.com/watch?v=sXvinxu-e70) |
-| nosanityxbt | [nosanityxbt](https://fomo.family/profile/nosanityxbt) | [@nosanityxbt](https://x.com/nosanityxbt) | [video](https://www.youtube.com/watch?v=zjZT4XjRldU) |
+| Guest | Possible fomo account | X | Wallets | Episode |
+|---|---|---|---|---|
+| Jaqs | [jaqs](https://fomo.family/profile/jaqs) | — | — | [Ep 89](https://www.youtube.com/watch?v=mcCmDMs9Dzs) |
+| Vibhu | [vibhu](https://fomo.family/profile/vibhu) | [@vibhu](https://x.com/vibhu) | [SOL](https://gmgn.ai/sol/address/2hkisNu44BaqjpyefuLksVyAS9wWHvbCnxk5Sxk3VzXt) | [video](https://www.youtube.com/watch?v=3DVfJXrORgk) |
+| baproll | [user\_baproll](https://fomo.family/profile/user_baproll) | [@user\_baproll](https://x.com/user_baproll) | — | [video](https://www.youtube.com/watch?v=KiwfpCsi55E) |
+| eveil | [eveil](https://fomo.family/profile/eveil) | [@eveil](https://x.com/eveil) | [SOL 1](https://gmgn.ai/sol/address/GsSG1eRFvmpYsCqbtEV3VYGLbBuBVRuvquwvLxMZYhDY) · [SOL 2](https://gmgn.ai/sol/address/2JpQLPBiyyoPo4KEkQcFtaCX6kBfoouFpD5cWFLQf6A3) · [SOL 3](https://gmgn.ai/sol/address/DTGR6CZF2rRxzjzQxb4SAiipN6gBKPsS5TKkeQGM7Tbh) · [SOL 4](https://gmgn.ai/sol/address/ECG2GhFgE9BsoWomNMgEZaggjimmuVSnaMjy32MxtWwH) · [EVM 1](https://gmgn.ai/bsc/address/0xdfd694fd4b23b9e5f19abfda4f7ed3a0f94858f3) · [EVM 2](https://gmgn.ai/bsc/address/0x086a462bac5247a6bca9982ae2f4e3d8ebb2f22b) · [EVM 3](https://gmgn.ai/bsc/address/0x824b9174ed8f3ad91d9dc78e1f2f975e8095ec33) | [video](https://www.youtube.com/watch?v=GdA35FSTUh0) |
+| Greeny | [greenytrades](https://fomo.family/profile/greenytrades) | [@greenytrades](https://x.com/greenytrades) | — | [video](https://www.youtube.com/watch?v=hRPMqmFkuCk) |
+| SimpleFarmer (Stonkbrokers) | [OxSimpleFarmer](https://fomo.family/profile/OxSimpleFarmer) | [@OxSimpleFarmer](https://x.com/OxSimpleFarmer) | [EVM](https://gmgn.ai/eth/address/0x9db11bfc510d007e757ec58dd7546de2d11201a2) | [video](https://www.youtube.com/watch?v=j9Pk-5FNyFo) |
+| rektmando | [rektmando](https://fomo.family/profile/rektmando) | [@rektmando](https://x.com/rektmando) | — | [Ep 64](https://www.youtube.com/watch?v=-qK1lr16TQI) |
+| Seyong | [seyong](https://fomo.family/profile/seyong) | [@seyong](https://x.com/seyong) | [SOL](https://gmgn.ai/sol/address/6FpA74N8TvJKcEixgegwX58BTWBCwvgJFdRQc6MChvAM) | [Ep 50](https://www.youtube.com/watch?v=EArSXeKct-Y) |
+| shaams | [shaams](https://fomo.family/profile/shaams) | [@shaams](https://x.com/shaams) | — | [video](https://www.youtube.com/watch?v=tUKHP-U-tcA) |
+| Sonder | [sonder\_crypto](https://fomo.family/profile/sonder_crypto) | [@sonder\_crypto](https://x.com/sonder_crypto) | — | [video](https://www.youtube.com/watch?v=epUNW71Dy40) |
+| hyperdialect | [hyperdialect](https://fomo.family/profile/hyperdialect) | [@hyperdialect](https://x.com/hyperdialect) | [SOL](https://gmgn.ai/sol/address/ik1fCERApPcHVQCt5TFKZwcfUjS7XiCFyJuQih6Gqqh) | [video](https://www.youtube.com/watch?v=rrGzW7MDBRQ) |
+| aoulss | [aoulss](https://fomo.family/profile/aoulss) | [@aoulss](https://x.com/aoulss) | [SOL](https://gmgn.ai/sol/address/CdqVEiTey5d3QDKNvMNnTTkZ54SxqqYGw7y3TZwCHyW6) · [EVM 1](https://gmgn.ai/bsc/address/0xa4f1d968c7b2580efe01cfff3e9c627060618cd0) · [EVM 2](https://gmgn.ai/bsc/address/0x8238a3b5921c470b3b235de5cbd4c4db117e698b) | [Ep 29](https://www.youtube.com/watch?v=5FzHVUQuwek) |
+| cxnversion | [cxnversion](https://fomo.family/profile/cxnversion) | [@cxnversion](https://x.com/cxnversion) | — | [video](https://www.youtube.com/watch?v=leY7jN4nnH4) |
+| Satsdats | [Satsdats](https://fomo.family/profile/Satsdats) | [@Satsdats](https://x.com/Satsdats) | — | [Ep 16](https://www.youtube.com/watch?v=8PbeW1YoQPc) |
+| PRINT (printgod\_) | [printgod](https://fomo.family/profile/printgod) | [@printgod\_](https://x.com/printgod_) | — | [Ep 4](https://www.youtube.com/watch?v=haH71kSowKs) |
+| washed (notwashed) | [notwashed](https://fomo.family/profile/notwashed) | [@notwashed](https://x.com/notwashed) | [SOL 1](https://gmgn.ai/sol/address/HpFQLQcHuH4roUx8jEAJNUUPAJwqUAZVodGMvdSrW3Y1) · [SOL 2](https://gmgn.ai/sol/address/6H8A751gYi8TCrHTGCyEvGeW66ymhCzir2ATuutQFsK8) · [EVM](https://gmgn.ai/bsc/address/0x44a005fbcbcc49a95a7201bd0ed07e6effc0a5e1) | [Ep 3](https://www.youtube.com/watch?v=pQmX3vQpyVw) |
+| lindy | [lindy](https://fomo.family/profile/lindy) | — | — | [video](https://www.youtube.com/watch?v=sXvinxu-e70) |
 
-## No fomo account found · 20
+## No fomo account found · 18
 
 Mostly investors, builders and educators. For Jack Raines, James Christoph, Luca Netz and Taiki Maeda I could read only part of the show's notes.
 
-| Guest | X | Episode |
-|---|---|---|
-| JC Parets | [@JC\_ParetsX](https://x.com/JC_ParetsX) | [Ep 111](https://www.youtube.com/watch?v=pxGq-Q-3jYU) |
-| Matthew Osofisan · Solana Foundation | [@yo\_itsmatt](https://x.com/yo_itsmatt) | [Ep 109](https://www.youtube.com/watch?v=40huREdrQ0A) |
-| Taylor Fox · Solana Foundation | [@taylorfox\_\_](https://x.com/taylorfox__) | [2026-11-23](https://www.youtube.com/watch?v=BdfYgoxVbDI) |
-| Brian Shannon | [@alphatrends](https://x.com/alphatrends) | [2026-11-13](https://www.youtube.com/watch?v=2XpAPx5UpPo) |
-| Dr. Andrew Menaker | [@Andrew\_Menaker](https://x.com/Andrew_Menaker) | [Ep 102](https://www.youtube.com/watch?v=Z2iypdnRVXo) |
-| Chetan Puttagunta · Benchmark, investor in fomo | [@chetanp](https://x.com/chetanp) | [Ep 100](https://www.youtube.com/watch?v=YQaOYrXPCVk) |
-| Shake Pryzby | [@ShakePryzby1](https://x.com/ShakePryzby1) | [2026-10-05](https://www.youtube.com/watch?v=evQANNdWbkE) |
-| Jack Raines · Author | [@Jack\_Raines](https://x.com/Jack_Raines) | [video](https://www.youtube.com/watch?v=RhQdLR7kCj4) |
-| James Christoph | [@jameschristoph](https://x.com/jameschristoph) | [video](https://www.youtube.com/watch?v=m1SFSPcFcj0) |
-| requisiem | [@requisiem](https://x.com/requisiem) | [2026-08-22](https://www.youtube.com/watch?v=TE0teMllmCc) |
-| OSF | [@osf\_rekt](https://x.com/osf_rekt) | [2026-08-13](https://www.youtube.com/watch?v=DKN3hozkpo0) |
-| Luca Netz · Pudgy Penguins | [@LucaNetz](https://x.com/LucaNetz) | [video](https://www.youtube.com/watch?v=6B2hYZ2EZGY) |
-| MEADGod (Ozzy) · PONS launchpad | [@MEADGod](https://x.com/MEADGod) | [2026-07-29](https://www.youtube.com/watch?v=7OEo_pbttMA) |
-| Amit | [@amitisinvesting](https://x.com/amitisinvesting) | [2026-07-21](https://www.youtube.com/watch?v=Mzcz5jslhIo) |
-| Tuom Holmberg · Collector Crypt | [@TuomHolmberg](https://x.com/TuomHolmberg) | [2026-07-09](https://www.youtube.com/watch?v=sQS4zuJv4Ao) |
-| Mert Mumtaz · Helius | [@mert](https://x.com/mert) | [2026-06-20](https://www.youtube.com/watch?v=P39Jrpvgn4o) |
-| Taiki Maeda | [@TaikiMaeda2](https://x.com/TaikiMaeda2) | [video](https://www.youtube.com/watch?v=t-c-RwpKdOk) |
-| LTR (maybeltr) | — | [Ep 22](https://www.youtube.com/watch?v=HzC_-dbnGg8) |
-| 0xsmac | [@0xsmac](https://x.com/0xsmac) | [Ep 21](https://www.youtube.com/watch?v=EPsz8Z3Hc-k) |
-| PRINT (printgod\_) | [@printgod\_](https://x.com/printgod_) | [Ep 4](https://www.youtube.com/watch?v=haH71kSowKs) |
+| Guest | X | Wallets | Episode |
+|---|---|---|---|
+| JC Parets | [@JC\_ParetsX](https://x.com/JC_ParetsX) | — | [Ep 111](https://www.youtube.com/watch?v=pxGq-Q-3jYU) |
+| Matthew Osofisan · Solana Foundation | [@yo\_itsmatt](https://x.com/yo_itsmatt) | — | [Ep 109](https://www.youtube.com/watch?v=40huREdrQ0A) |
+| Taylor Fox · Solana Foundation | [@taylorfox\_\_](https://x.com/taylorfox__) | — | [2026-11-23](https://www.youtube.com/watch?v=BdfYgoxVbDI) |
+| Brian Shannon | [@alphatrends](https://x.com/alphatrends) | — | [2026-11-13](https://www.youtube.com/watch?v=2XpAPx5UpPo) |
+| Dr. Andrew Menaker | [@Andrew\_Menaker](https://x.com/Andrew_Menaker) | — | [Ep 102](https://www.youtube.com/watch?v=Z2iypdnRVXo) |
+| Chetan Puttagunta · Benchmark, investor in fomo | [@chetanp](https://x.com/chetanp) | — | [Ep 100](https://www.youtube.com/watch?v=YQaOYrXPCVk) |
+| Shake Pryzby | [@ShakePryzby1](https://x.com/ShakePryzby1) | — | [2026-10-05](https://www.youtube.com/watch?v=evQANNdWbkE) |
+| Jack Raines · Author | [@Jack\_Raines](https://x.com/Jack_Raines) | — | [video](https://www.youtube.com/watch?v=RhQdLR7kCj4) |
+| James Christoph | [@jameschristoph](https://x.com/jameschristoph) | — | [video](https://www.youtube.com/watch?v=m1SFSPcFcj0) |
+| requisiem | [@requisiem](https://x.com/requisiem) | [SOL 1](https://gmgn.ai/sol/address/J4HAn3dWgWsHRkyTkbuXCprRTNUPwwZFAwp58HecJLC9) · [SOL 2](https://gmgn.ai/sol/address/BKVaB3eNrGUVRCj3M4LiodKypBTzrpatoo7VBhmdv3eY) · [SOL 3](https://gmgn.ai/sol/address/CP4FKhBkPRZYarNRqtJv4VtDR8J6umRsUNitgEazKxAc) · [SOL 4](https://gmgn.ai/sol/address/DYan6HdoEof2rPZMYxntpBcghAjcFeaGcWVxWzsUHNRB) · [SOL 5](https://gmgn.ai/sol/address/7W7rw4hAEe9KNF8k7RYb9fQiCFb22GQGaZ6VL3DUawkQ) | [2026-08-22](https://www.youtube.com/watch?v=TE0teMllmCc) |
+| OSF | [@osf\_rekt](https://x.com/osf_rekt) | [EVM](https://gmgn.ai/robinhood/address/0xc8005d9432894892cc94e094be148bacaa1c9296) | [2026-08-13](https://www.youtube.com/watch?v=DKN3hozkpo0) |
+| Luca Netz · Pudgy Penguins | [@LucaNetz](https://x.com/LucaNetz) | [SOL](https://gmgn.ai/sol/address/9YCYRVeVd4wAXHr3xymYpf8st3UVPxr5BRh31vWWxn6z) · [EVM](https://gmgn.ai/eth/address/0x3f8cd3cc58391e704a2a0fab2482b8116cb9d670) | [video](https://www.youtube.com/watch?v=6B2hYZ2EZGY) |
+| Amit | [@amitisinvesting](https://x.com/amitisinvesting) | — | [2026-07-21](https://www.youtube.com/watch?v=Mzcz5jslhIo) |
+| Tuom Holmberg · Collector Crypt | [@TuomHolmberg](https://x.com/TuomHolmberg) | — | [2026-07-09](https://www.youtube.com/watch?v=sQS4zuJv4Ao) |
+| Mert Mumtaz · Helius | [@mert](https://x.com/mert) | [SOL](https://gmgn.ai/sol/address/B8VwRjnqt8JLbL5LSJ166SW2cBvPUyWjAgdTmHeohakz) | [2026-06-20](https://www.youtube.com/watch?v=P39Jrpvgn4o) |
+| Taiki Maeda | [@TaikiMaeda2](https://x.com/TaikiMaeda2) | — | [video](https://www.youtube.com/watch?v=t-c-RwpKdOk) |
+| LTR (maybeltr) | — | — | [Ep 22](https://www.youtube.com/watch?v=HzC_-dbnGg8) |
+| 0xsmac | [@0xsmac](https://x.com/0xsmac) | — | [Ep 21](https://www.youtube.com/watch?v=EPsz8Z3Hc-k) |
 
 ## Good to know
 
-- **Pumponomics:** Live on X on 2026-12-23, not on YouTube yet when this list was made.
-- **HYNSAEWOO:** The guest's own X page links HYNSAEWOO; the show's link has one more O.
+- **Pumponomics:** Live on X on 2026-12-23, not on YouTube yet when this list was made. Also posts the wallets of two bot tests, which are not used here: 0x5a70D836dE38BD96f5cd7B53f5a1De8dF5f1Dd69 (perps) and 0xb423E640EA1356a659B8c3fD653aaC85Ee9822a1 (bets).
+- **HYNSAEWOO:** Three O at the end. The guest's X page still shows an older link with two.
 - **Kyle:** Works at fomo.
 - **Qwerty:** The show also writes @Quanterly; the link says Quanterty.
+- **bystevenr:** Has a second fomo account for a public challenge: Iwillgetaurusperf.
 - **rasmr:** Link is the guest's own invite link; the show spells the name rasmrr.
 - **Matthew Paik:** Now head of perps at fomo.
+- **Average Joe's Crypto (AJC):** The show's notes still link the older fomo name AverageJoesCrypto.
 - **Seyong:** fomo co-founder.
+- **PRINT:** a [public directory](https://www.copyfomo.com/traders) shows this name with PRINT's own title. I did not open the fomo page itself, because fomo does not allow automatic reading.
 - **Same name, other person:** short names such as colby, evening, latte or lindy belong to someone else on X. Those guests have no X account in this list.
 - **Names can be copied.** Use the links here, not the search box.
 - An account being on this list is not a reason to copy its trades.
 
-Checked on 2026-12-24. Sources: the show's YouTube and Spotify notes, the guests' public X pages, and the [fomo blog](https://fomo.family/blog).
+Checked on 2026-12-24. Sources: the show's YouTube and Spotify notes, the guests' public X pages, the [fomo blog](https://fomo.family/blog), and public lists of fomo traders ([1](https://github.com/mohmxd-boop/fomo-wallet-alerts), [2](https://github.com/ShaikhNabeelShabbir/genie-fomo-api), [3](https://github.com/cvxv666/fomo-robinhood-radar), [4](https://github.com/anglee0323/fomo-top100-traders)).

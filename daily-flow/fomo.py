@@ -1,24 +1,25 @@
 #!/usr/bin/env python3
 """What the guests of the "in the trenches" show traded and wrote, for the report's fomo guests section.
 
-usage: fomo.py WORKDIR           collect once, into WORKDIR/fomo.json (about 5 minutes; no other GMGN job may run meanwhile)
+usage: fomo.py WORKDIR           collect once, into WORKDIR/fomo.json (about 6 minutes; no other GMGN job may run meanwhile)
        fomo.py WORKDIR --again   collect again, over an existing fomo.json
        fomo.py WORKDIR --show    print what was found, to write WORKDIR/fomo-notes.md from
 
 Accounts come from smart-money/fomo-guests.csv, public wallets from smart-money/fomo-wallets.csv.
-Trades are read from the chain through GMGN. Reasons come from the guests' public X posts and GMGN call-outs.
+Trades are read from the chain through GMGN, with the fomo app's own trades on EVM chains, which GMGN lists as transfers (ROUTERS).
+Reasons come from the guests' public X posts and GMGN call-outs.
 The fomo app itself is never read: its terms do not allow automated tools (https://fomo.family/terms).
 
 WORKDIR/fomo-notes.md (optional, written by hand after collecting):
 
     Two or three sentences on what the guests did in this window.
 
-    ### <fomo handle>
+    ### <fomo handle, or the guest's name when there is none>
     The guest's reason in one or two plain sentences, with a link to the post.
 """
 import collections, csv, html, json, os, re, subprocess, sys, threading, time
 from datetime import datetime, timezone
-from common import HERE, REPO, EXCLUDE_SYMBOLS, NONMEME_PREFIX, quote_class
+from common import HERE, REPO, EXCLUDE_SYMBOLS, NONMEME_PREFIX, quote_class, sm_wallets
 
 GUESTS = os.path.join(REPO, "smart-money", "fomo-guests.csv")
 WALLETS = os.path.join(REPO, "smart-money", "fomo-wallets.csv")
@@ -28,12 +29,18 @@ READERS = ("teapawt.org", "nitter.gq")   # public X readers, the same ones the S
 # money, not a trade: SOL, BNB, ETH, stablecoins. Wrapped Bitcoin, gold and JUP do count as trades here
 CASH = (EXCLUDE_SYMBOLS - {"CBBTC", "BTCB", "WBTC", "ZBTC", "TBTC", "XAUT0", "JUP"}) | {"LST", "DAI", "USDT0", "USDH", "WHYPE", "WAVAX"}
 MAX_PAGES = 45        # 20 trades a page; a very active wallet is cut off there
+MONTH_PAGES = 12      # 100 rows a page; how far back a wallet's last 30 days are read on EVM chains
 MAX_LIVE = 18         # traded coins that get a live price
 MAX_NAMED = 12        # coins that are only named in a post, by contract address, and get their ticker looked up
-BUDGET = 900          # seconds; whatever is not done by then is left out and noted
+BUDGET = 1200         # seconds; whatever is not done by then is left out and noted
 SHOW_COINS = 5        # coins listed per guest in the report
 QUOTE_LEN = 300       # characters of a post shown in the report
 MY_LABEL = "my label"   # wallet source: only my own follow list says whose it is
+# On EVM chains the fomo app trades through Relay's router. A coin that comes from the router was bought, a coin that goes to it was sold,
+# but GMGN lists both as transfers. Any other transfer is a gift, a reward or the guest's own move, and is not counted.
+# Addresses: https://docs.relay.link/references/api/api_resources/contract-addresses
+ROUTERS = {"0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",    # until 2026-10-26
+           "0x0729e2a4716d9f7dd17858d5d504426d228697f7"}    # since then
 T0 = time.time()
 FAILED = [0]          # GMGN calls that failed in a row
 
@@ -45,6 +52,11 @@ def key(addr):
 def load_csv(path):
     with open(path, encoding="utf-8") as f:
         return list(csv.DictReader(f))
+
+
+def gid(row):
+    """How a guest is named in the data: the fomo handle, or the guest's name when no fomo account was found."""
+    return row["fomo_handle"] or row["guest"]
 
 
 # ---------------------------------------------------------------- collecting
@@ -85,14 +97,25 @@ def active(chain, wallets, period, problems):
     return out
 
 
+def with_app(acts):
+    """Buys and sells, with the fomo app's own trades (transfers from and to Relay's router) turned into buys and sells."""
+    swaps = {(a["tx_hash"], key(a["token"]["address"])) for a in acts if a.get("event_type") in ("buy", "sell")}
+    for a in acts:
+        side = {"transfer_in": ("buy", a.get("from_address")), "transfer_out": ("sell", a.get("to_address"))}.get(a.get("event_type"))
+        if a.get("event_type") in ("buy", "sell"):
+            yield a
+        elif side and key(side[1] or "") in ROUTERS and (a["tx_hash"], key(a["token"]["address"])) not in swaps:
+            yield dict(a, event_type=side[0])
+
+
 def trades(chain, wallet, start, end, problems, pages=MAX_PAGES):
     """(rows between start and end, was the wallet cut off at the last page)"""
-    rows, cursor = [], None
+    rows, cursor, kinds = [], None, ["buy", "sell"] + ["transferIn", "transferOut"] * (chain != "sol")
     for _ in range(pages):
-        args = ["portfolio", "activity", "--chain", chain, "--wallet", wallet, "--type", "buy", "sell", "--limit", "100"]
+        args = ["portfolio", "activity", "--chain", chain, "--wallet", wallet, "--type"] + kinds + ["--limit", "100"]
         d = gmgn(args + (["--cursor", cursor] if cursor else []), problems)
         acts = (d or {}).get("activities") or []
-        rows += [dict(a, chain=chain) for a in acts if start <= a.get("timestamp", 0) <= end]
+        rows += [dict(a, chain=chain) for a in with_app(acts) if start <= a.get("timestamp", 0) <= end]
         cursor = (d or {}).get("next")
         if not acts or not cursor or min(a.get("timestamp", 0) for a in acts) < start:
             return rows, d is None
@@ -105,15 +128,17 @@ def coins_of(rows):
     "made" compares each sale with what the wallet paid in these same rows; only for tokens it already held before them is
     GMGN's cost used (an average over all earlier buys, which is off when a trader leaves a coin and comes back).
     """
-    hop = collections.defaultdict(set)
+    came, went = collections.defaultdict(set), collections.defaultdict(set)   # tx -> tokens that came in / went out; a step does both
     for r in rows:
-        hop[r["tx_hash"]].add(key(r.get("quote_address") or ""))
+        t, q = key(r["token"]["address"]), key(r.get("quote_address") or "")
+        came[r["tx_hash"]].add(t if r["event_type"] == "buy" else q)
+        went[r["tx_hash"]].add(q if r["event_type"] == "buy" else t)
     seen, out, held = set(), {}, {}   # held: (wallet, chain, coin) -> [tokens, what they cost]
     for r in sorted(reversed(rows), key=lambda r: r["timestamp"]):   # GMGN lists the newest first
         t, side = r["token"], r["event_type"]
         a, sym = key(t["address"]), (t.get("symbol") or "").strip()
         k = (r["tx_hash"], a, side, r.get("token_amount"))
-        if side not in ("buy", "sell") or k in seen or sym.upper() in CASH or (a in hop[r["tx_hash"]] and a != key(r.get("quote_address") or "")):
+        if side not in ("buy", "sell") or k in seen or sym.upper() in CASH or (a in came[r["tx_hash"]] and a in went[r["tx_hash"]]):
             continue
         seen.add(k)
         usd_, price, n = float(r.get("cost_usd") or 0), float(r.get("price_usd") or 0), float(r.get("token_amount") or 0)
@@ -140,6 +165,27 @@ def coins_of(rows):
     return sorted(out.values(), key=lambda c: -(c["buy"] + c["sell"]))
 
 
+def counted(rows, start, gmgn_cost=False):
+    """One wallet's record since start, counted from its own trades. None when there are none.
+
+    gmgn_cost: take GMGN's cost of every sale. On EVM chains it includes coins that came as a transfer, from the app or from another wallet.
+    """
+    rows = [r for r in rows if r["timestamp"] >= start]
+    cs = coins_of(rows)
+    if not cs:
+        return None
+    if gmgn_cost:
+        made, mine = collections.Counter(), {key(c["address"]) for c in cs}
+        for r in {(r["tx_hash"], key(r["token"]["address"]), r.get("token_amount")): r for r in rows if r["event_type"] == "sell" and r.get("buy_cost_usd") is not None}.values():
+            if key(r["token"]["address"]) in mine:
+                made[key(r["token"]["address"])] += float(r.get("cost_usd") or 0) - float(r["buy_cost_usd"])
+        sold = list(made.values())
+    else:
+        sold = [c["made"] for c in cs if c["made"] is not None]
+    return {"bought": sum(c["buy"] for c in cs), "sold": sum(c["sell"] for c in cs), "closed": sum(sold), "trades": len({r["tx_hash"] for r in rows}),
+            "coins": len(sold), "win": sum(m > 0 for m in sold) / len(sold) if sold else 0.0, "app": False, "recount": True}
+
+
 def record(chain, wallet, days, problems):
     """One wallet's record: bought, sold and "closed", GMGN's result on what was sold.
 
@@ -156,10 +202,10 @@ def record(chain, wallet, days, problems):
          "win": float(st.get("winrate") or 0), "app": "fomo" in ((d.get("common") or {}).get("tags") or []), "recount": False}
     cost = r["closed"] / num("realized_profit_pnl") if num("realized_profit_pnl") else 0
     if abs(r["closed"] + cost - r["sold"]) > 0.15 * r["sold"] + 100:
-        rows, cut = trades(chain, wallet, time.time() - days * 86400, time.time(), problems, pages=20) if n <= 380 else ([], True)
-        cs = coins_of(rows)
-        r.update({"closed": None, "recount": True} if cut else
-                 {"closed": sum(c["made"] or 0 for c in cs), "bought": sum(c["buy"] for c in cs), "sold": sum(c["sell"] for c in cs), "recount": True})
+        since = time.time() - days * 86400
+        rows, cut = trades(chain, wallet, since, time.time(), problems, pages=20) if n <= 380 else ([], True)
+        mine = None if cut else counted(rows, since)
+        r.update({k: mine[k] for k in ("closed", "bought", "sold", "recount")} if mine else {"closed": None, "recount": True})
     return r
 
 
@@ -264,8 +310,10 @@ def weight(post):
 
 def collect(work):
     cutoff, end = map(int, open(os.path.join(work, "window")).read().split())
-    guests = {g["fomo_handle"]: g for g in load_csv(GUESTS) if g["fomo_handle"]}
-    wallets = {key(w["address"]): w for w in load_csv(WALLETS) if w["fomo_handle"] in guests}
+    wallets = {key(w["address"]): w for w in load_csv(WALLETS)}
+    have = {gid(w) for w in wallets.values()}
+    guests = {gid(g): g for g in load_csv(GUESTS) if g["fomo_handle"] or gid(g) in have}
+    wallets = {a: w for a, w in wallets.items() if gid(w) in guests}
     on = lambda chain: [w["address"] for w in wallets.values() if w["chain"] == ("sol" if chain == "sol" else "evm")]
     problems, posts = [], {}
     xs = list(dict.fromkeys(g["x_account"] for g in guests.values() if g["x_account"]))
@@ -273,14 +321,27 @@ def collect(work):
     reader.start()   # X readers and GMGN are different services, so they can run side by side
     out = {h: {"coins": [], "trades": 0, "cut": False, "app": False, "wallets": [], "label": False, "d7": None, "d30": None, "label30": False, "calls": []} for h in guests}
 
-    # 1. the window's trades
-    rows = collections.defaultdict(list)
+    # 1. the window's trades. GMGN counts no app buys on EVM chains, so there every app wallet that was active in the last 30 days is read
+    #    for the whole 30 days; that gives its record too
+    rows, month, recs, done = collections.defaultdict(list), {}, collections.defaultdict(lambda: {7: [], 30: []}), set()
     for chain in CHAINS:
-        for a in active(chain, on(chain), "1d" if time.time() - cutoff < 23 * 3600 else "7d", problems):
+        month[chain] = active(chain, on(chain), "30d", problems)
+        app = [a for a in month[chain] if chain != "sol" and wallets[key(a)]["fomo_app"]]
+        today = active(chain, month[chain], "1d" if time.time() - cutoff < 23 * 3600 else "7d", problems) if month[chain] else []
+        for a in app + [a for a in today if a not in app]:
             w = wallets[key(a)]
-            g = out[w["fomo_handle"]]
-            got, cut = trades(chain, a, cutoff, end, problems)
-            rows[w["fomo_handle"]] += got
+            g = out[gid(w)]
+            if a in app:
+                got, cut = trades(chain, a, time.time() - 30 * 86400, time.time(), problems, pages=MONTH_PAGES)
+                if not cut:
+                    done.add((chain, a))
+                    for days in (30, 7):
+                        recs[gid(w)][days].append(counted(got, time.time() - days * 86400, gmgn_cost=True))
+                cut = cut and min((r["timestamp"] for r in got), default=end) > cutoff
+                got = [r for r in got if cutoff <= r["timestamp"] <= end]
+            else:
+                got, cut = trades(chain, a, cutoff, end, problems)
+            rows[gid(w)] += got
             g["cut"] |= cut
             if got:
                 g["wallets"].append([chain, a])
@@ -311,15 +372,16 @@ def collect(work):
                     g["calls"].append({"chain": chain, "address": x.get("call_token"), "symbol": x.get("token_symbol"), "ts": int(x["create_time"] / 1000), "text": txt})
 
     # 3. the record of the last 7 and 30 days
-    recs = collections.defaultdict(lambda: {7: [], 30: []})
     for chain in CHAINS:
-        for a in active(chain, on(chain), "30d", problems):
+        left = [a for a in month[chain] if (chain, a) not in done]
+        week = set(active(chain, left, "7d", problems)) if left else ()
+        for a in month[chain]:
             w = wallets[key(a)]
-            g = out[w["fomo_handle"]]
-            for days in (30, 7):
-                recs[w["fomo_handle"]][days].append(record(chain, a, days, problems))
+            g = out[gid(w)]
+            for days in () if a not in left else (30, 7) if a in week else (30,):
+                recs[gid(w)][days].append(record(chain, a, days, problems))
             g["label30"] |= w["source"] == MY_LABEL
-            g["app"] |= [chain, a] in g["wallets"] and any(r and r["app"] for r in recs[w["fomo_handle"]][30][-1:])
+            g["app"] |= [chain, a] in g["wallets"] and any(r and r["app"] for r in recs[gid(w)][30][-1:])
     for h, r in recs.items():
         out[h]["d7"], out[h]["d30"] = add_up(r[7]), add_up(r[30])
     reader.join(timeout=max(5, BUDGET - (time.time() - T0)))
@@ -338,7 +400,7 @@ def collect(work):
             if key(x.get("address") or "") == a:
                 named[a] = {"chain": x.get("chain"), "address": x["address"], "symbol": (x.get("symbol") or "").strip(), "name": x.get("name"), "mcap": float(x.get("mcp") or 0)}
                 break
-    res = {"cutoff": cutoff, "end": end, "made": int(time.time()), "accounts": len(guests), "with_wallet": len({w["fomo_handle"] for w in wallets.values()}),
+    res = {"cutoff": cutoff, "end": end, "made": int(time.time()), "accounts": sum(bool(g["fomo_handle"]) for g in guests.values()), "with_wallet": len({gid(w) for w in wallets.values()}),
            "x_asked": len(xs), "x_read": len(posts), "guests": {h: g for h, g in out.items() if g["coins"] or g["wrote"] or g["other"] or g["d30"]}, "coins": coins, "named": named, "problems": problems}
     path = os.path.join(work, "fomo.json")
     json.dump(res, open(path + ".tmp", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -410,6 +472,23 @@ def level(c, price, name=""):
     return usd(price * c["supply"]) + " market cap" if 0 < price * c["supply"] < 1e12 else ""
 
 
+def sm_set():
+    """The SM wallets on my follow lists; a few of them belong to guests."""
+    return {key(a) for c in ("sol", "bsc") for a in sm_wallets(c)}
+
+
+def flows(work):
+    """{(chain, coin): (bought, sold, [(guest, net, from an SM wallet)])} in the window, for the coins' own entries in the report."""
+    f, out = load(work), {}
+    guests, tested = {gid(g): g["guest"] for g in load_csv(GUESTS)}, sm_set()
+    for h, g in (f["guests"] if f else {}).items():
+        for c in g["coins"] if h in guests else []:
+            b, s, who = out.get((c["chain"], key(c["address"])), (0.0, 0.0, []))
+            sm = any(ch == c["chain"] and key(a) in tested for ch, a in g["wallets"])
+            out[(c["chain"], key(c["address"]))] = b + c["buy"], s + c["sell"], who + [(md(guests[h]), c["buy"] - c["sell"], sm)]
+    return out
+
+
 def old_coins(r):
     """True when most of what was sold in the period had been bought before it."""
     return bool(r and r["closed"] is not None and r["bought"] < 0.5 * (r["sold"] - r["closed"]))
@@ -420,14 +499,15 @@ def section(work, pos):
     f = load(work)
     if not f:
         return []
-    guests = {g["fomo_handle"]: g for g in load_csv(GUESTS) if g["fomo_handle"]}
+    guests, tested = {gid(g): g for g in load_csv(GUESTS)}, sm_set()
     G = {h: g for h, g in f["guests"].items() if h in guests}
     summary, reasons = notes(work)
     sym = tickers(f)
     traded = sorted((h for h in G if G[h]["coins"]), key=lambda h: -sum(c["buy"] + c["sell"] for c in G[h]["coins"]))
     wrote = [h for h in G if h not in traded and (G[h]["wrote"] or G[h]["other"] or reasons.get(h.lower()))]
     name = lambda h: md(guests[h]["guest"])
-    who = lambda h: f"[{name(h)}]({guests[h]['fomo_link']})"
+    page = lambda h: guests[h]["fomo_link"] or (f"https://x.com/{guests[h]['x_account']}" if guests[h]["x_account"] else "")
+    who = lambda h: f"[{name(h)}]({page(h)})" if page(h) else name(h)
 
     def post(t):
         coins = [f["named"][a] for a in mentions(t)[0][:2] if a in f["named"]]
@@ -450,8 +530,9 @@ def section(work, pos):
 
     L = ["## fomo guests · trades and thesis", "",
          f"What the guests of [in the trenches](../../smart-money/fomo-guests.md) traded in this window ({round((f['end'] - f['cutoff']) / 3600)}h) and why, in their own words. "
-         f"The list has {f['accounts']} fomo accounts, {sum(g['status'] == 'confirmed' for g in guests.values())} of them confirmed. {f['with_wallet']} of these people have a [public wallet](../../smart-money/fomo-wallets.csv), and {len(traded) or 'none'} of them traded."
-         + (f" Another {len(wrote)} only wrote about coins or the market." if wrote else ""), ""]
+         f"The list has {f['accounts']} fomo accounts, {sum(g['status'] == 'confirmed' for g in guests.values())} of them confirmed. {f['with_wallet']} guests have a [public wallet](../../smart-money/fomo-wallets.csv), and {len(traded) or 'none'} of them traded."
+         + (f" Another {len(wrote)} only wrote about coins or the market." if wrote else ""), "",
+         "Their wallets have the label **fomo**. SM wallets are tested; fomo wallets are not tested yet, so they change no gate, no pick and no SM number.", ""]
     if traded:
         spent = lambda h: sum(c["buy"] + c["sell"] for c in G[h]["coins"])
         made = {h: sum(c["made"] for c in G[h]["coins"] if c["made"] is not None) for h in traded if any(c["made"] is not None for c in G[h]["coins"])}
@@ -476,7 +557,8 @@ def section(work, pos):
         L += ["**Traded by more than one guest:** " + "; ".join(f"{md(max(s for h, s in hs) or '?')} ({', '.join(name(h) for h, s in hs)})" for hs in both[:6]) + ".", ""]
     for h in traded:
         g, x, m, w = G[h], guests[h]["x_account"], G[h]["d30"], G[h]["d7"]
-        links = [f"[fomo]({guests[h]['fomo_link']})" + ("" if guests[h]["status"] == "confirmed" else " (name match only)")] + ([f"[X](https://x.com/{x})"] if x else []) + [f"[{CHAINS[c]} wallet](https://gmgn.ai/{c}/address/{a})" for c, a in g["wallets"][:4]]
+        links = [f"[fomo]({guests[h]['fomo_link']})" + ("" if guests[h]["status"] == "confirmed" else " (name match only)")] if guests[h]["fomo_link"] else []
+        links += ([f"[X](https://x.com/{x})"] if x else []) + [f"[{CHAINS[c]} wallet](https://gmgn.ai/{c}/address/{a})" + " (SM)" * (key(a) in tested) for c, a in g["wallets"][:4]]
         rec = [f"{d} days {usd(r['closed'], True)}" + (" (mostly older coins)" if old_coins(r) else "") for d, r in ((7, w), (30, m)) if r and r["closed"] is not None]
         rec += [f"win rate {m['win'] * 100:.0f}%"] if m and m["win"] is not None else []
         L += [f"### {name(h)}", "", " · ".join(links) + (" · trades through the fomo app" if g["app"] else "") + (" · wallet known only from my own label" if g["label"] else "")
@@ -508,17 +590,23 @@ def section(work, pos):
             L += [f"- **{who(h)}:** " + "<br>".join(map(post, views[h][:2])) + (f"<br>Also named: {', '.join(map(md, list(more)[:6]))}" if more else "")]
         L += [""]
     rank = sorted((h for h in G if G[h]["d30"] and G[h]["d30"]["bought"] + G[h]["d30"]["sold"] >= 1000), key=lambda h: -(G[h]["d30"]["closed"] if G[h]["d30"]["closed"] is not None else -1e15))
+    smw = {gid(w) for w in load_csv(WALLETS) if key(w["address"]) in tested}   # guests with a wallet that is SM on my list
     if rank:
-        L += ["### Trading record, last 30 days", "",
-              "\"Closed\" is the profit or loss on what they sold. Coins they still hold are not in it. Guests with under $1,000 of trades are left out.", "",
+        res = sorted(G[h]["d30"]["closed"] for h in rank if G[h]["d30"]["closed"] is not None and G[h]["d30"]["sold"] >= 100 and h not in smw)
+        mid = (res[(len(res) - 1) // 2] + res[len(res) // 2]) / 2 if res else 0
+        L += ["### Trading record, last 30 days", ""]
+        L += [f"**The test so far:** {sum(x > 0 for x in res)} of {len(res)} guests made money on what they sold in the last 30 days, and the middle result is {usd(mid, True)}."
+              + (" Guests with an SM wallet are not counted here." if smw else ""), ""] if len(res) > 2 else []
+        L += ["\"Closed\" is the profit or loss on what they sold. Coins they still hold are not in it. Guests with under $1,000 of trades are left out.", "",
               "| Guest | Closed, 7 days | Closed, 30 days | Bought / sold, 30 days | Win rate | Trades | Note |", "|---|---|---|---|---|---|---|"]
         for h in rank:
             m, w = G[h]["d30"], G[h]["d7"]
-            note = ["mostly older coins"] * old_coins(m) + ["result not clear"] * (m["closed"] is None) + ["wallet by my own label"] * G[h]["label30"]
+            note = ["has an SM wallet"] * (h in smw) + ["mostly older coins"] * old_coins(m) + ["result not clear"] * (m["closed"] is None) + ["wallet by my own label"] * G[h]["label30"]
             L.append(f"| {who(h)} | {usd(w['closed'], True) if w else '—'} | {usd(m['closed'], True)} | {usd(m['bought'])} / {usd(m['sold'])} | "
                      f"{'?' if m['win'] is None else format(m['win'] * 100, '.0f') + '%'} | {m['trades']:,} | {', '.join(note)} |")
         L += [""]
-    L += ["Trades and results come from public wallets, read through GMGN. A guest's other wallets and perps are missing. Reasons come from public X posts and GMGN call-outs. "
+    L += ["Trades and results come from public wallets, read through GMGN. Coins bought in the fomo app on Base, BSC and other EVM chains are counted too; GMGN itself lists them as transfers. "
+          "A guest's other wallets and perps are missing. Reasons come from public X posts and GMGN call-outs. "
           "The fomo app itself is not read, because its terms do not allow automated tools; tap a name to see the account there. "
           "\"Older coins\" were bought before the period, so that result is not from recent trading. \"My own label\" means only my follow list says whose wallet it is. "
           "These are not signals to copy.", ""]

@@ -36,6 +36,12 @@ SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
 LIVE = load(os.path.join(WORK, "live.json"), {})
 CREATED = load(os.path.join(HERE, "data", "created.json"), {})   # "chain:address" -> unix time, from created.py
 ABOUT = load(os.path.join(HERE, "data", "about.json"), {})       # "chain:address" -> {"text", ...}, written by hand (about.py)
+try:   # the fomo guests are an extra: a problem there must never cost the report
+    import fomo
+    FOMO = fomo.flows(WORK)   # (chain, address) -> (bought, sold, [(guest, net, SM)])
+except Exception as e:
+    FOMO = {}
+    print("fomo lines left out:", repr(e))
 NOTES_PATH = os.path.join(WORK, "notes.md")
 notes = open(NOTES_PATH, encoding="utf8").read().strip() if os.path.exists(NOTES_PATH) else ""
 
@@ -281,6 +287,13 @@ def entry(i, k):
         line = f"**SM wallets, last {HRS}h:** none traded it."
     L += [line, ""]
 
+    # wallets of the fomo show's guests, this window: not tested, so only shown (no gate, no call)
+    if k in FOMO:
+        fb, fs, fw = FOMO[k]
+        fl = lambda sign: ", ".join(f"{n}{' (SM)' if sm else ''} {usd(v, True)}" for n, v, sm in sorted(fw, key=lambda w: -abs(w[1])) if v * sign > 0)
+        L += [f"**fomo wallets (not tested yet), last {HRS}h:** bought {usd(fb)} · sold {usd(fs)} · net {usd(fb - fs, True)}"
+              + (f"<br>fomo buyers: {fl(1)}" if fl(1) else "") + (f"<br>fomo sellers: {fl(-1)}" if fl(-1) else ""), ""]
+
     # SM wallets, last 7 days
     if p:
         hold = [w for w in p["wallets"] if w["still_holding"]]
@@ -430,7 +443,6 @@ for c in CHAINS:
 L += themes_section()
 L += ["## Analyst notes", "", intro.strip() or "_No analyst notes for this run._", ""]
 try:   # an extra section: a problem here must never cost the report
-    import fomo
     L += fomo.section(WORK, {k: i for i, k in enumerate(order, 1)})
 except Exception as e:
     print("fomo guests section left out:", repr(e))
@@ -460,6 +472,9 @@ L += ["## Method", "",
       "- SM wallets are the group picked in [smart-money/README.md](../../smart-money/README.md#sm-super-smart-wallets): "
       "over $100K profit, fewer than 10 coins a day, average hold over 3 days. Their last 7 days are scanned too; "
       "\"still hold\" means the wallet has at least 20% of what it net bought, asked live per wallet.",
+      "- fomo wallets belong to guests of fomo's show ([smart-money/README.md](../../smart-money/README.md#fomo-wallets-of-the-shows-guests)). "
+      "They are not tested yet. The ones I followed before count as followed wallets, as always. The new ones are read only for "
+      "the fomo lines and count in no gate and no total.",
       "- Gates: 1 catalyst still ahead (by hand, in my read). 2 chart: at least half the 24h high, and near the ATH or "
       "making a higher 12h high. 3 flow: the wallets net bought at least $300 in the last 6h, with more net buyers than "
       "sellers. 4 structure: dev sold out, top 10 under 30%, liquidity at least 10% of market cap, bots under 60%, "

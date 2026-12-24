@@ -47,7 +47,8 @@ ul { padding: 0; list-style: none; margin: 4px 0; }
 li { padding: 5px 0 0; border-top: 1px dotted #bccad2; }
 li span { font-weight: bold; }
 .sources { color: #465b6c; }
-.sm, .sm a { color: #c8102e !important; }
+.sm, .sm * { color: #c8102e !important; }
+.ca.sm, .sm .ca { background: #fdecee; border-left-color: #c8102e; }
 .screen-only, .finder, #catalog { display: none; }
 """
 
@@ -88,7 +89,7 @@ REFLOW = """
     const isAudit = audit.contains(table);
     for (const tr of [...table.rows].slice(1)) {
       const block = document.createElement('div');
-      block.className = 'entry';
+      block.className = tr.classList.contains('sm') ? 'entry sm' : 'entry';
       const title = document.createElement('strong');
       block.append(title);
       [...tr.cells].forEach((cell,i) => {

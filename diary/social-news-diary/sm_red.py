@@ -1,11 +1,13 @@
-"""Show SM X accounts in red in one dated Social News Diary report.
+"""Show what SM X accounts talk about in red in one Social News Diary report.
 
 Run python sm_red.py YYYY-MM-DD-HHMM after report.html, README.md and
 report.xlsx are written, and before the PDFs are made. The accounts are the
 ones listed in sm_accounts.csv. Running it twice changes nothing more.
 
-report.html, both PDFs and report.xlsx get red text. GitHub Markdown cannot
-show colored text, so README.md gets a red dot and SM before the account.
+When an SM account mentions a coin, the whole block turns red: title, CA,
+numbers, story and every post. So does any other block, paragraph or row that
+names the account or holds that CA. report.html, both PDFs and report.xlsx get
+red text. GitHub Markdown cannot show colored text, so README.md gets red dots.
 """
 import argparse
 import csv
@@ -14,8 +16,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 RED = 'C8102E'
-STYLE = f'<style id="sm-red">.sm,.sm a{{color:#{RED}!important}}</style>'
-NOTE = '红色为 SM 账号'
+CSS = (f'.sm,.sm *{{color:#{RED}!important}}'
+       f'.ca.sm,.sm .ca{{background:#fdecee!important;border-color:#{RED}!important}}')
+STYLE = f'<style id="sm-red">{CSS}</style>'
+NOTE = '红色整段为 SM 账号提到的币和讨论'
+CA = re.compile(r'0x[0-9a-fA-F]{40}|[1-9A-HJ-NP-Za-km-z]{32,44}')
+ARTICLE = re.compile(r'<article\b.*?</article>', re.S)
 
 
 def handles():
@@ -23,31 +29,97 @@ def handles():
         return [r['账号'].strip().lstrip('@') for r in csv.DictReader(f) if r['账号'].strip()]
 
 
-def red_html(text, name):
-    def red(s):
-        return f'<span class="sm">{s}</span>'
+def add_class(tag):
+    if 'class="' in tag:
+        return tag.replace('class="', 'class="sm ', 1)
+    return tag[:-1] + ' class="sm">'
 
-    def item(m):  # one post of the account: the whole line
-        return f'{m[1]}{red("SM " + m[2])}{m[3]}' if name.search(m[2]) else m[0]
 
-    def row(m):  # one table row of the account: every cell
-        if not name.search(m[0]):
+def coin_cas(text, name):
+    """Full contracts of the coins whose block mentions an SM account."""
+    return {c for block in ARTICLE.findall(text) if name.search(block)
+            for p in re.findall(r'<p class="ca">(.*?)</p>', block, flags=re.S) for c in CA.findall(p)}
+
+
+def red_html(text, name, cas):
+    def hit(s):
+        return bool(name.search(s)) or any(c in s for c in cas)
+
+    def label(s):
+        return name.sub(lambda n: 'SM ' + n[0], s)
+
+    def coin(block):  # a coin an SM account posted about: everything, CA included
+        if not hit(block):
+            return block
+        tag, body = block.split('>', 1)
+        body = body.replace('</h3>', ' · SM 账号提到</h3>', 1)
+        body = re.sub(r'(<li[^>]*>)(.*?)(</li>)',
+                      lambda li: f'{li[1]}<strong>{li[2]}</strong>{li[3]}' if name.search(li[2]) else li[0],
+                      body, flags=re.S)
+        return add_class(tag + '>') + label(body)
+
+    def topic(m):  # outside the coin list: a titled block, up to the next title
+        if not hit(m[0]):
             return m[0]
-        cells = re.sub(r'(<td[^>]*>)(.*?)(</td>)', lambda c: c[1] + red(c[2]) + c[3], m[0], flags=re.S)
-        return name.sub(lambda n: 'SM ' + n[0], cells, count=1)
+        return label(re.sub(r'<(?:h3|p|ul|table)\b[^>]*>', lambda t: add_class(t[0]), m[0]))
 
-    def para(m):  # other text: only the name
-        return m[1] + name.sub(lambda n: red('SM ' + n[0]), m[2]) + m[3]
-
-    def coin(m):  # a coin the account posted about: mark the title
-        if not name.search(m[0]):
+    def part(m):  # any other paragraph, list line or table row
+        if 'class="sm' in m[1] or not hit(m[0]):
             return m[0]
-        return re.sub(r'</h3>', red(' · SM 账号提到') + '</h3>', m[0], count=1)
+        return add_class(m[1]) + name.sub(lambda n: 'SM ' + n[0], m[2], count=1) + m[3]
 
-    text = re.sub(r'<article\b.*?</article>', coin, text, flags=re.S)
-    text = re.sub(r'(<li[^>]*>)(.*?)(</li>)', item, text, flags=re.S)
-    text = re.sub(r'<tr\b.*?</tr>', row, text, flags=re.S)
-    return re.sub(r'(<p\b[^>]*>)(.*?)(</p>)', para, text, flags=re.S)
+    out = []
+    for piece in re.split(r'(<article\b.*?</article>)', text, flags=re.S):
+        if piece.startswith('<article'):
+            out.append(coin(piece))
+            continue
+        piece = re.sub(r'<h3\b.*?(?=<h[23]\b|</section>|</header>|</main>|\Z)', topic, piece, flags=re.S)
+        for tag in ('p', 'li', 'tr'):
+            piece = re.sub(rf'(<{tag}\b[^>]*>)((?:(?!<{tag}\b).)*?)(</{tag}>)', part, piece, flags=re.S)
+        out.append(piece)
+    return ''.join(out)
+
+
+def red_markdown(text, name, cas):
+    """Put a red dot in front of every line of an SM block."""
+    def hit(s):
+        return bool(name.search(s)) or any(c in s for c in cas)
+
+    def dot(line):
+        if line.startswith('- '):
+            line = '- 🔴 ' + line[2:]
+        elif line.strip() and not line.startswith(('|', '<', '#')):
+            line = '🔴 ' + line
+        return re.sub(r'\[?' + name.pattern, lambda m: ('SM ' if '🔴' in line else '🔴 SM ') + m[0], line, count=1, flags=re.I)
+
+    out = []
+    for block in re.split(r'(?m)^(?=#{1,3} )', text):
+        if block.startswith('### ') and hit(block):
+            head, _, body = block.partition('\n')
+            block = '\n'.join([head + ' · 🔴 SM 账号提到'] + [dot(x) for x in body.split('\n')])
+        else:
+            block = '\n'.join(dot(x) if hit(x) else x for x in block.split('\n'))
+        out.append(block)
+    return ''.join(out)
+
+
+def red_excel(book, names, cas):
+    import copy
+    import openpyxl
+    wb = openpyxl.load_workbook(book)
+    bare = re.compile(r'@?(?:' + '|'.join(map(re.escape, names)) + r')', re.I)
+    rows = 0
+    for ws in wb:
+        for r in ws.iter_rows(min_row=2):
+            values = [c.value.strip() for c in r if isinstance(c.value, str)]
+            if any(v in cas or bare.fullmatch(v) for v in values):
+                rows += 1
+                for c in r:
+                    font = copy.copy(c.font)
+                    font.color = 'FF' + RED
+                    c.font = font
+    wb.save(book)
+    return rows
 
 
 def build(folder):
@@ -58,31 +130,16 @@ def build(folder):
     if 'id="sm-red"' in text:
         print('already marked')
         return
-    text = red_html(text, name).replace('</head>', STYLE + '</head>', 1)
-    text = text.replace('</header>', f'<p><span class="sm">{NOTE}</span></p>\n</header>', 1)
+    cas = coin_cas(text, name)
+    blocks = sum(bool(name.search(b)) for b in ARTICLE.findall(text))
+    text = red_html(text, name, cas).replace('</head>', STYLE + '</head>', 1)
+    text = text.replace('</header>', f'<p class="sm">{NOTE}</p>\n</header>', 1)
     page.write_text(text, encoding='utf-8')
-
     note = folder / 'README.md'
-    body = re.sub(r'\[?' + name.pattern, lambda m: '🔴 SM ' + m[0], note.read_text(encoding='utf-8'), flags=re.I)
-    note.write_text(body, encoding='utf-8')
-
-    cells = 0
+    note.write_text(red_markdown(note.read_text(encoding='utf-8'), name, cas), encoding='utf-8')
     book = folder / 'report.xlsx'
-    if book.exists():
-        import copy
-        import openpyxl
-        wb = openpyxl.load_workbook(book)
-        bare = re.compile(r'@?(?:' + '|'.join(map(re.escape, names)) + r')', re.I)
-        for ws in wb:
-            for r in ws.iter_rows(min_row=2):
-                if any(isinstance(c.value, str) and bare.fullmatch(c.value.strip()) for c in r):
-                    for c in r:
-                        font = copy.copy(c.font)
-                        font.color = 'FF' + RED
-                        c.font = font
-                    cells += 1
-        wb.save(book)
-    print(f'{len(names)} SM accounts, {text.count(chr(34) + "sm" + chr(34))} red parts in HTML, {body.count("🔴 SM")} marks in Markdown, {cells} red rows in Excel')
+    rows = red_excel(book, names, cas) if book.exists() else 0
+    print(f'{len(names)} SM accounts, {blocks} red coin blocks, {len(cas)} contracts, {rows} red rows in Excel')
 
 
 if __name__ == '__main__':

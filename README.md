@@ -1,6 +1,8 @@
 # The Trenches Playbook: A Professional Handbook for Meme Coin Trading
 
-Dec 2, 2026 · @Jason
+Dec 2, 2026 · bear-market section added Dec 24, 2026 · @Jason
+
+**New:** [10 newest fomo videos: what traders think in this bear market](fomo-videos/2026-12-24.md) · [phone PDF](fomo-videos/2026-12-24.pdf)
 
 ## How to use this book
 
@@ -13,6 +15,7 @@ Dec 2, 2026 · @Jason
 | @0xN10N public recaps (V2EX, MONKEPHONE, SPARK, Ani) | Technical scanning and original-document research | Self-reported; unaudited |
 | @KevinZbtc public profile and a published summary of his meme-market review | Building your own information system; launchpad base rates | Partial: I could not open his X posts directly |
 | In the trenches transcripts read in full for this edition: Ep 81–107 (most of them) and the Brian Shannon special | The philosophy chapter, setup playbook, account-size playbooks, perps module and the newest guest cards | Auto-captions, timestamped; all P&L self-reported |
+| The 10 newest *in the trenches* videos, Ep 107–116 (Nov 27 to Dec 22, 2026), read in full | The bear-market section in Part VI and the pages in [`fomo-videos/`](fomo-videos/) | My own speech-to-text of the recordings the host posts on X; no speaker names; all P&L self-reported |
 
 ### Evidence labels
 
@@ -973,6 +976,35 @@ Your background shifts your weak spot: someone raised with scarcity may need to 
 | Gotilla Gorilla (Ep 82) | Holder; early to STONK at about $200K on a burn-and-reward thesis; reads his own body for tops | When you feel "this will make me so much more," sell some; when you feel sure it's the bottom, wait | Calls himself a "moon boy" who struggles to take profit; sold too much of his best trade too early |
 | Tulip King (Ep 81) | Conviction position trader; built a cycle around a 150%-of-net-worth Bitcoin-dominance thesis; ex-Messari researcher | Learn portfolio construction and sizing first; become a writer; optimize return on net worth, not the coolest trade | Friend.tech: conviction too high, size too big, never sold |
 
+### Bear-market edition: the 10 newest videos (Ep 107–116, December 2026)
+
+**Put together, the guests' advice for this market is: stay away from brand-new pairs, trade less, take money out on a plan, keep other income, and be ready when easy days come back.** Only one of the ten still trades new meme pairs every day. The full page has each talk in short points, with video times you can tap: [10 newest fomo videos](fomo-videos/2026-12-24.md) · [phone PDF](fomo-videos/2026-12-24.pdf). @rvttrades (Ep 107) is already in the table above.
+
+| Trader | Edge | Rule to borrow | Watch out |
+| --- | --- | --- | --- |
+| @IceSlayerMan (Ep 116) | Holds a researched coin for months; uses good traders as a filter for news | Small account: many tiny tries. Bigger account: two or three real bets a year, with the target written first | No stop on Surplus, the coin they own and praise |
+| @HYNSAEWOO (Ep 115) | Korean Bitcoin chart trader; won a live contest in Seoul | Turn $1K into $2K ten times and bank each win before you use $2K; promise the withdrawal amount before you start | The 8-in-10 win rate is self-reported; liquidated at 500x in a contest final |
+| @shillcapital (Ep 114) | Left memes for perps; trades a Bitcoin range both ways for small wins | Do not carry the 100x dream into perps; know what the money is for | Mostly gut feeling; posted "fully in long positions", then turned bearish six hours later (Dec 22–23) |
+| @kyle (Ep 113) | Finds one new theme a year, then the one token people use to bet on it | At most 1–2% of supply and $50K; sell a small fixed amount every morning | Works at fomo; about $700 became $3M on paper and ran back down |
+| @ProdigyNelson (Ep 112) | Trades fast falls, with the loss capped from outside | Lock a maximum loss you cannot change for a week; move profits into index funds | Took six years to become profitable; prop-firm loss limits are very strict |
+| JC Parets (Ep 111) | Chart reader who goes through every market every week; stocks first | "It's going down, then we probably shouldn't buy it"; write the plan before the trade | A stock view: holds little crypto and waits for Bitcoin above $80K |
+| @savemejrus (Ep 110) | Full-time new-pair trader; everything sold by the end of the day | Stay away from new pairs; a community coin needs a character people like plus the topic everybody talks about | The edge is a call group with heavily followed wallets; people who copy them are who they sell to |
+| Matthew Osofisan (Ep 109) | Runs live trading contests for the Solana Foundation; sees how people break under pressure | "Selling sets you free": close, reset, start again | Marketing for Solana, not a trading method |
+| @marvolo_hl (Ep 108) | Very large Bitcoin and HYPE positions, held through deep falls | Buy spot first, use only about 20% of the winnings for leverage, have income outside trading | Adds as price falls, with no stop; lost almost everything in 2022 and May 2026; the "bottom" call of Nov 30 broke in three days |
+
+**Will memes come back?**
+
+- @shillcapital: not in the old form, just as NFTs did not.
+- @savemejrus: the worst they have seen, but a cycle. It needs fewer copies of each story, real leaders and a $100M runner.
+- @rvttrades: not now; these are not the conditions to risk money on-chain.
+- @kyle: look for the next chain or the next big new idea, not the old coin.
+
+**How this fits the rules of this book:**
+
+- **Supported by several guests:** write the sell before the buy (Daily Card 9), cash is a position (14), cut losses and compound cash (15), and stop after a run of failed setups (perps module, P5).
+- **One guest does the opposite:** @marvolo_hl adds because the price is lower. The book keeps Daily Card 8: a lower price is never a reason to add.
+- **New checks for this market:** count how many coins copy the same story before you buy; ask for two layers, a likeable character and a topic the whole internet is talking about; keep coins under $250K at lottery-ticket size. Our own daily reports agree: of 656 coins first seen under $250K on Dec 14–24, 4 touched $1M, and only 1 of those touched $2M.
+
 ## Part VII — Case library
 
 **Each case is training material, not a recommendation: read the lesson, then copy only the daily action.** Historical token names are case references, not current picks, and every result is self-reported unless marked.
@@ -1262,8 +1294,11 @@ Most traders lose for five reasons: they size too big, so one rug erases a week;
 | Survival and risk | Ep 19 @mi0\_sol "the strategy is survival"; Ep 42 @thokani "how to stop round tripping your profits"; Ep 11 @4pfcoyote "surviving a $250k loss"; Ep 16 @satsdats "how to roundtrip millions" | Round-trip prevention, regime awareness, tilt control |
 | Rules and routine | Ep 39 @insentos "trading rules that print money"; Ep 21 @0xsmac "make trading boring"; Ep 17 @notanicecat69 "bull posting to billions" | Written rules, boring process, friction against impulse |
 | Latest episodes (after the audit) | "fix your worst trades first" with @rvttrades; "what is the money for?" with @TheDazzleNovak; "are launchpads killing the trenches?" with @taylorfox\_\_ | Loss review, a purpose for profits, launchpad market structure |
+| Bear market, December 2026 | Ep 110 @savemejrus "I Made $50K a Month Trading Memecoins at My 9-to-5"; Ep 114 @shillcapital "chasing a 100x trade is a losing game"; Ep 116 @IceSlayerMan "I Got Drunk at a Party and Blew a $100k Trade"; Ep 107 @rvttrades "I'm a six-figure perps trader and lose 70% of the time" | When to stay out, how to keep money, what to wait for |
 
 **Newest episodes, read in full for this edition:** Ep 107 @rvttrades (fixing your worst trades; perps risk), the Dazzle Novak Breakpoint episode (what the money is for), Ep 104 Magic Mo (the small-account playbook), Ep 103 Gooseman Jones (asymmetric spots), Ep 102 Dr. Andrew Menaker (trading psychology), Ep 101 @solswizzle (the TRUMP launch), Ep 99 OLED (wallet groups), Ep 98 Early Burly (catalysts and trust), Ep 97 Tonko (catalyst ceilings, paid groups), Ep 96 Prevail (cutting losses), Ep 94 Qwerty (euphoria and logging off), Ep 91 James Rosenthal (archetypes and paid risk), Ep 90 @bystevenr (buckets and 70% bases), Ep 89 Jax (screen time and good new things), Ep 87 Laney (learning with tiny size; perp mistakes), and Brian Shannon's "Touching Grass" special.
+
+**Added on Dec 24, 2026, read in full:** Ep 108 @marvolo_hl (adding while Bitcoin falls), Ep 109 Matthew Osofisan (live trading contests), Ep 110 @savemejrus (new pairs and copies), Ep 111 JC Parets (stocks and banks), Ep 112 @ProdigyNelson (capped losses), Ep 113 @kyle (one big trade a year), Ep 114 @shillcapital (from memes to perps), Ep 115 @HYNSAEWOO (Korean Bitcoin trading) and Ep 116 @IceSlayerMan (one coin for four months). Notes with video times: [`fomo-videos/`](fomo-videos/).
 
 ### D. Sources
 
@@ -1274,6 +1309,7 @@ Most traders lose for five reasons: they size too big, so one rug erases a week;
 - [0xN10N (@0xN10N) on X](https://x.com/0xN10N) — method reconstructed from the encyclopedia's summary of public recaps.
 
 * English auto-captions of 22 recent *in the trenches* videos, downloaded and read in full on 2026-12-02 (Ep 81–82, Ep 84, Ep 86–87, Ep 89–91, Ep 94 and Ep 96–107, with Ep 100 skimmed, plus the Brian Shannon special). Timestamped notes behind every claim are available on request.
+* Full recordings of Ep 107–116 that the host posts on X, turned into text with a speech-to-text program and read in full on 2026-12-24. YouTube blocks automatic reading, so its captions were not used. Quotes and times are in [`fomo-videos/2026-12-24.md`](fomo-videos/2026-12-24.md).
 
 ### E. Smart money follow list
 

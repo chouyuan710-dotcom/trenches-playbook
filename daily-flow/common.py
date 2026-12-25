@@ -120,6 +120,7 @@ THEMES = {
     "culture": "Internet culture and slang",
     "famous": "Famous people and single posts",
     "platform": "Platforms, launchpads and projects",
+    "jelly": "Jelly wave (JellyJelly and Help Somebody)",
     "xmas": "Christmas and the holidays",
     "unclear": "Unclear (only a name and links)",
 }
@@ -127,7 +128,8 @@ THEMES = {
 
 # rough guess from the ticker alone, for the many small coins that have no hand-written entry (shown as "guessed")
 THEME_GUESS = [
-    ("famous", r"ELON|MUSK|TRUMP|SAYLOR|VITALIK|KANYE|DRAKE|SAMA|ALTMAN|LUIGI|XQC"),
+    ("jelly", r"JELLY|RACCT|WOBBLE|^HELP$|^JA$"),
+    ("famous", r"ELON|MUSK|KEKIUS|TRUMP|SAYLOR|VITALIK|KANYE|DRAKE|SAMA|ALTMAN|LUIGI|XQC"),
     ("xmas", r"SANTA|XMAS|CHRISTMAS|JESUS|GRINCH|^ELF|REINDEER|SNOW|NOEL|GIFT|圣诞"),
     ("zcash", r"ZCASH|^(ZCAT|ZANT|BCAT|TCAT|NOTE|SAPLING|ZGOAT|PQC|QZEC|ZETCH|隐私狗|SOPHISTICAT)$"),
     ("goat", r"GOAT|SHEEP|LAMB|羊"),

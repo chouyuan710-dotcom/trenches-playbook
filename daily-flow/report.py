@@ -220,6 +220,8 @@ def entry(i, k):
     call, body = NOTE.get(k, (None, None))
     sym = (m or p or f or {}).get("symbol") or addr[:6]
     name = (m or p or {}).get("name") or ""
+    if re.search(r"n[i1]gg(a|er|uh)", name, re.I):  # never print a slur; the ticker and CA are enough
+        name = ""
     title = sym + (f" · {name}" if name and name.lower() != sym.lower() else "")
     L = [f'<a id="coin-{i}"></a>', "", f"### {i}. {title} · {CN[c]} — {call or auto_call(k)}", "", f"**CA** `{addr}`", ""]
     ts = created_of(k)

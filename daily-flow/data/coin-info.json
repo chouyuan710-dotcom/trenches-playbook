@@ -727,6 +727,14 @@
 "twitter": "FirstCoinLaunch/status/2135473915808121326",
 "website": "https://axiom.trade/token/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol&chains=sol&pulseChains=sol&trackerChains=sol&discoverChains=sol"
 },
+"bsc:0x99d9b7d2c826fe1bdb0cdb4389077ea350527777": {
+"launchpad_platform": "flap",
+"name": "灭霸的父亲",
+"symbol": "灭建国",
+"telegram": "",
+"twitter": "Aeon_680/status/2115102245985681771",
+"website": "https://v.douyin.com/HHNJs489U8U/"
+},
 "bsc:0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1": {
 "launchpad_platform": "",
 "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
@@ -862,6 +870,14 @@
 "telegram": "",
 "twitter": "i/status/2135670206735491283",
 "website": ""
+},
+"bsc:0xab78ccd14c26a406c1895a3b7a796d4923d17777": {
+"launchpad_platform": "flap",
+"name": "Moonbase Alpha",
+"symbol": "MOONBASE",
+"telegram": "",
+"twitter": "moonbaseBSC",
+"website": "https://techcrunch.com/2026/02/12/musk-needed-a-new-vision-for-spacex-and-xai-he-landed-on-moonbase-alpha/"
 },
 "bsc:0xabc737c13d38704e2a4f858cc1dd2a664e867777": {
 "launchpad_platform": "flap",
@@ -1246,6 +1262,14 @@
 "telegram": "",
 "twitter": "Oringold_/status/2135407188369875368",
 "website": ""
+},
+"bsc:0xfbdf2f3654c044761fb6e0796253b51554c47777": {
+"launchpad_platform": "flap",
+"name": "huh cat",
+"symbol": "huh",
+"telegram": "",
+"twitter": "huhcat_bsc",
+"website": "https://v.douyin.com/mmQAR1cRqR0/"
 },
 "bsc:0xfc5732824be9a0ae9b501a077f7f3ca285587777": {
 "launchpad_platform": "flap",

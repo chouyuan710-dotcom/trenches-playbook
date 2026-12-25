@@ -223,8 +223,11 @@
   },
   {
     "address": "6oNw1hUyhPbo7MbPBf9B6JN5GyGE3PCcF2TqLmYXq1kA",
-    "name": "伏地魔",
+    "name": "fomo 伏地魔",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
@@ -6673,11 +6676,12 @@
   },
   {
     "address": "Ge5kHkBsunYCEX2EN59xDuX9Zfr51C2MAtAAu2UsdtiG",
-    "name": "ttt阴谋2",
+    "name": "fomo ttt阴谋2",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "fomo"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
@@ -14391,6 +14395,114 @@
   {
     "address": "BaserSFmRTAh24rMb6vxcwYHwXc4pQkspY12fkSuXVTA",
     "name": "fomo nosanityxbt",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "3zs5nZyqTZmjvvaNTRnfNZyhNzuu7WW9BrJL31gGyPVY",
+    "name": "fomo ThePumponomics",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "DNEZYWcqJs9zas47NJuYmp4zraPNAAaTk8uVUqSFzqEj",
+    "name": "fomo OLedsed 2",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "AH75Bn6QHSt5K2Ad4p1otns3JTwpSJWZTwiwKWNhmnKx",
+    "name": "fomo bystevenr",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": false,
+    "alertsOnFeed": false,
+    "alertsOnBubble": true,
+    "sound": ""
+  },
+  {
+    "address": "H2uRkYPzvXLYmhPfMh4X6jijAMKcynedszDz3SECaRw9",
+    "name": "fomo MEADGod",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "7kA5gfafaoBMQ4pJpCfyT5TKbnzG7twbt3WkX5bVcW25",
+    "name": "fomo colby",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "88rnbm8rGpp8VBkA4NdUCBY6VphYuQytiwmKyXvdJ5EK",
+    "name": "fomo evening",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "Dk4na3gi8HYrrnFDcRgVfET23Ltm7AxbzvPpGyHaXwQJ",
+    "name": "fomo 0xuberM 2",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "2KBGGFSGge6d2XY7eH41GysoegVYHbHy1c6nbLcErZpy",
+    "name": "fomo riskanonymous 5",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "EMeBywiv1H4V6fPjgWo78VRxZCrPtDAyf4nvF71LJvvp",
+    "name": "fomo nosanityxbt 2",
     "emoji": "",
     "groups": [
       "fomo"

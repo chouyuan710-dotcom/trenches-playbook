@@ -12263,5 +12263,125 @@
     "alertsOnFeed": true,
     "alertsOnBubble": true,
     "sound": "default"
+  },
+  {
+    "address": "0x0ed1f91769d6add12f3aca1229f96eea198ac0ed",
+    "name": "fomo kyle",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0x08379e7d313a0781612c9624741b38a263f499f6",
+    "name": "fomo ProdigyNelson",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0xa3ad0dc6b280ee4373306200444e2d5d1133b42c",
+    "name": "fomo tontheneko",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": false,
+    "alertsOnFeed": false,
+    "alertsOnBubble": true,
+    "sound": ""
+  },
+  {
+    "address": "0xd0b3f02a7ce7669acb6eaf251e719f62426be440",
+    "name": "fomo bystevenr",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": false,
+    "alertsOnFeed": false,
+    "alertsOnBubble": true,
+    "sound": ""
+  },
+  {
+    "address": "0x1017ac960508d955e30deca7fe9216bdda777b20",
+    "name": "fomo fredwilson",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0xe3b95f920ec0452aad2aeaf83b01f2212fc82c9e",
+    "name": "fomo DegenToDisciple 2",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0x82b270406d88d4615374af31acd7be031a8a9212",
+    "name": "fomo sonder_crypto",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0x3ecbecb8e47702249842c29cc5aed564ad1fa84b",
+    "name": "fomo andy8052 3",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0xddec8241dc6c88ea1db528dd887be91aa2f06a37",
+    "name": "fomo riskanonymous 2",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "0xe4419cc511a5c462f06639a58b452b6c153af8b3",
+    "name": "fomo xbrazilzz 2",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": false,
+    "alertsOnFeed": false,
+    "alertsOnBubble": true,
+    "sound": ""
   }
 ]

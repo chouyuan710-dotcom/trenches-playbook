@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """What the guests of the "in the trenches" show traded and wrote, for the report's fomo guests section.
 
-usage: fomo.py WORKDIR           collect once, into WORKDIR/fomo.json (about 6 minutes; no other GMGN job may run meanwhile)
+usage: fomo.py WORKDIR           collect once, into WORKDIR/fomo.json (about 10 minutes; no other GMGN job may run meanwhile)
        fomo.py WORKDIR --again   collect again, over an existing fomo.json
        fomo.py WORKDIR --show    print what was found, to write WORKDIR/fomo-notes.md from
 

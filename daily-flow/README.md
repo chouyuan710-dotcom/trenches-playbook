@@ -36,7 +36,7 @@ cd daily-flow
 GMGN_API_KEY=... ./run.sh      # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
 python3 recheck.py work/STAMP --prev   # re-check last report's called coins live (saved to work/STAMP/live.json)
 python3 about.py work/STAMP --fetch     # coins with no "About" text or theme yet, with their name, links and diary narrative
-python3 fomo.py work/STAMP --show       # what the fomo guests traded and wrote (run.sh collects it first, in about 6 to 9 minutes)
+python3 fomo.py work/STAMP --show       # what the fomo guests traded and wrote (run.sh collects it first, in about 10 minutes)
 ./run.sh report                # re-render the latest report after writing work/STAMP/notes.md
 ```
 

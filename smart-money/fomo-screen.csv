@@ -33,6 +33,7 @@ boosteryting,sol,EVqxB3F6iUBeWsTpBFQqWwxpqUS8s4NrzgxBvQ2VRbTq,73331,46402,4971,2
 Staticc,sol,Ge5kHkBsunYCEX2EN59xDuX9Zfr51C2MAtAAu2UsdtiG,67768,67768,882,0,0,,,,no,,,fails the profit rule
 Colby,sol,7kA5gfafaoBMQ4pJpCfyT5TKbnzG7twbt3WkX5bVcW25,62770,62770,1738,0,0,,,,no,,,fails the profit rule
 bystevenr,sol,AH75Bn6QHSt5K2Ad4p1otns3JTwpSJWZTwiwKWNhmnKx,58115,54467,8633,813,540605,277,9.23,3.94,no,yes,yes,fails the profit rule
+Magic Mo,sol,9s3suP29GYgCUUT78DDF78nV4jN5BjcPihtP5f4Zcide,57798,57411,5469,117,18339,60,2,12.74,no,yes,yes,fails the profit rule
 DNS_ERR,evm,0xbe1eaa605d3694639988dd4fcd7cee7ab8b1d74d,43882,43513,2382,87,16962,56,1.87,11.57,no,yes,yes,fails the profit rule
 Leo (llonchain),sol,E1ba6cLZx5WftsJiXiEjpGTozort94GvFDy7MzL9Ns6j,41613,41117,5662,0,0,,,,no,,,fails the profit rule
 Asta,sol,AstaWuJuQiAS3AfqmM3xZxrJhkkZNXtW4VyaGQfqV6JL,33360,30121,8555,4,133,77,2.57,265.33,no,yes,yes,fails the profit rule
@@ -45,7 +46,9 @@ Orangie,evm,0x0eb6f8e5c8bc7d5c920d485b7b3d52e56cdef21f,17770,17770,283,2,7101,2,
 Logan Lim,evm,0x8224c04a8f66557df682fd0581eb3724bd2bee07,12817,12817,1485,59,35495,15,0.5,13.84,no,yes,yes,already SM
 Thokani,sol,6QoPL5L1xVN4uESorchjLcW6wMGeLcaKUKVHrUwF8udM,9552,9552,1183,0,0,,,,no,,,fails the profit rule
 0xuberM,evm,0x2f46ee31ccb15aeecc9e27f56fcd0310d125f6d3,9503,9503,0,0,0,,,,no,,,never traded
+Early Burry,sol,9xoW7tmArozmTicuWeQybc9XyYHot8efMECgCDDZAPyF,9484,9484,6167,630,44237,290,9.67,0.69,no,yes,no,fails the profit rule
 OLED,sol,DNEZYWcqJs9zas47NJuYmp4zraPNAAaTk8uVUqSFzqEj,9184,9184,21792,7,1065,18,0.6,21.29,no,yes,yes,fails the profit rule
+Orangie,sol,HgFCP18M2ax28NZE2bXKTjbi8kMwdNtLGXa8vcmGQvxM,8902,8669,25,0,0,,,,no,,,fails the profit rule
 Pumponomics,evm,0xe1fc4bb91ff351818131d109099416fc435d41ae,7581,7385,136,1,493,1,0.03,14.45,no,yes,yes,fails the profit rule
 washed (notwashed),sol,HpFQLQcHuH4roUx8jEAJNUUPAJwqUAZVodGMvdSrW3Y1,7523,7523,561,0,0,,,,no,,,fails the profit rule
 Asta,evm,0x0895ce73ebbec6acdae7095854019ea3f2f83cb7,7153,7153,308,0,0,,,,no,,,fails the profit rule
@@ -125,10 +128,12 @@ eveil,evm,0xdfd694fd4b23b9e5f19abfda4f7ed3a0f94858f3,-135,-135,104,0,0,,,,no,,,f
 Orangie,sol,EUuH8qkjRjtN388qJH9ybkB5wLqZRvWdXjUFEvWyriHM,-139,-139,13,0,0,,,,no,,,fails the profit rule
 Trader Mayne,evm,0xef18ae6977a92ad726868f22f555c7ee57f90cb9,-186,-2711,10,0,0,,,,no,,,fails the profit rule
 logjam,evm,0xdfa705fa2db5044e672d597e5eddcc11a9f2815c,-224,-224,16,0,0,,,,no,,,fails the profit rule
+rasmr,sol,8FC9PXoLN7kxUNg4SF2tju4VAtrDfCQQgjrAzYN7BDU6,-302,-302,121,0,0,,,,no,,,fails the profit rule
 eveil,evm,0x086a462bac5247a6bca9982ae2f4e3d8ebb2f22b,-370,-388,386,0,0,,,,no,,,fails the profit rule
 eveil,sol,GsSG1eRFvmpYsCqbtEV3VYGLbBuBVRuvquwvLxMZYhDY,-2047,-2047,6377,71,5745,65,2.17,0.28,no,yes,no,fails the profit rule
 OLED,sol,7ZLpeJUnNEgjUMaVyaZWLZsToV94D8zstuQ1pkiotSTU,-2141,-2260,1738,651,73834,271,9.03,1.18,no,yes,no,fails the profit rule
 BrazilZZ,evm,0x3b0d7abe0063d1ec51dea3836d8abbcbe5e1380e,-2875,-2881,27,0,0,,,,no,,,fails the profit rule
+rasmr,sol,7vT85fUGMeSga5fdQnscPUasFBgZfBftzE1f6H1y2hiW,-3020,-3439,167,0,0,,,,no,,,fails the profit rule
 Orangie,evm,0x6a34590511e8d3027e48ab84f5ec2999997a7652,-5988,-5988,110,0,0,,,,no,,,fails the profit rule
 Staticc,evm,0xfc6e04d0a8748b194bcad8686f8786bec0e641e4,-6312,-6312,100,0,0,,,,no,,,fails the profit rule
 Jay (letjaybuild),sol,bxh6vaUNWwvAmWJuPRgpco7EhzNwocqgWsYe5V2msUi,-6407,-6502,312,0,0,,,,no,,,fails the profit rule
@@ -139,6 +144,7 @@ DeeZe,evm,0xc46db2d89327d4c41eb81c43ed5e3dff111f9a8f,-8550,-10340,44,0,0,,,,no,,
 Bruce (DegenToDisciple),evm,0xe3b95f920ec0452aad2aeaf83b01f2212fc82c9e,-12262,-12262,772,5,1626,8,0.27,11.18,no,yes,yes,fails the profit rule
 Jrus (@savemejrus),sol,FugGcc6e9bzLv7zuhMV8iPVfnB8jaN3f1XYgTmDy73rq,-13812,-12300,3401,298,119564,217,7.23,4.11,no,yes,yes,fails the profit rule
 andy8052,evm,0x3ecbecb8e47702249842c29cc5aed564ad1fa84b,-13951,-13874,859,14,12768,10,0.33,13.19,no,yes,yes,fails the profit rule
+cryptoklotz,sol,2Ysos2B2S6rb9FBNYUB7Yrk54Xv2nNbr8eBHs1sX8M6m,-14263,-9284,980,167,25561,48,1.6,16.98,no,yes,yes,fails the profit rule
 Kyle,sol,EJ1izM56eBS5baVLk7Q4iaQvsgCPa3W5bZgc44wwHz8U,-18807,-30297,325,0,0,,,,no,,,fails the profit rule
 Orangie,evm,0xb3fd97526020fbf5560857b7dca5dd2f1652422f,-19513,-19604,77,0,0,,,,no,,,fails the profit rule
 Colby,evm,0x8347ca89c40b139e8e9b38d82d7b799a3db68605,-23120,-21870,202,0,0,,,,no,,,fails the profit rule
@@ -161,7 +167,10 @@ Matthew Paik,evm,0xd5268aa859a0bd133df643e101e72ba8f60847d1,-104565,-104565,285,
 Gooseman Jones,evm,0x59bd60d56bc7deb82d5fb35742638d92c07894b1,-115663,-115663,981,19,16700,11,0.37,7.53,no,yes,yes,fails the profit rule
 Qwerty,sol,8f39XhhZoRD8sYb6K5K9N7iSHXkL7BDmFFQNDF3TtsEr,-118183,-120362,437,3,3600,4,0.13,16.28,no,yes,yes,fails the profit rule
 0xLeo,sol,3qBVJLMAWXCbW3nhz99T99in82zZeUHkbDeSDJThbN4Z,-137130,-137130,1282,0,0,,,,no,,,fails the profit rule
+Crissy (sadcrissy),sol,EqBQhoU88ty3a3aDphDRCBuiRirjUsFSFi4UHGY64qvv,-138771,-138771,2831,350,143769,113,3.77,3.05,no,yes,yes,fails the profit rule
 Rodo,evm,0x609d52370d132d178a9c06c0b5028d35b653e858,-139272,-139272,3460,0,0,,,,no,,,fails the profit rule
+Gotrilla Gorilla,sol,HnS8Dp5Q2R94TxLdTQbiAEJAwxj4rcrKFyYiW5Z1UEB8,-143510,-144081,15244,1618,121852,401,13.37,2.38,no,no,no,fails the profit rule
+Halibut,sol,tRLPE3Dc9qEXyqHAgsmeFjwSG9TsHxmJGHa1jND3Gho,-165783,-165783,1371,14,8609,11,0.37,33.03,no,yes,yes,fails the profit rule
 Wood (notanicecat69),sol,7iPPqPyrqcmfenRs4xZ72ab4pyuUofXB5YaQB83WJmT9,-199260,-199261,1212,0,0,,,,no,,,fails the profit rule
 Average Joe's Crypto (AJC),evm,0x06de9c48b1e639ed5c13ec8fbd4080a38e39f2d1,-200024,-208533,721,66,51370,24,0.8,22.44,no,yes,yes,fails the profit rule
 rasmr,evm,0x2fbd041a069bb3d7099d55179169091cfeec4221,-254820,-254820,717,0,0,,,,no,,,fails the profit rule

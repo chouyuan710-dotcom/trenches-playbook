@@ -1,17 +1,17 @@
 # Smart money follow list
 
-2,273 wallets I follow for alerts: 1,041 on EVM chains (BSC) and 1,232 on Solana. 146 of them are new since 2026-12-24: [wallets of the fomo show's guests](#fomo-wallets-of-the-shows-guests), not tested yet. Names and groups are my own labels. The BSC and Solana lists are the same people with different addresses, so a name can appear in both. What both lists bought and sold each day is in [daily flow](../daily-flow/README.md).
+2,276 wallets I follow for alerts: 1,041 on EVM chains (BSC) and 1,235 on Solana. 149 of them are new since 2026-12-24: [wallets of the fomo show's guests](#fomo-wallets-of-the-shows-guests), not tested yet. Names and groups are my own labels. The BSC and Solana lists are the same people with different addresses, so a name can appear in both. What both lists bought and sold each day is in [daily flow](../daily-flow/README.md).
 
 | File | Chain | Wallets | Use it for |
 | --- | --- | --- | --- |
 | [evm.csv](evm.csv) | EVM (BSC) | 1,041 | Browse and search on GitHub; the BSC daily flow scans this list |
-| [solana.csv](solana.csv) | Solana | 1,232 | Browse and search on GitHub |
+| [solana.csv](solana.csv) | Solana | 1,235 | Browse and search on GitHub |
 | [evm-watchlist.json](evm-watchlist.json) | EVM | 1,041 | Re-import into a wallet tracker (original export format) |
-| [solana-watchlist.json](solana-watchlist.json) | Solana | 1,232 | Re-import into a wallet tracker (original export format) |
+| [solana-watchlist.json](solana-watchlist.json) | Solana | 1,235 | Re-import into a wallet tracker (original export format) |
 | [sm-screen.csv](sm-screen.csv) | Both | 733 | The numbers behind the SM label, one row per wallet that passed the profit rule |
 | [fomo-guests.md](fomo-guests.md) | fomo app | 114 people | The fomo accounts and wallets of the *in the trenches* guests, with links ([table file](fomo-guests.csv)) |
-| [fomo-wallets.csv](fomo-wallets.csv) | Both | 179 | The public wallets of 71 of those guests, and where each address comes from; the daily flow's fomo section reads it |
-| [fomo-screen.csv](fomo-screen.csv) | Both | 179 | How those wallets did so far, by the SM rules, one row per wallet |
+| [fomo-wallets.csv](fomo-wallets.csv) | Both | 188 | The public wallets of 75 of those guests, and where each address comes from; the daily flow's fomo section reads it |
+| [fomo-screen.csv](fomo-screen.csv) | Both | 188 | How those wallets did so far, by the SM rules, one row per wallet |
 
 ## Groups
 
@@ -20,11 +20,11 @@
 | 车头 | Lead wallets: buyers who move first and drive the price | 1,572 |
 | 默认 | Default list | 923 |
 | SM | Super smart: big profit, few coins a day, holds for days, or a strong December (see below) | 213 |
-| fomo | Wallets of the fomo show's guests, not tested yet (see below) | 176 |
+| fomo | Wallets of the fomo show's guests, not tested yet (see below) | 185 |
 | Kol | Known KOL wallets | 3 |
-| (none) | Not grouped | 496 |
+| (none) | Not grouped | 490 |
 
-A wallet can be in more than one group, so the counts add up to more than 2,273.
+A wallet can be in more than one group, so the counts add up to more than 2,276.
 
 ## SM: super smart wallets
 
@@ -74,23 +74,23 @@ fomo wallets belong to guests of the show [*in the trenches by fomo*](fomo-guest
 
 | Added on 2026-12-24 and 25 | Solana | EVM | Total |
 | --- | --- | --- | --- |
-| Public wallets found, of 71 guests | 90 | 89 | 179 |
+| Public wallets found, of 75 guests | 99 | 89 | 188 |
 | Already SM: left exactly as they were | 2 | 1 | 3 |
-| Already on my list: label added | 17 | 13 | 30 |
-| New on my list | 71 | 75 | 146 |
-| **fomo** | **88** | **88** | **176** |
+| Already on my list: label added | 23 | 13 | 36 |
+| New on my list | 74 | 75 | 149 |
+| **fomo** | **97** | **88** | **185** |
 
-- **In the reports:** the [daily flow](../daily-flow/README.md) still scans the same 2,127 wallets as before, so its gates, totals and SM numbers do not move. The 146 new wallets are read only for the fomo lines. Give one of them another group, such as SM, and the next run scans it with the rest.
-- **Alerts:** new wallets have alerts on, like most of my list. Ten very fast ones (more than 15 trades a day) are muted in the import file.
-- **Where the addresses come from:** GMGN shows most of them under the guest's own X account. Others are in public lists of fomo traders ([1](https://github.com/mohmxd-boop/fomo-wallet-alerts), [2](https://github.com/ShaikhNabeelShabbir/genie-fomo-api), [3](https://github.com/cvxv666/fomo-robinhood-radar), [4](https://github.com/anglee0323/fomo-top100-traders), [5](https://github.com/garrett0524/solana-wallet-tracker), [6](https://github.com/papatora/WalletIntel), [7](https://github.com/aomi-labs/sol-dottie), [8](https://github.com/nogie-dev/fomo-top-trader-research), [9](https://github.com/rogzyy-eng/grok-desk), [10](https://github.com/shahabibii/solana-meme-desk), [11](https://github.com/xxneoenxx/Agents), [12](https://github.com/GakkiYuiMIO/FOMOTrade)). Three belong to the guests' Farcaster accounts, which name the same X account ([a](https://github.com/stephancill/farcaster-x-migrate), [b](https://github.com/mugrebot/m00n-cabal)). One, evening's, was found by the trade the show describes, $700 into $50k on HANTA. A few had the guest's name on my list already. [fomo-wallets.csv](fomo-wallets.csv) says which, for every address. Its last column shows the 33 wallets I followed before the label.
+- **In the reports:** the [daily flow](../daily-flow/README.md) still scans the same 2,127 wallets as before, so its gates, totals and SM numbers do not move. The 149 new wallets are read only for the fomo lines. Give one of them another group, such as SM, and the next run scans it with the rest.
+- **Alerts:** new wallets have alerts on, like most of my list. Eleven very fast ones (more than 15 trades a day) are muted in the import file.
+- **Where the addresses come from:** GMGN shows most of them under the guest's own X account. Others are in public lists of fomo traders ([1](https://github.com/mohmxd-boop/fomo-wallet-alerts), [2](https://github.com/ShaikhNabeelShabbir/genie-fomo-api), [3](https://github.com/cvxv666/fomo-robinhood-radar), [4](https://github.com/anglee0323/fomo-top100-traders), [5](https://github.com/garrett0524/solana-wallet-tracker), [6](https://github.com/papatora/WalletIntel), [7](https://github.com/aomi-labs/sol-dottie), [8](https://github.com/nogie-dev/fomo-top-trader-research), [9](https://github.com/rogzyy-eng/grok-desk), [10](https://github.com/shahabibii/solana-meme-desk), [11](https://github.com/xxneoenxx/Agents), [12](https://github.com/GakkiYuiMIO/FOMOTrade)). Three belong to the guests' Farcaster accounts, which name the same X account ([a](https://github.com/stephancill/farcaster-x-migrate), [b](https://github.com/mugrebot/m00n-cabal)). Four were found by their trades: evening's made the trade the show describes ($700 into $50k on HANTA), and Magic Mo's, Early Burry's and Halibut's made the trades these guests posted on X, at the same time or for the same amount. The rest had the guest's name, or something close to it, on my list already. [fomo-wallets.csv](fomo-wallets.csv) says which, for every address. Its last column shows the 39 wallets I followed before the label.
 
 ### First look at how they do
 
-On 2026-12-24 I put the fomo wallets through the three SM rules, with GMGN numbers. This is a first look, not a test they passed: nobody got the SM label from it.
+On 2026-12-24 and 25 I put the fomo wallets through the three SM rules, with GMGN numbers. This is a first look, not a test they passed: nobody got the SM label from it.
 
 | | Solana | EVM | Total |
 | --- | --- | --- | --- |
-| fomo wallets | 88 | 88 | 176 |
+| fomo wallets | 97 | 88 | 185 |
 | Never traded, as far as GMGN knows | 32 | 22 | 54 |
 | Profit above $100K | 14 | 11 | 25 |
 | No buys in the last 30 days, so rules 2 and 3 can't be measured | 11 | 4 | 15 |
@@ -100,7 +100,7 @@ On 2026-12-24 I put the fomo wallets through the three SM rules, with GMGN numbe
 What it shows:
 
 - **Only two of the seven are active now:** `fomo llonchain 1` (Leo, +$248k all-time, $61k bought in the last 30 days, 2.2 coins a day) and `fomo xbrazilzz 2` (BrazilZZ, +$149k all-time, $317k bought in the last 30 days, 8.4 coins a day). The other five bought less than $1,000 in that time, so their profit is old.
-- **Being on the show does not mean winning.** 120 fomo wallets have traded: 58 are in profit and 60 in loss. 25 made more than $100K, 20 lost more than $100K.
+- **Being on the show does not mean winning.** 129 fomo wallets have traded: 61 are in profit and 66 in loss. 25 made more than $100K, 23 lost more than $100K.
 - **The biggest winners are quiet.** requisiem, aoulss and logjam have not bought anything with these wallets in the last 30 days.
 - **Two wallets are "not clear":** `fomo orangie大金额小赚` and `fomo Thokani 2`. GMGN's profit number for them can't be right.
 

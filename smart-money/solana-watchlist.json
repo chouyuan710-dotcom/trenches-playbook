@@ -1969,8 +1969,11 @@
   },
   {
     "address": "EqBQhoU88ty3a3aDphDRCBuiRirjUsFSFi4UHGY64qvv",
-    "name": "Sadcrispy2",
+    "name": "fomo Sadcrispy2",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": true,
     "alertsOnBubble": true,
@@ -2951,8 +2954,11 @@
   },
   {
     "address": "2Ysos2B2S6rb9FBNYUB7Yrk54Xv2nNbr8eBHs1sX8M6m",
-    "name": "厉害Cryptoclotz",
+    "name": "fomo 厉害Cryptoclotz",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
@@ -2972,8 +2978,11 @@
   },
   {
     "address": "HnS8Dp5Q2R94TxLdTQbiAEJAwxj4rcrKFyYiW5Z1UEB8",
-    "name": "Gotrila",
+    "name": "fomo Gotrila",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
@@ -5657,8 +5666,11 @@
   },
   {
     "address": "7vT85fUGMeSga5fdQnscPUasFBgZfBftzE1f6H1y2hiW",
-    "name": "rasmr疑似4",
+    "name": "fomo rasmr疑似4",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
@@ -5666,8 +5678,11 @@
   },
   {
     "address": "8FC9PXoLN7kxUNg4SF2tju4VAtrDfCQQgjrAzYN7BDU6",
-    "name": "rasmr疑似3",
+    "name": "fomo rasmr疑似3",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
@@ -5714,8 +5729,11 @@
   },
   {
     "address": "HgFCP18M2ax28NZE2bXKTjbi8kMwdNtLGXa8vcmGQvxM",
-    "name": "orangie疑似3",
+    "name": "fomo orangie疑似3",
     "emoji": "",
+    "groups": [
+      "fomo"
+    ],
     "alertsOnToast": true,
     "alertsOnFeed": false,
     "alertsOnBubble": true,
@@ -14503,6 +14521,42 @@
   {
     "address": "EMeBywiv1H4V6fPjgWo78VRxZCrPtDAyf4nvF71LJvvp",
     "name": "fomo nosanityxbt 2",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "9s3suP29GYgCUUT78DDF78nV4jN5BjcPihtP5f4Zcide",
+    "name": "fomo MagicMo",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": true,
+    "alertsOnFeed": true,
+    "alertsOnBubble": true,
+    "sound": "default"
+  },
+  {
+    "address": "9xoW7tmArozmTicuWeQybc9XyYHot8efMECgCDDZAPyF",
+    "name": "fomo EarlyBurry",
+    "emoji": "",
+    "groups": [
+      "fomo"
+    ],
+    "alertsOnToast": false,
+    "alertsOnFeed": false,
+    "alertsOnBubble": true,
+    "sound": ""
+  },
+  {
+    "address": "tRLPE3Dc9qEXyqHAgsmeFjwSG9TsHxmJGHa1jND3Gho",
+    "name": "fomo HalibutCrypto",
     "emoji": "",
     "groups": [
       "fomo"

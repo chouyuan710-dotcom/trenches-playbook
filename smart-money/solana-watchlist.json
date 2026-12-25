@@ -805,11 +805,12 @@
   },
   {
     "address": "AH39BneW9UeWxQysUcwogQrYFdPvJuRVZ5w4ccq9SKfL",
-    "name": "nihao5",
+    "name": "fomo nihao5",
     "emoji": "",
     "groups": [
       "车头",
-      "默认"
+      "默认",
+      "fomo"
     ],
     "alertsOnToast": true,
     "alertsOnFeed": true,

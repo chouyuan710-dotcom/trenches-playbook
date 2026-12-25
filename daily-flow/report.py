@@ -17,7 +17,7 @@ Coins in the notes come first, in the notes' order, each with every signal found
 with an SM signal, then the rest of the sub-$500k screen and the most bought and sold coins.
 """
 import glob, json, os, re, sys, time
-from common import HERE, CHAIN_NAME, THEMES, QUOTE_CLASS, NONMEME_PREFIX, guess_theme
+from common import HERE, CHAIN_NAME, THEMES, QUOTE_CLASS, NONMEME_PREFIX, RUDE_NAME, guess_theme
 
 WORK, STAMP = sys.argv[1], sys.argv[2]
 CHAINS = [c for c in ("sol", "bsc") if os.path.exists(os.path.join(WORK, c, "summary.json"))]
@@ -220,7 +220,7 @@ def entry(i, k):
     call, body = NOTE.get(k, (None, None))
     sym = (m or p or f or {}).get("symbol") or addr[:6]
     name = (m or p or {}).get("name") or ""
-    if re.search(r"n[i1]gg(a|er|uh)", name, re.I):  # never print a slur; the ticker and CA are enough
+    if RUDE_NAME.search(name):
         name = ""
     title = sym + (f" · {name}" if name and name.lower() != sym.lower() else "")
     L = [f'<a id="coin-{i}"></a>', "", f"### {i}. {title} · {CN[c]} — {call or auto_call(k)}", "", f"**CA** `{addr}`", ""]

@@ -19,7 +19,7 @@ WORKDIR/fomo-notes.md (optional, written by hand after collecting):
 """
 import collections, csv, html, json, os, re, subprocess, sys, threading, time
 from datetime import datetime, timezone
-from common import HERE, REPO, EXCLUDE_SYMBOLS, NONMEME_PREFIX, quote_class, sm_wallets
+from common import HERE, REPO, EXCLUDE_SYMBOLS, NONMEME_PREFIX, RUDE_NAME, quote_class, sm_wallets
 
 GUESTS = os.path.join(REPO, "smart-money", "fomo-guests.csv")
 WALLETS = os.path.join(REPO, "smart-money", "fomo-wallets.csv")
@@ -519,7 +519,7 @@ def section(work, pos):
         live = f["coins"].get(f"{k[0]}:{k[1]}") or {}
         s, full = c["symbol"] or c["address"][:6], (live.get("name") or "").strip()
         title = f"**[{md(s)}](#coin-{pos[k]})**" if k in pos else f"**{md(s)}**"
-        title += f" · {md(full)}" if full and full.lower() != s.lower() else ""
+        title += f" · {md(full)}" if full and full.lower() != s.lower() and not RUDE_NAME.search(full) else ""
         at = lambda px: " at " + level(c, px, full) if px and level(c, px, full) else ""
         bits = [f"bought {usd(c['buy'])}{at(c['buy_px'])}"] if c["buy"] >= 1 else []
         if c["sell"] >= 1:

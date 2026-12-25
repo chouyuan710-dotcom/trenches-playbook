@@ -108,6 +108,9 @@ def quote_class(sym, name=""):
     return "meme"
 
 
+# full names that are never printed (a slur, a crude joke about people); the ticker and the CA are enough
+RUDE_NAME = re.compile(r"n[i1]gg(a|er|uh)|lesbian", re.I)
+
 # topic of each coin, set by hand in data/about.json ("theme"), summed in the report's theme table
 THEMES = {
     "ai": "AI and tech",

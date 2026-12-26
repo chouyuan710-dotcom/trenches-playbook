@@ -86,7 +86,8 @@ _BTC = {"WBTC", "BTCB", "CBBTC", "ZBTC", "TBTC"}
 _GOLD = {"XAUT", "XAUT0", "PAXG"}
 _ALT = {"PUMP", "ZEC", "JTO", "DOGE", "ETH", "WETH", "JUP", "KMNO", "JLP", "JITOSOL", "MSOL", "JUPSOL", "INF"}
 _STOCK_SYM = {"SPCX", "SPCXB", "ANT", "ANTB", "HOODB", "BNCB", "QQQB", "POPMARTB", "OOPENAI", "OPENAI", "XOPAI", "METAB",
-              "IBM", "IBMB", "MRNA", "MRNAB", "EWJB", "EWYB", "FXION", "SGOVON", "DKNG", "TTWO", "AMD", "WTCENTX"}
+              "IBM", "IBMB", "MRNA", "MRNAB", "EWJB", "EWYB", "FXION", "SGOVON", "DKNG", "TTWO", "AMD", "WTCENTX",
+              "BABAB", "SPYB", "NVDAB", "DJTB", "AAPLB"}
 _STOCK_NAME = re.compile(r"xStock|Backpack Securities|PreStocks|Tokenized|\bETF\b|\bSPV\b", re.I)
 
 

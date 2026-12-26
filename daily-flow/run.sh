@@ -3,7 +3,7 @@
 #   ./run.sh            scan Solana and BSC since the last run ended (or the last HOURS=12 hours if there
 #                       is no run in the last 36h), then the SM wallets' last 7 days; aggregate, screen,
 #                       check SM positions, write reports/STAMP.md (STAMP = Beijing YYYY-MM-DD-HHMM)
-#   ./run.sh report     re-render the latest run's report and its PDF (e.g. after writing work/STAMP/notes.md)
+#   ./run.sh report     re-render the latest run's report (e.g. after writing work/STAMP/notes.md)
 # A run takes about 2.5 hours on GMGN's free plan. If it is interrupted, run it again: it resumes.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -13,7 +13,7 @@ export GMGN_API_KEY="${GMGN_API_KEY:-gmgn_placeholder_injected_by_proxy}"
 
 latest() { ls -d work/20??-??-??-???? 2>/dev/null | sort | tail -1 || true; }
 if [ "${1:-}" = "report" ]; then
-  WORK=$(latest); python3 created.py "$WORK"; python3 report.py "$WORK" "$(basename "$WORK")"; python3 pdf.py "$(basename "$WORK")"; exit 0
+  WORK=$(latest); python3 created.py "$WORK"; python3 report.py "$WORK" "$(basename "$WORK")"; exit 0
 fi
 
 # resume an unfinished run (no report yet), else start a new one
@@ -54,5 +54,4 @@ for CHAIN in sol bsc; do
 done
 python3 created.py "$WORK" > /dev/null   # creation time of every coin in the report (cached in data/created.json)
 python3 report.py "$WORK" "$STAMP"
-python3 pdf.py "$STAMP" > /dev/null   # phone-friendly copy: reports/pdf/STAMP.pdf
 echo "FINISHED $STAMP"

@@ -1,8 +1,10 @@
 """Build a phone PDF from one dated Social News Diary HTML report.
 
 Run python mobile_pdf.py YYYY-MM-DD-HHMM with Playwright, Chromium, a CJK
-font, and PyMuPDF. The input HTML stays local. Publish mobile.pdf and a
-byte-for-byte copy at latest.pdf only after checking the dated output.
+font, and PyMuPDF. The input HTML stays local.
+
+Not part of the routine since the 2026-12-26 19:31 issue: the user reads the
+standard version. latest.pdf is now a copy of report.pdf.
 """
 import argparse
 import re

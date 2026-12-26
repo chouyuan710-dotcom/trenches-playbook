@@ -1,6 +1,6 @@
 # Reports
 
-Newest first. Every 12 hours, one report covers both chains. On a phone, the PDF is easier to read: tap PDF, then the file opens in GitHub's viewer.
+Newest first. Every 12 hours, one report covers both chains. Runs up to 2026-12-26 05:13 also have a phone PDF.
 
 | Run (Beijing) | Report | PDF |
 |---|---|---|

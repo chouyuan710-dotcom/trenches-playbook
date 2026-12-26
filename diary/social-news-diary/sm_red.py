@@ -1,12 +1,12 @@
 """Show what SM X accounts talk about in red in one Social News Diary report.
 
 Run python sm_red.py YYYY-MM-DD-HHMM after report.html, README.md and
-report.xlsx are written, and before the PDFs are made. The accounts are the
+report.xlsx are written, and before report.pdf is made. The accounts are the
 ones listed in sm_accounts.csv. Running it twice changes nothing more.
 
 When an SM account mentions a coin, the whole block turns red: title, CA,
 numbers, story and every post. So does any other block, paragraph or row that
-names the account or holds that CA. report.html, both PDFs and report.xlsx get
+names the account or holds that CA. report.html, report.pdf and report.xlsx get
 red text. GitHub Markdown cannot show colored text, so README.md gets red dots.
 """
 import argparse

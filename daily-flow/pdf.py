@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Make a PDF copy of reports, for reading on a phone: reports/NAME.md -> reports/pdf/NAME.pdf
 
+Not part of the routine since 2026-12-26: the user reads the GitHub page. Run it by hand only when a PDF is asked for.
+
 usage: pdf.py NAME [NAME ...]     NAME = report file name without .md (e.g. 2026-12-17-1737)
        pdf.py --all               every report in reports/
 

@@ -8,6 +8,6 @@ For each combined Solana and BSC report, add **上期判断复盘｜这次学到
 4. Name the next catalyst, its verified date or observable trigger, and what would invalidate the thesis. Mark an unconfirmed event as a hypothesis and a future test as pending.
 5. Revisit the last proposed test and leave one specific check to repeat or improve next time. Use recent weeks of archived reports to look for recurring successes and failures. Count an overlapping event once. Flag missing data and small samples.
 
-Write this in `work/STAMP/notes.md` under `daily-flow/`. Run `./run.sh report` there after editing the notes. Verify that the section and prior-report link appear in both the dated Markdown and the phone PDF.
+Write this in `work/STAMP/notes.md` under `daily-flow/`. Run `./run.sh report` there after editing the notes. Verify that the section and prior-report link appear in the dated Markdown. Don't make a phone PDF: since 2026-12-26 the user reads the GitHub page.
 
-Limit this change to the one new subsection in the existing Daily Flow report and its PDF. Keep all other sections, the run summary, scan code, schedule, wallets, gates, thresholds, publication workflow and past reports unchanged. Describe proposed improvements in the subsection only.
+Limit this change to the one new subsection in the existing Daily Flow report. Keep all other sections, the run summary, scan code, schedule, wallets, gates, thresholds, publication workflow and past reports unchanged. Describe proposed improvements in the subsection only.

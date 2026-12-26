@@ -1,6 +1,6 @@
 # Social News Diary
 
-**[手机阅读 · 打开最新一期 PDF](latest.pdf)**
+**[打开最新一期 PDF](latest.pdf)**
 
 [返回 Trench diary](../README.md) · [60 个观察账号](accounts.txt) · [SM 账号](sm_accounts.csv)
 
@@ -34,7 +34,7 @@
 | [2026-12-18 08:00 · 访问受限](2026-12-18-0800/README.md) | 0/60 | 未知 | 未核 | 仅复盘 | 本期未核 | [手机 PDF](2026-12-18-0800/mobile.pdf) · [标准 PDF](2026-12-18-0800/report.pdf) · [Excel](2026-12-18-0800/report.xlsx) · [合约回看](2026-12-18-0800/recheck.csv) · [账号审计](2026-12-18-0800/accounts.csv) |
 | [2026-12-17 21:15](2026-12-17-2115/README.md) | 59/60 | 41 | 503 | 173 | 133 | [手机 PDF](2026-12-17-2115/mobile.pdf) · [标准 PDF](2026-12-17-2115/report.pdf) · [Excel](2026-12-17-2115/report.xlsx) · [证据](2026-12-17-2115/evidence.csv) · [账号审计](2026-12-17-2115/accounts.csv) |
 
-手机可收藏上方的最新一期 PDF。每期归档也保留手机单栏版与标准版，内容相同。若 GitHub 预览未加载完整，可下载后用系统 PDF 阅读器打开。
+可收藏上方的最新一期 PDF，它是标准版的副本。从 2026-12-26 19:31 起不再制作手机单栏版（mobile.pdf），每期只出标准版，写好后把 report.pdf 复制为 latest.pdf。此前各期的手机版仍留在归档里。若 GitHub 预览未加载完整，可下载后用系统 PDF 阅读器打开。
 
 ## 如何查证
 

@@ -507,10 +507,14 @@ json.dump(data, open(os.path.join(HERE, "data", f"{STAMP}.json"), "w"), ensure_a
 names = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "reports", "20*.md"))}
 runs = sorted((n_ for n_ in names if re.fullmatch(r"\d{4}-\d\d-\d\d-\d{4}", n_)), reverse=True)
 old = sorted({n_[:10] for n_ in names if n_ not in runs}, reverse=True)
+def pdf_link(n_):  # phone PDFs were only made up to the 2026-12-26 05:13 run
+    return f"[PDF](pdf/{n_}.pdf)" if os.path.exists(os.path.join(HERE, "reports", "pdf", n_ + ".pdf")) else "—"
+
+
 idx = ["# Reports", "", "Newest first. Every 12 hours, one report covers both chains. "
-       "On a phone, the PDF is easier to read: tap PDF, then the file opens in GitHub's viewer.", "",
+       "Runs up to 2026-12-26 05:13 also have a phone PDF.", "",
        "| Run (Beijing) | Report | PDF |", "|---|---|---|"]
-idx += [f"| {r[:10]} {r[11:13]}:{r[13:15]} | [Solana + BSC]({r}.md) | [PDF](pdf/{r}.pdf) |" for r in runs]
+idx += [f"| {r[:10]} {r[11:13]}:{r[13:15]} | [Solana + BSC]({r}.md) | {pdf_link(r)} |" for r in runs]
 if old:
     idx += ["", "## Earlier: one report per chain per day", "", "| Date | Solana | BSC |", "|---|---|---|"]
     for d in old:

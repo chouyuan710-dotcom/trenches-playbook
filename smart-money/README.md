@@ -8,6 +8,8 @@
 | [solana.csv](solana.csv) | Solana | 1,235 | Browse and search on GitHub |
 | [evm-watchlist.json](evm-watchlist.json) | EVM | 1,041 | Re-import into a wallet tracker (original export format) |
 | [solana-watchlist.json](solana-watchlist.json) | Solana | 1,235 | Re-import into a wallet tracker (original export format) |
+| [fomo-import-solana.json](fomo-import-solana.json) | Solana | 98 | Only the fomo wallets, to paste into GMGN's import box (批量导入) on the Solana page |
+| [fomo-import-evm.json](fomo-import-evm.json) | EVM | 88 | The same for the EVM chains, such as BSC, Base, Ethereum and Robinhood Chain |
 | [sm-screen.csv](sm-screen.csv) | Both | 733 | The numbers behind the SM label, one row per wallet that passed the profit rule |
 | [fomo-guests.md](fomo-guests.md) | fomo app | 114 people | The fomo accounts and wallets of the *in the trenches* guests, with links ([table file](fomo-guests.csv)) |
 | [fomo-wallets.csv](fomo-wallets.csv) | Both | 189 | The public wallets of 75 of those guests, and where each address comes from; the daily flow's fomo section reads it |
@@ -82,6 +84,7 @@ fomo wallets belong to guests of the show [*in the trenches by fomo*](fomo-guest
 
 - **In the reports:** the [daily flow](../daily-flow/README.md) still scans the same 2,127 wallets as before, so its gates, totals and SM numbers do not move. The 149 new wallets are read only for the fomo lines. Give one of them another group, such as SM, and the next run scans it with the rest.
 - **Alerts:** new wallets have alerts on, like most of my list. Eleven very fast ones (more than 15 trades a day) are muted in the import file.
+- **To import them into GMGN:** make a group named `fomo` there first. Then paste [fomo-import-solana.json](fomo-import-solana.json) on the Solana page and [fomo-import-evm.json](fomo-import-evm.json) on the page of an EVM chain.
 - **Where the addresses come from:** GMGN shows most of them under the guest's own X account. Others are in public lists of fomo traders ([1](https://github.com/mohmxd-boop/fomo-wallet-alerts), [2](https://github.com/ShaikhNabeelShabbir/genie-fomo-api), [3](https://github.com/cvxv666/fomo-robinhood-radar), [4](https://github.com/anglee0323/fomo-top100-traders), [5](https://github.com/garrett0524/solana-wallet-tracker), [6](https://github.com/papatora/WalletIntel), [7](https://github.com/aomi-labs/sol-dottie), [8](https://github.com/nogie-dev/fomo-top-trader-research), [9](https://github.com/rogzyy-eng/grok-desk), [10](https://github.com/shahabibii/solana-meme-desk), [11](https://github.com/xxneoenxx/Agents), [12](https://github.com/GakkiYuiMIO/FOMOTrade)). Three belong to the guests' Farcaster accounts, which name the same X account ([a](https://github.com/stephancill/farcaster-x-migrate), [b](https://github.com/mugrebot/m00n-cabal)). Four were found by their trades: evening's made the trade the show describes ($700 into $50k on HANTA), and Magic Mo's, Early Burry's and Halibut's made the trades these guests posted on X, at the same time or for the same amount. The rest had the guest's name, or something close to it, on my list already. [fomo-wallets.csv](fomo-wallets.csv) says which, for every address. Its last column shows the 40 wallets I followed before the label.
 
 ### First look at how they do

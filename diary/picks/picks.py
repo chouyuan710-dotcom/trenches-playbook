@@ -146,7 +146,10 @@ def new_list(d, spec):
             p = {"id": f"{x['symbol']} {by} {spec['list']}", "by": by, "symbol": x["symbol"], "chain": x["chain"], "address": x["address"],
                  "t": now, "mcap": round(mc), "now": {"t": now, "mcap": round(mc)}}
             d["picks"].append(p)
-        p.update(out=x.get("out"), why=x["why"], risk=x["risk"])
+        p.setdefault("out", x.get("out"))   # a pick that stays keeps its exit line
+        if x.get("out") != p["out"]:
+            print(p["symbol"], "keeps its exit line", p["out"])
+        p.update(why=x["why"], risk=x["risk"])
         order.append(p["id"])
     for p in d["picks"]:
         if p.get("by") == by and not p.get("closed") and p["id"] not in order:
@@ -173,11 +176,13 @@ def five(d, by, coin, zh=False):
         if zh:
             L += [f"**为什么选**　{p['why']}", "", f"**风险**　{p['risk']}", "",
                   "**计划**　" + (f"{bj(p['t'])} 在 {usd(p['mcap'], zh)}选入，到现在 {r:+.0f}%，继续留着。" if kept else f"新选入，{usd(p['mcap'], zh)}。")
-                  + f"涨 30%（{up}）先卖一半，" + (f"4 小时收在 {usd(p['out'], zh)}下方就放下。" if p.get("out") else "没有放下线。"), ""]
+                  + (f"已经到过 +{HALF}%，一半落袋；剩下的，" if best(p) >= HALF else f"涨 {HALF}%（{up}）先卖一半，")
+                  + (f"4 小时收在 {usd(p['out'], zh)}下方就放下。" if p.get("out") else "没有放下线。"), ""]
         else:
             L += [f"**Why:** {p['why']}", "", f"**Risk:** {p['risk']}", "",
                   "**Plan:** " + (f"kept since {bj(p['t'])}, {r:+.0f}% from {usd(p['mcap'])}. " if kept else f"new, at {usd(p['mcap'])}. ")
-                  + f"Half off at {up} (+{HALF}%). " + (f"Out on a 4-hour close under {usd(p['out'])}." if p.get("out") else "No exit line."), ""]
+                  + (f"It passed +{HALF}%, so half is off. The rest goes" if best(p) >= HALF else f"Half off at {up} (+{HALF}%). Out")
+                  + (f" on a 4-hour close under {usd(p['out'])}." if p.get("out") else " without an exit line."), ""]
     return L
 
 

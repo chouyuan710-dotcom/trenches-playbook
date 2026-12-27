@@ -81,6 +81,26 @@
    ],
    "lesson": "涨 30% 先卖一半。选进来的新币，满 48 小时还没高过选入价就换掉。12-17 以来的 14 枚首次重点，9 枚在 48 小时里先涨过 30%，但是满 48 小时时只有 2 枚还高于当时，现在一枚都没有。",
    "review": {}
+  },
+  {
+   "by": "wallet",
+   "list": "2026-12-27 18:36",
+   "t": 1798367776,
+   "order": [
+    "BOND wallet 2026-12-27 18:36",
+    "FXN wallet 2026-12-27 18:36",
+    "SQUIRE wallet 2026-12-27 12:12",
+    "TECH wallet 2026-12-27 12:12",
+    "GANG wallet 2026-12-27 18:36"
+   ],
+   "lesson": "I tested my rules on two weeks of my own reports. Coins 2 to 14 days old lost a third on average, even when our wallets were buying them. Coins older than two weeks with a healthy chart, a clean structure and our wallets buying made about 5%, and in 17 of 23 cases they rose 30% at some point. So a pick must now be older than two weeks. If the chart or the structure is weaker, it needs a second reason, such as a date.",
+   "review": {
+    "TECH wallet 2026-12-27 12:12": "1 月 1 日的新项目没有变，16:00 收在 $533k，也没破线，留下。",
+    "RUNEWORLD wallet 2026-12-27 12:12": "16:00 收在 $185k，守住了 $175k。但是币龄不到一周，这段时间也没有关注钱包买它，换掉。",
+    "SQUIRE wallet 2026-12-27 12:12": "图形和结构都还过关，SM 一枚没卖，留下。",
+    "BITCORN wallet 2026-12-27 12:12": "没有日期，图形不过关，新钱也没有进来，换掉。",
+    "ODALL wallet 2026-12-27 12:12": "五个里最稳，四个关注钱包一共拿着 5.6%，一枚没卖。但是币龄只有 12 天，按新规则换掉。"
+   }
   }
  ],
  "picks": [
@@ -489,8 +509,8 @@
    },
    "h24": 324340,
    "now": {
-    "t": 1798343902,
-    "mcap": 287221
+    "t": 1798367099,
+    "mcap": 269313
    },
    "by": "chat"
   },
@@ -509,8 +529,8 @@
    },
    "h24": 200582,
    "now": {
-    "t": 1798343906,
-    "mcap": 243169
+    "t": 1798367103,
+    "mcap": 223734
    },
    "by": "chat"
   },
@@ -598,12 +618,21 @@
    "t": 1798344748,
    "mcap": 243828,
    "now": {
-    "t": 1798344748,
-    "mcap": 243828
+    "t": 1798367776,
+    "mcap": 214658
    },
    "out": 175000,
    "why": "The game runs and gets something new every day. Each 4h close since midnight is higher than the one before: $147k, $166k, $180k, $247k. SM unc阴谋1 and toad devsling still hold their coins, $8.7k together.",
-   "risk": "nihao6 sold its last $3.5k on the way up, and the developer's wallet still holds coins. The plan to get into game stores in early January is only an application."
+   "risk": "nihao6 sold its last $3.5k on the way up, and the developer's wallet still holds coins. The plan to get into game stores in early January is only an application.",
+   "hi": {
+    "t": 1798344748,
+    "mcap": 243828
+   },
+   "closed": {
+    "t": 1798367776,
+    "mcap": 214658,
+    "why": "left the list"
+   }
   },
   {
    "id": "SQUIRE wallet 2026-12-27 12:12",
@@ -614,12 +643,16 @@
    "t": 1798344748,
    "mcap": 243169,
    "now": {
-    "t": 1798344748,
-    "mcap": 243169
+    "t": 1798367110,
+    "mcap": 223734
    },
    "out": 190000,
-   "why": "The only one of the five that passes both my chart and my structure check. Five 4h closes in a row were higher, from $195k to $243k. SM paid名人币庄4 holds about 3% of all coins and has not sold.",
-   "risk": "I found no reason for the rise. If that one wallet sells, the price goes with it."
+   "why": "284 days old, with a healthy chart and a clean structure. SM paid名人币庄4 holds 3% of all coins and has not sold one.",
+   "risk": "No news at all, and none of our wallets bought it in these twelve hours. If that one wallet sells, the price goes with it.",
+   "hi": {
+    "t": 1798347600,
+    "mcap": 243244
+   }
   },
   {
    "id": "TECH wallet 2026-12-27 12:12",
@@ -630,12 +663,16 @@
    "t": 1798344748,
    "mcap": 646805,
    "now": {
-    "t": 1798344748,
-    "mcap": 646805
+    "t": 1798367114,
+    "mcap": 590371
    },
    "out": 500000,
-   "why": "The only one of the five with a date. [The next project starts on January 1](https://x.com/techfun/status/2136131769770668497), and [5% of its coins](https://x.com/techfun/status/2136873030605299952) go to wallets with at least 500,000 TECH, about $360. 浣熊阴谋12 bought $5.2k in the night and still holds it.",
-   "risk": "After January 1 the reason to hold is gone. INFR, the project before, has already lost more than a third since my scan."
+   "why": "The only one with a date. [The next project starts on January 1](https://x.com/techfun/status/2136131769770668497), and [5% of its coins](https://x.com/techfun/status/2136873030605299952) go to wallets with at least 500,000 TECH, about $325. 浣熊阴谋12 still holds all of its coins, $5.1k.",
+   "risk": "After January 1 the reason to hold is gone. INFR, the project before, has lost more than half since its first night.",
+   "hi": {
+    "t": 1798344748,
+    "mcap": 646805
+   }
   },
   {
    "id": "BITCORN wallet 2026-12-27 12:12",
@@ -646,12 +683,21 @@
    "t": 1798344748,
    "mcap": 186812,
    "now": {
-    "t": 1798344748,
-    "mcap": 186812
+    "t": 1798367776,
+    "mcap": 170138
    },
    "out": 150000,
    "why": "SM float庄3 paid about $194k on average and still holds everything, and the coin costs a little less now. The developer has sold out, and the top ten hold 22%.",
-   "risk": "No date. The last two coins this wallet switched into lost money, and the pool is only $29k."
+   "risk": "No date. The last two coins this wallet switched into lost money, and the pool is only $29k.",
+   "hi": {
+    "t": 1798347600,
+    "mcap": 187638
+   },
+   "closed": {
+    "t": 1798367776,
+    "mcap": 170138,
+    "why": "left the list"
+   }
   },
   {
    "id": "ODALL wallet 2026-12-27 12:12",
@@ -662,12 +708,21 @@
    "t": 1798344748,
    "mcap": 712649,
    "now": {
-    "t": 1798344748,
-    "mcap": 712649
+    "t": 1798367776,
+    "mcap": 693176
    },
    "out": 560000,
    "why": "SM wojack阴谋9 bought three times since December 23, holds $7.0k and has never sold. Its last buying started 13 minutes after Odall wrote that [half of the day's fees bought and burned the coin](https://x.com/useodall/status/2136897275876323720).",
-   "risk": "The pool is only 8% of the market cap, the developer's wallet still holds coins, and I found no number of real users."
+   "risk": "The pool is only 8% of the market cap, the developer's wallet still holds coins, and I found no number of real users.",
+   "hi": {
+    "t": 1798347600,
+    "mcap": 717039
+   },
+   "closed": {
+    "t": 1798367776,
+    "mcap": 693176,
+    "why": "left the list"
+   }
   },
   {
    "id": "BBLX x 2026-12-27 12:13",
@@ -678,12 +733,16 @@
    "t": 1798344814,
    "mcap": 117428,
    "now": {
-    "t": 1798344814,
-    "mcap": 117428
+    "t": 1798367126,
+    "mcap": 115347
    },
    "out": 80000,
    "why": "抗量子和 AI，最热的两条线它都占，产品今天就能用。[11:29 说要拿手续费设悬赏](https://x.com/brainbloxsol/status/2137028076319936965)，把一个金库的钱包私钥公开，看谁能把里面的钱偷走，这种事容易传开。4 小时收盘从 3.4 万一路走到 11.7 万。",
-   "risk": "没有外部审计，悬赏也没有日期。前十拿着 32%，主池只有 2.2 万美元。两个关注钱包涨上来后各卖掉一半。"
+   "risk": "没有外部审计，悬赏也没有日期。前十拿着 32%，主池只有 2.2 万美元。两个关注钱包涨上来后各卖掉一半。",
+   "hi": {
+    "t": 1798354800,
+    "mcap": 154865
+   }
   },
   {
    "id": "PQA x 2026-12-27 12:13",
@@ -694,12 +753,16 @@
    "t": 1798344814,
    "mcap": 109306,
    "now": {
-    "t": 1798344814,
-    "mcap": 109306
+    "t": 1798367129,
+    "mcap": 228720
    },
    "out": 90000,
    "why": "[08:22 一次上了抗量子钱包、浏览器插件和免手续费转账](https://x.com/CemBNB/status/2136981030959772036)，用的正是 BSC 1 月要支持的那一档签名。[下一步想做抗量子发币平台](https://x.com/CemBNB/status/2136988951361835222)。关注钱包 0xc2c6 昨晚买了约 900 美元。",
-   "risk": "都还在测试网，没有审计，基本是一个人在做。开发者的钱包还拿着币。从上午的高点 17.4 万已经回落近四成。"
+   "risk": "都还在测试网，没有审计，基本是一个人在做。开发者的钱包还拿着币。从上午的高点 17.4 万已经回落近四成。",
+   "hi": {
+    "t": 1798362000,
+    "mcap": 343849
+   }
   },
   {
    "id": "INSTAR x 2026-12-27 12:13",
@@ -710,12 +773,16 @@
    "t": 1798344814,
    "mcap": 370798,
    "now": {
-    "t": 1798344814,
-    "mcap": 370798
+    "t": 1798367133,
+    "mcap": 400270
    },
    "out": 300000,
    "why": "五个里只有它有日期，[髋部电机 12-31 到货](https://x.com/instarbuilds/status/2136685753577165024)，能不能装进打印好的零件，一张照片就看得出来。它每天发进度，没有断过。最近五根 4 小时都收在 31 万以上。",
-   "risk": "电机可能晚到，也可能装不上。开发者的钱包还拿着币，捆绑占 19%。12-21 选过它一次，跌了 44%。"
+   "risk": "电机可能晚到，也可能装不上。开发者的钱包还拿着币，捆绑占 19%。12-21 选过它一次，跌了 44%。",
+   "hi": {
+    "t": 1798354800,
+    "mcap": 502799
+   }
   },
   {
    "id": "RATTLESNAKE x 2026-12-27 12:13",
@@ -726,12 +793,16 @@
    "t": 1798344814,
    "mcap": 141281,
    "now": {
-    "t": 1798344814,
-    "mcap": 141281
+    "t": 1798367137,
+    "mcap": 131948
    },
    "out": 100000,
    "why": "[09:22 说正在做一个让持币人有收入的东西](https://x.com/RattleSnake_sol/status/2136996177124188630)。12-26 按线放下后它掉头回来，现在比那次选入价 9.6 万高出近一半。4 小时收盘又回到 13.8 万。",
-   "risk": "那个东西没有细节，也没有日期，速度数字是团队自己测的。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。"
+   "risk": "那个东西没有细节，也没有日期，速度数字是团队自己测的。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
+   "hi": {
+    "t": 1798347600,
+    "mcap": 152312
+   }
   },
   {
    "id": "HWAN x 2026-12-27 12:13",
@@ -742,12 +813,64 @@
    "t": 1798344814,
    "mcap": 816354,
    "now": {
-    "t": 1798344814,
-    "mcap": 816354
+    "t": 1798367141,
+    "mcap": 557720
    },
    "out": 620000,
    "why": "产品已经在跑，每天有新市场，[最新的是越南金价](https://x.com/hwandotio/status/2137013148087730487)。项目说一半期货手续费拿去买币销毁。关注钱包 paid7 昨晚买了约 3,600 美元。币龄 48 天，过去选的老币跌得最少。",
-   "risk": "五个里市值最大，涨的空间也最小。机器人类占 55%，接近 60% 的上限。从 98 万的高点回落了近两成。"
+   "risk": "五个里市值最大，涨的空间也最小。机器人类占 55%，接近 60% 的上限。从 98 万的高点回落了近两成。",
+   "hi": {
+    "t": 1798344814,
+    "mcap": 816354
+   }
+  },
+  {
+   "id": "BOND wallet 2026-12-27 18:36",
+   "by": "wallet",
+   "symbol": "BOND",
+   "chain": "sol",
+   "address": "FzHT8dVuPeHeYMKG7ApED14qsBqSpgq6XDL4oJPvbond",
+   "t": 1798367776,
+   "mcap": 239080,
+   "now": {
+    "t": 1798367776,
+    "mcap": 239080
+   },
+   "out": 170000,
+   "why": "The only coin I checked today that passes everything: older than two weeks, a healthy chart, a clean structure, and our wallets buying. It has climbed step by step from $24k on December 19. SM jelly阴谋4 paid $2.3k for it today and holds every coin. This week the same wallet turned $2.5k into $10.3k with Imagine.",
+   "risk": "It has nearly doubled since yesterday evening, and only 191 wallets hold it. The same SM wallet is down about 40% on INFR."
+  },
+  {
+   "id": "FXN wallet 2026-12-27 18:36",
+   "by": "wallet",
+   "symbol": "FXN",
+   "chain": "sol",
+   "address": "92cRC6kV5D7TiHX1j56AbkPbffo9jwcXxSDQZ8Mopump",
+   "t": 1798367776,
+   "mcap": 272568,
+   "now": {
+    "t": 1798367776,
+    "mcap": 272568
+   },
+   "out": 200000,
+   "why": "SM 厉害stonk庄9 (0xdetweiler) put $4.5k into it at 14:53, after selling FEELSGOOD, half of its 青鬼 and a part of its SI. In the week before, the coin had climbed slowly from $130k to $190k. The top ten hold 28%, bots are only 5% of its traders, and the pool is a quarter of the market cap.",
+   "risk": "Most of today's rise is that one purchase, and the developer's wallet still holds coins."
+  },
+  {
+   "id": "GANG wallet 2026-12-27 18:36",
+   "by": "wallet",
+   "symbol": "GANG",
+   "chain": "bsc",
+   "address": "0x0c6302401aa5325c2e36f170f52c00b1d220b405",
+   "t": 1798367776,
+   "mcap": 366912,
+   "now": {
+    "t": 1798367776,
+    "mcap": 366912
+   },
+   "out": 320000,
+   "why": "A quiet base after a long fall. Every 4-hour close since midday on December 24 was between $344k and $391k. Three of our wallets have bought since that day, none has sold, and 币安人生车头17 joined today with $780.",
+   "risk": "Its high was $9.9M, so many holders sit on losses and may sell into a rise. Only about $12k changes hands in a day. I can't see whether the developer still holds coins."
   }
  ]
 }

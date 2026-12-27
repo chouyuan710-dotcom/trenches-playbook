@@ -44,7 +44,7 @@ def usd(x, zh=False):
     if x is None:
         return "?"
     if zh:
-        return f"{x/1e4:.0f} 万" if x >= 1e6 else f"{x/1e4:.1f} 万"
+        return f"{x/1e8:.1f} 亿" if x >= 1e8 else f"{x/1e4:.0f} 万" if x >= 1e6 else f"{x/1e4:.1f} 万"
     return f"${x/1e6:.2f}M" if x >= 1e6 else f"${x/1000:.0f}k" if x >= 100_000 else f"${x/1000:.1f}k"
 
 
@@ -164,13 +164,15 @@ def new_list(d, spec):
 
 # ---- what the reports print ----
 def five(d, by, coin, zh=False):
-    """The current five of one report. coin(chain, address) gives {"head": age and so on, "text": what it does, "wallets": line or ""}."""
+    """The current five of one report. coin(chain, address) gives {"head": age and so on, "text": what it does, "wallets" or "posts": line or ""}."""
     L, lst = [], of(d, by)[-1]
     for i, p in enumerate(picks_in(d, lst), 1):
         c, mc, r = coin(p["chain"], p["address"]), (p.get("now") or p)["mcap"], result(p)
         L += [f"### {i}. {p['symbol']} · {usd(mc, zh)} · {c['head']}", "", f"`{p['address']}`", "", c["text"], ""]
         if c.get("wallets"):
             L += [("**钱包**　" if zh else "**Wallets:** ") + c["wallets"], ""]
+        if c.get("posts"):
+            L += ["**原帖**　" + c["posts"], ""]
         kept = p["t"] < lst["t"]
         up = usd(p["mcap"] * (1 + HALF / 100), zh)
         if zh:

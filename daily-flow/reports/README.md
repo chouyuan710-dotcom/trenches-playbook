@@ -4,6 +4,7 @@ Newest first. Every 12 hours, one report covers both chains. Runs up to 2026-12-
 
 | Run (Beijing) | Report | PDF |
 |---|---|---|
+| 2026-12-28 05:13 | [Solana + BSC](2026-12-28-0513.md) | — |
 | 2026-12-27 17:14 | [Solana + BSC](2026-12-27-1714.md) | — |
 | 2026-12-27 05:14 | [Solana + BSC](2026-12-27-0514.md) | — |
 | 2026-12-26 17:14 | [Solana + BSC](2026-12-26-1714.md) | — |

@@ -121,6 +121,26 @@
     "RATTLESNAKE x 2026-12-27 12:13": "今天没有新消息，慢慢往下走，离 10 万的线还有一段。满 48 小时还没涨回来就换。",
     "HWAN x 2026-12-27 12:13": "没有日期，也没有新消息推它，选入以后一次都没高过选入价。还没碰到放下线，但是我把位置让给有日期的 DRB。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2026-12-28 07:00",
+   "t": 1798412606,
+   "order": [
+    "HUSS wallet 2026-12-28 07:00",
+    "DOGEOLO wallet 2026-12-28 07:00",
+    "灭霸 wallet 2026-12-28 07:00",
+    "Imagine wallet 2026-12-28 07:00",
+    "POLYBEAR wallet 2026-12-28 07:00"
+   ],
+   "lesson": "A wallet that holds is no reason to pick a coin. Two of my five leaned on one that had 'not sold yet', and both sold everything last night: 浣熊阴谋12 left TECH at 23:34, SM paid名人币庄4 left SQUIRE at 05:03. The two coins are down about a third. The date of TECH, January 1, did not help. From now on a pick needs wallets that have bought it within the last day, and a healthy chart. Selling half at +30% stays: it saved BOND.",
+   "review": {
+    "BOND wallet 2026-12-27 18:36": "先涨过 38%，按计划卖一半就不亏。之后没有钱包买进来留下，掉回选入价下面，换掉。",
+    "FXN wallet 2026-12-27 18:36": "几乎没动。SM 那一笔以后没有人跟进，图形和结构也都不过关，换掉。",
+    "SQUIRE wallet 2026-12-27 12:12": "选它只因为一个 SM 大户拿着没卖。今天 05:03 它一次卖光，价格掉了三分之一。风险我写过，但还是选了，这是我的错。",
+    "TECH wallet 2026-12-27 12:12": "1 月 1 日的日期没撑住它。我提到的那个大户浣熊阴谋12，昨晚 23:34 也卖光了。现在在 $500k 的线下面，换掉。",
+    "GANG wallet 2026-12-27 18:36": "两天几乎没动，一天只有一万多美元的成交，也没有新的钱包买，换掉。"
+   }
   }
  ],
  "picks": [
@@ -529,10 +549,16 @@
    },
    "h24": 324340,
    "now": {
-    "t": 1798373081,
-    "mcap": 253674
+    "t": 1798411877,
+    "mcap": 248773
    },
-   "by": "chat"
+   "by": "chat",
+   "h48": 256596,
+   "closed": {
+    "t": 1798374780,
+    "mcap": 256596,
+    "why": "48 hours"
+   }
   },
   {
    "symbol": "SQUIRE",
@@ -549,10 +575,16 @@
    },
    "h24": 200582,
    "now": {
-    "t": 1798373085,
-    "mcap": 230964
+    "t": 1798411881,
+    "mcap": 156236
    },
-   "by": "chat"
+   "by": "chat",
+   "h48": 230964,
+   "closed": {
+    "t": 1798374780,
+    "mcap": 230964,
+    "why": "48 hours"
+   }
   },
   {
    "symbol": "RATTLESNAKE",
@@ -663,8 +695,8 @@
    "t": 1798344748,
    "mcap": 243169,
    "now": {
-    "t": 1798373089,
-    "mcap": 230964
+    "t": 1798412606,
+    "mcap": 156355
    },
    "out": 190000,
    "why": "284 days old, with a healthy chart and a clean structure. SM paid名人币庄4 holds 3% of all coins and has not sold one.",
@@ -672,6 +704,11 @@
    "hi": {
     "t": 1798347600,
     "mcap": 243244
+   },
+   "closed": {
+    "t": 1798412606,
+    "mcap": 156355,
+    "why": "left the list"
    }
   },
   {
@@ -683,8 +720,8 @@
    "t": 1798344748,
    "mcap": 646805,
    "now": {
-    "t": 1798373093,
-    "mcap": 566632
+    "t": 1798412606,
+    "mcap": 468244
    },
    "out": 500000,
    "why": "The only one with a date. [The next project starts on January 1](https://x.com/techfun/status/2136131769770668497), and [5% of its coins](https://x.com/techfun/status/2136873030605299952) go to wallets with at least 500,000 TECH, about $325. 浣熊阴谋12 still holds all of its coins, $5.1k.",
@@ -692,6 +729,11 @@
    "hi": {
     "t": 1798344748,
     "mcap": 646805
+   },
+   "closed": {
+    "t": 1798412606,
+    "mcap": 468244,
+    "why": "left the list"
    }
   },
   {
@@ -753,8 +795,8 @@
    "t": 1798344814,
    "mcap": 117428,
    "now": {
-    "t": 1798373097,
-    "mcap": 126983
+    "t": 1798411893,
+    "mcap": 63625
    },
    "out": 80000,
    "why": "抗量子和 AI 两条线它都占，产品今天就能用。[15:33 开了公开的转发板](https://x.com/brainbloxsol/status/2137089347677569131)，谁都能替你执行抗量子签名的转账，[还准备拿手续费设悬赏](https://x.com/brainbloxsol/status/2137028076319936965)，看谁偷得走金库里的钱。两个关注钱包下午在 12 到 14 万之间买了约 1,500 美元。",
@@ -773,8 +815,8 @@
    "t": 1798344814,
    "mcap": 109306,
    "now": {
-    "t": 1798373100,
-    "mcap": 223219
+    "t": 1798411896,
+    "mcap": 154477
    },
    "out": 90000,
    "why": "前面有日期。BSC 的 Hooke 升级[据报道在 1 月中下旬](https://crypto.news/bnb-chain-hooke-quantum-security-upgrade/)，开发者说[升级一启用，发币平台当天就上主网](https://x.com/CemBNB/status/2137130496429629784)。今天一天，测试网上的钱包空投和发币平台都开了。",
@@ -793,15 +835,15 @@
    "t": 1798344814,
    "mcap": 370798,
    "now": {
-    "t": 1798373104,
-    "mcap": 389633
+    "t": 1798411900,
+    "mcap": 336101
    },
    "out": 300000,
    "why": "日期最近，[六个髋部电机的快递写着 12 月 31 日到](https://x.com/instarbuilds/status/2136685753577165024)，能不能装进打印好的零件，一张照片就看得出来。它每天发进度，没有断过，今天每根 4 小时都收在 31 万以上。",
    "risk": "它自己也不信年底最后一天有人送货，可能拖到新年以后。开发者的钱包还拿着币，捆绑占 19%。",
    "hi": {
-    "t": 1798354800,
-    "mcap": 502799
+    "t": 1798383600,
+    "mcap": 504633
    }
   },
   {
@@ -813,15 +855,15 @@
    "t": 1798344814,
    "mcap": 141281,
    "now": {
-    "t": 1798373108,
-    "mcap": 121134
+    "t": 1798411904,
+    "mcap": 152281
    },
    "out": 100000,
    "why": "和“用数学证明过的代码”是同一个题材。今天同题材的 Lean Client 和 reBase 都涨到三倍以上，它还在原地。[09:22 说正在做一个让持币人有收入的东西](https://x.com/RattleSnake_sol/status/2136996177124188630)。",
    "risk": "还在原地，也可能就是没人要，走势这一项 20:00 刚刚也没过。那个东西没有细节，也没有日期。发币人卖没卖完，工具查不出来，主池只有约 2.6 万美元。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
    "hi": {
-    "t": 1798347600,
-    "mcap": 152312
+    "t": 1798380000,
+    "mcap": 254615
    }
   },
   {
@@ -858,15 +900,20 @@
    "t": 1798367776,
    "mcap": 239080,
    "now": {
-    "t": 1798373116,
-    "mcap": 230524
+    "t": 1798412606,
+    "mcap": 189909
    },
    "out": 170000,
    "why": "The only coin I checked today that passes everything: older than two weeks, a healthy chart, a clean structure, and our wallets buying. It has climbed step by step from $24k on December 19. SM jelly阴谋4 paid $2.3k for it today and holds every coin. This week the same wallet turned $2.5k into $10.3k with Imagine.",
    "risk": "It has nearly doubled since yesterday evening, and only 191 wallets hold it. The same SM wallet is down about 40% on INFR.",
    "hi": {
     "t": 1798369200,
-    "mcap": 330961
+    "mcap": 330876
+   },
+   "closed": {
+    "t": 1798412606,
+    "mcap": 189909,
+    "why": "left the list"
    }
   },
   {
@@ -878,15 +925,20 @@
    "t": 1798367776,
    "mcap": 272568,
    "now": {
-    "t": 1798373120,
-    "mcap": 269676
+    "t": 1798412606,
+    "mcap": 275033
    },
    "out": 200000,
    "why": "SM 厉害stonk庄9 (0xdetweiler) put $4.5k into it at 14:53, after selling FEELSGOOD, half of its 青鬼 and a part of its SI. In the week before, the coin had climbed slowly from $130k to $190k. The top ten hold 28%, bots are only 5% of its traders, and the pool is a quarter of the market cap.",
    "risk": "Most of today's rise is that one purchase, and the developer's wallet still holds coins.",
    "hi": {
-    "t": 1798369200,
-    "mcap": 273312
+    "t": 1798398000,
+    "mcap": 291849
+   },
+   "closed": {
+    "t": 1798412606,
+    "mcap": 275033,
+    "why": "left the list"
    }
   },
   {
@@ -898,15 +950,20 @@
    "t": 1798367776,
    "mcap": 366912,
    "now": {
-    "t": 1798373124,
-    "mcap": 380462
+    "t": 1798412606,
+    "mcap": 373759
    },
    "out": 320000,
    "why": "A quiet base after a long fall. Every 4-hour close since midday on December 24 was between $344k and $391k. Three of our wallets have bought since that day, none has sold, and 币安人生车头17 joined today with $780.",
    "risk": "Its high was $9.9M, so many holders sit on losses and may sell into a rise. Only about $12k changes hands in a day. I can't see whether the developer still holds coins.",
    "hi": {
-    "t": 1798369200,
-    "mcap": 380976
+    "t": 1798380000,
+    "mcap": 384864
+   },
+   "closed": {
+    "t": 1798412606,
+    "mcap": 373759,
+    "why": "left the list"
    }
   },
   {
@@ -918,12 +975,96 @@
    "t": 1798373134,
    "mcap": 10151641,
    "now": {
-    "t": 1798373134,
-    "mcap": 10151641
+    "t": 1798411921,
+    "mcap": 9631419
    },
    "out": 8500000,
    "why": "日期是新年。去年 12 月 27 日到今年 1 月 4 日，它涨了 86%，到 1 月 6 日超过三倍。大 Meme 币过去两个新年也都涨了。它 660 天了，走势过关，池子有约 100 万美元，跌的时候卖得出去。",
-   "risk": "它自己只有过一个新年，不等于今年还会涨，去年中间也先跌过 13%。市值约 1,000 万，涨 30% 要的钱比小币多得多。@atzebase 一直在喊它，不算新消息。"
+   "risk": "它自己只有过一个新年，不等于今年还会涨，去年中间也先跌过 13%。市值约 1,000 万，涨 30% 要的钱比小币多得多。@atzebase 一直在喊它，不算新消息。",
+   "hi": {
+    "t": 1798373134,
+    "mcap": 10151641
+   }
+  },
+  {
+   "id": "HUSS wallet 2026-12-28 07:00",
+   "by": "wallet",
+   "symbol": "HUSS",
+   "chain": "sol",
+   "address": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+   "t": 1798412606,
+   "mcap": 441963,
+   "now": {
+    "t": 1798412606,
+    "mcap": 441963
+   },
+   "out": 300000,
+   "why": "The joke is known far outside crypto. It comes from a TikTok video of November 13, and [Google shakes its page when you search for the words](https://en.namu.wiki/w/Huss%20Huss%20Huss). The coin's X account says the maker of that video leads the coin. It passes everything: 37 days old, a healthy chart, a clean structure. Claudia4 and Stonk5 bought $1.6k of it in the last day and kept every coin.",
+   "risk": "It has more than doubled in a day, on little trading. fammer2刀盾阴谋1 holds 3% of all coins and could sell. Don't use the new staking: it locks your coins, and then you can't get out."
+  },
+  {
+   "id": "DOGEOLO wallet 2026-12-28 07:00",
+   "by": "wallet",
+   "symbol": "DOGEOLO",
+   "chain": "sol",
+   "address": "5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS",
+   "t": 1798412606,
+   "mcap": 418277,
+   "now": {
+    "t": 1798412606,
+    "mcap": 418277
+   },
+   "out": 330000,
+   "why": "The strongest SM buying of the night: paid名人币庄4 put $12.5k into it between 04:15 and 05:06 and has sold nothing, though it is in the red. 厉害stonk庄9 bought $5.3k on December 25 and holds it too. For two days before the jump the coin stood still between $334k and $350k. It passes everything and is 82 days old.",
+   "risk": "The jump was that one wallet's own buying, and an hour later it threw out SQUIRE and AgenC without a warning. If it sells here, the price goes with it. That is why the line sits close under the old base."
+  },
+  {
+   "id": "灭霸 wallet 2026-12-28 07:00",
+   "by": "wallet",
+   "symbol": "灭霸",
+   "chain": "bsc",
+   "address": "0xb797e101b46961ce340b5ed03d5523fb39957777",
+   "t": 1798412606,
+   "mcap": 105053,
+   "now": {
+    "t": 1798412606,
+    "mcap": 105053
+   },
+   "out": 75000,
+   "why": "Joke videos of Thanos made with AI fill the Chinese video apps, some with [more than 100,000 likes](https://zhuanlan.zhihu.com/p/2117216336757650727), and the new Avengers film has been in China's cinemas [since December 16](https://news.cgtn.com/news/2026-12-18/-Avengers-Doomsday-A-grand-reunion-a-divided-reception-1SYwnxZHXoI/p.html). It is by far the biggest of more than ten Thanos coins and passes everything. Two of our wallets bought $1.8k at 03:42 and 04:24 and still hold.",
+   "risk": "The smallest of the five, with $30k in the pool and about 250 holders. Bots make up more than half of its traders. Nobody famous has pushed it yet."
+  },
+  {
+   "id": "Imagine wallet 2026-12-28 07:00",
+   "by": "wallet",
+   "symbol": "Imagine",
+   "chain": "sol",
+   "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+   "t": 1798412606,
+   "mcap": 1636081,
+   "now": {
+    "t": 1798412606,
+    "mcap": 1636081
+   },
+   "out": 1200000,
+   "why": "More of our wallets' money went into it than into any other coin older than two weeks. SM 厉害眼钱狗内幕13, paid名人币庄2 and agency庄10 paid $28k and hold every coin of it. The team shows [games that its new engine builds from one prompt](https://x.com/imaginegamelabs/status/2137181865312166060), and plans [a launchpad whose coins are paired with Imagine](https://x.com/imaginegamelabs/status/2136427452364624112).",
+   "risk": "It fails the structure test: the creator still holds coins, and the pool is thin, 7% to 10% of the market cap. It touched $2.6M in the night and fell back by a third. agency庄10 bought near the top and is down about a fifth."
+  },
+  {
+   "id": "POLYBEAR wallet 2026-12-28 07:00",
+   "by": "wallet",
+   "symbol": "POLYBEAR",
+   "chain": "sol",
+   "address": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+   "t": 1798412606,
+   "mcap": 275618,
+   "now": {
+    "t": 1798412606,
+    "mcap": 275618
+   },
+   "out": 235000,
+   "why": "A teddy bear for the fans of Polymarket. At 00:24 [Pump.fun put Polymarket's leaderboard on its site](https://x.com/PumpfunEco/status/2137223176400621831), so the two big names of betting and memes come closer. nihao18 bought $2.9k at 03:46 and holds. The coin has climbed slowly from $240k since yesterday noon.",
+   "risk": "It has nothing to do with Polymarket itself, and there is no date. It fails the structure test, because the creator still holds coins. The top ten hold 29%."
   }
  ]
 }

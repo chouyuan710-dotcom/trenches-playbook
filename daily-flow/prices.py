@@ -72,10 +72,12 @@ def save():
 save()
 for k, f in F.items():
     kk = "%s:%s" % k
-    if kk in out or "--quick" in sys.argv:
+    if kk in out:
         continue
-    if (old.get(kk) or {}).get("dex") == "gmgn" and time.time() - (old[kk].get("at") or 0) < 7200:
-        out[kk] = old[kk]
+    if (old.get(kk) or {}).get("dex") == "gmgn" and ("--quick" in sys.argv or time.time() - (old[kk].get("at") or 0) < 7200):
+        out[kk] = old[kk]   # --quick keeps what GMGN said last time
+        continue
+    if "--quick" in sys.argv:
         continue
     i = gates.cli(["token", "info", "--chain", k[0], "--address", f["address"]]) or {}
     time.sleep(1.4)

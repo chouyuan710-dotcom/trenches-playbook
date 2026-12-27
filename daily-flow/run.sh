@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Smart-money flow scan, both chains, one report. Runs every 12 hours. Usage:
-#   ./run.sh            scan Solana and BSC since the last run ended (or the last HOURS=12 hours if there
-#                       is no run in the last 36h), then the SM wallets' last 7 days; aggregate, screen,
-#                       check SM positions, write reports/STAMP.md (STAMP = Beijing YYYY-MM-DD-HHMM)
-#   ./run.sh report     re-render the latest run's report (e.g. after writing work/STAMP/notes.md)
-# A run takes about 2.5 hours on GMGN's free plan. If it is interrupted, run it again: it resumes.
+# Smart-money flow scan, both chains, one report. Runs every 12 hours and always covers the last 24 hours:
+# the owner's fixed rule is that each report has every coin the followed wallets traded in 24 hours. Don't shorten it. Usage:
+#   ./run.sh            scan Solana and BSC for the last 24 hours, then the SM wallets' last 7 days; aggregate, screen, check
+#                       SM positions, price every coin, write reports/STAMP.md (STAMP = Beijing YYYY-MM-DD-HHMM)
+#   ./run.sh report     re-render the latest run's report (e.g. after writing work/STAMP/notes.md or data/about.json)
+# A run takes about 90 minutes on GMGN's free plan. If it is interrupted, run it again: it resumes.
 set -euo pipefail
 cd "$(dirname "$0")"
 command -v gmgn-cli >/dev/null || npm install -g gmgn-cli@1.7.4 >/dev/null
@@ -22,11 +22,7 @@ if [ -n "$WORK" ] && [ ! -f "reports/$(basename "$WORK").md" ]; then
   read -r CUTOFF END < "$WORK/window"
 else
   END=$(date +%s)
-  PREV=$(python3 -c '
-import glob, json
-ends = [json.load(open(p)).get("now", 0) for p in glob.glob("data/20*.json")]
-print(max(ends or [0]))')
-  if [ $((END - PREV)) -le $((36 * 3600)) ]; then CUTOFF=$PREV; else CUTOFF=$((END - ${HOURS:-12} * 3600)); fi
+  CUTOFF=$((END - 24 * 3600))
   WORK="work/$(TZ=Asia/Shanghai date -d "@$END" +%F-%H%M)"
   mkdir -p "$WORK"; echo "$CUTOFF $END" > "$WORK/window"
 fi
@@ -49,6 +45,7 @@ for CHAIN in sol bsc; do
   python3 sm.py "$WORK/$CHAIN" "$CHAIN" > "$WORK/$CHAIN/sm.log"
   echo "checked $CHAIN"
 done
-python3 created.py "$WORK" > /dev/null   # creation time of every coin of the short report (cached in data/created.json)
+python3 prices.py "$WORK" > "$WORK/prices.log"   # market cap, age and links of every coin (DexScreener, then GMGN)
+python3 created.py "$WORK" > /dev/null           # creation time of every coin whose pool may be younger (cached in data/created.json)
 python3 report.py "$WORK" "$STAMP"
 echo "FINISHED $STAMP"

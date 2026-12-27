@@ -4,10 +4,11 @@
 usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the window ends
 
 The report has three parts only (since 2026-12-27): the narrative now and what could be big next; my top five with a review of the
-last five; and every coin the wallets traded most, with its CA, its age, what it is doing and how the wallets did with it.
+last five; and EVERY coin the followed wallets traded in the last 24 hours, with its CA, its age, what it is doing and how every
+wallet did with it. The owner's fixed rule: no coin is left out. The bigger coins get a full paragraph, the others one line.
 
-WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, an optional live.json (from
-recheck.py) and notes.md, written by hand:
+WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, dex.json (prices.py), an optional
+live.json (from recheck.py) and notes.md, written by hand:
 
     ## Note
     One line under the header, only when something about this run needs saying (optional).
@@ -32,7 +33,7 @@ recheck.py) and notes.md, written by hand:
 The top five and how the last five did come from diary/picks/picks.json (picks.py), the "About" texts from data/about.json (about.py).
 """
 import glob, json, os, re, sys, time
-from common import HERE, REPO, CHAIN_NAME, THEMES, NONMEME_PREFIX, guess_theme
+from common import HERE, REPO, CHAIN_NAME, RUDE_NAME, THEMES, guess_theme, non_meme, printable
 import coins
 sys.path.insert(0, os.path.join(REPO, "diary", "picks"))
 import picks  # noqa: E402
@@ -47,6 +48,7 @@ SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
 LIVE = load(os.path.join(WORK, "live.json"), {})
 CREATED = load(os.path.join(HERE, "data", "created.json"), {})   # "chain:address" -> unix time, from created.py
 ABOUT = load(os.path.join(HERE, "data", "about.json"), {})       # "chain:address" -> {"text", "theme", ...}, written by hand
+INFO = load(os.path.join(HERE, "data", "coin-info.json"), {})    # "chain:address" -> X link and website, from about.py --fetch
 first = S[CHAINS[0]]
 
 
@@ -56,7 +58,7 @@ def usd(x, sign=False):
     return ("−" if x < 0 else "+" if sign and x > 0 else "") + "$" + v
 
 
-# ---- market data: the latest live check wins, else the last trade in the window ----
+# ---- market data: the newest of the live check, DexScreener and the run's own checks wins, else the last trade in the window ----
 MARKET, POS = {}, {}
 for c in CHAINS:
     for p in (SMJ[c] or {}).get("positions", []):
@@ -66,10 +68,15 @@ for c in CHAINS:
 for v in LIVE.values():
     if isinstance(v, dict) and v.get("address") and not v.get("not_meme"):
         MARKET[key(v.get("chain") or ("bsc" if v["address"].startswith("0x") else "sol"), v["address"])] = v
+DEX = coins.dex(WORK)
+for k in FLOW:
+    d, m = DEX.get("%s:%s" % k), MARKET.get(k) or {}
+    if d and d["price"] and (m.get("checked_at") or first["now"]) < (d.get("at") or DEX["at"]):
+        MARKET[k] = {"symbol": d["symbol"], "price": d["price"], "mcap": d["mcap"], "created": m.get("created") or d["opened"], "checked_at": d.get("at") or DEX["at"]}
 
 
 def price(k):
-    return float((MARKET.get(k) or {}).get("price") or (FLOW.get(k) or {}).get("px") or 0)
+    return float((MARKET.get(k) or {}).get("price") or 0)
 
 
 def mcap(k):
@@ -80,29 +87,26 @@ def mcap(k):
         return 0
 
 
-# the previous report: market caps and flows, for "since the last report"
-PREV, PREV_FLOWS = {}, {}
+# the previous report's flows, for the topics' "was"
+PREV_FLOWS = {}
 files = sorted(p for p in glob.glob(os.path.join(HERE, "data", "20??-??-??-????.json")) if os.path.basename(p)[:-5] < STAMP)
 if files:
     d = load(files[-1])
     for c in CHAINS:
-        dc = d.get(c) or {}
-        PREV_FLOWS[c] = {key(c, a)[1]: f for a, f in (dc.get("all_flows") or {}).items()}
-        for t in dc.get("top_buy", []) + dc.get("top_sell", []) + dc.get("sm_buys", []) + dc.get("sm_sells", []):
-            if t.get("approx_mcap"):
-                PREV.setdefault(key(c, t["address"]), t["approx_mcap"])
-        for x in dc.get("screen", []) + (dc.get("sm_positions") or {}).get("positions", []):
-            PREV[key(c, x["address"])] = x["mcap"]
-    for x in (d.get("live") or {}).values():
-        if isinstance(x, dict) and x.get("address") and x.get("mcap"):
-            PREV[key(x.get("chain") or ("bsc" if x["address"].startswith("0x") else "sol"), x["address"])] = x["mcap"]
+        PREV_FLOWS[c] = {key(c, a)[1]: f for a, f in ((d.get(c) or {}).get("all_flows") or {}).items()}
+
+
+def seconds(k):
+    """Age of a coin in seconds at the time of its price, or None."""
+    ts = CREATED.get("%s:%s" % k) or (MARKET.get(k) or {}).get("created") or (DEX.get("%s:%s" % k) or {}).get("opened")
+    return max(0, ((MARKET.get(k) or {}).get("checked_at") or first["now"]) - int(ts)) if ts else None
 
 
 def age(k):
-    ts = CREATED.get(f"{k[0]}:{k[1]}") or (MARKET.get(k) or {}).get("created")
-    if not ts:
+    d = seconds(k)
+    if d is None:
         return "age unknown"
-    d = max(0, ((MARKET.get(k) or {}).get("checked_at") or first["now"]) - int(ts)) / 86400   # at the time of the price
+    d /= 86400
     if d < 1 / 24 * 1.5:
         return "1 hour"
     return f"{d * 24:.0f} hours" if d < 1 else f"{d:.1f} days" if d < 10 else f"{d:.0f} days"
@@ -110,7 +114,7 @@ def age(k):
 
 # ---- topics: what share of the wallets' trading went where ----
 def theme_of(k, sym):
-    if NONMEME_PREFIX.get(k[1][:6]):
+    if non_meme(k[1], sym):
         return None
     return (ABOUT.get(f"{k[0]}:{k[1]}") or {}).get("theme") or guess_theme(sym, k[1])
 
@@ -157,14 +161,18 @@ def coin(chain, addr):   # for the top five
 # ---- the report ----
 d_ = picks.load()
 FIVE = [key(p["chain"], p["address"]) for p in picks.picks_in(d_, picks.of(d_, "wallet")[-1])]
-SHOW = coins.select(WORK, skip=FIVE, most=coins.MAX_COINS)
+SHOW = coins.everything(WORK, skip=FIVE)       # every coin, most important first
+FULL = [k for k in SHOW if coins.is_full(FLOW[k])]
+LINES = [k for k in SHOW if not coins.is_full(FLOW[k]) and not coins.is_dust(FLOW[k])]
+DUST = [k for k in SHOW if not coins.is_full(FLOW[k]) and coins.is_dust(FLOW[k])]
+OTHER = sorted((k for k in FLOW if coins.other_token(WORK, k, FLOW)), key=lambda k: -FLOW[k]["b"] - FLOW[k]["s"])
 total = lambda f: sum(S[c][f] for c in CHAINS)
 hrs = round((first["now"] - first["cutoff"]) / 3600)
-at = [(MARKET.get(k) or {}).get("checked_at") or first["now"] for k in FIVE + SHOW]
+at = [MARKET[k].get("checked_at") or first["now"] for k in FIVE + SHOW if MARKET.get(k)] or [first["now"]]
 at = picks.bj(max(at), "%H:%M") if max(at) - min(at) < 600 else f"{picks.bj(min(at), '%H:%M')} to {picks.bj(max(at), '%H:%M')}"
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
-     f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded: "
-     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets: {usd(total('sm_buy_usd') - total('sm_sell_usd'), True)}." + f" Prices from {at}.", "",
+     f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded {len(FLOW):,} coins: "
+     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets bought {usd(total('sm_buy_usd'))}, sold {usd(total('sm_sell_usd'))}." + f" Prices from {at}.", "",
      *([part["Note"], ""] if part.get("Note") else []),
      "## 1. The narrative", "", "### Now", "", part.get("Now", "_not written yet_"), "", f"Share of the wallets' trading: {TOPICS}.", "",
      "### Could be big next", "", part.get("Next", "_not written yet_"), "",
@@ -174,30 +182,124 @@ L += ["### 上期判断复盘｜这次学到了什么", ""] + picks.review(d_, "
 mine = [p for p in picks.group(d_, "wallet") if p["t"] < picks.of(d_, "wallet")[-1]["t"]]   # without the ones that start now
 sc = [("This report's picks", picks.score(mine)), ("My four lists of December 21 to 25", picks.score(picks.group(d_, "chat")))]
 L += ["**Score so far.** " + " ".join(f"{n}: {picks.score_line(s)}" for n, s in sc if s) + " [All picks](../../diary/picks/README.md)", ""]
-L += [f"## 3. The other coins · {len(SHOW)}", "",
-      "The coins the wallets traded most, SM wallets counted double. The change is since the last report. \"Now\" is each wallet's result at the last price.", ""]
-for k in SHOW:
-    f, mc = FLOW[k], mcap(k)
-    ch = f" ({(mc / PREV[k] - 1) * 100:+.0f}%)" if PREV.get(k) and mc else ""
-    sym = (MARKET.get(k) or {}).get("symbol") or f["sym"] or k[1][:6]
-    L += [f"### {sym} · {usd(mc)}{ch} · {age(k)} · {CHAIN_NAME[k[0]]}", "", f"`{f['address']}`", "", text(k), "", f"**Wallets:** {wallets(k)}", ""]
+
+
+def name(k):
+    """Ticker, and the full name when it says more. Names that must not be printed stay out; the CA is there."""
+    d = DEX.get("%s:%s" % k) or {}
+    raw = FLOW[k]["sym"] or d.get("symbol") or (MARKET.get(k) or {}).get("symbol") or ""
+    sym, full_ = printable(raw), printable(d.get("name"))
+    plain = lambda s: re.sub(r"\W+", "", s).lower()
+    return sym or (k[1][:6] if not raw else "(name not printed)"), full_ if sym and full_ and plain(full_) != plain(sym) else ""
+
+
+def cap(k):
+    """Market cap with its change over 24 hours; coins younger than a day have no such change."""
+    m, d, s = MARKET.get(k), DEX.get("%s:%s" % k) or {}, seconds(k)
+    if not m and not d:
+        return "price unknown"
+    if not m or not mcap(k):
+        return "no pool left"
+    ch = f" ({d['h24']:+.0f}%)" if isinstance(d.get("h24"), (int, float)) and s and s >= 86400 else ""
+    return usd(mcap(k)) + ch
+
+
+def brief(k):
+    """The coin's About text for the one-line coins: as many whole sentences as fit in 230 characters, at least the first."""
+    parts = [p.strip() for p in re.split(r"(?<=[a-z0-9)\"”’']\.) |(?<=。)", (ABOUT.get("%s:%s" % k) or {}).get("text") or "") if p.strip()]
+    s = parts[0] if parts else ""
+    for p in parts[1:]:
+        if len(s) + len(p) >= 230:
+            break
+        s += " " + p
+    s = s if len(s) <= 230 else s[:230].rsplit(" ", 1)[0] + " …"
+    return s + ("" if not s or s[-1] in ".。…!?" else ".")
+
+
+# hosts that are not a project's own site: networks, launchpads, news, code pages
+NO_SITE = re.compile(r"(^|\.)(x|twitter|tiktok|douyin|youtube|youtu|instagram|facebook|reddit|google|github|pump|axiom|dexscreener|t|discord|qq|linktr|telegram|xhslink|weibo|"
+                     r"bilibili|wikipedia|bit|solscan|bscscan|gmgn|stonkfun|bonk|letsbonk|bonkit|bags|flap|four|antgentic|medium|substack|luma|warosu|yahoo|livedoor)"
+                     r"\.(com|be|me|gg|ee|fun|trade|org|io|ly|cn|tv|ai|net|xyz|app|fm|sh|meme|co\.jp)$|\b18\b|porn|xxx|nsfw")
+
+
+def source(k):
+    """The coin's own X post or account, and its site as plain text, for a coin without an About text. Nobody has checked these."""
+    if name(k)[0].startswith("(name not"):
+        return ""   # a name that is not printed: no links either, the CA is enough
+    d, i, out_ = DEX.get("%s:%s" % k) or {}, INFO.get("%s:%s" % k) or {}, []
+    x = (d.get("x") or [None])[0] or i.get("twitter") or ""
+    m = re.fullmatch(r"(?:https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/)?@?((\w{1,15})(?:/status/\d+)?|i/communities/\d+)/?(?:\?.*)?", x.strip())
+    if m and not (m[2] and (RUDE_NAME.search(m[2]) or m[2].lower() in ("search", "home", "notifications", "explore"))):
+        out_.append(f"[{'X post' if '/status/' in m[1] else 'X community' if not m[2] else 'X'}](https://x.com/{m[1]})")
+    host = re.sub(r"^www\.", "", (re.match(r"https?://([^/?#\s]+)", ((d.get("web") or [None])[0] or i.get("website") or "").strip().lower()) or [None, ""])[1])
+    if host and re.fullmatch(r"[a-z0-9.-]{4,40}", host) and not NO_SITE.search(host) and not RUDE_NAME.search(host):
+        out_.append(f"site {host}")
+    return " · ".join(out_)
+
+
+L += [f"## 3. Every coin our wallets traded in {hrs} hours · {len(SHOW) + len(FIVE):,}", "",
+      f"Sorted by money, SM wallets counted double. {len(FULL)} coins with ${coins.FULL_TRADED:,} or more traded, or ${coins.FULL_SM} or more by SM wallets, "
+      f"have a paragraph. {len(LINES):,} more have one line each, below, and {len(DUST)} were traded for under $1. Every wallet is named with its result at the last price. "
+      "The percentage after the market cap is the change over 24 hours. X links and sites are the coins' own: nobody has checked them, so don't connect a wallet there. "
+      "The top five above are not repeated.", ""]
+for k in FULL:
+    sym, long_ = name(k)
+    L += [f"### {sym} · {cap(k)} · {age(k)} · {CHAIN_NAME[k[0]]}", "", f"`{FLOW[k]['address']}`", "", text(k), "", f"**Wallets:** {wallets(k)}", ""]
+L += [f"### All other coins, one line each · {len(LINES):,}", ""]
+for k in LINES:
+    sym, long_ = name(k)
+    plain = brief(k) or ("" if source(k) else "Only the name is known." if not sym.startswith("(name not") else "Its name is offensive, so it is not printed.")
+    what = plain or source(k)
+    L += [" · ".join([f"- **{sym}**" + (f" {long_}" if long_ else ""), cap(k), age(k), CHAIN_NAME[k[0]], f"`{FLOW[k]['address']}`"] + [what] * bool(what))
+          + (" " if plain else " · ") + coins.wallet_list(k[0], FLOW[k], price(k))]
+if DUST:
+    L += ["", f"### Traded for under $1 · {len(DUST)}", "", "Tiny test buys. They say nothing about what a wallet believes in.", ""]
+    by = {}
+    for k in DUST:
+        by.setdefault(" + ".join(sorted(coins.md(coins.short(k[0], w["n"])) for w in FLOW[k]["w"])), []).append(k)
+    L += [f"- {who}: " + " · ".join(f"**{name(k)[0]}** {cap(k)}, {age(k)}, `{FLOW[k]['address']}`" for k in ks) for who, ks in sorted(by.items(), key=lambda x: -len(x[1]))]
+if OTHER:
+    L += ["", f"### Also traded, but not memes · {len(OTHER)}", ""]
+    L += [f"- **{name(k)[0]}** {coins.other_token(WORK, k, FLOW)} · `{FLOW[k]['address']}` · {coins.wallet_list(k[0], FLOW[k], price(k))}" for k in OTHER]
+PASSED = coins.passed(WORK)
+
+
+def size_age(k):
+    """Market cap and age, when DexScreener gives a cap that makes sense (more than what lies in the pool)."""
+    d = DEX.get("%s:%s" % k) or {}
+    return f"{usd(d['mcap'])}, {age(k)}," if d.get("mcap") and d["mcap"] > d["liquidity"] else ""
+
+
+if PASSED:
+    L += ["", f"### Only passed through · {len(PASSED)}", "", "A wallet's swap went through these on the way to another coin, or the wallet paid with them. It did not choose them.", ""]
+    by = {}
+    for k, o in sorted(PASSED.items(), key=lambda x: -x[1]["usd"]):
+        by.setdefault(" + ".join(sorted(coins.md(coins.short(k[0], w)) for w in o["w"])), []).append((k, o))
+    for who, ks in by.items():
+        L += [f"- {who}: " + " · ".join(" ".join(x for x in (
+            f"**{printable(o['sym']) or '(name not printed)'}**", o["what"] or (printable(o["name"]) if o["name"].strip().lower() != o["sym"].strip().lower() else ""),
+            size_age(k) if not o["what"] else "", f"`{o['address']}`") if x) for k, o in ks)]
+L += [""]
 bad = [f"{CHAIN_NAME[c]}: {S[c]['wallets_error']} wallets could not be read." for c in CHAINS if S[c]["wallets_error"]]
-L += ["---", "", " ".join(bad + [f"Every other coin and all numbers: [data](../data/{STAMP}.json) · [how this is made](../README.md) · not financial advice."]), ""]
+L += ["---", "", " ".join(bad + [f"Not counted: swaps of SOL, BNB, dollar coins, wrapped coins and tokenized stocks ({usd(total('excluded_usd'))}; " + ", ".join(coins.money(WORK)) + ").",
+                             f"[All numbers](../data/{STAMP}.json) · [how this is made](../README.md) · not financial advice."]), ""]
 open(os.path.join(HERE, "reports", f"{STAMP}.md"), "w", encoding="utf8").write("\n".join(L))
-missing = [f"{k[0]}:{k[1]}" for k in FIVE + SHOW if f"{k[0]}:{k[1]}" not in ABOUT]
-print(f"{STAMP}: {len(SHOW)} coins and {len(FIVE)} picks, {sum(map(len, L)):,} characters", "| no About text:" if missing else "", *missing)
+missing = ["%s:%s" % k for k in FIVE + FULL if "%s:%s" % k not in ABOUT]
+size = len("\n".join(L).encode())   # GitHub stops showing a page as text at 512,000 bytes
+print(f"{STAMP}: {len(FIVE)} picks, {len(FULL)} coins with a paragraph, {len(LINES)} with a line, {len(DUST)} under $1, {len(OTHER)} not memes; {size:,} bytes",
+      "TOO LONG FOR GITHUB: raise coins.FULL_TRADED, never drop a coin" if size > 480_000 else "", f"| {len(missing)} without an About text:" if missing else "", *missing)
 
 # ---- everything behind it, for the next run ----
 data = {"stamp": STAMP, "cutoff": first["cutoff"], "now": first["now"]}
 for c in CHAINS:
     data[c] = {a: v for a, v in S[c].items() if a not in ("pool", "all_flows")}
-    keep = {k[1] for k in FIVE + SHOW if k[0] == c}
+    keep = {k[1] for k in FIVE + FULL if k[0] == c}
     data[c]["all_flows"] = {a: v if key(c, a)[1] in keep else {x: y for x, y in v.items() if x != "w"} for a, v in S[c]["all_flows"].items()}
     data[c]["screen"] = SCREEN[c]
     if SMJ[c] is not None:
         data[c]["sm_positions"] = SMJ[c]
 data["live"] = LIVE
-json.dump(data, open(os.path.join(HERE, "data", f"{STAMP}.json"), "w"), ensure_ascii=False, indent=1)
+json.dump(data, open(os.path.join(HERE, "data", f"{STAMP}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 
 # index: combined runs first, then the older one-report-per-chain days
 names = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "reports", "20*.md"))}
@@ -218,3 +320,10 @@ if old:
     for d in old:
         idx.append("| " + " | ".join([d] + [f"[{t}]({n}.md) · [PDF](pdf/{n}.pdf)" if n in names else "—" for t, n in (("Solana", d), ("BSC", d + "-bsc"))]) + " |")
 open(os.path.join(HERE, "reports", "README.md"), "w", encoding="utf8").write("\n".join(idx) + "\n")
+
+# the user's fixed rule: every coin the wallets traded in the 24 hours stands on the page
+page = "\n".join(L)
+lost = [f["address"] for f in [*FLOW.values(), *PASSED.values()] if f["address"] not in page]
+if lost:
+    sys.exit(f"NOT COMPLETE: {len(lost)} traded coins are missing from the page: " + " ".join(lost))
+print(f"complete: all {len(FLOW):,} traded coins are on the page, and {len(PASSED)} that swaps only went through")

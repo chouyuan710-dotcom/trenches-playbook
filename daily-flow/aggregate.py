@@ -4,7 +4,7 @@
 usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX [CHAIN]
 """
 import collections, json, os, sys
-from common import load_wallets, sm_wallets, EXCLUDE, EXCLUDE_SYMBOLS, XSTOCK, NONMEME_PREFIX, quote_class
+from common import load_wallets, sm_wallets, excluded, non_meme, NONMEME_PREFIX, quote_class
 
 WORK, CUTOFF, END = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
 CHAIN = sys.argv[4] if len(sys.argv) > 4 else "sol"
@@ -28,15 +28,24 @@ for r in rows:
     hop[r["tx_hash"]].add(r.get("quote_address") or "")
 
 agg, excluded_usd = {}, 0.0
+left_out = {}   # money, and coins a trade only passed through: not counted, but the report names them, so that nothing is missing
+
+
+def leave_out(r, addr, sym, usd, money):
+    o = left_out.setdefault(addr, {"sym": sym, "money": money, "usd": 0.0, "w": {}})
+    o["usd"] += usd
+    o["w"][names.get(r["wallet"], "") or r["wallet"][:6]] = r["wallet"] in sm
+
+
 quote_sym = collections.Counter()   # meme volume by the quote token it traded against: (symbol, class) -> usd
 for r in rows:
     t = r["token"]
     addr, sym = t["address"], (t.get("symbol") or "")
-    key = addr.lower() if addr.startswith("0x") else addr
     usd = float(r.get("cost_usd") or 0)
     is_hop = addr in hop[r["tx_hash"]] and addr != r.get("quote_address")
-    if key in EXCLUDE or sym.upper() in EXCLUDE_SYMBOLS or XSTOCK.match(sym) or is_hop:
+    if excluded(addr, sym) or is_hop:
         excluded_usd += usd
+        leave_out(r, addr, sym, usd, excluded(addr, sym))
         continue
     a = agg.setdefault(addr, {"address": addr, "symbol": sym, "launchpad": r.get("launchpad_platform") or "",
                               "buy_usd": 0.0, "sell_usd": 0.0, "buys": 0, "sells": 0, "recent_net": 0.0,
@@ -70,6 +79,14 @@ for r in rows:
         except ValueError:
             pass
 
+# a coin that was the other side of a swap, while GMGN shows no trade of its own for it
+own, long_name = {(r["tx_hash"], r["token"]["address"]) for r in rows}, {}
+for r in rows:
+    q, t = r.get("quote_address") or "", r.get("quote_token") or {}
+    long_name[q] = t.get("name") or ""
+    if q and (r["tx_hash"], q) not in own and not excluded(q, t.get("symbol")) and quote_class(t.get("symbol"), t.get("name")) == "meme":
+        leave_out(r, q, t.get("symbol") or "", float(r.get("cost_usd") or 0), False)
+
 
 def fmt(a, side):
     top = [{"wallet": w, "name": names.get(w, ""), "usd": round(u, 2)} for w, u in a[f"{side}_wallets"].most_common(5)]
@@ -101,11 +118,9 @@ def fmt(a, side):
 
 
 def results(a):
-    """The biggest traders of one coin: name, SM, bought, sold, cost of what was sold (None if unknown), tokens left from the window and their cost."""
+    """Every wallet on one coin: name, SM, bought, sold, cost of what was sold (None if unknown), tokens left from the window and their cost."""
     out = []
-    for w, x in sorted(a["w"].items(), key=lambda kv: -(kv[1]["b"] + kv[1]["s"]))[:14]:
-        if x["b"] + x["s"] < 50:
-            break
+    for w, x in sorted(a["w"].items(), key=lambda kv: -(kv[1]["b"] + kv[1]["s"])):
         cost = x["ck"] * x["s"] / x["sk"] if x["sk"] >= 0.8 * x["s"] > 0 else None   # at least 80% of the sales have a known cost
         if cost is None and x["s"] and x["ts"] <= x["tb"] * 1.001:
             cost = x["b"] * x["ts"] / x["tb"]                                       # everything sold was bought in this window
@@ -130,6 +145,8 @@ summary = {
     "total_buy_usd": round(sum(a["buy_usd"] for a in vals), 2),
     "total_sell_usd": round(sum(a["sell_usd"] for a in vals), 2),
     "excluded_usd": round(excluded_usd, 2),
+    "left_out": {a: dict(o, usd=round(o["usd"], 2), name=long_name.get(a, ""), what=non_meme(a, o["sym"], long_name.get(a, "")))
+                 for a, o in left_out.items() if a not in agg},
     "sm_total": len(sm), "sm_active": len({r["wallet"] for r in rows} & set(sm)),
     "sm_buy_usd": round(sum(u for a in vals for w, u in a["buy_wallets"].items() if w in sm), 2),
     "sm_sell_usd": round(sum(u for a in vals for w, u in a["sell_wallets"].items() if w in sm), 2),
@@ -148,7 +165,7 @@ summary = {
                                  "sms": round(sum(u for w, u in a["sell_wallets"].items() if w in sm), 2),
                                  "sym": a["symbol"], "bw": len(a["buy_wallets"]), "sw": len(a["sell_wallets"]),
                                  "px": a["last_price"], "supply": a["total_supply"],
-                                 "w": results(a) if a["buy_usd"] + a["sell_usd"] >= 500 else [],
+                                 "w": results(a),
                                  "q": {k: round(v, 2) for k, v in a["quote"].items() if v >= 1}} for a in vals},
     # meme volume (bought + sold) by what it was paired against
     "quote_mix": {k: round(sum(v for (_, c), v in quote_sym.items() if c == k), 2) for k in {c for _, c in quote_sym}},
@@ -158,4 +175,4 @@ summary = {
         w in sm and v > 200 for w, v in a["net_by_wallet"].items())],
 }
 json.dump(summary, open(os.path.join(WORK, "summary.json"), "w"), ensure_ascii=False, indent=1)
-print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells", "all_flows", "quote_top")})
+print({k: v for k, v in summary.items() if k not in ("top_buy", "top_sell", "pool", "sm_buys", "sm_sells", "all_flows", "quote_top", "left_out")})

@@ -1,5 +1,5 @@
 """Shared paths and helpers for the daily smart-money flow scan."""
-import csv, os, re
+import csv, os, re, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -16,7 +16,8 @@ def load_wallets(chain="sol", group=None):
         for r in csv.DictReader(f):
             a = (r.get("address") or "").strip()
             if a and (group is None or group in (r.get("groups") or "").split(";")):
-                out[a] = (r.get("name") or "").strip()
+                name = (r.get("name") or "").strip()
+                out[a] = f"SM {a[:6]}" if name == "SM" else name   # labelled SM but without a name
     return out
 
 
@@ -59,6 +60,19 @@ EXCLUDE_SYMBOLS = {"SOL", "WSOL", "USDC", "USDT", "USD1", "PYUSD", "USDG", "USDS
 XSTOCK = re.compile(r"^[A-Z]{1,6}x$")  # NVDAx, TSLAx, SPYx ...
 NONMEME_PREFIX = {"pumpCm": "PUMP", "KMNo3n": "KMNO", "A7bdiY": "ZEC",
                   "ANTBTZ": "Anthropic pre-IPO share", "PreweJ": "OpenAI pre-IPO share"}  # flagged, not removed
+# more tokens of real projects and wrapped coins; the coin list of the report shows them apart from the memes, see non_meme()
+NONMEME = {
+    "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g": "Hyperliquid", "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "Starknet",
+    "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy": "Backpack", "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU": "Zebec",
+    "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu": "Geodnet", "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": "Collector Crypt",
+    "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3": "Pyth", "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": "Raydium",
+    "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr": "a euro coin", "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": "a dollar coin",
+    "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1": "staked SOL", "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp": "wrapped Monero",
+    "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": "staked SOL", "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": "Meteora",
+    "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe": "XRP", "0x3f53de71c126bdabae20f9cd64848d317f6c3238": "tokenized stock",
+    "0xca750ef65f295bbecd685abf54e82caf297bdb61": "tokenized stock", "0x7963058465890e128be95c14c432ae740cbbc31a": "tokenized stock",
+    "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb": "Zcash", "0xba2ae424d960c26247dd6c32edc70b295c744c43": "Dogecoin",
+}
 
 
 # what a meme was bought or sold against (its pool's quote token), for "what they pay with"
@@ -71,7 +85,7 @@ _GOLD = {"XAUT", "XAUT0", "PAXG"}
 _ALT = {"PUMP", "ZEC", "JTO", "DOGE", "ETH", "WETH", "JUP", "KMNO", "JLP", "JITOSOL", "MSOL", "JUPSOL", "INF"}
 _STOCK_SYM = {"SPCX", "SPCXB", "ANT", "ANTB", "HOODB", "BNCB", "QQQB", "POPMARTB", "OOPENAI", "OPENAI", "XOPAI", "METAB",
               "IBM", "IBMB", "MRNA", "MRNAB", "EWJB", "EWYB", "FXION", "SGOVON", "DKNG", "TTWO", "AMD", "WTCENTX",
-              "BABAB", "SPYB", "NVDAB", "DJTB", "AAPLB"}
+              "BABAB", "SPYB", "NVDAB", "DJTB", "AAPLB", "TSLAB", "OANTHROPIC"}
 _STOCK_NAME = re.compile(r"xStock|Backpack Securities|PreStocks|Tokenized|\bETF\b|\bSPV\b", re.I)
 
 
@@ -93,8 +107,30 @@ def quote_class(sym, name=""):
     return "meme"
 
 
-# full names that are never printed (a slur, a crude joke about people); the ticker and the CA are enough
-RUDE_NAME = re.compile(r"n[i1]gg(a|er|uh)|lesbian", re.I)
+LAUNCHPAD_END = ("pump", "bonk", "7777", "4444", "ffff", "8888")   # a coin from a launchpad may borrow the ticker of a stock or of SOL
+
+
+def non_meme(addr, sym="", name=""):
+    """What a token is when it is not a meme (a project's own coin, a wrapped coin, a tokenized stock), else None."""
+    key = addr.lower() if addr.startswith("0x") else addr
+    stock = not key.endswith(LAUNCHPAD_END) and ((sym or "").upper() in _STOCK_SYM or _STOCK_NAME.search(name or ""))
+    return NONMEME.get(key) or NONMEME_PREFIX.get(addr[:6]) or ("tokenized stock" if stock else None)
+
+
+# names that are never printed (slurs, crude jokes about people, extremists, adverts for chat groups); the CA is enough
+RUDE_NAME = re.compile(r"n[i1!]gg|\b(p|w|sm)[i1]gger|f[a@]gg?[o0]t|\bk[i1]kes?\b|ch[i1]nk|retard|tr[o0]{2}n|trann(y|ies)|lesbian|jew(?!el)|"
+                       r"hitler|nazi|\bpedo|\brape|slave|slrv|consensual|\bcnc|titty|\bpiss|eat children|na[xh]uy|eblan|"
+                       r"黑鬼|尼哥|群\s*\d|\d{8,}", re.I)
+
+
+def printable(name):
+    """A coin's name or ticker, safe to put in a Markdown page; empty when it must not be printed."""
+    s = "".join(ch for ch in name or "" if unicodedata.category(ch) not in ("Cf", "Cc") and ch != "\u034f")
+    s = re.sub(r"\s+", " ", s).strip()
+    if not s or RUDE_NAME.search(s):
+        return ""
+    s = s[0] + s[1:].replace("$", "＄")   # a dollar sign inside a line could start a formula on GitHub
+    return re.sub(r"([\\`*_\[\]<>#|~])", r"\\\1", s[:40])
 
 # topic of each coin, set by hand in data/about.json ("theme"), summed in the report's theme table
 THEMES = {
@@ -144,6 +180,6 @@ def guess_theme(sym, addr=""):
 
 
 def excluded(addr, sym):
-    """True for coins that are not memes (stables, SOL/BNB and wrapped majors, tokenized stocks)."""
+    """True for money, not coins: stables, SOL/BNB and wrapped majors, tokenized stocks. A launchpad coin with such a ticker is a meme."""
     key = addr.lower() if addr.startswith("0x") else addr
-    return key in EXCLUDE or (sym or "").upper() in EXCLUDE_SYMBOLS or bool(XSTOCK.match(sym or ""))
+    return key in EXCLUDE or not key.endswith(LAUNCHPAD_END) and ((sym or "").upper() in EXCLUDE_SYMBOLS or bool(XSTOCK.match(sym or "")))

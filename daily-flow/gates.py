@@ -12,8 +12,8 @@ import json, re, subprocess, time
 NOT_MEME_NAME = re.compile(r"prestocks?|securities|xstock|tokenized", re.I)
 
 
-def cli(args):
-    for attempt in range(8):
+def cli(args, tries=8):
+    for attempt in range(tries):
         p = subprocess.run(["gmgn-cli"] + args + ["--raw"], capture_output=True, text=True, timeout=120)
         if p.returncode == 0:
             try:
@@ -21,7 +21,8 @@ def cli(args):
             except json.JSONDecodeError:
                 pass
         m = re.search(r"~(\d+)s remaining", p.stderr or "")  # rate-limit ban: wait it out instead of extending it
-        time.sleep(int(m.group(1)) + 3 if m else 8 * (attempt + 1))
+        if m or attempt + 1 < tries:
+            time.sleep(int(m.group(1)) + 3 if m else 8 * (attempt + 1))
     return None
 
 

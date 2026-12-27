@@ -1,14 +1,15 @@
-"""Which coins go into the short report, and one line on how the followed wallets did with a coin.
+"""The coins of the report, and one line on how the followed wallets did with a coin.
 
-Shared by report.py, about.py, created.py and recheck.py, so that all of them work on the same short list.
+The report shows EVERY coin the followed wallets traded in the last 24 hours (the owner's fixed rule since 2026-12-27; never cut
+the list). The bigger ones get a full paragraph with an "About" text, all others one line with CA, age and every wallet's result.
+Shared by report.py, about.py, created.py and recheck.py, so that all of them work on the same list.
 """
 import collections, json, os, re
-from common import HERE, NONMEME_PREFIX, load_wallets
+from common import load_wallets, non_meme
 
-MAX_COINS = 20       # coins with their own entry, on top of the top five
-WITH_FIVE = 25       # enough to cover them whichever coins the top five takes out of the list
-MIN_TRADED = 1500    # bought plus sold by the followed wallets, or
-MIN_SM = 500         # bought or sold by SM wallets
+FULL_TRADED = 1000   # a coin gets a full paragraph when the wallets bought plus sold this much, or
+FULL_SM = 200        # when SM wallets alone did this much; every other coin gets one line
+CHECKED = 25         # the coins that matter most: recheck.py looks at their chart and structure too
 SLICERS = {"SM 浣熊出货30"}   # buys and sells in fixed half-hour slices: its trades say little about a coin
 CHAINS = ("sol", "bsc")
 
@@ -30,6 +31,17 @@ def flows(work):
     return {key(c, a): dict(f, address=a) for c, s in summaries(work).items() for a, f in s["all_flows"].items()}
 
 
+def passed(work):
+    """(chain, address) -> the coins that a swap of the wallets only went through, or was paid with. Nobody chose them, but they are on the page too."""
+    return {key(c, a): dict(o, address=a) for c, s in summaries(work).items() for a, o in s.get("left_out", {}).items() if not o["money"]}
+
+
+def money(work):
+    """The tickers of the dollar coins, wrapped coins and tokenized stocks the wallets swapped, biggest first."""
+    out = [o for s in summaries(work).values() for o in s.get("left_out", {}).values() if o["money"]]
+    return list(dict.fromkeys(o["sym"] for o in sorted(out, key=lambda o: -o["usd"])))
+
+
 def weight(f):
     """How much a coin deserves a place: dollars traded, SM twice, slicing wallets little, very big coins less."""
     v = f["b"] + f["s"]
@@ -43,16 +55,42 @@ def weight(f):
     return v * (0.25 if mc > 10e6 else 0.5 if mc > 1e6 else 1)
 
 
-def select(work, skip=(), most=WITH_FIVE):
-    """The coins of the short report, most important first; the coins in `skip` (the top five) have their place elsewhere."""
-    out = []
-    for k, f in flows(work).items():
-        if k in skip or NONMEME_PREFIX.get(f["address"][:6]):
-            continue
-        sm = sum(w["b"] + w["s"] for w in f.get("w") or [] if w["sm"] and w["n"] not in SLICERS)
-        if f["b"] + f["s"] >= MIN_TRADED or sm >= MIN_SM:
-            out.append((weight(f), k))
-    return [k for _, k in sorted(out, key=lambda x: -x[0])[:most]]
+def everything(work, skip=()):
+    """Every meme the wallets traded, most important first; the coins in `skip` (the top five) have their place elsewhere."""
+    f = flows(work)
+    return sorted((k for k in f if k not in skip and not other_token(work, k, f)), key=lambda k: -weight(f[k]))
+
+
+def other_token(work, k, f):
+    """What a traded token is when it is not a meme, else None."""
+    return non_meme(f[k]["address"], f[k].get("sym"), (dex(work).get("%s:%s" % k) or {}).get("name"))
+
+
+def is_full(f):
+    """Whether a coin gets a full paragraph."""
+    sm = sum(w["b"] + w["s"] for w in f.get("w") or [] if w["sm"] and w["n"] not in SLICERS)
+    return f["b"] + f["s"] >= FULL_TRADED or sm >= FULL_SM
+
+
+def is_dust(f):
+    """Traded for under a dollar in all, mostly tiny test buys: listed by wallet at the end."""
+    return f["b"] + f["s"] < 1
+
+
+def full(work, skip=()):
+    """The coins with a full paragraph, most important first."""
+    f = flows(work)
+    return [k for k in everything(work, skip) if is_full(f[k])]
+
+
+_DEX = {}
+
+
+def dex(work):
+    """What prices.py found: "chain:address" -> name, price, market cap, day the pool opened, change over 24 hours."""
+    if work not in _DEX:
+        _DEX[work] = load(os.path.join(work, "dex.json"), {})
+    return _DEX[work]
 
 
 # ---- wallet names: the labels carry a wallet's whole history; the first part is enough when it is unique ----
@@ -74,36 +112,54 @@ def _cut(name):
     return head + (m.group(0) if m and len(m.group(0)) >= 4 else n)[:14].strip()
 
 
+def md(s):
+    return re.sub(r"([\\`*_\[\]<>#|~])", r"\\\1", s)
+
+
 def usd(x):
     a = abs(x)
     return f"${a/1e6:.2f}M" if a >= 1e6 else f"${a/1000:.1f}k" if a >= 1000 else f"${a:.0f}"
 
 
+def gain(x, cost=0):
+    """'made $673 (+12%)', 'lost $40' or 'broke even'."""
+    if abs(x) < 1:
+        return "broke even"
+    return f"{'made' if x > 0 else 'lost'} {usd(x)}" + (f" ({x / cost * 100:+.0f}%)" if cost > 0 else "")
+
+
 def one_wallet(chain, w, px):
-    """'SM jelly阴谋4 bought $2.8k, now -8%' / 'Unfaze车头 in and out, made $673' / 'paid7 sold $1.2k, lost $300'."""
-    n, b, s, cost, left, lc = short(chain, w["n"]), w["b"], w["s"], w["cost"], w["left"], w["lc"]
+    """'SM jelly阴谋4 bought $2.8k, now -8%' / 'Unfaze车头 in and out for $900, made $673' / 'paid7 sold $1.2k, lost $300 (-20%)'."""
+    n, b, s, cost, left, lc = md(short(chain, w["n"])), w["b"], w["s"], w["cost"], w["left"], w["lc"]
+    if b + s < 1:
+        return f"{n} traded under $1"
     now = left * px if px else None
-    if b and not s:
+    if b >= 1 > s:
         return f"{n} bought {usd(b)}" + (f", now {(now / lc - 1) * 100:+.0f}%" if now is not None and lc else "")
     made = None if cost is None else s - cost
-    if not b:
-        return f"{n} sold {usd(s)}" + ("" if made is None else f", {'made' if made >= 0 else 'lost'} {usd(made)}" + (f" ({made / cost * 100:+.0f}%)" if cost > 0 else ""))
+    if b < 1:
+        return f"{n} sold {usd(s)}" + ("" if made is None else f", {gain(made, cost)}")
     if cost is not None and cost > 1.3 * b:   # mostly coins it had from before
-        return f"{n} sold {usd(s)}, {'made' if made >= 0 else 'lost'} {usd(made)} ({made / cost * 100:+.0f}%)"
+        return f"{n} sold {usd(s)}, {gain(made, cost)}"
     if left and lc >= 0.2 * b and made is not None and now is not None:
         total = made + now - lc
-        return f"{n} bought {usd(b)}, sold {usd(s)}, {'up' if total >= 0 else 'down'} {usd(total)} so far"
-    return f"{n} in and out for {usd(b)}" + ("" if made is None else f", {'made' if made >= 0 else 'lost'} {usd(made)}")
+        return f"{n} bought {usd(b)}, sold {usd(s)}, " + (f"{'up' if total > 0 else 'down'} {usd(total)} so far" if abs(total) >= 1 else "even so far")
+    return f"{n} in and out for {usd(b)}" + ("" if made is None else f", {gain(made)}")
 
 
-def wallet_line(chain, f, px, pos=None, most=4):
-    """One line on the followed wallets: totals, then the wallets that matter most, SM first, each with its result."""
+def wallet_list(chain, f, px):
+    """Every followed wallet on this coin with its result, SM first, then by size."""
+    ws = sorted(f.get("w") or [], key=lambda w: (not w["sm"] or w["n"] in SLICERS, -(w["b"] + w["s"])))
+    return " · ".join(one_wallet(chain, w, px) for w in ws)
+
+
+def wallet_line(chain, f, px, pos=None):
+    """Totals, then every wallet with its result, then what the SM wallets did over 7 days."""
     if not f:
         return "none of the followed wallets traded it."
     many = lambda n: f"{n} wallet" + ("" if n == 1 else "s")
     bits = [f"{many(f['bw'])} bought {usd(f['b'])}"] * (f["b"] >= 1) + [f"{many(f['sw'])} sold {usd(f['s'])}"] * (f["s"] >= 1)
-    ws = sorted((w for w in f.get("w") or [] if w["b"] + w["s"] >= 200), key=lambda w: (not w["sm"] or w["n"] in SLICERS, -(w["b"] + w["s"])))[:most]
-    line = ", ".join(bits) + "." + (" " + " · ".join(one_wallet(chain, w, px) for w in ws) + "." if ws else "")
+    line = (", ".join(bits) + ". " if len(f.get("w") or []) > 1 and bits else "") + wallet_list(chain, f, px) + "."
     if pos and pos.get("sm_buyers"):
         line += f" SM over 7 days: {pos['sm_holding']} of {pos['sm_buyers']} still in, bought at about {usd(pos['sm_avg_entry_mcap'])}."
     return line

@@ -6,6 +6,7 @@ Two reports, twice a day: one from my followed wallets, one from the X accounts 
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
+| [2026-12-27 19:31 Social News Diary](social-news-diary/2026-12-27-1931/README.md) · [PDF](social-news-diary/2026-12-27-1931/report.pdf) | DRB, PQA, INSTAR, BBLX, RATTLESNAKE | Now: quantum-safe signatures, X Layer with $250,000 a day from Pump.fun, and code proven by mathematics. Next: X Layer after the first payout, the New Year jump, Harry Potter from January 4. Of the last five, three rose 30% or more. New rule: a bigger, older pick needs a date. |
 | [2026-12-27 17:13 smart-money flow](../daily-flow/reports/2026-12-27-1714.md) | BOND, FXN, SQUIRE, TECH, GANG | Wallets put $30.5k into one Bhutan coin, GMC, and leave older, bigger coins. Could be next: the New Year jump of big meme coins, X Layer, code proven by mathematics. New rule: a pick must be older than two weeks. |
 | [2026-12-27 07:31 Social News Diary](social-news-diary/2026-12-27-0731/README.md) · [PDF](social-news-diary/2026-12-27-0731/report.pdf) | BBLX, PQA, INSTAR, RATTLESNAKE, HWAN | Accounts talk about quantum-safe signatures (OKX wallet next week, BSC in January, Solana in February) and Binance's move to Bhutan on January 1. First report in the short form. |
 | [2026-12-27 05:13 smart-money flow](../daily-flow/reports/2026-12-27-0514.md) | RUNEWORLD, SQUIRE, TECH, BITCORN, ODALL | Wallets buy small AI projects that already work, and BSC stories with a date ahead. GMC ran from $10k to $2.5M without me. First report in the short form. |

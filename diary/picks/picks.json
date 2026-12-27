@@ -101,6 +101,26 @@
     "BITCORN wallet 2026-12-27 12:12": "没有日期，图形不过关，新钱也没有进来，换掉。",
     "ODALL wallet 2026-12-27 12:12": "五个里最稳，四个关注钱包一共拿着 5.6%，一枚没卖。但是币龄只有 12 天，按新规则换掉。"
    }
+  },
+  {
+   "by": "x",
+   "list": "2026-12-27 20:05",
+   "t": 1798373134,
+   "order": [
+    "DRB x 2026-12-27 20:05",
+    "PQA x 2026-12-27 12:13",
+    "INSTAR x 2026-12-27 12:13",
+    "BBLX x 2026-12-27 12:13",
+    "RATTLESNAKE x 2026-12-27 12:13"
+   ],
+   "lesson": "涨过 30% 的三枚，选入时市值都在 40 万以下，作者自己每天发新进度。没涨到的两枚，HWAN 最大，也没有日期，RATTLESNAKE 只说在做东西，没有细节。所以改一点：选大一点的老币，前面必须有日期。DRB 就是这样选的，日期是新年。要提醒的是，我用两周的旧报告试过，2 到 14 天的新币平均跌掉三分之一，所以四枚小币涨 30% 一定先卖一半。",
+   "review": {
+    "PQA x 2026-12-27 12:13": "有日期，开发者一天连发新东西，最高到过约 34 万。+30% 时先卖一半，剩下的继续拿。",
+    "INSTAR x 2026-12-27 12:13": "下午冲到过约 50 万，先卖一半。电机的日期没变，剩下的留着。",
+    "BBLX x 2026-12-27 12:13": "冲到约 15 万又回到选入价附近，没有先卖一半的话就白涨了。留下等悬赏。",
+    "RATTLESNAKE x 2026-12-27 12:13": "今天没有新消息，慢慢往下走，离 10 万的线还有一段。满 48 小时还没涨回来就换。",
+    "HWAN x 2026-12-27 12:13": "没有日期，也没有新消息推它，选入以后一次都没高过选入价。还没碰到放下线，但是我把位置让给有日期的 DRB。"
+   }
   }
  ],
  "picks": [
@@ -509,8 +529,8 @@
    },
    "h24": 324340,
    "now": {
-    "t": 1798367099,
-    "mcap": 269313
+    "t": 1798373081,
+    "mcap": 253674
    },
    "by": "chat"
   },
@@ -529,8 +549,8 @@
    },
    "h24": 200582,
    "now": {
-    "t": 1798367103,
-    "mcap": 223734
+    "t": 1798373085,
+    "mcap": 230964
    },
    "by": "chat"
   },
@@ -643,8 +663,8 @@
    "t": 1798344748,
    "mcap": 243169,
    "now": {
-    "t": 1798367110,
-    "mcap": 223734
+    "t": 1798373089,
+    "mcap": 230964
    },
    "out": 190000,
    "why": "284 days old, with a healthy chart and a clean structure. SM paid名人币庄4 holds 3% of all coins and has not sold one.",
@@ -663,8 +683,8 @@
    "t": 1798344748,
    "mcap": 646805,
    "now": {
-    "t": 1798367114,
-    "mcap": 590371
+    "t": 1798373093,
+    "mcap": 566632
    },
    "out": 500000,
    "why": "The only one with a date. [The next project starts on January 1](https://x.com/techfun/status/2136131769770668497), and [5% of its coins](https://x.com/techfun/status/2136873030605299952) go to wallets with at least 500,000 TECH, about $325. 浣熊阴谋12 still holds all of its coins, $5.1k.",
@@ -733,12 +753,12 @@
    "t": 1798344814,
    "mcap": 117428,
    "now": {
-    "t": 1798367126,
-    "mcap": 115347
+    "t": 1798373097,
+    "mcap": 126983
    },
    "out": 80000,
-   "why": "抗量子和 AI，最热的两条线它都占，产品今天就能用。[11:29 说要拿手续费设悬赏](https://x.com/brainbloxsol/status/2137028076319936965)，把一个金库的钱包私钥公开，看谁能把里面的钱偷走，这种事容易传开。4 小时收盘从 3.4 万一路走到 11.7 万。",
-   "risk": "没有外部审计，悬赏也没有日期。前十拿着 32%，主池只有 2.2 万美元。两个关注钱包涨上来后各卖掉一半。",
+   "why": "抗量子和 AI 两条线它都占，产品今天就能用。[15:33 开了公开的转发板](https://x.com/brainbloxsol/status/2137089347677569131)，谁都能替你执行抗量子签名的转账，[还准备拿手续费设悬赏](https://x.com/brainbloxsol/status/2137028076319936965)，看谁偷得走金库里的钱。两个关注钱包下午在 12 到 14 万之间买了约 1,500 美元。",
+   "risk": "悬赏还没有日期。前十拿着 32%。主池只有约 2 万美元，价格跳得厉害，20:00 前后三分钟就从 10.9 万跳到 12.7 万。",
    "hi": {
     "t": 1798354800,
     "mcap": 154865
@@ -753,12 +773,12 @@
    "t": 1798344814,
    "mcap": 109306,
    "now": {
-    "t": 1798367129,
-    "mcap": 228720
+    "t": 1798373100,
+    "mcap": 223219
    },
    "out": 90000,
-   "why": "[08:22 一次上了抗量子钱包、浏览器插件和免手续费转账](https://x.com/CemBNB/status/2136981030959772036)，用的正是 BSC 1 月要支持的那一档签名。[下一步想做抗量子发币平台](https://x.com/CemBNB/status/2136988951361835222)。关注钱包 0xc2c6 昨晚买了约 900 美元。",
-   "risk": "都还在测试网，没有审计，基本是一个人在做。开发者的钱包还拿着币。从上午的高点 17.4 万已经回落近四成。",
+   "why": "前面有日期。BSC 的 Hooke 升级[据报道在 1 月中下旬](https://crypto.news/bnb-chain-hooke-quantum-security-upgrade/)，开发者说[升级一启用，发币平台当天就上主网](https://x.com/CemBNB/status/2137130496429629784)。今天一天，测试网上的钱包空投和发币平台都开了。",
+   "risk": "已经涨了一倍，现在追，风险大。开发者的钱包还拿着币。对方说代码审计过，我没有看到报告。[16:41 又说](https://x.com/CemBNB/status/2137106603006394634)，这枚币自己怎么换成抗量子的，还没有清楚的计划，以后可能要换新币。",
    "hi": {
     "t": 1798362000,
     "mcap": 343849
@@ -773,12 +793,12 @@
    "t": 1798344814,
    "mcap": 370798,
    "now": {
-    "t": 1798367133,
-    "mcap": 400270
+    "t": 1798373104,
+    "mcap": 389633
    },
    "out": 300000,
-   "why": "五个里只有它有日期，[髋部电机 12-31 到货](https://x.com/instarbuilds/status/2136685753577165024)，能不能装进打印好的零件，一张照片就看得出来。它每天发进度，没有断过。最近五根 4 小时都收在 31 万以上。",
-   "risk": "电机可能晚到，也可能装不上。开发者的钱包还拿着币，捆绑占 19%。12-21 选过它一次，跌了 44%。",
+   "why": "日期最近，[六个髋部电机的快递写着 12 月 31 日到](https://x.com/instarbuilds/status/2136685753577165024)，能不能装进打印好的零件，一张照片就看得出来。它每天发进度，没有断过，今天每根 4 小时都收在 31 万以上。",
+   "risk": "它自己也不信年底最后一天有人送货，可能拖到新年以后。开发者的钱包还拿着币，捆绑占 19%。",
    "hi": {
     "t": 1798354800,
     "mcap": 502799
@@ -793,12 +813,12 @@
    "t": 1798344814,
    "mcap": 141281,
    "now": {
-    "t": 1798367137,
-    "mcap": 131948
+    "t": 1798373108,
+    "mcap": 121134
    },
    "out": 100000,
-   "why": "[09:22 说正在做一个让持币人有收入的东西](https://x.com/RattleSnake_sol/status/2136996177124188630)。12-26 按线放下后它掉头回来，现在比那次选入价 9.6 万高出近一半。4 小时收盘又回到 13.8 万。",
-   "risk": "那个东西没有细节，也没有日期，速度数字是团队自己测的。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
+   "why": "和“用数学证明过的代码”是同一个题材。今天同题材的 Lean Client 和 reBase 都涨到三倍以上，它还在原地。[09:22 说正在做一个让持币人有收入的东西](https://x.com/RattleSnake_sol/status/2136996177124188630)。",
+   "risk": "还在原地，也可能就是没人要，走势这一项 20:00 刚刚也没过。那个东西没有细节，也没有日期。发币人卖没卖完，工具查不出来，主池只有约 2.6 万美元。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
    "hi": {
     "t": 1798347600,
     "mcap": 152312
@@ -813,8 +833,8 @@
    "t": 1798344814,
    "mcap": 816354,
    "now": {
-    "t": 1798367141,
-    "mcap": 557720
+    "t": 1798373134,
+    "mcap": 625305
    },
    "out": 620000,
    "why": "产品已经在跑，每天有新市场，[最新的是越南金价](https://x.com/hwandotio/status/2137013148087730487)。项目说一半期货手续费拿去买币销毁。关注钱包 paid7 昨晚买了约 3,600 美元。币龄 48 天，过去选的老币跌得最少。",
@@ -822,6 +842,11 @@
    "hi": {
     "t": 1798344814,
     "mcap": 816354
+   },
+   "closed": {
+    "t": 1798373134,
+    "mcap": 625305,
+    "why": "left the list"
    }
   },
   {
@@ -833,12 +858,16 @@
    "t": 1798367776,
    "mcap": 239080,
    "now": {
-    "t": 1798367776,
-    "mcap": 239080
+    "t": 1798373116,
+    "mcap": 230524
    },
    "out": 170000,
    "why": "The only coin I checked today that passes everything: older than two weeks, a healthy chart, a clean structure, and our wallets buying. It has climbed step by step from $24k on December 19. SM jelly阴谋4 paid $2.3k for it today and holds every coin. This week the same wallet turned $2.5k into $10.3k with Imagine.",
-   "risk": "It has nearly doubled since yesterday evening, and only 191 wallets hold it. The same SM wallet is down about 40% on INFR."
+   "risk": "It has nearly doubled since yesterday evening, and only 191 wallets hold it. The same SM wallet is down about 40% on INFR.",
+   "hi": {
+    "t": 1798369200,
+    "mcap": 330961
+   }
   },
   {
    "id": "FXN wallet 2026-12-27 18:36",
@@ -849,12 +878,16 @@
    "t": 1798367776,
    "mcap": 272568,
    "now": {
-    "t": 1798367776,
-    "mcap": 272568
+    "t": 1798373120,
+    "mcap": 269676
    },
    "out": 200000,
    "why": "SM 厉害stonk庄9 (0xdetweiler) put $4.5k into it at 14:53, after selling FEELSGOOD, half of its 青鬼 and a part of its SI. In the week before, the coin had climbed slowly from $130k to $190k. The top ten hold 28%, bots are only 5% of its traders, and the pool is a quarter of the market cap.",
-   "risk": "Most of today's rise is that one purchase, and the developer's wallet still holds coins."
+   "risk": "Most of today's rise is that one purchase, and the developer's wallet still holds coins.",
+   "hi": {
+    "t": 1798369200,
+    "mcap": 273312
+   }
   },
   {
    "id": "GANG wallet 2026-12-27 18:36",
@@ -865,12 +898,32 @@
    "t": 1798367776,
    "mcap": 366912,
    "now": {
-    "t": 1798367776,
-    "mcap": 366912
+    "t": 1798373124,
+    "mcap": 380462
    },
    "out": 320000,
    "why": "A quiet base after a long fall. Every 4-hour close since midday on December 24 was between $344k and $391k. Three of our wallets have bought since that day, none has sold, and 币安人生车头17 joined today with $780.",
-   "risk": "Its high was $9.9M, so many holders sit on losses and may sell into a rise. Only about $12k changes hands in a day. I can't see whether the developer still holds coins."
+   "risk": "Its high was $9.9M, so many holders sit on losses and may sell into a rise. Only about $12k changes hands in a day. I can't see whether the developer still holds coins.",
+   "hi": {
+    "t": 1798369200,
+    "mcap": 380976
+   }
+  },
+  {
+   "id": "DRB x 2026-12-27 20:05",
+   "by": "x",
+   "symbol": "DRB",
+   "chain": "base",
+   "address": "0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
+   "t": 1798373134,
+   "mcap": 10151641,
+   "now": {
+    "t": 1798373134,
+    "mcap": 10151641
+   },
+   "out": 8500000,
+   "why": "日期是新年。去年 12 月 27 日到今年 1 月 4 日，它涨了 86%，到 1 月 6 日超过三倍。大 Meme 币过去两个新年也都涨了。它 660 天了，走势过关，池子有约 100 万美元，跌的时候卖得出去。",
+   "risk": "它自己只有过一个新年，不等于今年还会涨，去年中间也先跌过 13%。市值约 1,000 万，涨 30% 要的钱比小币多得多。@atzebase 一直在喊它，不算新消息。"
   }
  ]
 }

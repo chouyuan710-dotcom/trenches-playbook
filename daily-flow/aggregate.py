@@ -42,7 +42,7 @@ for r in rows:
                               "buy_usd": 0.0, "sell_usd": 0.0, "buys": 0, "sells": 0, "recent_net": 0.0,
                               "buy_wallets": collections.Counter(), "sell_wallets": collections.Counter(),
                               "net_by_wallet": collections.Counter(), "last_ts": 0, "last_price": 0.0,
-                              "total_supply": t.get("total_supply"), "quote": collections.Counter()})
+                              "total_supply": t.get("total_supply"), "quote": collections.Counter(), "w": {}})
     qt = r.get("quote_token") or {}
     qcls = quote_class(qt.get("symbol"), qt.get("name"))
     a["quote"][qcls] += usd
@@ -53,6 +53,14 @@ for r in rows:
     elif sign < 0:
         a["sell_usd"] += usd; a["sells"] += 1; a["sell_wallets"][r["wallet"]] += usd
     a["net_by_wallet"][r["wallet"]] += sign * usd
+    # one wallet on one coin: dollars and tokens in and out, and what the sold tokens had cost (GMGN's average, also for older buys)
+    w, tok = a["w"].setdefault(r["wallet"], {"b": 0.0, "s": 0.0, "tb": 0.0, "ts": 0.0, "sk": 0.0, "ck": 0.0}), float(r.get("token_amount") or 0)
+    if sign > 0:
+        w["b"] += usd; w["tb"] += tok
+    elif sign < 0:
+        w["s"] += usd; w["ts"] += tok
+        if r.get("buy_cost_usd") not in (None, ""):
+            w["sk"] += usd; w["ck"] += float(r["buy_cost_usd"])
     if r["timestamp"] >= END - RECENT:
         a["recent_net"] += sign * usd
     if r["timestamp"] >= a["last_ts"]:
@@ -92,6 +100,21 @@ def fmt(a, side):
                         for w, v in sorted(a["net_by_wallet"].items(), key=lambda x: -abs(x[1])) if abs(v) >= 50][:16]}
 
 
+def results(a):
+    """The biggest traders of one coin: name, SM, bought, sold, cost of what was sold (None if unknown), tokens left from the window and their cost."""
+    out = []
+    for w, x in sorted(a["w"].items(), key=lambda kv: -(kv[1]["b"] + kv[1]["s"]))[:14]:
+        if x["b"] + x["s"] < 50:
+            break
+        cost = x["ck"] * x["s"] / x["sk"] if x["sk"] >= 0.8 * x["s"] > 0 else None   # at least 80% of the sales have a known cost
+        if cost is None and x["s"] and x["ts"] <= x["tb"] * 1.001:
+            cost = x["b"] * x["ts"] / x["tb"]                                       # everything sold was bought in this window
+        left = max(0.0, x["tb"] - x["ts"])
+        out.append({"n": names.get(w, "") or w[:6], "sm": w in sm, "b": round(x["b"], 2), "s": round(x["s"], 2),
+                    "cost": None if cost is None else round(cost, 2), "left": left, "lc": round(x["b"] * left / x["tb"], 2) if x["tb"] else 0})
+    return out
+
+
 vals = list(agg.values())
 done = {}
 for l in open(os.path.join(WORK, "done.jsonl")):
@@ -123,7 +146,9 @@ summary = {
                                  "ns": sum(1 for v in a["net_by_wallet"].values() if v < -200),
                                  "smb": round(sum(u for w, u in a["buy_wallets"].items() if w in sm), 2),
                                  "sms": round(sum(u for w, u in a["sell_wallets"].items() if w in sm), 2),
-                                 "sym": a["symbol"],
+                                 "sym": a["symbol"], "bw": len(a["buy_wallets"]), "sw": len(a["sell_wallets"]),
+                                 "px": a["last_price"], "supply": a["total_supply"],
+                                 "w": results(a) if a["buy_usd"] + a["sell_usd"] >= 500 else [],
                                  "q": {k: round(v, 2) for k, v in a["quote"].items() if v >= 1}} for a in vals},
     # meme volume (bought + sold) by what it was paired against
     "quote_mix": {k: round(sum(v for (_, c), v in quote_sym.items() if c == k), 2) for k in {c for _, c in quote_sym}},

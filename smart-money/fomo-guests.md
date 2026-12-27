@@ -11,7 +11,7 @@ The show [in the trenches by fomo](https://www.youtube.com/@trenchesbyfomo) had 
 
 The same list as a table file: [fomo-guests.csv](fomo-guests.csv). The full addresses and where each one comes from: [fomo-wallets.csv](fomo-wallets.csv).
 
-The wallets have the label **fomo** on [my follow list](README.md#fomo-wallets-of-the-shows-guests). It says who they are, not that they trade well. From 2026-12-25 on, every [wallet report](../daily-flow/reports/README.md) shows what they traded and why.
+The wallets have the label **fomo** on [my follow list](README.md#fomo-wallets-of-the-shows-guests). It says who they are, not that they trade well. The [wallet report](../daily-flow/reports/README.md) reads them like all my other wallets.
 
 ## ✅ Confirmed · 82
 

@@ -1,29 +1,21 @@
 #!/usr/bin/env python3
 """Check coins live (market data, chart and structure gates) and save them to WORKDIR/live.json for the report.
 
-usage: recheck.py WORKDIR [--prev] [CHAIN:ADDRESS ...]
-  --prev   also re-check every coin the previous report gave a call ("My read") for
+usage: recheck.py WORKDIR [CHAIN:ADDRESS ...]     without coins: every coin of the short report and the wallet report's open picks
 A coin's chain can be left out: 0x addresses are BSC, the rest Solana. Run it only when no scan is running.
 """
-import glob, json, os, re, sys, time
-from common import HERE
+import json, os, sys, time
+from common import REPO
+import coins as short_list
 import gates
 
 WORK = sys.argv[1]
-args = sys.argv[2:]
-coins = []
-if "--prev" in args:
-    args.remove("--prev")
-    stamp = os.path.basename(os.path.normpath(WORK))
-    prev = sorted(p for p in glob.glob(os.path.join(HERE, "reports", "20??-??-??-????.md"))
-                  if os.path.basename(p)[:-3] < stamp)
-    if prev:
-        text = open(prev[-1], encoding="utf8").read()
-        for block in re.split(r'<a id="coin-\d+"></a>', text)[1:]:
-            ca = re.search(r"\*\*CA\*\* `([^`]+)`", block)
-            if ca and "**My read.**" in block:
-                coins.append(ca.group(1))
-coins += args
+coins = sys.argv[2:]
+if not coins:
+    d = short_list.load(os.path.join(REPO, "diary", "picks", "picks.json"), {"picks": []})
+    coins = [f"{p['chain']}:{p['address']}" for p in d["picks"] if p.get("by") == "wallet" and not p.get("closed")]
+    F = short_list.flows(WORK)
+    coins += [f"{k[0]}:{F[k]['address']}" for k in short_list.select(WORK)]
 
 path = os.path.join(WORK, "live.json")
 live = json.load(open(path)) if os.path.exists(path) else {}

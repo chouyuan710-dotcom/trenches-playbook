@@ -20,6 +20,7 @@ CSS = (f'.sm,.sm *{{color:#{RED}!important}}'
        f'.ca.sm,.sm .ca{{background:#fdecee!important;border-color:#{RED}!important}}')
 STYLE = f'<style id="sm-red">{CSS}</style>'
 NOTE = '红色整段为 SM 账号提到的币和讨论'
+NONE = '本期没有 SM 账号提到的币'
 CA = re.compile(r'0x[0-9a-fA-F]{40}|[1-9A-HJ-NP-Za-km-z]{32,44}')
 ARTICLE = re.compile(r'<article\b.*?</article>', re.S)
 
@@ -133,7 +134,7 @@ def build(folder):
     cas = coin_cas(text, name)
     blocks = sum(bool(name.search(b)) for b in ARTICLE.findall(text))
     text = red_html(text, name, cas).replace('</head>', STYLE + '</head>', 1)
-    text = text.replace('</header>', f'<p class="sm">{NOTE}</p>\n</header>', 1)
+    text = text.replace('</header>', f'<p class="sm">{NOTE if blocks else NONE}</p>\n</header>', 1)
     page.write_text(text, encoding='utf-8')
     note = folder / 'README.md'
     note.write_text(red_markdown(note.read_text(encoding='utf-8'), name, cas), encoding='utf-8')

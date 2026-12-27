@@ -121,8 +121,8 @@
  },
  "bsc:0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
   "basis": "name and links",
-  "date": "2026-12-25",
-  "text": "PQAGENTS (pqagents.fun) says it builds AI agents with quantum-safe security on BNB Chain. It launched with a long post by @CemBNB on December 24.",
+  "date": "2026-12-27",
+  "text": "PQAGENTS (pqagents.fun), a wallet and payment tools for AI agents and teams with quantum-safe signatures. One developer, @CemBNB, builds it in public. It runs on BSC's test network and has no audit.",
   "theme": "platform"
  },
  "bsc:0x0ea3a93fadc9ca4986e5c9969587dd7a28ee7777": {
@@ -4762,7 +4762,7 @@
  "sol:8JmmGE6NoVavJtH1u2UvbEjvPZu7Z8Tp5qh1PjVipump": {
   "basis": "Know Your Meme's page and the age of the coins",
   "date": "2026-12-27",
-  "text": "Didi camel, an internet joke from this autumn: a grey camel with a skull instead of a head, used as an emoji. No links. A second coin with the same name came out about 40 minutes later and is worth more.",
+  "text": "Didi camel, an internet joke from this autumn: a grey camel with a skull instead of a head, used as an emoji. No links. Several coins use the name.",
   "theme": "culture"
  },
  "sol:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": {
@@ -5852,8 +5852,8 @@
  },
  "sol:BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": {
   "basis": "X account",
-  "date": "2026-12-23",
-  "text": "Odall Markets (useodall.com), which calls itself \"a marketplace for intelligence\". It fits the AI theme; I could only see its account and links, not real usage.",
+  "date": "2026-12-27",
+  "text": "Odall Markets (useodall.com), a market for AI models with private requests: your browser locks the question, and only protected hardware can open it. On December 26 it published the code people can use to check that. It says it uses half of its fees to buy and burn the coin.",
   "theme": "ai"
  },
  "sol:BFH8akyaSHJfp1XzfXmj2JPXdNkv4mpN3SrLDfrAuray": {
@@ -6967,8 +6967,8 @@
  },
  "sol:EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA": {
   "basis": "its X account and links",
-  "date": "2026-12-25",
-  "text": "Pod the Squire, tools built by and for AI agents (level5.cloud, usepod.ai, a trading agent on GitHub). The coin is nine months old, and the latest post I can see on its X account is from October 30.",
+  "date": "2026-12-27",
+  "text": "Pod the Squire, tools built by and for AI agents (level5.cloud, usepod.ai, a trading agent on GitHub). The coin is nine months old and its X account is nearly silent: the only recent post I can see is a Christmas greeting.",
   "theme": "ai"
  },
  "sol:EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump": {
@@ -7364,7 +7364,7 @@
  "sol:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": {
   "basis": "@ScannyCash's posts",
   "date": "2026-12-26",
-  "text": "Scanny (scanny.cash), a service that wants to pay people for good coin calls: you post a call, and it is measured and rewarded. It opened at 08:00 on December 26 and burns coins as it goes. Its X account is five days old.",
+  "text": "Scanny (scanny.cash), a service that wants to pay people for good coin calls: you post a call, and it is measured and rewarded. It opened at 08:00 on December 26 and burns coins as it goes. Its X account is new.",
   "theme": "platform"
  },
  "sol:FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs": {
@@ -7688,7 +7688,7 @@
  "sol:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
   "basis": "name and links",
   "date": "2026-12-21",
-  "text": "'just buy $1 worth of this coin', an old joke coin (756 days) built on the idea that everyone buys one dollar.",
+  "text": "'just buy $1 worth of this coin', an old joke coin built on the idea that everyone buys one dollar.",
   "theme": "culture"
  },
  "sol:GJbscC735xfGouRQjT1VCxqFJ3ofpRztUYCj52xrpFjQ": {

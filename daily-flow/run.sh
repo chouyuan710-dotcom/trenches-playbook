@@ -33,9 +33,6 @@ fi
 STAMP=$(basename "$WORK")
 echo "run $STAMP: $(date -u -d "@$CUTOFF" +%FT%TZ) -> $(date -u -d "@$END" +%FT%TZ)"
 
-# what the "in the trenches" guests traded and wrote (about 10 minutes); first, so it never meets the X diary; it cannot stop the run
-python3 fomo.py "$WORK" || echo "fomo guests step failed; the report comes without that section"
-
 # one scan at a time: running two at once gets the API key rate-limit banned
 for CHAIN in sol bsc; do
   mkdir -p "$WORK/$CHAIN"; cp "$WORK/window" "$WORK/$CHAIN/window"
@@ -52,6 +49,6 @@ for CHAIN in sol bsc; do
   python3 sm.py "$WORK/$CHAIN" "$CHAIN" > "$WORK/$CHAIN/sm.log"
   echo "checked $CHAIN"
 done
-python3 created.py "$WORK" > /dev/null   # creation time of every coin in the report (cached in data/created.json)
+python3 created.py "$WORK" > /dev/null   # creation time of every coin of the short report (cached in data/created.json)
 python3 report.py "$WORK" "$STAMP"
 echo "FINISHED $STAMP"

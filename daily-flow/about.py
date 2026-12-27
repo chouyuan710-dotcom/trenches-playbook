@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List the coins in a run that have no "About" description yet, with what is known about each.
+"""List the coins of the short report that have no "About" description yet, with what is known about each.
 
 usage: about.py WORKDIR [--all] [--fetch]   writes WORKDIR/about-todo.json and prints it
   --fetch  ask GMGN for the name, X link and website of coins the run has no details for (cached in data/coin-info.json;
@@ -13,6 +13,7 @@ tokens.csv files, whose 叙事 column has a researched one-line narrative for th
 """
 import csv, glob, json, os, sys, time
 from common import HERE, THEMES
+import coins as short_list
 
 WORK = sys.argv[1]
 ALLC = "--all" in sys.argv
@@ -33,39 +34,25 @@ for p in sorted(glob.glob(os.path.join(HERE, "..", "diary", "social-news-diary",
         if c and ca and r.get("叙事"):
             diary[k(c, ca)] = {"diary": r["叙事"], "diary_report": os.path.basename(os.path.dirname(p))}
 
-# the coins in the report, with the facts the run collected
-report = os.path.join(HERE, "reports", os.path.basename(os.path.normpath(WORK)) + ".md")
-coins = {}
+# the coins of the short report and the open picks, with the facts the run collected
+F = short_list.flows(WORK)
+d = short_list.load(os.path.join(HERE, "..", "diary", "picks", "picks.json"), {"picks": []})
+want = [(c, F[(c, a)]["address"]) for c, a in short_list.select(WORK)] + [(p["chain"], p["address"]) for p in d["picks"] if not p.get("closed")]
+coins = {k(c, a): {"chain": c, "address": a, "symbol": (F.get(short_list.key(c, a)) or {}).get("sym")} for c, a in want}
 for c in ("sol", "bsc"):
-    def note(x, extra=None):
-        e = coins.setdefault(k(c, x["address"]), {"chain": c, "address": x["address"]})
-        for f in ("symbol", "name", "twitter", "website", "launchpad", "launchpad_platform"):
-            if x.get(f) and not e.get(f):
+    for x in short_list.load(os.path.join(WORK, c, "screen.json"), []) + (short_list.load(os.path.join(WORK, c, "sm.json")) or {}).get("positions", []):
+        e = coins.get(k(c, x["address"]))
+        for f in ("symbol", "name", "twitter", "website", "launchpad"):
+            if e and x.get(f) and not e.get(f):
                 e[f] = x[f]
-    for p in ("screen.json",):
-        for x in json.load(open(os.path.join(WORK, c, p))) if os.path.exists(os.path.join(WORK, c, p)) else []:
-            note(x)
-    sm = os.path.join(WORK, c, "sm.json")
-    for x in (json.load(open(sm)).get("positions", []) if os.path.exists(sm) else []):
-        note(x)
-    s = json.load(open(os.path.join(WORK, c, "summary.json")))
-    for lst in ("sm_buys", "sm_sells", "top_buy", "top_sell"):
-        for x in s.get(lst, [])[:30]:
-            if not x.get("non_meme"):
-                note(x)
 live = os.path.join(WORK, "live.json")
 for x in (json.load(open(live)).values() if os.path.exists(live) else []):
     if isinstance(x, dict) and x.get("address"):
         c = x.get("chain") or ("bsc" if x["address"].startswith("0x") else "sol")
-        e = coins.setdefault(k(c, x["address"]), {"chain": c, "address": x["address"]})
+        e = coins.get(k(c, x["address"]))
         for f in ("symbol", "name", "twitter", "website"):
-            if x.get(f) and not e.get(f):
+            if e and x.get(f) and not e.get(f):
                 e[f] = x[f]
-# keep only coins that are in the rendered report, if it exists
-if os.path.exists(report):
-    text = open(report, encoding="utf8").read()
-    coins = {kk: v for kk, v in coins.items() if f"`{v['address']}`" in text}
-
 # fill in name, X link and website from GMGN for coins the run did not check live (kept in data/coin-info.json)
 INFO_PATH = os.path.join(HERE, "data", "coin-info.json")
 INFO = json.load(open(INFO_PATH, encoding="utf8")) if os.path.exists(INFO_PATH) else {}

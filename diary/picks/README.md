@@ -1,0 +1,70 @@
+# Top five: the scoreboard
+
+The top five of both reports, all graded the same way, so I can see what works and change what does not.
+
+## Wallet report, since December 27
+
+They have just started, so there is no score yet.
+
+| Picked | Coin | At | Highest | End | Result | Half off |
+|---|---|---|---|---|---|---|
+| 12-27 12:12 | [RUNEWORLD](https://gmgn.ai/sol/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH) | $244k | +0% | $244k · open | **+0%** | +0% |
+| 12-27 12:12 | [SQUIRE](https://gmgn.ai/sol/token/EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA) | $243k | +0% | $243k · open | **+0%** | +0% |
+| 12-27 12:12 | [TECH](https://gmgn.ai/sol/token/7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech) | $647k | +0% | $647k · open | **+0%** | +0% |
+| 12-27 12:12 | [BITCORN](https://gmgn.ai/sol/token/6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH) | $187k | +0% | $187k · open | **+0%** | +0% |
+| 12-27 12:12 | [ODALL](https://gmgn.ai/sol/token/BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR) | $713k | +0% | $713k · open | **+0%** | +0% |
+
+## X report, since December 27
+
+They have just started, so there is no score yet.
+
+| Picked | Coin | At | Highest | End | Result | Half off |
+|---|---|---|---|---|---|---|
+| 12-27 12:13 | [BBLX](https://gmgn.ai/sol/token/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | $117k | +0% | $117k · open | **+0%** | +0% |
+| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +0% | $109k · open | **+0%** | +0% |
+| 12-27 12:13 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $371k | +0% | $371k · open | **+0%** | +0% |
+| 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +0% | $141k · open | **+0%** | +0% |
+| 12-27 12:13 | [HWAN](https://gmgn.ai/sol/token/FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs) | $816k | +0% | $816k · open | **+0%** | +0% |
+
+## Lists I gave in chat, December 21 to 25
+
+20 picks, 3 up, average -19%, middle -26%. 11 of them rose 30% or more first; with half sold there the average is -10%.
+
+| Picked | Coin | At | Highest | End | Result | Half off |
+|---|---|---|---|---|---|---|
+| 12-25 20:33 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $298k | +48% | $287k · open | **-4%** | +13% |
+| 12-25 20:33 | [SQUIRE](https://gmgn.ai/sol/token/EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA) | $292k | +0% | $243k · open | **-17%** | -17% |
+| 12-25 20:33 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $96.0k | +37% | $76.0k · 12-26 04:00 · exit line | **-21%** | +5% |
+| 12-25 20:33 | [女兒](https://gmgn.ai/bsc/token/0x354a7de2fd26513749d454264bf5cea636f37777) | $360k | +18% | $292k · 12-26 16:00 · exit line | **-19%** | -19% |
+| 12-25 20:33 | [RACCT](https://gmgn.ai/sol/token/8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt) | $124k | +45% | $58.2k · 12-26 04:00 · exit line | **-53%** | -12% |
+| 12-24 19:52 | [BITCORN](https://gmgn.ai/sol/token/6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH) | $164k | +104% | $119k · 12-26 00:00 · exit line | **-28%** | +1% |
+| 12-24 19:52 | [GNOME](https://gmgn.ai/sol/token/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump) | $291k | +9% | $223k · 12-25 08:00 · exit line | **-23%** | -23% |
+| 12-24 19:52 | [女兒](https://gmgn.ai/bsc/token/0x354a7de2fd26513749d454264bf5cea636f37777) | $503k | +39% | $268k · 12-25 04:00 · exit line | **-47%** | -8% |
+| 12-24 19:52 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +32% | $389k · 12-26 19:52 · 48 hours | **-7%** | +11% |
+| 12-24 19:52 | [Ladder](https://gmgn.ai/sol/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump) | $195k | +54% | $148k · 12-25 08:00 · exit line | **-24%** | +3% |
+| 12-22 19:41 | [bun](https://gmgn.ai/sol/token/HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump) | $420k | +29% | $263k · 12-24 08:00 · exit line | **-37%** | -37% |
+| 12-22 19:41 | [GOAT](https://gmgn.ai/bsc/token/0x6bbcaf6df66bf3d2103006f9cc97532b837e7777) | $155k | +22% | $87.7k · 12-24 19:41 · 48 hours | **-43%** | -43% |
+| 12-22 19:41 | [pixel](https://gmgn.ai/sol/token/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump) | $296k | +32% | $314k · 12-24 19:41 · 48 hours | **+6%** | +18% |
+| 12-22 19:41 | [QUOTA](https://gmgn.ai/sol/token/BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump) | $76.3k | +3% | $41.0k · 12-23 04:00 · exit line | **-46%** | -46% |
+| 12-22 19:41 | [PQC](https://gmgn.ai/sol/token/7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh) | $54.2k | +58% | $56.2k · 12-24 19:41 · 48 hours | **+4%** | +17% |
+| 12-21 21:34 | [善绵绵](https://gmgn.ai/bsc/token/0x5384d176485abf7bfa98c97092771c6db24e7777) | $5.36M | +3% | $3.66M · 12-23 21:34 · 48 hours | **-32%** | -32% |
+| 12-21 21:34 | [SOLC](https://gmgn.ai/sol/token/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC) | $673k | +724% | $1.97M · 12-23 21:34 · 48 hours | **+193%** | +111% |
+| 12-21 21:34 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $383k | +6% | $215k · 12-23 21:34 · 48 hours | **-44%** | -44% |
+| 12-21 21:34 | [MIRIN](https://gmgn.ai/sol/token/cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump) | $43.0k | +344% | $14.4k · 12-23 21:34 · 48 hours | **-66%** | -18% |
+| 12-21 21:34 | [DAUGHTER](https://gmgn.ai/sol/token/J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump) | $96.0k | +28% | $19.2k · 12-23 21:34 · 48 hours | **-80%** | -80% |
+
+## What I changed, newest first
+
+- **12-27 12:13, X report.** 涨 30% 先卖一半。选进来的新币，满 48 小时还没高过选入价就换掉。12-17 以来的 14 枚首次重点，9 枚在 48 小时里先涨过 30%，但是满 48 小时时只有 2 枚还高于当时，现在一枚都没有。
+- **12-27 12:12, wallet report.** Every pick now has a line to sell half at +30%, because 11 of my 20 old picks rose that far first and only 3 ended higher. No coin younger than two days, because those did worst.
+
+## How a pick is graded
+
+- It starts at the live market cap when it enters the list. Staying on the list is not a new pick.
+- It ends when a 4-hour candle closes under its exit line, at that close, or when it leaves the list, at the live price then.
+- "Half off" is the same pick with half of it sold at +30%.
+- The lists given in chat end at their exit line or after 48 hours. The first one had no exit lines.
+- The highest price leaves out the hour of the pick. Fees and thin pools are not counted, so a real trade would have done worse.
+- A pick is an idea to watch, not a trade I made, and not financial advice.
+
+Data: [picks.json](picks.json) · script: [picks.py](picks.py)

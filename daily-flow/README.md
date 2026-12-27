@@ -1,60 +1,40 @@
 # Daily flow
 
-Every 12 hours this scans 1,161 Solana wallets from [`smart-money/solana.csv`](../smart-money/solana.csv) and 966 BSC wallets from [`smart-money/evm.csv`](../smart-money/evm.csv) (all of both lists except the 149 new [fomo wallets](../smart-money/README.md#fomo-wallets-of-the-shows-guests), which are not tested yet) for everything they traded since the previous run, then writes **one report for both chains** (`reports/YYYY-MM-DD-HHMM.md`, Beijing time the window ends). Each report has what the [SM wallets](../smart-money/README.md#sm-super-smart-wallets) are holding and buying, the top memecoins all wallets bought and sold on each chain, and a sub-$500k screen against the book's gates. Every coin has its full contract address.
+Every 12 hours this scans all the wallets I follow, 1,235 on Solana ([list](../smart-money/solana.csv)) and 1,041 on BSC ([list](../smart-money/evm.csv)), for everything they traded since the previous run. Then it writes **one short report for both chains** (`reports/YYYY-MM-DD-HHMM.md`, Beijing time the window ends).
 
-**[→ Reports](reports/README.md)**. Runs up to 2026-12-26 05:13 also have a phone PDF in [`reports/pdf/`](reports/pdf); later runs don't.
+**[→ Reports](reports/README.md)** · **[→ How my top fives are doing](../diary/picks/README.md)**
 
 ## What each report has
 
-1. **Market Meta & Narrative Rotation**, first thing in the report (from 2026-12-20): two or three sentences on the market's mood and which narratives the money is rotating into or out of, written from the theme and pair data below.
-2. **Summary table** for both chains: wallets that traded, bought, sold and net, for all followed wallets and for the SM wallets.
-3. **What they are trading · themes.** Everything the wallets traded in the window, bought plus sold, summed by topic (AI and tech, animals and characters, Bitcoin runes, Zcash and privacy coins, the BSC goat wave, CZ and Binance, internet culture, famous people, stocks, Christmas ...), with each theme's share, net, SM net, share in the last report and biggest coins. Coins with an entry are tagged by hand in [`data/about.json`](data/about.json); small coins without one are guessed from the ticker, and the Guessed column shows how much. Then **What they pay with**: each chain's meme volume by what the pool pairs the meme with (SOL or BNB, stablecoins, tokenized stocks and pre-IPO shares, BTC, gold, other coins), the stocks used most as pairs, and the memes traded most against stocks.
-4. **Analyst notes.** The opening call (is anything worth acting on), then a [short review of the previous call](CLAUDE.md) in Chinese, then an overview of the window, then **What they are trading**: a short paragraph naming the main topic and pair of the window.
-5. **fomo guests · trades and thesis** (from 2026-12-25). What the guests of *in the trenches* did in the window: the [97 fomo accounts](../smart-money/fomo-guests.md) on my list, and 75 guests with a [public wallet](../smart-money/fomo-wallets.csv). For each guest who traded: the coins bought and sold, at what market cap, what was made or lost, and the reason in their own words, with a link to the post. Then what other guests wrote about coins or the market, and a table with everyone's last 7 and 30 days, with how many of them made money. A coin that a guest traded also gets a **fomo wallets** line in its own entry, under the SM line. These wallets have the label [fomo](../smart-money/README.md#fomo-wallets-of-the-shows-guests), which says who they are, not that they trade well: they are not tested yet, so they are never a reason for a pick and change no gate, no total and no SM number. Trades come from the chain through GMGN; coins bought in the fomo app on Base, BSC and other EVM chains count as buys, although GMGN lists them as transfers. Reasons come from public X posts and GMGN call-outs. The fomo app itself is not read, because its terms do not allow automated tools.
-6. **Coins, one by one.** Every coin gets its own numbered entry with all of its signals in one place, so nothing about a coin is spread across sections. A short table at the top lists them all; tap a name to jump to it. Each entry has:
-   - **Created:** when the coin was created (Beijing time), how long it has been alive, and whether it is a **new** (under 3 days), **young** (3 to 15 days) or **old** coin (over 15 days). The table at the top shows the age too.
-   - **About:** two or three sentences on what the coin is, what it wants to say, and why it caught on. Written by hand once per coin and kept in [`data/about.json`](data/about.json). Sources: the coin's name, X link and website (from GMGN), the Social News Diary's researched narrative when it covers the coin, and general knowledge. When only the name and links were available, the text says so.
-   - **CA** and market data: market cap, ATH, 24h high, age, liquidity, holders, the last 4h closes, and the change since the last report.
-   - **All followed wallets in the window:** bought, sold, net, net buyers and sellers, the last 6h, and the biggest buyers and sellers by name.
-   - **SM wallets in the window:** the same for SM wallets only.
-   - **SM wallets over 7 days:** how many still hold (asked live, per wallet), their average entry against today's market cap, and who sold.
-   - **Gates:**
-     - **Chart:** not fading, and either near its ATH or making a higher 12h high.
-     - **Flow:** the wallets net bought at least $300 in the last 6h, with more net buyers than net sellers.
-     - **Structure:** the dev has sold out, the top 10 hold under 30%, liquidity is at least 10% of market cap, bots under 60%, bundlers under 30%.
-     - Gate 1, catalyst still ahead, is judged by hand.
-   - **My read:** the call and its trigger or exit, for the coins I have a view on.
+Since 2026-12-27 there are three parts:
 
-   Order: the coins I have a call on first; then coins under $500k with an SM signal; then the rest of the sub-$500k screen and the most bought and sold coins (at least $1k traded); coins above $500k last.
+1. **The narrative.** What the wallets trade now, with the share of the biggest topics, and what could become big next: the date or the sign to wait for, and the coin.
+2. **My top five.** For each pick the CA, days, what it does, how the wallets did, why I chose it, the risk and the plan: sell half at +30%, out when a 4-hour candle closes under the exit line. Then a [review in Chinese](CLAUDE.md) of the last five and what I change. All picks are [graded the same way](../diary/picks/README.md).
+3. **The other coins.** The 20 coins the wallets traded most, with market cap, days, CA, what the coin is doing or what people talk about, and one line on the wallets: who bought or sold, and what each of them made or lost.
 
-Raw machine-readable output for each day is in [`data/`](data).
+Reports up to 2026-12-26 17:14 are longer, and those up to 2026-12-26 05:13 also have a phone PDF in [`reports/pdf/`](reports/pdf). Everything the short report leaves out is in [`data/`](data), one file per run.
+
+## How the numbers are made
+
+- **A wallet's result.** What it bought and sold in the window. For coins it sold, GMGN's average cost of those coins, also when it bought them earlier. For coins it still has from this window, the last price. "Still in" comes from asking for the wallet's balance.
+- **SM wallets** passed [my test](../smart-money/README.md#sm-super-smart-wallets). They come first in every line and count double when the coins are chosen. "SM over 7 days" adds up their last week. One wallet that buys and sells in fixed half-hour slices (SM 浣熊出货30) counts little.
+- **fomo wallets** are followed wallets like the others since 2026-12-27. Before, they had their own section.
+- **Topics.** Each coin gets one topic by hand in [`data/about.json`](data/about.json), where its description is kept too. Small coins without one are guessed from the ticker.
+- **My checks for a pick**, not printed for every coin: something still ahead, best with a date; a chart that is not fading; followed wallets net buying; and a clean structure (the developer has sold out, the top 10 hold under 30%, liquidity is at least 10% of the market cap, bots under 60%, bundlers under 30%).
 
 ## Running it
 
 ```bash
 cd daily-flow
-GMGN_API_KEY=... ./run.sh      # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
-python3 recheck.py work/STAMP --prev   # re-check last report's called coins live (saved to work/STAMP/live.json)
-python3 about.py work/STAMP --fetch     # coins with no "About" text or theme yet, with their name, links and diary narrative
-python3 fomo.py work/STAMP --show       # what the fomo guests traded and wrote (run.sh collects it first, in about 10 minutes)
-./run.sh report                # re-render the latest report after writing work/STAMP/notes.md
+GMGN_API_KEY=... ./run.sh               # both chains, about 2.5 hours on GMGN's free plan; re-run to resume
+python3 recheck.py work/STAMP           # fresh prices for the coins of the report and my open picks
+python3 about.py work/STAMP --fetch     # coins that have no description or topic yet, with what is known about them
+python3 ../diary/picks/picks.py grade   # how my open picks are doing
+python3 ../diary/picks/picks.py set five.json   # record the new top five
+./run.sh report                         # write the report again after work/STAMP/notes.md is done
 ```
 
-`work/STAMP/notes.md` starts with an optional `## Meta` paragraph (shown first as Market Meta & Narrative Rotation), then holds the opening call, the review and the overview, then a `## Coins` section with one block per coin I have a call on:
-
-```markdown
-## Meta
-Two or three sentences on market meta and narrative rotation.
-
-**Opening call.** ...
-
-## Coins
-
-### 97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH | Watch #1
-My read of the coin, the trigger and the exit.
-```
-
-`work/STAMP/fomo-notes.md` is optional and works the same way for the fomo guests: a short summary first, then one `### <fomo handle>` block (or the guest's name when there is no fomo account) per guest with the thesis in one or two plain sentences and a link to the post. Only a reason the guest gave counts: when there is none, write no block and never guess. Text or screenshots I send from the fomo app may be used too, and the block says so. Without the file, the section quotes the posts directly.
+`work/STAMP/notes.md` holds the parts written by hand: `## Now`, `## Next`, `## Five` (one line above the picks), `## Review` (in Chinese) and `## Coins`, with one `### <contract address>` block for each coin that has news. The rest is filled in by [`report.py`](report.py).
 
 The window starts where the previous run ended (or covers the last 12 hours if there was no run in the last 36). It needs `gmgn-cli` (installed automatically) and a read-only GMGN API key. Raw trade rows stay in `work/`, which is not committed.
 

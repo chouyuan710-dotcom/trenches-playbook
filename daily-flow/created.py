@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Look up when each coin in a run was created, so the report can say how old every coin is.
+"""Look up when each coin of the short report was created, so the report can say how old every coin is.
 
 usage: created.py WORKDIR
 Creation times never change, so they are kept in data/created.json ("chain:address" -> unix time) and only
@@ -7,6 +7,7 @@ coins not seen before are asked from GMGN (one `token info` call each). Run it o
 """
 import json, os, sys, time
 from common import HERE
+import coins as short_list
 import gates
 
 WORK = sys.argv[1]
@@ -25,12 +26,10 @@ def remember(chain, addr, ts):
 
 coins = []
 for c in ("sol", "bsc"):
-    s = load(os.path.join(WORK, c, "summary.json"), {})
     for x in load(os.path.join(WORK, c, "screen.json"), []) + load(os.path.join(WORK, c, "sm.json"), {}).get("positions", []):
         remember(c, x["address"], x.get("created"))
-        coins.append((c, x["address"]))
-    for lst, n in (("sm_buys", 30), ("sm_sells", 30), ("top_buy", 30), ("top_sell", 30)):
-        coins += [(c, t["address"]) for t in s.get(lst, [])[:n] if not t.get("non_meme")]
+F = short_list.flows(WORK)
+coins += [(k[0], F[k]["address"]) for k in short_list.select(WORK)]
 for x in load(os.path.join(WORK, "live.json"), {}).values():
     if isinstance(x, dict) and x.get("address"):
         c = x.get("chain") or ("bsc" if x["address"].startswith("0x") else "sol")

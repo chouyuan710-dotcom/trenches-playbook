@@ -1,6 +1,6 @@
 # Social News Diary · 2026-12-27 07:31 北京时间
 
-过去 24 小时，60 个账号里 59 个能读，本人新帖 143 条。市值都是美元，12:13 更新。
+过去 24 小时，60 个账号里 59 个能读，本人新帖 143 条。市值都是美元，12:03 到 12:20 更新。
 
 本期 12:20 改成短版，价格是中午的。原来的长版在这个文件的历史记录里。
 
@@ -22,7 +22,7 @@
 
 没有一枚四项全过，也就是前面有日期、走势没坏、关注钱包在买、筹码干净。最接近的是 BBLX，走势和买家都有，悬赏还没有日期，前十拿着 32%，比我的线高一点。
 
-### 1. BBLX · 11.7 万 · 3.3 天 · Solana
+### 1. BBLX · 11.7 万 · 3.5 天 · Solana
 
 CA　`FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump`
 
@@ -34,7 +34,7 @@ Brain Blox，浏览器里的方块游戏，每块方块是一个小 AI 模型的
 
 **计划**　新选入，11.7 万。涨 30%（15.3 万）先卖一半，4 小时收在 8.0 万下方就放下。
 
-### 2. PQA · 10.9 万 · 2.3 天 · BNB Chain
+### 2. PQA · 10.9 万 · 2.5 天 · BNB Chain
 
 CA　`0x0dc7c94a5e0d912613682c10bb7183aecb137777`
 
@@ -46,7 +46,7 @@ PQAGENTS，给 AI 智能体和团队用的钱包和付款工具，签名是抗�
 
 **计划**　新选入，10.9 万。涨 30%（14.2 万）先卖一半，4 小时收在 9.0 万下方就放下。
 
-### 3. INSTAR · 37.1 万 · 7.2 天 · Solana
+### 3. INSTAR · 37.1 万 · 7.4 天 · Solana
 
 CA　`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 
@@ -58,7 +58,7 @@ Instar，一台在家里一步步造、过程全部公开的行走机器人，�
 
 **计划**　新选入，37.1 万。涨 30%（48.2 万）先卖一半，4 小时收在 30.0 万下方就放下。
 
-### 4. RATTLESNAKE · 14.1 万 · 7.9 天 · Solana
+### 4. RATTLESNAKE · 14.1 万 · 8.1 天 · Solana
 
 CA　`BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump`
 
@@ -95,7 +95,7 @@ hwan.io，Solana 上专门交易“同一样东西在不同国家价格不同”
 
 ## 三、其他币 · 21
 
-### Freenet · 5.5 万 · 15 小时 · Solana
+### Freenet · 5.5 万 · 19 小时 · Solana
 
 CA　`4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 
@@ -111,7 +111,7 @@ X Layer 上的“量子猫”，发币平台是 Vect。卖点是发币时用了�
 
 原帖　[@JITUI_Bnb 02:01](https://x.com/JITUI_Bnb/status/2136885151770751463) · [@A8_Pedro 00:03](https://x.com/A8_Pedro/status/2136855361214902432) · [@kingofgoldendog 23:47](https://x.com/kingofgoldendog/status/2136851476001824953)
 
-### TAPP · 47.2 万 · 1.3 天 · Solana
+### TAPP · 47.2 万 · 1.5 天 · Solana
 
 CA　`2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 
@@ -119,7 +119,7 @@ Tapp，押 SOL 和比特币短线走势的点格子游戏，价格线穿过点�
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337) · [@badattrading_ 15:55](https://x.com/badattrading_/status/2136732741655781630) · [@cfm_sol 13:39](https://x.com/cfm_sol/status/2136698364117102812)
 
-### FMM · 2.2 万 · 19 小时 · Solana
+### FMM · 2.2 万 · 24 小时 · Solana
 
 CA　`CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 
@@ -127,7 +127,7 @@ Fly Market Making，说用果蝇大脑的神经图给 Meme 币做市。Solana �
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337) · [@cfm_sol 13:26](https://x.com/cfm_sol/status/2136695180493533681) · [@mewudi669 13:11](https://x.com/mewudi669/status/2136691243833049197)
 
-### 七 · 1.6 万 · 3.4 天 · BNB Chain
+### 七 · 1.6 万 · 3.6 天 · BNB Chain
 
 CA　`0x55e66e4c4ea425cda2e7a3d8a46f911a8c577777`
 
@@ -143,7 +143,7 @@ NEET，“不上班”的老梗币，约 3,500 万美元。@badattrading_ 12-26 
 
 原帖　[@fuelkek 03:35](https://x.com/fuelkek/status/2136908883108999353) · [@badattrading_ 19:15](https://x.com/badattrading_/status/2136783058955383257)
 
-### GOAT · 6.6 万 · 1.2 天 · Solana
+### GOAT · 6.6 万 · 1.4 天 · Solana
 
 CA　`tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
 
@@ -151,7 +151,7 @@ Greatest Of All Tech，会自己拿手续费发“小羊羔”币的山羊机器
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337) · [@badattrading_ 16:07](https://x.com/badattrading_/status/2136735763903467847)
 
-### FlyTrader · 6.1 万 · 18 小时 · Solana
+### FlyTrader · 6.1 万 · 23 小时 · Solana
 
 CA　`8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 
@@ -159,7 +159,7 @@ FlyTrader，开发者 Bryce Weiner 做了几个月的开源交易程序，用真
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337) · [@chadpatrick 17:44](https://x.com/chadpatrick/status/2136760101285560778)
 
-### MK90 · 6.1 万 · 9 小时 · Base
+### MK90 · 6.1 万 · 14 小时 · Base
 
 CA　`0xb200000000000000000000961c11c75267756911`
 
@@ -167,7 +167,7 @@ MEMEKILLER，Base 上新发币平台 crimepad 的一枚币，设定是专门“�
 
 原帖　[@atzebase 07:05](https://x.com/atzebase/status/2136961733562703896)
 
-### GMC · 193 万 · 15 小时 · BNB Chain
+### GMC · 193 万 · 20 小时 · BNB Chain
 
 CA　`0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
 
@@ -175,7 +175,7 @@ CA　`0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
 
 原帖　[@OrdzWorld 03:20](https://x.com/OrdzWorld/status/2136905108881657900)
 
-### boids · 10.8 万 · 3.2 天 · Solana
+### boids · 10.8 万 · 3.4 天 · Solana
 
 CA　`8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
 
@@ -215,7 +215,7 @@ Black Snape，新版《哈利·波特》剧集里斯内普由黑人演员出演�
 
 原帖　[@degentymo 02:32](https://x.com/degentymo/status/2136892994410197079)
 
-### DREGG · 140 万 · 182 天 · Solana
+### DREGG · 140 万 · 183 天 · Solana
 
 CA　`XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump`
 
@@ -223,7 +223,7 @@ CA　`XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump`
 
 原帖　[@KoreanCryptoKOR 00:31](https://x.com/KoreanCryptoKOR/status/2136862569034059931)
 
-### BQC · 1.9 万 · 3.5 天 · BNB Chain
+### BQC · 1.9 万 · 3.7 天 · BNB Chain
 
 CA　`0x39910c31b1b4a9ade424ac65a6bc162f52ab7777`
 
@@ -231,7 +231,7 @@ Binance Quantum Cat，BSC 上 Flap 发的“量子猫”，发币时带了 ML-DS
 
 原帖　[@kingofgoldendog 23:47](https://x.com/kingofgoldendog/status/2136851476001824953)
 
-### Scanny · 9.1 万 · 24 小时 · Solana
+### Scanny · 9.1 万 · 1.2 天 · Solana
 
 CA　`FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
 
@@ -239,7 +239,7 @@ Scanny，谁喊的币喊得准就给谁发奖励的网站，12-26 08:00 开门�
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337)
 
-### ZQASH · 2.0 万 · 1.2 天 · Solana
+### ZQASH · 2.0 万 · 1.4 天 · Solana
 
 CA　`67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
 
@@ -247,7 +247,7 @@ ZQASH，自称 Solana 上的抗量子版 Zcash，余额看不见，换个新钱�
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337)
 
-### DEX · 5.9 万 · 11 小时 · Solana
+### DEX · 4.1 万 · 16 小时 · Solana
 
 CA　`EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP`
 
@@ -255,7 +255,7 @@ DEX，12-26 才发的新币，没有查到介绍。@dbarobin 12-26 22:08 在战�
 
 原帖　[@dbarobin 22:08](https://x.com/dbarobin/status/2136826515203711337)
 
-### AINCOME · 4.8 万 · 6.7 天 · Solana
+### AINCOME · 4.8 万 · 6.9 天 · Solana
 
 CA　`CvZGsvAw9xNqqWJ39cSjGCnzimxk77UPnL5WsL2kkJ6a`
 

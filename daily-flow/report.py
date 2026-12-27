@@ -102,7 +102,7 @@ def age(k):
     ts = CREATED.get(f"{k[0]}:{k[1]}") or (MARKET.get(k) or {}).get("created")
     if not ts:
         return "age unknown"
-    d = max(0, first["now"] - int(ts)) / 86400
+    d = max(0, ((MARKET.get(k) or {}).get("checked_at") or first["now"]) - int(ts)) / 86400   # at the time of the price
     if d < 1 / 24 * 1.5:
         return "1 hour"
     return f"{d * 24:.0f} hours" if d < 1 else f"{d:.1f} days" if d < 10 else f"{d:.0f} days"
@@ -160,10 +160,11 @@ FIVE = [key(p["chain"], p["address"]) for p in picks.picks_in(d_, picks.of(d_, "
 SHOW = coins.select(WORK, skip=FIVE, most=coins.MAX_COINS)
 total = lambda f: sum(S[c][f] for c in CHAINS)
 hrs = round((first["now"] - first["cutoff"]) / 3600)
-at = [v["checked_at"] for k, v in ((k, MARKET.get(k)) for k in FIVE + SHOW) if v and v.get("checked_at")]
+at = [(MARKET.get(k) or {}).get("checked_at") or first["now"] for k in FIVE + SHOW]
+at = picks.bj(max(at), "%H:%M") if max(at) - min(at) < 600 else f"{picks.bj(min(at), '%H:%M')} to {picks.bj(max(at), '%H:%M')}"
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
      f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded: "
-     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets: {usd(total('sm_buy_usd') - total('sm_sell_usd'), True)}." + (f" Prices from {picks.bj(max(at), '%H:%M')}." if at else ""), "",
+     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets: {usd(total('sm_buy_usd') - total('sm_sell_usd'), True)}." + f" Prices from {at}.", "",
      *([part["Note"], ""] if part.get("Note") else []),
      "## 1. The narrative", "", "### Now", "", part.get("Now", "_not written yet_"), "", f"Share of the wallets' trading: {TOPICS}.", "",
      "### Could be big next", "", part.get("Next", "_not written yet_"), "",

@@ -4,15 +4,15 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## Wallet report, since December 27
 
-8 picks, 2 up, average -13%, middle -10%. 1 of them rose 30% or more first; with half sold there the average is -10%.
+13 picks, 4 up, average -8%, middle -6%. 1 of them rose 30% or more first; with half sold there the average is -6%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-28 07:03 | [HUSS](https://gmgn.ai/sol/token/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump) | $442k | +0% | $442k · open | **+0%** | +0% |
-| 12-28 07:03 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +0% | $418k · open | **+0%** | +0% |
-| 12-28 07:03 | [灭霸](https://gmgn.ai/bsc/token/0xb797e101b46961ce340b5ed03d5523fb39957777) | $105k | +0% | $105k · open | **+0%** | +0% |
-| 12-28 07:03 | [Imagine](https://gmgn.ai/sol/token/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump) | $1.64M | +0% | $1.64M · open | **+0%** | +0% |
-| 12-28 07:03 | [POLYBEAR](https://gmgn.ai/sol/token/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump) | $276k | +0% | $276k · open | **+0%** | +0% |
+| 12-28 07:03 | [HUSS](https://gmgn.ai/sol/token/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump) | $442k | +0% | $406k · open | **-8%** | -8% |
+| 12-28 07:03 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +0% | $471k · open | **+13%** | +13% |
+| 12-28 07:03 | [灭霸](https://gmgn.ai/bsc/token/0xb797e101b46961ce340b5ed03d5523fb39957777) | $105k | +0% | $99.2k · open | **-6%** | -6% |
+| 12-28 07:03 | [Imagine](https://gmgn.ai/sol/token/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump) | $1.64M | +0% | $1.59M · open | **-3%** | -3% |
+| 12-28 07:03 | [POLYBEAR](https://gmgn.ai/sol/token/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump) | $276k | +0% | $300k · open | **+9%** | +9% |
 | 12-27 18:36 | [BOND](https://gmgn.ai/sol/token/FzHT8dVuPeHeYMKG7ApED14qsBqSpgq6XDL4oJPvbond) | $239k | +38% | $190k · 12-28 07:03 · left the list | **-21%** | +5% |
 | 12-27 18:36 | [FXN](https://gmgn.ai/sol/token/92cRC6kV5D7TiHX1j56AbkPbffo9jwcXxSDQZ8Mopump) | $273k | +7% | $275k · 12-28 07:03 · left the list | **+1%** | +1% |
 | 12-27 18:36 | [GANG](https://gmgn.ai/bsc/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405) | $367k | +5% | $374k · 12-28 07:03 · left the list | **+2%** | +2% |
@@ -24,15 +24,16 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## X report, since December 27
 
-6 picks, 2 up, average -6%, middle -7%. 4 of them rose 30% or more first; with half sold there the average is +5%.
+6 picks, 1 up, average -8%, middle -7%. 4 of them rose 30% or more first; with half sold there the average is +3%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-27 20:05 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $10.15M | +0% | $9.63M · open | **-5%** | -5% |
-| 12-27 12:13 | [BBLX](https://gmgn.ai/sol/token/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | $117k | +32% | $63.6k · open | **-46%** | -8% |
-| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +215% | $154k · open | **+41%** | +36% |
-| 12-27 12:13 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $371k | +36% | $336k · open | **-9%** | +10% |
-| 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +80% | $152k · open | **+8%** | +19% |
+| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +0% | $239k · open | **+0%** | +0% |
+| 12-27 20:05 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $10.15M | +0% | $9.51M · open | **-6%** | -6% |
+| 12-27 12:13 | [BBLX](https://gmgn.ai/sol/token/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | $117k | +32% | $63.4k · 12-28 07:51 · left the list | **-46%** | -8% |
+| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +215% | $147k · open | **+35%** | +32% |
+| 12-27 12:13 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $371k | +36% | $339k · open | **-9%** | +11% |
+| 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +80% | $139k · open | **-1%** | +14% |
 | 12-27 12:13 | [HWAN](https://gmgn.ai/sol/token/FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs) | $816k | +0% | $625k · 12-27 20:05 · left the list | **-23%** | -23% |
 
 ## Lists I gave in chat, December 21 to 25
@@ -64,6 +65,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-28 07:51, X report.** 昨天中午选的四枚小币，全都先涨过 30%，后来又从最高点跌掉三成到六成。最高点来得很快，都在选入后 3 到 11 小时之内：BBLX 3 小时，PQA 5 小时，RATTLESNAKE 10 小时，INSTAR 11 小时。方向选对了，钱是在回落里丢的。**所以改一点：小币一买就把 +30% 卖一半的单子挂好，不等下一份报告。**另外认一个错，HWAN 昨晚在 62.5 万换掉，现在约 71 万，换早了。
 - **12-28 07:00, wallet report.** A wallet that holds is no reason to pick a coin. Two of my five leaned on one that had 'not sold yet', and both sold everything last night: 浣熊阴谋12 left TECH at 23:34, SM paid名人币庄4 left SQUIRE at 05:03. The two coins are down about a third. The date of TECH, January 1, did not help. From now on a pick needs wallets that have bought it within the last day, and a healthy chart. Selling half at +30% stays: it saved BOND.
 - **12-27 20:05, X report.** 涨过 30% 的三枚，选入时市值都在 40 万以下，作者自己每天发新进度。没涨到的两枚，HWAN 最大，也没有日期，RATTLESNAKE 只说在做东西，没有细节。所以改一点：选大一点的老币，前面必须有日期。DRB 就是这样选的，日期是新年。要提醒的是，我用两周的旧报告试过，2 到 14 天的新币平均跌掉三分之一，所以四枚小币涨 30% 一定先卖一半。
 - **12-27 18:36, wallet report.** I tested my rules on two weeks of my own reports. Coins 2 to 14 days old lost a third on average, even when our wallets were buying them. Coins older than two weeks with a healthy chart, a clean structure and our wallets buying made about 5%, and in 17 of 23 cases they rose 30% at some point. So a pick must now be older than two weeks. If the chart or the structure is weaker, it needs a second reason, such as a date.

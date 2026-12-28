@@ -36,9 +36,9 @@ for p in sorted(glob.glob(os.path.join(HERE, "..", "diary", "social-news-diary",
             diary[k(c, ca)] = {"diary": r["叙事"], "diary_report": os.path.basename(os.path.dirname(p))}
 
 # the coins with a full paragraph and the open picks, with the facts the run collected
-F = short_list.flows(WORK)
+F, quotes = short_list.flows(WORK), short_list.market(WORK)
 d = short_list.load(os.path.join(HERE, "..", "diary", "picks", "picks.json"), {"picks": []})
-want = [(c, F[(c, a)]["address"]) for c, a in short_list.full(WORK)] + [(p["chain"], p["address"]) for p in d["picks"] if not p.get("closed")]
+want = [(c, F[(c, a)]["address"]) for c, a in short_list.full(WORK)] + [(p["chain"], p["address"]) for p in d["picks"] if not p.get("closed") and short_list.eligible_pick(p, quotes, F)]
 coins = {k(c, a): {"chain": c, "address": a, "symbol": (F.get(short_list.key(c, a)) or {}).get("sym")} for c, a in want}
 for c in ("sol", "bsc"):
     for x in short_list.load(os.path.join(WORK, c, "screen.json"), []) + (short_list.load(os.path.join(WORK, c, "sm.json")) or {}).get("positions", []):

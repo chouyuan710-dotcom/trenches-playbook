@@ -6,11 +6,13 @@ Every 12 hours this scans all the wallets I follow, 1,235 on Solana ([list](../s
 
 ## What each report has
 
+The report skips meme coins below **$10,000 USD in market cap** across all three parts, including picks and reviews. Exactly $10,000 qualifies. The cutoff uses the latest available cap or the last trade price times supply. Unknown caps and non-meme tokens retain their previous treatment. The scan totals and raw data still cover the full window.
+
 Since 2026-12-27 there are three parts:
 
 1. **The narrative.** What the wallets trade now, with the share of the biggest topics, and what could become big next: the date or the sign to wait for, and the coin.
 2. **My top five.** For each pick the CA, days, what it does, how the wallets did, why I chose it, the risk and the plan: sell half at +30%, out when a 4-hour candle closes under the exit line. Then a [review in Chinese](CLAUDE.md) of the last five and what I change. All picks are [graded the same way](../diary/picks/README.md).
-3. **Every coin of the last 24 hours.** Fixed rule: every coin that any followed wallet traded is here, none is left out. The bigger ones ($1,000 or more traded, or $200 or more by SM wallets) have market cap, days, CA, a paragraph on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, and what each of them made or lost. The others have the same in one line. Coins that were only traded for under $1 stand at the end, sorted by wallet, and after them the coins that a swap only went through on the way to another coin.
+3. **Every eligible coin of the last 24 hours.** The bigger ones ($1,000 or more traded, or $200 or more by SM wallets) have market cap, days, CA, a paragraph on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, and what each of them made or lost. The others have the same in one line. Coins that were only traded for under $1 stand at the end, sorted by wallet, and after them the coins that a swap only went through on the way to another coin.
 
 The report of 2026-12-27 05:14 still covers 12 hours and only 20 coins. Reports up to 2026-12-26 17:14 have an older, different form, and those up to 2026-12-26 05:13 also have a phone PDF in [`reports/pdf/`](reports/pdf). The numbers behind each report are in [`data/`](data), one file per run.
 

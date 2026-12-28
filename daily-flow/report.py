@@ -4,8 +4,8 @@
 usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the window ends
 
 The report has three parts only (since 2026-12-27): the narrative now and what could be big next; my top five with a review of the
-last five; and EVERY coin the followed wallets traded in the last 24 hours, with its CA, its age, what it is doing and how every
-wallet did with it. The owner's fixed rule: no coin is left out. The bigger coins get a full paragraph, the others one line.
+last five; and every eligible coin the followed wallets traded in the last 24 hours, with its CA, its age, what it is doing and how every
+wallet did with it. Skip meme coins below $10,000 market cap. The bigger coins get a full paragraph, the others one line.
 
 WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, dex.json (prices.py), an optional
 live.json (from recheck.py) and notes.md, written by hand:
@@ -42,7 +42,7 @@ WORK, STAMP = sys.argv[1], sys.argv[2]
 load, key = coins.load, coins.key
 S = coins.summaries(WORK)
 CHAINS = list(S)
-FLOW = coins.flows(WORK)
+ALL_FLOW = coins.flows(WORK)
 SCREEN = {c: load(os.path.join(WORK, c, "screen.json"), []) for c in CHAINS}
 SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
 LIVE = load(os.path.join(WORK, "live.json"), {})
@@ -59,20 +59,10 @@ def usd(x, sign=False):
 
 
 # ---- market data: the newest of the live check, DexScreener and the run's own checks wins, else the last trade in the window ----
-MARKET, POS = {}, {}
-for c in CHAINS:
-    for p in (SMJ[c] or {}).get("positions", []):
-        POS[key(c, p["address"])] = MARKET[key(c, p["address"])] = p
-    for x in SCREEN[c]:
-        MARKET[key(c, x["address"])] = x
-for v in LIVE.values():
-    if isinstance(v, dict) and v.get("address") and not v.get("not_meme"):
-        MARKET[key(v.get("chain") or ("bsc" if v["address"].startswith("0x") else "sol"), v["address"])] = v
+MARKET = coins.market(WORK)
+POS = {key(c, p["address"]): p for c in CHAINS for p in (SMJ[c] or {}).get("positions", [])}
 DEX = coins.dex(WORK)
-for k in FLOW:
-    d, m = DEX.get("%s:%s" % k), MARKET.get(k) or {}
-    if d and d["price"] and (m.get("checked_at") or first["now"]) < (d.get("at") or DEX["at"]):
-        MARKET[k] = {"symbol": d["symbol"], "price": d["price"], "mcap": d["mcap"], "created": m.get("created") or d["opened"], "checked_at": d.get("at") or DEX["at"]}
+FLOW = {k: f for k, f in ALL_FLOW.items() if coins.eligible(MARKET.get(k), f) or coins.other_token(WORK, k, ALL_FLOW)}
 
 
 def price(k):
@@ -80,20 +70,7 @@ def price(k):
 
 
 def mcap(k):
-    m, f = MARKET.get(k), FLOW.get(k) or {}
-    try:
-        return (m or {}).get("mcap") or float(f.get("px") or 0) * float(f.get("supply") or 0)
-    except ValueError:
-        return 0
-
-
-# the previous report's flows, for the topics' "was"
-PREV_FLOWS = {}
-files = sorted(p for p in glob.glob(os.path.join(HERE, "data", "20??-??-??-????.json")) if os.path.basename(p)[:-5] < STAMP)
-if files:
-    d = load(files[-1])
-    for c in CHAINS:
-        PREV_FLOWS[c] = {key(c, a)[1]: f for a, f in ((d.get(c) or {}).get("all_flows") or {}).items()}
+    return coins.market_cap(MARKET.get(k), FLOW.get(k))
 
 
 def seconds(k):
@@ -129,7 +106,14 @@ def topics(flows_):
     return {th: v / total * 100 for th, v in t.items()} if total else {}
 
 
-now_, then_ = topics(FLOW.items()), topics(((c, a), f) for c, fl in PREV_FLOWS.items() for a, f in fl.items())
+# Reuse the shares shown in the previous report. Older runs only saved raw flows.
+files = sorted(p for p in glob.glob(os.path.join(HERE, "data", "20??-??-??-????.json")) if os.path.basename(p)[:-5] < STAMP)
+previous = load(files[-1]) if files else {}
+now_ = topics(FLOW.items())
+then_ = previous.get("report_topics")
+if then_ is None:
+    then_ = topics((key(c, a), f) for c in CHAINS for a, f in (previous.get(c) or {}).get("all_flows", {}).items()
+                   if coins.eligible(None, f) or non_meme(a, f.get("sym")))
 TOPICS = " · ".join(f"{THEMES[th].split(' (')[0]} {v:.0f}%" + (f" (was {then_.get(th, 0):.0f}%)" if then_ else "")
                     for th, v in sorted(now_.items(), key=lambda x: -x[1])[:5])
 
@@ -159,9 +143,12 @@ def coin(chain, addr):   # for the top five
 
 
 # ---- the report ----
+# Filter only the in-memory lists used for display. Keep the grading history intact.
 d_ = picks.load()
+for lst in picks.of(d_, "wallet")[-2:]:
+    lst["order"] = [p["id"] for p in picks.picks_in(d_, lst) if coins.eligible_pick(p, MARKET, ALL_FLOW)]
 FIVE = [key(p["chain"], p["address"]) for p in picks.picks_in(d_, picks.of(d_, "wallet")[-1])]
-SHOW = coins.everything(WORK, skip=FIVE)       # every coin, most important first
+SHOW = coins.everything(WORK, skip=FIVE)
 FULL = [k for k in SHOW if coins.is_full(FLOW[k])]
 LINES = [k for k in SHOW if not coins.is_full(FLOW[k]) and not coins.is_dust(FLOW[k])]
 DUST = [k for k in SHOW if not coins.is_full(FLOW[k]) and coins.is_dust(FLOW[k])]
@@ -171,12 +158,12 @@ hrs = round((first["now"] - first["cutoff"]) / 3600)
 at = [MARKET[k].get("checked_at") or first["now"] for k in FIVE + SHOW if MARKET.get(k)] or [first["now"]]
 at = picks.bj(max(at), "%H:%M") if max(at) - min(at) < 600 else f"{picks.bj(min(at), '%H:%M')} to {picks.bj(max(at), '%H:%M')}"
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
-     f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded {len(FLOW):,} coins: "
-     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets bought {usd(total('sm_buy_usd'))}, sold {usd(total('sm_sell_usd'))}." + f" Prices from {at}.", "",
+     f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded {len(ALL_FLOW):,} coins before filtering: "
+     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets bought {usd(total('sm_buy_usd'))}, sold {usd(total('sm_sell_usd'))}." + f" Prices from {at}. Meme coins below ${coins.MIN_MCAP:,} market cap are omitted.", "",
      *([part["Note"], ""] if part.get("Note") else []),
      "## 1. The narrative", "", "### Now", "", part.get("Now", "_not written yet_"), "", f"Share of the wallets' trading: {TOPICS}.", "",
      "### Could be big next", "", part.get("Next", "_not written yet_"), "",
-     "## 2. My top five", "", *([part["Five"], ""] if part.get("Five") else [])]
+     ("## 2. My top five" if len(FIVE) == 5 else f"## 2. My picks · {len(FIVE)}"), "", *([part["Five"], ""] if part.get("Five") else [])]
 L += picks.five(d_, "wallet", coin)
 L += ["### 上期判断复盘｜这次学到了什么", ""] + picks.review(d_, "wallet", zh=True) + [part.get("Review", "_not written yet_"), ""]
 mine = [p for p in picks.group(d_, "wallet") if p["t"] < picks.of(d_, "wallet")[-1]["t"]]   # without the ones that start now
@@ -197,7 +184,7 @@ def cap(k):
     """Market cap with its change over 24 hours; coins younger than a day have no such change."""
     m, d, s = MARKET.get(k), DEX.get("%s:%s" % k) or {}, seconds(k)
     if not m and not d:
-        return "price unknown"
+        return f"~{usd(mcap(k))} at last trade" if mcap(k) else "price unknown"
     if not m or not mcap(k):
         return "no pool left"
     ch = f" ({d['h24']:+.0f}%)" if isinstance(d.get("h24"), (int, float)) and s and s >= 86400 else ""
@@ -237,7 +224,7 @@ def source(k):
     return " · ".join(out_)
 
 
-L += [f"## 3. Every coin our wallets traded in {hrs} hours · {len(SHOW) + len(FIVE):,}", "",
+L += [f"## 3. Eligible meme coins our wallets traded in {hrs} hours · {len(SHOW) + len(FIVE):,}", "",
       f"Sorted by money, SM wallets counted double. {len(FULL)} coins with ${coins.FULL_TRADED:,} or more traded, or ${coins.FULL_SM} or more by SM wallets, "
       f"have a paragraph. {len(LINES):,} more have one line each, below, and {len(DUST)} were traded for under $1. Every wallet is named with its result at the last price. "
       "The percentage after the market cap is the change over 24 hours. X links and sites are the coins' own: nobody has checked them, so don't connect a wallet there. "
@@ -261,7 +248,7 @@ if DUST:
 if OTHER:
     L += ["", f"### Also traded, but not memes · {len(OTHER)}", ""]
     L += [f"- **{name(k)[0]}** {coins.other_token(WORK, k, FLOW)} · `{FLOW[k]['address']}` · {coins.wallet_list(k[0], FLOW[k], price(k))}" for k in OTHER]
-PASSED = coins.passed(WORK)
+PASSED = {k: o for k, o in coins.passed(WORK).items() if o["what"] or coins.eligible(MARKET.get(k))}
 
 
 def size_age(k):
@@ -290,7 +277,7 @@ print(f"{STAMP}: {len(FIVE)} picks, {len(FULL)} coins with a paragraph, {len(LIN
       "TOO LONG FOR GITHUB: raise coins.FULL_TRADED, never drop a coin" if size > 480_000 else "", f"| {len(missing)} without an About text:" if missing else "", *missing)
 
 # ---- everything behind it, for the next run ----
-data = {"stamp": STAMP, "cutoff": first["cutoff"], "now": first["now"]}
+data = {"stamp": STAMP, "report_topics": now_, "cutoff": first["cutoff"], "now": first["now"]}
 for c in CHAINS:
     data[c] = {a: v for a, v in S[c].items() if a not in ("pool", "all_flows")}
     keep = {k[1] for k in FIVE + FULL if k[0] == c}
@@ -321,9 +308,9 @@ if old:
         idx.append("| " + " | ".join([d] + [f"[{t}]({n}.md) · [PDF](pdf/{n}.pdf)" if n in names else "—" for t, n in (("Solana", d), ("BSC", d + "-bsc"))]) + " |")
 open(os.path.join(HERE, "reports", "README.md"), "w", encoding="utf8").write("\n".join(idx) + "\n")
 
-# the user's fixed rule: every coin the wallets traded in the 24 hours stands on the page
+# check every eligible coin the wallets traded in the 24 hours stands on the page
 page = "\n".join(L)
 lost = [f["address"] for f in [*FLOW.values(), *PASSED.values()] if f["address"] not in page]
 if lost:
     sys.exit(f"NOT COMPLETE: {len(lost)} traded coins are missing from the page: " + " ".join(lost))
-print(f"complete: all {len(FLOW):,} traded coins are on the page, and {len(PASSED)} that swaps only went through")
+print(f"complete: all {len(FLOW):,} eligible traded coins are on the page, and {len(PASSED)} that swaps only went through")

@@ -10,13 +10,14 @@ SM wallets count first: coins that SM wallets net bought are checked before the 
 """
 import json, os, sys, time
 from gates import check
+from coins import MIN_MCAP
 
 WORK = sys.argv[1]
 CHAIN = sys.argv[2] if len(sys.argv) > 2 else "sol"
-MAX_MCAP, MIN_MCAP, LIMIT = 500_000, 5_000, 15
+MAX_MCAP, LIMIT = 500_000, 15
 s = json.load(open(os.path.join(WORK, "summary.json")))
 
-cands = [t for t in s["pool"] if not t["non_meme"] and t["approx_mcap"] and MIN_MCAP < t["approx_mcap"] < MAX_MCAP * 1.2
+cands = [t for t in s["pool"] if not t["non_meme"] and t["approx_mcap"] and MIN_MCAP <= t["approx_mcap"] < MAX_MCAP * 1.2
          and (t["net_buyers"] - t["net_sellers"] >= 1 or t["sm_net_buyers"] > t["sm_net_sellers"])]
 cands.sort(key=lambda t: (t["sm_net_buyers"] - t["sm_net_sellers"], t["net_buyers"] - t["net_sellers"], t["net_usd"]),
            reverse=True)
@@ -29,7 +30,7 @@ for t in cands[: LIMIT * 2]:
     if not x:  # GMGN did not answer: pause and try once more
         time.sleep(30)
         x = check(CHAIN, t["address"])
-    if not x or x.get("not_meme") or x["mcap"] > MAX_MCAP:
+    if not x or x.get("not_meme") or not MIN_MCAP <= x["mcap"] <= MAX_MCAP:
         continue
     g3 = t["recent6h_net_usd"] >= 300 and t["net_buyers"] > t["net_sellers"]
     x.update({

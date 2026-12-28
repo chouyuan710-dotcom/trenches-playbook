@@ -84,7 +84,7 @@ for k, f in F.items():
     if i.get("symbol") or i.get("creation_timestamp"):
         p, link = i.get("price") or {}, i.get("link") or {}
         px, was = float(p.get("price") or 0), float(p.get("price_24h") or 0)
-        out[kk] = {"symbol": i.get("symbol"), "name": i.get("name"), "price": px, "mcap": round(px * float(i.get("circulating_supply") or i.get("total_supply") or 0)),
+        out[kk] = {"symbol": i.get("symbol"), "name": i.get("name"), "price": px, "mcap": px * float(i.get("circulating_supply") or i.get("total_supply") or 0),
                    "liquidity": float(i.get("liquidity") or 0), "opened": i.get("creation_timestamp"), "dex": "gmgn", "h24": (px / was - 1) * 100 if was else None,
                    "vol24": float(p.get("volume_24h") or 0), "x": [link["twitter_username"]] if link.get("twitter_username") else [],
                    "web": [link["website"]] if link.get("website") else [], "at": int(time.time())}

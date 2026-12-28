@@ -1,12 +1,13 @@
 """The coins of the report, and one line on how the followed wallets did with a coin.
 
-The report shows EVERY coin the followed wallets traded in the last 24 hours (the owner's fixed rule since 2026-12-27; never cut
-the list). The bigger ones get a full paragraph with an "About" text, all others one line with CA, age and every wallet's result.
+The report shows every eligible coin the followed wallets traded in the last 24 hours.
+Meme coins below MIN_MCAP are excluded. The bigger ones get a full paragraph with an "About" text, all others one line with CA, age and every wallet's result.
 Shared by report.py, about.py, created.py and recheck.py, so that all of them work on the same list.
 """
 import collections, json, os, re
 from common import load_wallets, non_meme
 
+MIN_MCAP = 10_000   # USD, inclusive for meme coins
 FULL_TRADED = 1000   # a coin gets a full paragraph when the wallets bought plus sold this much, or
 FULL_SM = 200        # when SM wallets alone did this much; every other coin gets one line
 CHECKED = 25         # the coins that matter most: recheck.py looks at their chart and structure too
@@ -55,10 +56,59 @@ def weight(f):
     return v * (0.25 if mc > 10e6 else 0.5 if mc > 1e6 else 1)
 
 
+def market(work):
+    """Latest quotes for both the report and its research lists."""
+    quotes = {}
+    for c, s in summaries(work).items():
+        positions = (load(os.path.join(work, c, "sm.json")) or {}).get("positions", [])
+        for x in positions + load(os.path.join(work, c, "screen.json"), []):
+            quotes[key(c, x["address"])] = dict(x, checked_at=x.get("checked_at") or s["now"])
+    for x in load(os.path.join(work, "live.json"), {}).values():
+        if isinstance(x, dict) and x.get("address") and not x.get("not_meme"):
+            chain = x.get("chain") or ("bsc" if x["address"].startswith("0x") else "sol")
+            quotes[key(chain, x["address"])] = x
+    prices = dex(work)
+    for pair, d in prices.items():
+        if pair == "at":
+            continue
+        k = key(*pair.split(":", 1))
+        m = quotes.get(k, {})
+        at = d.get("at") or prices.get("at") or 0
+        if not m or (d.get("price") and at > (m.get("checked_at") or 0)):
+            quotes[k] = dict(d, created=m.get("created") or d.get("opened"), checked_at=at)
+    return quotes
+
+
+def market_cap(quote, flow=None):
+    """Use the report quote, falling back to the last trade. Missing inputs are not a measured zero."""
+    f = flow or {}
+    try:
+        if quote and quote.get("mcap"):
+            return float(quote["mcap"])
+        if f.get("px") and f.get("supply"):
+            return float(f["px"]) * float(f["supply"])
+        if quote and quote.get("mcap") == 0:
+            return 0
+    except (ValueError, TypeError):
+        return None
+
+
+def eligible(quote, flow=None):
+    cap = market_cap(quote, flow)
+    return cap is None or cap >= MIN_MCAP
+
+
+def eligible_pick(p, quotes, flows):
+    k = key(p["chain"], p["address"])
+    return eligible(quotes.get(k), flows.get(k)) and eligible(p.get("closed") or p.get("now") or p)
+
+
 def everything(work, skip=()):
-    """Every meme the wallets traded, most important first; the coins in `skip` (the top five) have their place elsewhere."""
+    """Every eligible meme the wallets traded, most important first; the coins in `skip` (the top five) have their place elsewhere."""
     f = flows(work)
-    return sorted((k for k in f if k not in skip and not other_token(work, k, f)), key=lambda k: -weight(f[k]))
+    quotes = market(work)
+    return sorted((k for k in f if k not in skip and eligible(quotes.get(k), f[k]) and not other_token(work, k, f)),
+                  key=lambda k: -weight(f[k]))
 
 
 def other_token(work, k, f):

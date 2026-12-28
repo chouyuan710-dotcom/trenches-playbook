@@ -13,6 +13,7 @@ at least 2 SM wallets still hold, and more SM wallets hold than net sold over th
 import collections, json, os, subprocess, sys, time
 from common import sm_wallets, excluded, NONMEME_PREFIX
 from gates import check
+from coins import MIN_MCAP
 
 WORK = sys.argv[1]
 CHAIN = sys.argv[2] if len(sys.argv) > 2 else "sol"
@@ -104,6 +105,8 @@ while todo and len(out) < LIMIT:
         continue
     if x.get("not_meme"):
         skipped.append(f"{x['symbol']} ({x['name']})")
+        continue
+    if x["mcap"] < MIN_MCAP:
         continue
     wallets, holding = [], 0
     buy_usd = buy_amt = 0.0

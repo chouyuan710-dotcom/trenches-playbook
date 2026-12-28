@@ -59,7 +59,7 @@ def check(chain, address):
     return {
         "symbol": info.get("symbol"), "name": info.get("name"), "address": address,
         "price": price, "supply": supply,
-        "mcap": round(mcap), "ath_mcap": round(ath), "liquidity": round(liq), "holders": info.get("holder_count"),
+        "mcap": mcap, "ath_mcap": round(ath), "liquidity": round(liq), "holders": info.get("holder_count"),
         "age_days": round((now - info.get("creation_timestamp", now)) / 86400, 1),
         "created": info.get("creation_timestamp"),
         "top10": top10, "bots": bots, "bundlers": bund,

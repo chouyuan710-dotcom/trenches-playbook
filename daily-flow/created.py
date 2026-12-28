@@ -65,7 +65,7 @@ coins = []
 for c in ("sol", "bsc"):
     for x in load(os.path.join(WORK, c, "screen.json"), []) + load(os.path.join(WORK, c, "sm.json"), {}).get("positions", []):
         remember(c, x["address"], x.get("created"))
-F = short_list.flows(WORK)
+F, quotes = short_list.flows(WORK), short_list.market(WORK)
 for kk, x in short_list.dex(WORK).items():
     if kk != "at" and x.get("dex") == "gmgn":   # GMGN's creation time, asked by prices.py; a DexScreener pool can be younger than its coin
         remember(*kk.split(":", 1), x.get("opened"))
@@ -79,10 +79,16 @@ for x in load(os.path.join(WORK, "live.json"), {}).values():
         remember(c, x["address"], x.get("created"))
         coins.append((c, x["address"]))
 
+def below_floor(pair):
+    return not short_list.eligible(quotes.get(pair), F.get(pair)) and not (
+        pair in F and short_list.other_token(WORK, pair, F))
+
+
 asked = 0
 for c, a in dict.fromkeys(coins):
     k = f"{c}:{a.lower() if a.startswith('0x') else a}"
-    if k in cache:
+    pair = short_list.key(c, a)
+    if k in cache or below_floor(pair):
         continue
     info = gates.cli(["token", "info", "--chain", c, "--address", a], tries=1 if (c, a) in PASSED else 3)
     asked += 1
@@ -93,7 +99,7 @@ for c, a in dict.fromkeys(coins):
     time.sleep(1.5)
 for k, f in F.items():
     kk = "%s:%s" % k
-    if k[0] == "sol" and kk not in cache and not (short_list.dex(WORK).get(kk) or {}).get("opened"):
+    if k[0] == "sol" and kk not in cache and not below_floor(k) and not (short_list.dex(WORK).get(kk) or {}).get("opened"):
         remember("sol", f["address"], first_seen(f["address"]))
         save()
 save()

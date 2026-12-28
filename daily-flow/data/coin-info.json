@@ -71,6 +71,14 @@
 "twitter": "jambucke/status/2126543687865848303",
 "website": ""
 },
+"bsc:0x05296f8ede17a56ff900213b5a973f280f94a599": {
+"launchpad_platform": "",
+"name": "Tencent",
+"symbol": "TENCENTB",
+"telegram": "",
+"twitter": "",
+"website": ""
+},
 "bsc:0x05a8f84f064cb60d7deb35cbac6aafffb6397777": {
 "launchpad_platform": "flap",
 "name": "Quantum Cat",
@@ -270,6 +278,14 @@
 "telegram": "",
 "twitter": "HUHUHU69420/status/2091104190500307212",
 "website": "https://www.douyin.com/search/%E5%92%95%E5%92%95%E5%98%8E%E5%98%8E%E5%B0%8F%E5%AD%A9%E6%98%AF%E8%B0%81?"
+},
+"bsc:0x21caef8a43163eea865baee23b9c2e327696a3bf": {
+"launchpad_platform": "",
+"name": "Tether Gold",
+"symbol": "XAUt",
+"telegram": "",
+"twitter": "",
+"website": ""
 },
 "bsc:0x21e1fb869c4d3020aafc35deee36cad789607777": {
 "launchpad_platform": "flap_pool_launch",
@@ -1015,6 +1031,14 @@
 "twitter": "cz_binance/status/2134868794934022497",
 "website": ""
 },
+"bsc:0x80106cb3ead06659a5ad19df39d9b4733863b9b0": {
+"launchpad_platform": "",
+"name": "Microsoft",
+"symbol": "MSFTB",
+"telegram": "",
+"twitter": "",
+"website": ""
+},
 "bsc:0x80da246bb2a6ae7b8dd02646c0fe9aa0a8847777": {
 "launchpad_platform": "flap",
 "name": "Soyjak",
@@ -1678,6 +1702,14 @@
 "telegram": "",
 "twitter": "MGGA_BSC/status/2137052923758796802",
 "website": "https://108.gmc.bt/"
+},
+"bsc:0xca50c36ef9703137a91c31322396ab4f31117777": {
+"launchpad_platform": "flap",
+"name": "全球首富QQ1084552527",
+"symbol": "全球首富",
+"telegram": "",
+"twitter": "",
+"website": ""
 },
 "bsc:0xca5fb1c84d53ddc09585000104e3cb12a4b97777": {
 "launchpad_platform": "flap",
@@ -6694,6 +6726,14 @@
 "telegram": "",
 "twitter": "Skribloo/status/2136835635398705164",
 "website": "https://github.com/collinstheegod376/DOT"
+},
+"sol:DeatoN4UYU2B658Lh4ZV1VXy1u2ros32UEwnAtCRv4nB": {
+"launchpad_platform": "",
+"name": "DEATON",
+"symbol": "TRCH1",
+"telegram": "",
+"twitter": "",
+"website": ""
 },
 "sol:DgauTE33afXNSmwbavbkiqEaSACEVL822ttTnZyypump": {
 "launchpad_platform": "Pump.fun",

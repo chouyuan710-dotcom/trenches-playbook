@@ -187,7 +187,7 @@ def cap(k):
         return f"~{usd(mcap(k))} at last trade" if mcap(k) else "price unknown"
     if not m or not mcap(k):
         return "no pool left"
-    ch = f" ({d['h24']:+.0f}%)" if isinstance(d.get("h24"), (int, float)) and s and s >= 86400 else ""
+    ch = f" ({d['h24']:+.0f}%)" if isinstance(d.get("h24"), (int, float)) and d["h24"] < 10_000 and s and s >= 86400 else ""  # more: a broken price
     return usd(mcap(k)) + ch
 
 

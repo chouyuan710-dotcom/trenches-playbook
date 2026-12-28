@@ -4,8 +4,8 @@
 usage: prices.py WORKDIR [--quick]     writes WORKDIR/dex.json, {"chain:address": {...}, "at": unix time}
 First DexScreener, 25 coins per call: a thousand coins take about a minute and no GMGN quota. The biggest pool of a coin wins, and
 "opened" is the day its first pool opened, which can be later than the coin's creation: created.py asks for the real day. Then GMGN, one call each, for the coins
-DexScreener does not know or has no price for (about one in ten, mostly from small launchpads); run again within two hours, it asks
-only for new ones.
+DexScreener does not know, has no price for or knows only from a closed launch pool (about one in ten, mostly from small launchpads); run
+again within two hours, it asks only for new ones.
 Run it only when no scan is running. With --quick it stops after DexScreener, asks GMGN nothing and may run during a scan.
 """
 import json, os, subprocess, sys, time
@@ -15,7 +15,7 @@ WORK = sys.argv[1]
 PATH = os.path.join(WORK, "dex.json")
 CLOSED = 5000   # dollars: a launch pool without a liquidity figure and above this market cap may be a closed one
 NET = {"sol": "solana", "bsc": "bsc"}
-F, out, born = coins.flows(WORK), {}, {}
+F, out, born, quiet, closed = coins.flows(WORK), {}, {}, set(), {}
 ALL = {**coins.passed(WORK), **F}   # DexScreener is asked for the coins that swaps only went through as well
 old = coins.load(PATH, {})
 
@@ -48,6 +48,7 @@ def take(chain, pools):
                   "h24": (p.get("priceChange") or {}).get("h24"), "vol24": (p.get("volume") or {}).get("h24"),
                   "x": [s["url"] for s in info.get("socials") or [] if s.get("type") == "twitter"][:1],
                   "web": [w["url"] for w in info.get("websites") or []][:1]}
+        (quiet.discard if sum(((p.get("txns") or {}).get("h1") or {}).values()) else quiet.add)(k)   # did anybody trade in this pool in the last hour?
 
 
 for chain, net in NET.items():
@@ -59,6 +60,11 @@ for chain, net in NET.items():
 for k in [k for k, d in out.items() if not d["liquidity"] and d["mcap"] >= CLOSED]:
     chain, address = k.split(":", 1)
     take(chain, ask(f"token-pairs/v1/{NET[chain]}/{ALL[(chain, address)]['address']}"))
+# Still no liquidity and no trade for an hour: DexScreener does not know the coin's new pool (as with BNB Chain's CAS20 coins in December
+# 2026), and its price is the old one from the closed launch pool. A coin worth $243k showed $33k, dead ones showed $33k as well: GMGN is asked.
+for k in [k for k, d in out.items() if not d["liquidity"] and d["mcap"] >= CLOSED and k in quiet and tuple(k.split(":", 1)) in F]:
+    out[k]["opened"] = born.get(k) or out[k]["opened"]
+    closed[k] = out.pop(k)
 for k in out:
     out[k]["opened"] = born.get(k) or out[k]["opened"]
 found = sum(1 for k in out if tuple(k.split(":", 1)) in F)
@@ -78,9 +84,12 @@ for k, f in F.items():
         out[kk] = old[kk]   # --quick keeps what GMGN said last time
         continue
     if "--quick" in sys.argv:
+        out.update({kk: closed[kk]} if kk in closed else {})
         continue
     i = gates.cli(["token", "info", "--chain", k[0], "--address", f["address"]]) or {}
     time.sleep(1.4)
+    if kk in closed and not i.get("symbol"):
+        out[kk] = closed[kk]   # GMGN has no answer: better the old price than none
     if i.get("symbol") or i.get("creation_timestamp"):
         p, link = i.get("price") or {}, i.get("link") or {}
         px, was = float(p.get("price") or 0), float(p.get("price_24h") or 0)

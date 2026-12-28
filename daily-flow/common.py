@@ -71,6 +71,8 @@ NONMEME = {
     "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": "staked SOL", "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": "Meteora",
     "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe": "XRP", "0x3f53de71c126bdabae20f9cd64848d317f6c3238": "tokenized stock",
     "0xca750ef65f295bbecd685abf54e82caf297bdb61": "tokenized stock", "0x7963058465890e128be95c14c432ae740cbbc31a": "tokenized stock",
+    "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5": "a reinsurance yield token",
+    "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3": "Solana Mobile",
     "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb": "Zcash", "0xba2ae424d960c26247dd6c32edc70b295c744c43": "Dogecoin",
 }
 
@@ -119,7 +121,7 @@ def non_meme(addr, sym="", name=""):
 
 # names that are never printed (slurs, crude jokes about people, extremists, adverts for chat groups); the CA is enough
 RUDE_NAME = re.compile(r"n[i1!]gg|\b(p|w|sm)[i1]gger|f[a@]gg?[o0]t|\bk[i1]kes?\b|ch[i1]nk|retard|tr[o0]{2}n|trann(y|ies)|lesbian|jew(?!el)|"
-                       r"hitler|nazi|\bpedo|\brape|slave|slrv|consensual|\bcnc|titty|\bpiss|eat children|na[xh]uy|eblan|"
+                       r"hitler|nazi|\bpedo|\brape|slave|slrv|consensual|\bcnc|titty|\btits\b|puss(y|ies)|fuck|(?<!moby )\bdick\b|\bpiss|eat children|na[xh]uy|eblan|"
                        r"黑鬼|尼哥|群\s*\d|\d{8,}", re.I)
 
 

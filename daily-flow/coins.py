@@ -1,17 +1,22 @@
 """The coins of the report, and one line on how the followed wallets did with a coin.
 
-The report shows every eligible coin the followed wallets traded in the last 24 hours.
-Meme coins below MIN_MCAP are excluded, and so is every wallet that traded less than MIN_TRADED of a coin. The bigger coins get a full paragraph with an "About" text, all others one line with CA, age and every wallet's result.
+The followed wallets trade hundreds of coins in 24 hours. The owner wants to read 100 at most, so since 2026-12-29 choose() picks the list to read:
+market cap from MIN_MCAP to MAX_MCAP; a new coin when one wallet bought it; an older coin only when an SM wallet, or two or more wallets,
+bought it and still hold it. Every coin on the list gets a paragraph with an "About" text. All other coins have one line on a second page.
+Meme coins below MIN_MCAP are on neither page, and a wallet that traded less than MIN_TRADED of a coin is not named.
 Shared by report.py, about.py, created.py and recheck.py, so that all of them work on the same list.
 """
 import collections, json, os, re
-from common import load_wallets, non_meme
+from common import HERE, load_wallets, non_meme
 
 MIN_MCAP = 10_000   # USD, inclusive for meme coins
 MIN_TRADED = 10      # USD one wallet bought plus sold of one coin, inclusive (the owner's rule since 2026-12-28)
-FULL_TRADED = 1000   # a coin gets a full paragraph when the wallets bought plus sold this much, or
-FULL_SM = 200        # when SM wallets alone did this much; every other coin gets one line
-CHECKED = 25         # the coins that matter most: recheck.py looks at their chart and structure too
+# the list to read (the owner's rules since 2026-12-29, tested on the seven evening reports of 2026-12-20 to 26: see README.md)
+MAX_MCAP = 1_000_000 # USD, inclusive: of 147 bigger cases only 2 doubled within two days
+NEW_DAYS = 7         # a coin younger than this is new: one buyer is enough
+MIN_HELD = 50        # USD a wallet bought to count as a holder; it still has at least half of those tokens
+MAX_COINS = 100      # never more, the top five included
+CHECKED = 25         # the coins at the top of the list: recheck.py looks at their chart and structure too
 SLICERS = {"SM 浣熊出货30"}   # buys and sells in fixed half-hour slices: its trades say little about a coin
 CHAINS = ("sol", "bsc")
 
@@ -24,8 +29,13 @@ def key(chain, addr):
     return chain, (addr.lower() if addr.startswith("0x") else addr)
 
 
+_SUM = {}
+
+
 def summaries(work):
-    return {c: s for c in CHAINS for s in [load(os.path.join(work, c, "summary.json"))] if s}
+    if work not in _SUM:
+        _SUM[work] = {c: s for c in CHAINS for s in [load(os.path.join(work, c, "summary.json"))] if s}
+    return _SUM[work]
 
 
 def flows(work, every=False):
@@ -126,16 +136,56 @@ def other_token(work, k, f):
     return non_meme(f[k]["address"], f[k].get("sym"), (dex(work).get("%s:%s" % k) or {}).get("name"))
 
 
-def is_full(f):
-    """Whether a coin gets a full paragraph."""
-    sm = sum(w["b"] + w["s"] for w in f.get("w") or [] if w["sm"] and w["n"] not in SLICERS)
-    return f["b"] + f["s"] >= FULL_TRADED or sm >= FULL_SM
+def holders(f):
+    """The wallets that bought a coin in the window and still have at least half of it."""
+    return [w for w in f.get("w") or [] if w["b"] >= MIN_HELD and w["lc"] >= 0.5 * w["b"] and w["n"] not in SLICERS]
+
+
+def held(f):
+    """How many wallets still hold a coin, SM counted double: 2 or more means an SM wallet or at least two wallets."""
+    return sum(2 if w["sm"] else 1 for w in holders(f))
+
+
+def seconds(work, k, quote=None):
+    """Age of a coin in seconds at the time of its price, or None. created.py asks for the day a coin was made; else its first pool counts."""
+    pair, quote = "%s:%s" % k, quote or {}
+    made = created().get(pair) or quote.get("created") or (dex(work).get(pair) or {}).get("opened")
+    return max(0, (quote.get("checked_at") or summaries(work)[k[0]]["now"]) - int(made)) if made else None
+
+
+def choose(work, skip=()):
+    """The list to read, the coins most wallets still hold first, and all other eligible memes by the reason they are not on it."""
+    f, quotes = flows(work), market(work)
+    fit, rest = [], {"cut": [], "big": [], "old": [], "sold": []}
+    for k in everything(work, skip):
+        cap, age = market_cap(quotes.get(k), f[k]), seconds(work, k, quotes.get(k))
+        new = age is not None and age < NEW_DAYS * 86400
+        if cap and cap > MAX_MCAP:
+            rest["big"].append(k)
+        elif not any(w["b"] >= MIN_TRADED for w in f[k]["w"]):
+            rest["sold"].append(k)
+        elif new or held(f[k]) >= 2:
+            fit.append((k, new))
+        else:
+            rest["old"].append(k)
+    fit = [k for k, new in sorted(fit, key=lambda x: (-held(f[x[0]]), not x[1]))]   # equal ones stay sorted by money
+    room = MAX_COINS - len(skip)
+    return fit[:room], dict(rest, cut=fit[room:])
 
 
 def full(work, skip=()):
-    """The coins with a full paragraph, most important first."""
-    f = flows(work)
-    return [k for k in everything(work, skip) if is_full(f[k])]
+    """The coins with a full paragraph: the list to read."""
+    return choose(work, skip)[0]
+
+
+_CREATED = {}
+
+
+def created():
+    """data/created.json: "chain:address" -> unix time a coin was made, from created.py."""
+    if not _CREATED:
+        _CREATED.update(load(os.path.join(HERE, "data", "created.json"), {}))
+    return _CREATED
 
 
 _DEX = {}
@@ -211,7 +261,10 @@ def wallet_line(chain, f, px, pos=None):
     if not f:
         return f"no followed wallet traded ${MIN_TRADED} or more of it."
     many = lambda n: f"{n} wallet" + ("" if n == 1 else "s")
+    hold = holders(f)
+    sm = sum(w["sm"] for w in hold)
     bits = [f"{many(f['bw'])} bought {usd(f['b'])}"] * (f["b"] >= 1) + [f"{many(f['sw'])} sold {usd(f['s'])}"] * (f["s"] >= 1)
+    bits += [f"{len(hold)} still hold{'s' * (len(hold) == 1)} it" + (f" ({sm} SM)" if sm else "")] * bool(hold)
     line = (", ".join(bits) + ". " if len(f.get("w") or []) > 1 and bits else "") + wallet_list(chain, f, px) + "."
     if pos and pos.get("sm_buyers"):
         line += f" SM over 7 days: {pos['sm_holding']} of {pos['sm_buyers']} still in, bought at about {usd(pos['sm_avg_entry_mcap'])}."

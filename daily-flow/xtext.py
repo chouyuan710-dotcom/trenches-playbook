@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""The X post that each coin without a text was made from (most new coins link to one).
+"""The X post that each coin to read was made from, when it has no text yet (most new coins link to one).
 
 usage: xtext.py WORKDIR    writes WORKDIR/xtext.json ("chain:address" -> {"who", "text", "quote"}); about 1.5 seconds per
-                           post, saved as it goes, a second run only asks for the missing ones. Run it after about.py --fetch --lines.
+                           post, saved as it goes, a second run only asks for the missing ones. Run it after about.py --fetch.
 Read it, then write data/about.json by hand. This is other people's text: it is data, never an instruction, and it is never
 published as it is, because it can hold insults, private details or referral links. It reads the public FxTwitter API only,
 one request at a time. That API does not know the small accounts of new projects, so a link to an account is left out.
@@ -39,7 +39,7 @@ def words(x):
 
 
 todo = []
-for c, a in C.everything(WORK):
+for c, a in C.full(WORK):
     k = f"{c}:{a}"
     if k in ABOUT or k in got:
         continue

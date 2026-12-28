@@ -14,16 +14,43 @@ Since 2026-12-27 there are three parts:
 
 1. **The narrative.** What the wallets trade now, with the share of the biggest topics, and what could become big next: the date or the sign to wait for, and the coin.
 2. **My top five.** For each pick the CA, days, what it does, how the wallets did, why I chose it, the risk and the plan: sell half at +30%, out when a 4-hour candle closes under the exit line. Then a [review in Chinese](CLAUDE.md) of the last five and what I change. All picks are [graded the same way](../diary/picks/README.md).
-3. **Every eligible coin of the last 24 hours**, numbered 1, 2, 3 and so on since 2026-12-29. The first lines say how many there are to read, and which numbers can be skipped. The bigger ones ($1,000 or more traded, or $200 or more by SM wallets) have market cap, days, CA, a paragraph on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, and what each of them made or lost. The others have the same in one line. At the end stand the tokens that are not memes, and the coins that a swap only went through on the way to another coin.
+3. **The coins worth reading**, numbered 1, 2, 3 and so on. Together with my top five there are never more than 100. Each one has its market cap, days and CA, two or three sentences on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, how many still hold it, and what each of them made or lost.
+
+All other coins the wallets traded stand on a second page, `reports/YYYY-MM-DD-HHMM-all.md`, one line each. Nobody needs to read it. It is there to search for a CA.
+
+### Which coins are on the list
+
+My wallets trade 300 to 500 meme coins of this size a day, too many to read. Since 2026-12-29 four rules pick the list ([`coins.choose()`](coins.py)):
+
+1. **Size:** market cap from $10,000 to $1M.
+2. **New coins, under 7 days old:** one of my wallets bought it.
+3. **Older coins:** an SM wallet, or two or more wallets, bought it and still hold it. To hold means: bought $50 or more in these 24 hours, and still has at least half of those tokens.
+4. **Never more than 100**, my top five included. The coins that most wallets still hold come first, SM counted double.
+
+I tested them on the seven evening reports of December 20 to 26, 2026, with the later 4-hour candles of 629 coins, a random sample of the coins in those reports. Start is the price at 20:00, when I read the report. "Doubled" means that the price reached twice the start within 48 hours.
+
+| | Coins per report | Doubled |
+| --- | ---: | ---: |
+| On the list | about 100 | 25% |
+| Not on the list | about 310 | 9% |
+| The 100 coins with the most money traded, for comparison | 100 | 18% |
+| An SM wallet and another wallet both hold it | 19 | 35% |
+| New, one normal wallet holds it | 34 | 27% |
+| Older, only one SM wallet holds it | 10 | 9% |
+| Older, one normal wallet or nobody holds it | 126 | 12% |
+| My wallets only sold it | 77 | 6% |
+| Market cap above $1M | 73 | 1% |
+
+The list keeps about half of all coins that doubled. The other half is spread thinly over the 300 coins that are left out, and no rule I tried kept clearly more with 100 coins. It is a list to read, not to buy: the typical coin on it stood 35% lower after 48 hours. This is one week in a weak market, so the numbers can change.
 
 The report of 2026-12-27 05:14 still covers 12 hours and only 20 coins. Reports up to 2026-12-26 17:14 have an older, different form, and those up to 2026-12-26 05:13 also have a phone PDF in [`reports/pdf/`](reports/pdf). The numbers behind each report are in [`data/`](data), one file per run.
 
 ## How the numbers are made
 
 - **A wallet's result.** What it bought and sold in the window. For coins it sold, GMGN's average cost of those coins, also when it bought them earlier. For coins it still has from this window, the last price. "Still in" comes from asking for the wallet's balance.
-- **SM wallets** passed [my test](../smart-money/README.md#sm-super-smart-wallets). They come first in every line and count double when the coins are sorted. "SM over 7 days" adds up their last week. One wallet that buys and sells in fixed half-hour slices (SM 浣熊出货30) counts little.
+- **SM wallets** passed [my test](../smart-money/README.md#sm-super-smart-wallets). They come first in every line, and one SM wallet that holds a coin counts like two others. "SM over 7 days" adds up their last week. One wallet that buys and sells in fixed half-hour slices (SM 浣熊出货30) does not count as a holder.
 - **fomo wallets** are followed wallets like the others since 2026-12-27. Before, they had their own section.
-- **Descriptions** are written by hand from a coin's name, its links and the X post it was made from, and are kept in [`data/about.json`](data/about.json). When only the name is known, the text says so, or the line shows just the coin's own X link and site. Nobody has checked those sites.
+- **Descriptions** are written by hand from a coin's name, its links and the X post it was made from, and are kept in [`data/about.json`](data/about.json). When only the name is known, the text says so. On the second page a coin without a text shows just its own X link and site. Nobody has checked those sites.
 - **Topics.** Each coin gets one topic by hand in the same file. Small coins without one are guessed from the ticker.
 - **Prices and ages** of all coins come from DEX Screener just before the report is written, or from GMGN for the coins it doesn't know. The age counts from the day GMGN says the coin was made, or from the opening of its launch pool while it still trades there.
 - **My checks for a pick**, not printed for every coin: something still ahead, best with a date; a chart that is not fading; followed wallets net buying; and a clean structure (the developer has sold out, the top 10 hold under 30%, liquidity is at least 10% of the market cap, bots under 60%, bundlers under 30%).
@@ -33,8 +60,8 @@ The report of 2026-12-27 05:14 still covers 12 hours and only 20 coins. Reports 
 ```bash
 cd daily-flow
 GMGN_API_KEY=... ./run.sh               # both chains, always the last 24 hours, about 90 minutes on GMGN's free plan; re-run to resume
-python3 recheck.py work/STAMP           # fresh prices and checks for my open picks and the 25 coins that matter most
-python3 about.py work/STAMP --fetch --lines   # coins that have no description or topic yet, with the links GMGN knows
+python3 recheck.py work/STAMP           # fresh prices and checks for my open picks and the first 25 coins of the list
+python3 about.py work/STAMP --fetch     # coins to read that have no description or topic yet, with the links GMGN knows
 python3 xtext.py work/STAMP             # the X posts those coins were made from, to write the descriptions
 python3 prices.py work/STAMP            # fresh prices for every coin, just before the report is written (run.sh does it once too)
 python3 ../diary/picks/picks.py grade   # how my open picks are doing

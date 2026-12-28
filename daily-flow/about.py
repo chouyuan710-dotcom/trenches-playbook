@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""List the coins with a full paragraph in the report that have no "About" description yet, with what is known about each.
+"""List the coins on the report's list to read that have no "About" description yet, with what is known about each.
 
-usage: about.py WORKDIR [--all] [--fetch [--lines]]   writes WORKDIR/about-todo.json and prints it
+usage: about.py WORKDIR [--all] [--fetch]   writes WORKDIR/about-todo.json and prints it
   --fetch  ask GMGN for the name, X link and website of coins the run has no details for (cached in data/coin-info.json;
            one call per coin, about 2 seconds each, so run it only when no scan is running)
-  --lines  the same for the one-line coins, which show the X link when they have no text (10 to 15 minutes, in the background)
 Descriptions live in data/about.json ("chain:address" -> {"text", "basis", "date", "theme"}; theme is a key of
 common.THEMES) and are written by hand
 (2 or 3 sentences: what the coin is about, what it wants to express, why it caught on). They are kept across
@@ -35,10 +34,10 @@ for p in sorted(glob.glob(os.path.join(HERE, "..", "diary", "social-news-diary",
         if c and ca and r.get("叙事"):
             diary[k(c, ca)] = {"diary": r["叙事"], "diary_report": os.path.basename(os.path.dirname(p))}
 
-# the coins with a full paragraph and the open picks, with the facts the run collected
+# the coins on the list to read and the open picks, with the facts the run collected
 F, quotes = short_list.flows(WORK), short_list.market(WORK)
 d = short_list.load(os.path.join(HERE, "..", "diary", "picks", "picks.json"), {"picks": []})
-want = [(c, F[(c, a)]["address"]) for c, a in short_list.full(WORK)] + [(p["chain"], p["address"]) for p in d["picks"] if not p.get("closed") and short_list.eligible_pick(p, quotes, F)]
+want = [(c, F[(c, a)]["address"]) for c, a in short_list.full(WORK)] + [(p["chain"], p["address"]) for p in d["picks"] if p.get("by") == "wallet" and not p.get("closed") and short_list.eligible_pick(p, quotes, F)]
 coins = {k(c, a): {"chain": c, "address": a, "symbol": (F.get(short_list.key(c, a)) or {}).get("sym")} for c, a in want}
 for c in ("sol", "bsc"):
     for x in short_list.load(os.path.join(WORK, c, "screen.json"), []) + (short_list.load(os.path.join(WORK, c, "sm.json")) or {}).get("positions", []):
@@ -67,9 +66,6 @@ if "--fetch" in sys.argv:
     import gates
     ask = [(kk, e["chain"], e["address"]) for kk, e in coins.items()
            if (kk not in ABOUT or ALLC) and not e.get("twitter") and not e.get("website") and kk not in INFO]
-    if "--lines" in sys.argv:   # the one-line coins without a text get a link to their X post or account instead
-        D = short_list.dex(WORK)
-        ask += [("%s:%s" % x, x[0], F[x]["address"]) for x in short_list.everything(WORK) if not short_list.is_full(F[x]) and "%s:%s" % x not in ABOUT and "%s:%s" % x not in INFO and not (D.get("%s:%s" % x) or {}).get("x")]
     save = lambda: json.dump(INFO, open(INFO_PATH, "w", encoding="utf8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(len(ask), "coins to ask GMGN about", flush=True)
     for n, (kk, chain, addr) in enumerate(ask, 1):

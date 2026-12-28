@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Smart-money flow scan, both chains, one report. Runs every 12 hours and always covers the last 24 hours:
-# the owner's fixed rule is that each report has every coin the followed wallets traded in 24 hours, from $10 a wallet. Don't shorten it. Usage:
+# Smart-money flow scan, both chains, one report. Runs every 12 hours and always covers the last 24 hours.
+# The report has 100 coins at most, picked by the owner's rules in coins.choose(); all others stand on a second page. Usage:
 #   ./run.sh            scan Solana and BSC for the last 24 hours, then the SM wallets' last 7 days; aggregate, screen, check
-#                       SM positions, price every coin, write reports/STAMP.md (STAMP = Beijing YYYY-MM-DD-HHMM)
+#                       SM positions, price every coin, write reports/STAMP.md and STAMP-all.md (STAMP = Beijing YYYY-MM-DD-HHMM)
 #   ./run.sh report     re-render the latest run's report (e.g. after writing work/STAMP/notes.md or data/about.json)
 # A run takes about 90 minutes on GMGN's free plan. If it is interrupted, run it again: it resumes.
 set -euo pipefail

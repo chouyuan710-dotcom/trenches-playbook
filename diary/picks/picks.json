@@ -201,6 +201,26 @@
     "Malfoid x 2026-12-28 07:51": "选入以后一直没有高过 23.9 万，现在低 14%，等 1 月 4 日。",
     "DRB x 2026-12-27 20:05": "比选入低一成，没有新消息，等新年。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2026-12-29 07:00",
+   "t": 1798498745,
+   "order": [
+    "DOGEOLO wallet 2026-12-28 07:00",
+    "青鬼 wallet 2026-12-29 07:00",
+    "SOLANGELES wallet 2026-12-29 07:00",
+    "Singularity wallet 2026-12-28 19:12",
+    "POLYBEAR wallet 2026-12-28 07:00"
+   ],
+   "lesson": "Don't pay more than the wallet paid. In the last two reports, a wallet had bought an older coin for $500 or more, and sold nothing, 43 times. In five of those cases the price already stood more than 10% above what the wallet had paid. All five fell in the next twelve hours, by 15% in the middle, and three of them were my own picks: HUSS, 灭霸 and LUCE. The other 38 did about as well as all older coins. So a new pick may now stand no more than a tenth above the price its wallet paid. It is a small sample, so I keep counting. One rule I tested and kept: nothing younger than two weeks. Young coins won last night, but over the 20 half days since December 20 the middle young coin lost 15% in half a day, the middle older coin only 2%.",
+   "review": {
+    "LUCE wallet 2026-12-28 19:12": "开兴果4 在 00:44 全部卖出，只赚了约 $250。小狗的消息证实了，价格反而跌。选的时候已经比它的买入价高 19%，买贵了。理由没了，换掉。",
+    "DOGEOLO wallet 2026-12-28 07:00": "23 点那一小时冲到过 $900k，到 +30% 时已经先卖一半。SM 大户还是一枚没卖，另一半留下。",
+    "Singularity wallet 2026-12-28 19:12": "凌晨 3 点到过 +41%，先卖了一半，现在回到选入的价格。天行者1 只卖了 28%，所以另一半留下。",
+    "AMBA wallet 2026-12-28 19:12": "00:00 收在 $412k，跌破 $420k 的线，出局。没有坏消息，SM 那笔也还拿着；是我买高了，选它以前两天里它已经涨了快两倍。",
+    "POLYBEAR wallet 2026-12-28 07:00": "没破线，20 点那一小时到过 +22%。nihao18 的 $2.9k 还全部拿着，所以留下，但一直没有新的钱包买。"
+   }
   }
  ],
  "picks": [
@@ -880,8 +900,8 @@
    "t": 1798344814,
    "mcap": 109306,
    "now": {
-    "t": 1798458360,
-    "mcap": 100789
+    "t": 1798498448,
+    "mcap": 177330
    },
    "out": 90000,
    "why": "开发者今天又交了东西：[14:36 说，用股票配对的发币合约已经放上 BSC 测试网](https://x.com/CemBNB/status/2137437532585439706)，可以和英伟达、苹果、特斯拉这些股票的代币配对；[19:04 做了第二次回购，销毁约 119 万枚](https://x.com/CemBNB/status/2137505031754534992)。BSC 的 Hooke 升级[据报道在 1 月中下旬](https://crypto.news/bnb-chain-hooke-quantum-security-upgrade/)。",
@@ -927,15 +947,15 @@
    "t": 1798344814,
    "mcap": 141281,
    "now": {
-    "t": 1798458368,
-    "mcap": 151501
+    "t": 1798498452,
+    "mcap": 230326
    },
    "out": 100000,
    "why": "昨晚冲到约 25 万又跌回来，今天多数时候在 15 万到 20 万之间来回，现在约 15 万，比 12 月 27 日选入时高 7%。[02:22 把老游戏 DOOM 编译成一个 Solana 程序](https://x.com/RattleSnake_sol/status/2137252699573772438)，在浏览器里就能玩，外行也看得懂。@cfm_sol 14:42 又在约 17 万时介绍了它。",
    "risk": "涨 30% 该卖的那一半，昨晚 21 点多就该卖了，现在拿的是另一半。今天 19 点多它从约 19.6 万一下跌到约 12.6 万，又弹回来一些，走势和筹码两项现在都没过。让持币人有收入的那个东西还没有细节。发币人卖没卖完，工具查不出来。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
    "hi": {
-    "t": 1798380000,
-    "mcap": 254615
+    "t": 1798491600,
+    "mcap": 264719
    },
    "h24": 169702
   },
@@ -1048,8 +1068,8 @@
    "t": 1798373134,
    "mcap": 10151641,
    "now": {
-    "t": 1798458372,
-    "mcap": 9088327
+    "t": 1798498456,
+    "mcap": 8969641
    },
    "out": 8500000,
    "why": "日期是新年。去年 12 月 27 日到今年 1 月 4 日，它涨了 86%。大 Meme 币过去两个新年也都涨了，买点在 29 到 31 日的最后一跌。它 661 天了，池子有约 100 万美元，跌的时候卖得出去。",
@@ -1057,7 +1077,8 @@
    "hi": {
     "t": 1798373134,
     "mcap": 10151641
-   }
+   },
+   "h24": 9042012
   },
   {
    "id": "HUSS wallet 2026-12-28 07:00",
@@ -1093,15 +1114,15 @@
    "t": 1798412606,
    "mcap": 418277,
    "now": {
-    "t": 1798458376,
-    "mcap": 462152
+    "t": 1798498460,
+    "mcap": 506512
    },
    "out": 330000,
-   "why": "The check I promised came out well: SM paid名人币庄4 has sold nothing. It added $500 at 07:33 and now has $13.0k in it. 厉害stonk庄9 holds its $5.3k from December 25 too. The coin is up since this morning, while most others fell.",
-   "risk": "One wallet carries it. If paid名人币庄4 sells, the price goes with it, as SQUIRE and AgenC showed last night. There is no date ahead.",
+   "why": "It ran to $900k in the hour after 23:00, so half of it was sold at +30% by the plan. The other half stays, because its wallets stayed: SM paid名人币庄4 still has not sold one coin, and poad早期大户 bought $496 at 02:52. The coin speaks for Venice AI, a service for private AI, just while everybody argues about who may give strong AI models away; Venice's own coin VVV, worth $1.8B, rose 12% in the last day. At 21:32 it [asked CoinGecko to list it](https://x.com/ildogeolo/status/2137542321105190970).",
+   "risk": "One wallet carries it. If paid名人币庄4 sells, the price goes with it. It has already lost more than 40% from the peak of the night, and there is no fixed date.",
    "hi": {
-    "t": 1798426800,
-    "mcap": 532959
+    "t": 1798470000,
+    "mcap": 900495
    }
   },
   {
@@ -1163,15 +1184,15 @@
    "t": 1798412606,
    "mcap": 275618,
    "now": {
-    "t": 1798458379,
-    "mcap": 253075
+    "t": 1798498464,
+    "mcap": 256883
    },
    "out": 235000,
-   "why": "It stays, because its reason still stands: nihao18 holds all of the $2.9k it bought at 03:46. Pump.fun and Polymarket move closer: after the leaderboard came [live bets on Pump.fun, with Polymarket behind them](https://x.com/polybearUSDC/status/2137433924993466710).",
-   "risk": "It has nothing to do with Polymarket itself, and there is no date. It fails one check: the creator still holds coins. Nobody else among our wallets has bought it since, and the price is not far above the line.",
+   "why": "It stays, because its reason still stands: nihao18 holds all of the $2.9k it bought on December 28 at 03:46. It was up 22% in the evening, and its line has not been touched.",
+   "risk": "It has nothing to do with Polymarket itself, the creator still holds coins, and there is no date. Nobody else among our wallets has bought it since.",
    "hi": {
-    "t": 1798416000,
-    "mcap": 331116
+    "t": 1798459200,
+    "mcap": 335258
    }
   },
   {
@@ -1183,15 +1204,15 @@
    "t": 1798415497,
    "mcap": 239317,
    "now": {
-    "t": 1798458383,
-    "mcap": 206683
+    "t": 1798498468,
+    "mcap": 251852
    },
    "out": 170000,
    "why": "日期最清楚。HBO 的《哈利·波特》[1 月 4 日起每周一更新，到 2 月 8 日](https://www.nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259)，一共六次。它是老币，88 天，创建者已经卖光。梗在圈外先火，[梗百科 Know Your Meme 9 月 30 日专门写过](https://trending.knowyourmeme.com/editorials/guides/what-is-the-malfoid-meme-the-viral-female-draco-malfoy-fan-art-trend-explained)。关注钱包 Gotrila 从昨晚到今早分几次买了约 1,400 美元，一枚没卖。",
    "risk": "比选入时低约 14%，一天只有几万美元的成交，走势和筹码两项现在都没过。不是官方的。这个梗在美国有争议，[有媒体说它是右翼圈子的玩笑](https://www.planet-today.com/2026/11/malfoid-meme-why-harry-potter-fan.html)。前十拿着约 31%，我的要求是 30% 以下。24 小时里名单没有人说到它。",
    "hi": {
-    "t": 1798415497,
-    "mcap": 239317
+    "t": 1798484400,
+    "mcap": 262966
    }
   },
   {
@@ -1203,15 +1224,20 @@
    "t": 1798456342,
    "mcap": 249215,
    "now": {
-    "t": 1798458387,
-    "mcap": 251034
+    "t": 1798498745,
+    "mcap": 222249
    },
    "out": 185000,
    "why": "The older and calmer way to play the Pope's puppy. Luce is the cartoon pilgrim that the Vatican itself presented in October 2024, and the coin has lived for more than two years. When there is news about the Pope, it wakes up: [it rose 134% after Pope Francis died](https://coinmarketcap.com/academy/article/cryptocurrency-luce-surges-134percent-after-pope-francis-death-driven-by-speculation-and-online-hype). 开兴果4 bought $3.2k at 14:16 and holds all of it. It is the only one of the five that passes every check. The next fixed date is January 17, the blessing of the animals.",
    "risk": "Only one of our wallets bought it. Its X account has not said a word about Max so far, and the Vatican has not confirmed the puppy. If the first official photo comes and the price does not move, the idea was wrong.",
    "hi": {
-    "t": 1798456342,
-    "mcap": 249215
+    "t": 1798466400,
+    "mcap": 251843
+   },
+   "closed": {
+    "t": 1798498745,
+    "mcap": 222249,
+    "why": "left the list"
    }
   },
   {
@@ -1223,15 +1249,15 @@
    "t": 1798456342,
    "mcap": 122376,
    "now": {
-    "t": 1798458391,
-    "mcap": 122376
+    "t": 1798498476,
+    "mcap": 122304
    },
    "out": 88000,
-   "why": "A wallet that knows this coin is back. 天行者1 has traded it twice before and won both times, +29% at the end of November and +35% on December 14. At 12:02 today it bought $2.1k, more than ever before, and holds. Half an hour later the project showed [a new site with an AI agent that works on its own](https://x.com/Singularityxsol/status/2137406193567948983); it says the agent pays for its computing from the coin's creator fees. The coin is small, 330 days old, and close to its price of the last days.",
-   "risk": "天行者1 sells fast: last time it was out again on the same day. Only about $8k of the coin is traded in a day, so a small order moves the price. The creator still holds coins, and I could not check what the agent really does.",
+   "why": "It touched +41% at 03:00, so half of it was sold at +30% by the plan; now it is back where I chose it. The check I promised: 天行者1 sold 28% of its coins at 23:25, for $555, and still holds the rest. The project keeps posting about its AI agent, which works on Solana by itself and pays for its computing with the coin's creator fees.",
+   "risk": "天行者1 is a fast trader and has begun to sell. Only a few thousand dollars are traded in a day, so one sale moves the price by a tenth. The creator still holds coins.",
    "hi": {
-    "t": 1798456342,
-    "mcap": 122376
+    "t": 1798484400,
+    "mcap": 172704
    }
   },
   {
@@ -1243,8 +1269,8 @@
    "t": 1798456342,
    "mcap": 552426,
    "now": {
-    "t": 1798458394,
-    "mcap": 459680
+    "t": 1798498480,
+    "mcap": 455697
    },
    "out": 420000,
    "why": "The nearest date: on January 1 Amoeba Farm opens its markets for the first quarter and [a new index for lab supplies, BIOX](https://x.com/AmoebaFarm/status/2137258028919378105). After that [a fund named Icarus brings $100,000 of liquidity](https://x.com/AmoebaFarm/status/2136203714251862220), says the project. SM jelly阴谋4 bought $2.4k between 06:17 and 06:38, at about today's price, and holds.",
@@ -1252,6 +1278,11 @@
    "hi": {
     "t": 1798456342,
     "mcap": 552426
+   },
+   "closed": {
+    "t": 1798473600,
+    "mcap": 412055,
+    "why": "exit line"
    }
   },
   {
@@ -1263,12 +1294,48 @@
    "t": 1798458539,
    "mcap": 706575,
    "now": {
-    "t": 1798458539,
-    "mcap": 706575
+    "t": 1798498484,
+    "mcap": 903224
    },
    "out": 520000,
    "why": "今天有真新闻，也有日期。日本媒体报道，[市川市长今天宣布，2 月 6 日下午一点半为 Punch 办告别会，动物园里还准备立一座铜像](https://topics.smt.docomo.ne.jp/article/sankei/life/sankei-_life_trend_H2KTQS72X5DH3FHWHJRBQCPMFY)；[动物园说 1 月中旬公布死因，今年的游客比去年多一倍](https://news.yahoo.co.jp/articles/ba0cb14b715b1f4a1f950ed4409bd1e437c16e8b)。[币的账号 17:19 也说了，会有铜像，2 月 6 日大家一起纪念它](https://x.com/Punch_on_sol/status/2137478488110374949)。今天上午 10 点起，它从约 52 万往上走，现在约 71 万。它是 326 天的老币，约 2.95 万人拿着，前十只占 10%，创建者卖光了，池子约 19 万美元，走势和筹码两项都过。",
-   "risk": "告别会还有 40 天，中间可能又跌回去。去世那天它冲到约 854 万，之后一路跌到昨天的约 50 万，上面套着很多人。今天中午最高约 81 万，下午一度跌到约 55 万，关注钱包 Claudia3 就在那时亏着卖光了约 7,900 美元。日文报道的原文我这里打不开，看到的是标题和搜索摘要。名单里这一天没有人说到它。"
+   "risk": "告别会还有 40 天，中间可能又跌回去。去世那天它冲到约 854 万，之后一路跌到昨天的约 50 万，上面套着很多人。今天中午最高约 81 万，下午一度跌到约 55 万，关注钱包 Claudia3 就在那时亏着卖光了约 7,900 美元。日文报道的原文我这里打不开，看到的是标题和搜索摘要。名单里这一天没有人说到它。",
+   "hi": {
+    "t": 1798488000,
+    "mcap": 1055994
+   }
+  },
+  {
+   "id": "青鬼 wallet 2026-12-29 07:00",
+   "by": "wallet",
+   "symbol": "青鬼",
+   "chain": "sol",
+   "address": "8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump",
+   "t": 1798498745,
+   "mcap": 156323,
+   "now": {
+    "t": 1798498745,
+    "mcap": 156323
+   },
+   "out": 115000,
+   "why": "A monster that Japan has known since 2004, from games and films. 天行者1 bought $2.4k at 06:18 on December 28, added a little at 01:34 and at 06:17 today, and has sold nothing. [Two of the newest games came to the PlayStation 5 on December 17](https://www.gematsu.com/2026/11/ao-oni-the-horror-of-blueberry-onsen-plus-and-ao-oni-2-coming-to-ps5-on-december-17). The coin is 34 days old, has a big pool for its size, and is one of only two in this list that pass every check.",
+   "risk": "No date ahead. 天行者1 trades fast, and it is also the wallet behind Singularity, so two of the five depend on it."
+  },
+  {
+   "id": "SOLANGELES wallet 2026-12-29 07:00",
+   "by": "wallet",
+   "symbol": "SOLANGELES",
+   "chain": "sol",
+   "address": "8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump",
+   "t": 1798498745,
+   "mcap": 342425,
+   "now": {
+    "t": 1798498745,
+    "mcap": 342425
+   },
+   "out": 250000,
+   "why": "The biggest buy of an SM wallet in an older coin that was not sold again: 厉害眼钱狗内幕13 put $7.5k into it at 21:13 and holds everything. The price is now a little below what it paid. SolAngeles is a cartoon show about the people of the coin scene, 221 days old, with 9,600 followers on X. There is something ahead: [next week everybody can make a cartoon with one click](https://x.com/solangelestv/status/2137231293213446549), says the team. The pool is big for its size.",
+   "risk": "That one wallet pushed the price up itself, from $305k to $402k within a minute, and after it almost nobody traded. The team named no exact day, and the creator still holds coins. Some of its jokes are in very bad taste, which can keep big names away."
   }
  ]
 }

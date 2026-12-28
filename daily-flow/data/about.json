@@ -4034,9 +4034,9 @@
   "theme": "zcash"
  },
  "bsc:0xf743d5f2389cbdaea06f6f36f5c0b4eb208f7777": {
-  "basis": "name and links",
-  "date": "2026-12-22",
-  "text": "空气币 (\"air coin\", slang for a worthless token), a flap.sh coin on a post by He Yi of Binance. One of two copies.",
+  "basis": "name and the post behind it",
+  "date": "2026-12-29",
+  "text": "空气币, 'air coin', is Chinese slang for a token with nothing behind it. It was launched on Flap off a post by He Yi, the co-founder of Binance, and a second coin has the same name. There is no product, as the name itself says.",
   "theme": "cz"
  },
  "bsc:0xf764158fc16e373a49838be97caafe79366b7777": {
@@ -4413,8 +4413,8 @@
  },
  "sol:258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump": {
   "basis": "name, pool and the linked X posts",
-  "date": "2026-12-25",
-  "text": "The Prompter, a coin about the streamer xQc, who went viral in December for making Roblox games with Claude. The post it links calls them a 'generational prompter'. Paired with the Anthropic share.",
+  "date": "2026-12-29",
+  "text": "The Prompter, a coin about the streamer xQc, who went viral in December for making Roblox games with an AI assistant. The post it links calls xQc a 'generational prompter'. Its pool is paired with the pre-IPO share of Anthropic, the company that also made the assistant that writes this report.",
   "theme": "famous"
  },
  "sol:25JUPL6ksapY1iCLWkFcSaXaA6Ar3W7JDCdPjeSApump": {
@@ -4848,6 +4848,12 @@
   "date": "2026-12-28",
   "text": "bullon. No links, only the name is known.",
   "theme": "unclear"
+ },
+ "sol:2UZuRrgZsxqeVwXRd7CyiWuVwvHQfmpPxZJMEHcCMtxQ": {
+  "basis": "a joke from the X account @MurrayHillGuy1",
+  "date": "2026-12-29",
+  "text": "Caveman Chad is Grug, the man of a dating joke that @MurrayHillGuy1 calls \"the craziest experiment yet\" (December 28). Grug is 6'4, has no job, and may talk to women on dating apps only in caveman words like \"Number\" or \"My cave\", to see if good looks are enough. The coin is only named after that post; its link goes to a page on the launchpad payday.direct.",
+  "theme": "culture"
  },
  "sol:2UkxFoy9bGfQtQCZphXRXvmWQdDTvnyLEb8DV4E2ySba": {
   "basis": "name only",
@@ -5418,6 +5424,12 @@
   "date": "2026-12-28",
   "text": "Glazing, internet slang for praising somebody too much.",
   "theme": "culture"
+ },
+ "sol:3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi": {
+  "basis": "@usepqpay's posts",
+  "date": "2026-12-29",
+  "text": "PQ402 (pq402.com), payments for AI agents: an agent pays for a service over the web and gets a receipt with a quantum-safe signature. The coin came out on December 29 at 02:02. At 04:32 the team said it had [passed all ten of Solana's quantum-readiness tasks](https://x.com/usepqpay/status/2137647932199641100) on the test network; I have not checked that.",
+  "theme": "ai"
  },
  "sol:3Fk8xvBg1fmcxNgsxgJB9xTAK81a8dNebp1jZYjQpump": {
   "basis": "X post",
@@ -7300,7 +7312,7 @@
  "sol:5Z1SJZ9UQkKNu5jNk1S4DWSfPQXW1ib2K8yrzuqLpump": {
   "basis": "name only",
   "date": "2026-12-29",
-  "text": "'Geeked' is slang for wildly excited. The coin came out on December 28 and has no links; there is nothing behind it but the word.",
+  "text": "'Geeked' is slang for wildly excited. The coin came out on December 25 and has no links; there is nothing behind it but the word.",
   "theme": "culture"
  },
  "sol:5ZZJzQjWPmh4cGhwqK8xSHNrvnZEneVfhq7jQfCGpump": {
@@ -9598,7 +9610,7 @@
  "sol:8Zm2fvD3y7hB9jqJvzFoREJPEBXacpuxDhAuktZxpump": {
   "basis": "name only",
   "date": "2026-12-29",
-  "text": "Brocrew, by its name a crew of 'bros', friends who stick together. The coin is from December 28 and has no links, so there is nothing more to see.",
+  "text": "Brocrew, by its name a crew of 'bros', friends who stick together. The coin is from December 24 and has no links, so there is nothing more to see.",
   "theme": "unclear"
  },
  "sol:8ZwVpre6Got1GxAbZZGZ36B4o6kTFWSLn5TwBMUBT1E5": {
@@ -11247,8 +11259,8 @@
  },
  "sol:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": {
   "basis": "name and links",
-  "date": "2026-12-19",
-  "text": "nova popstar, a pop-star character called Nova with its own site (therealnova.com). Its two runs came from buyers outside our wallet list. I could only see its name and links.",
+  "date": "2026-12-29",
+  "text": "nova popstar, a made-up pop star called Nova with its own site (therealnova.com). I could only see its name and links, and no story behind it.",
   "theme": "animals"
  },
  "sol:AoQGnPGXWHo9FfSVhPTmhJGvGXisEDwfaRPnDHHRpump": {
@@ -11660,8 +11672,8 @@
  },
  "sol:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
   "basis": "diary",
-  "date": "2026-12-20",
-  "text": "OP_CAT, an Etchy rune named after OP_CAT, a proposed Bitcoin script opcode. The Social News Diary lists it among the first Etchy coins people cited, and warns that a Bitcoin protocol name gives holders no rights.",
+  "date": "2026-12-29",
+  "text": "OP_CAT, a rune coin from the Bitcoin launchpad Etchy. It is named after OP_CAT, an old Bitcoin command that some developers want to switch on again so that Bitcoin can do more. The coin has no part in that work, and the name gives holders no rights.",
   "theme": "btc"
  },
  "sol:BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump": {
@@ -14591,6 +14603,12 @@
   "text": "Clara, a sheep from a ceremony in Osaka. On December 25 the Tsutenkaku tower handed the old zodiac animal over to the new one for the Year of the Sheep, and the Japanese broadcaster NHK reported it. The coin came out a day later.",
   "theme": "goat"
  },
+ "sol:FJqgeD2R1vsUy1n6wgbJUzjhsAh9UyWkib8vQB8CFUx7": {
+  "basis": "name and pool",
+  "date": "2026-12-29",
+  "text": "minecat, one of the many copies of the cat with the miner's helmet. It came out some hours after the first minecat, and its pool is also paired with RUSH, the coin of the mining game Sat Rush. It has no links.",
+  "theme": "animals"
+ },
  "sol:FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": {
   "basis": "diary",
   "date": "2026-12-20",
@@ -15493,8 +15511,8 @@
  },
  "sol:GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump": {
   "basis": "diary",
-  "date": "2026-12-20",
-  "text": "Gnome Floyd, a garden-gnome meme with a sticker pack and a merch site. The Social News Diary says it spreads through meme images, and to watch same-name copies and how deep the exit liquidity is.",
+  "date": "2026-12-29",
+  "text": "Gnome Floyd, a garden-gnome meme with a sticker pack and a merch site. It spreads through meme pictures. There are other coins with the same name, so check the address.",
   "theme": "culture"
  },
  "sol:Gg1f3Uow911h5yPY7tiEV1dxdDM9uTMXJwZeWWgqLmDM": {

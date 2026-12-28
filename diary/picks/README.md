@@ -4,18 +4,20 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## Wallet report, since December 27
 
-16 picks, 4 up, average -12%, middle -10%. 1 of them rose 30% or more first; with half sold there the average is -11%.
+16 picks, 3 up, average -13%, middle -11%. 3 of them rose 30% or more first; with half sold there the average is -10%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-28 19:12 | [LUCE](https://gmgn.ai/sol/token/CBdCxKo9QavR9hfShgpEBG3zekorAeD7W1jfq2o3pump) | $249k | +0% | $251k · open | **+1%** | +1% |
-| 12-28 19:12 | [Singularity](https://gmgn.ai/sol/token/4btUt5tQrN9MSfiHzZMdHf2ognjQZrWErjSJ9aiApump) | $122k | +0% | $122k · open | **+0%** | +0% |
-| 12-28 19:12 | [AMBA](https://gmgn.ai/sol/token/BxKJN4PKAT2CFhVbsyKzVyCznu5a2n2oVh8Pb2wdDjam) | $552k | +0% | $460k · open | **-17%** | -17% |
+| 12-29 06:59 | [青鬼](https://gmgn.ai/sol/token/8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump) | $156k | +0% | $156k · open | **+0%** | +0% |
+| 12-29 06:59 | [SOLANGELES](https://gmgn.ai/sol/token/8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump) | $342k | +0% | $342k · open | **+0%** | +0% |
+| 12-28 19:12 | [LUCE](https://gmgn.ai/sol/token/CBdCxKo9QavR9hfShgpEBG3zekorAeD7W1jfq2o3pump) | $249k | +1% | $222k · 12-29 06:59 · left the list | **-11%** | -11% |
+| 12-28 19:12 | [Singularity](https://gmgn.ai/sol/token/4btUt5tQrN9MSfiHzZMdHf2ognjQZrWErjSJ9aiApump) | $122k | +41% | $122k · open | **-0%** | +15% |
+| 12-28 19:12 | [AMBA](https://gmgn.ai/sol/token/BxKJN4PKAT2CFhVbsyKzVyCznu5a2n2oVh8Pb2wdDjam) | $552k | +0% | $412k · 12-29 00:00 · exit line | **-25%** | -25% |
 | 12-28 07:03 | [HUSS](https://gmgn.ai/sol/token/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump) | $442k | +0% | $357k · 12-28 19:12 · left the list | **-19%** | -19% |
-| 12-28 07:03 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +27% | $462k · open | **+10%** | +10% |
+| 12-28 07:03 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +115% | $507k · open | **+21%** | +26% |
 | 12-28 07:03 | [灭霸](https://gmgn.ai/bsc/token/0xb797e101b46961ce340b5ed03d5523fb39957777) | $105k | +0% | $72.6k · 12-28 12:00 · exit line | **-31%** | -31% |
 | 12-28 07:03 | [Imagine](https://gmgn.ai/sol/token/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump) | $1.64M | +13% | $1.15M · 12-28 16:00 · exit line | **-29%** | -29% |
-| 12-28 07:03 | [POLYBEAR](https://gmgn.ai/sol/token/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump) | $276k | +20% | $253k · open | **-8%** | -8% |
+| 12-28 07:03 | [POLYBEAR](https://gmgn.ai/sol/token/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump) | $276k | +22% | $257k · open | **-7%** | -7% |
 | 12-27 18:36 | [BOND](https://gmgn.ai/sol/token/FzHT8dVuPeHeYMKG7ApED14qsBqSpgq6XDL4oJPvbond) | $239k | +38% | $190k · 12-28 07:03 · left the list | **-21%** | +5% |
 | 12-27 18:36 | [FXN](https://gmgn.ai/sol/token/92cRC6kV5D7TiHX1j56AbkPbffo9jwcXxSDQZ8Mopump) | $273k | +7% | $275k · 12-28 07:03 · left the list | **+1%** | +1% |
 | 12-27 18:36 | [GANG](https://gmgn.ai/bsc/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405) | $367k | +5% | $374k · 12-28 07:03 · left the list | **+2%** | +2% |
@@ -27,17 +29,17 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## X report, since December 27
 
-7 picks, 1 up, average -17%, middle -14%. 4 of them rose 30% or more first; with half sold there the average is -4%.
+8 picks, 4 up, average +6%, middle -3%. 5 of them rose 30% or more first; with half sold there the average is +11%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-28 19:48 | [Punch](https://gmgn.ai/sol/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | $707k | +0% | $707k · open | **+0%** | +0% |
-| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +0% | $207k · open | **-14%** | -14% |
-| 12-27 20:05 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $10.15M | +0% | $9.09M · open | **-10%** | -10% |
+| 12-28 19:48 | [Punch](https://gmgn.ai/sol/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | $707k | +49% | $903k · open | **+28%** | +29% |
+| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +10% | $252k · open | **+5%** | +5% |
+| 12-27 20:05 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $10.15M | +0% | $8.97M · open | **-12%** | -12% |
 | 12-27 12:13 | [BBLX](https://gmgn.ai/sol/token/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | $117k | +32% | $63.4k · 12-28 07:51 · left the list | **-46%** | -8% |
-| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +215% | $101k · open | **-8%** | +11% |
+| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +215% | $177k · open | **+62%** | +46% |
 | 12-27 12:13 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $371k | +36% | $267k · 12-28 19:48 · left the list | **-28%** | +1% |
-| 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +80% | $152k · open | **+7%** | +19% |
+| 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +87% | $230k · open | **+63%** | +47% |
 | 12-27 12:13 | [HWAN](https://gmgn.ai/sol/token/FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs) | $816k | +0% | $625k · 12-27 20:05 · left the list | **-23%** | -23% |
 
 ## Lists I gave in chat, December 21 to 25
@@ -69,6 +71,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-29 07:00, wallet report.** Don't pay more than the wallet paid. In the last two reports, a wallet had bought an older coin for $500 or more, and sold nothing, 43 times. In five of those cases the price already stood more than 10% above what the wallet had paid. All five fell in the next twelve hours, by 15% in the middle, and three of them were my own picks: HUSS, 灭霸 and LUCE. The other 38 did about as well as all older coins. So a new pick may now stand no more than a tenth above the price its wallet paid. It is a small sample, so I keep counting. One rule I tested and kept: nothing younger than two weeks. Young coins won last night, but over the 20 half days since December 20 the middle young coin lost 15% in half a day, the middle older coin only 2%.
 - **12-28 19:50, X report.** 五枚里有三枚到过 +30%，照计划各卖了一半，剩下的一半又都从高点跌掉四成到七成。所以先卖一半这条留着。**这次再加一条：新选的币，离它 24 小时的最高点不能超过四分之一。**我把自己以前选过的 40 枚拿出来查，选的时候比高点低四分之一以上的有 16 枚，平均亏 31%。OpiumBird 跌了三分之一，上期说好等它跌下来再看，照这一条就不选。
 - **12-28 19:12, wallet report.** Never buy the crash after a spike. I went back through all 40 picks I have given since December 21. The 16 that already stood more than a quarter below their highest price of the last 24 hours lost 31% on average. The 16 that stood 10% to 25% below it lost 17%. The 8 closest to their high did best, +13%, though one big winner made that number. Imagine and 灭霸 were of the first kind, and both broke their exit line today. So a new pick must now stand no more than a quarter below its high of the last 24 hours. How much a coin had already risen made little difference.
 - **12-28 07:51, X report.** 昨天中午选的四枚小币，全都先涨过 30%，后来又从最高点跌掉三成到六成。最高点来得很快，都在选入后 3 到 11 小时之内：BBLX 3 小时，PQA 5 小时，RATTLESNAKE 10 小时，INSTAR 11 小时。方向选对了，钱是在回落里丢的。**所以改一点：小币一买就把 +30% 卖一半的单子挂好，不等下一份报告**。另外认一个错，HWAN 昨晚在 62.5 万换掉，现在约 71 万，换早了。

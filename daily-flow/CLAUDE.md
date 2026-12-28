@@ -4,6 +4,8 @@ Each combined Solana and BSC report has three parts and nothing else.
 
 **Market cap rule for all three parts.** Skip meme coins below $10,000 USD in market cap. Do not research, rank or mention them, including in the narrative, picks, review, short lines and swap routes. Exactly $10,000 qualifies. Use the run's existing prices and estimates. Keep the existing treatment of unknown caps and non-meme tokens. Preserve the raw scan and pick history.
 
+**$10 rule for part 3.** The user, 2026-12-28: "if the coin trade under 10 dollars don't include in report", meaning "the trade volume someone buy and sell the coin". A wallet that bought plus sold less than $10 of a coin in the window is left out of that coin's line. A coin where no wallet reached $10 is left out completely, also when it is not a meme. Exactly $10 qualifies. It is `coins.MIN_TRADED`; the totals in the first lines still count every trade.
+
 1. **The narrative.** What the wallets trade now, then two or three narratives that could become big: the date or the sign to wait for, and the coin. Mark an unconfirmed event as a proposal or a hypothesis.
 2. **My top five**, each with its CA, days, what it does, how the wallets did, why, risk and plan. Then **上期判断复盘｜这次学到了什么** in Chinese: one line per eligible pick of the last list, filled in from the log, and three or four short sentences.
    - Link the [previous report](reports/README.md) and answer the check it left.
@@ -11,7 +13,7 @@ Each combined Solana and BSC report has three parts and nothing else.
    - Say what changes in the next picks, and why.
    - Leave one specific check for the next report.
 3. **Every eligible coin the followed wallets traded in the last 24 hours**, on Solana and BSC. For each one its market cap, days and CA, what it is doing or what people talk about, and how the wallets did.
-   - Include every coin that meets the rule, even if the wallet traded less than $1. `report.py` stops with NOT COMPLETE when an eligible coin is missing.
+   - Include every coin that meets both rules. `report.py` stops with NOT COMPLETE when an eligible coin is missing.
    - Number the coins 1., 2., 3. and so on, through all groups. The first lines say how many coins there are to read, which numbers have a paragraph and which have one line, and which can be skipped. The user asked for this on 2026-12-28: so many coins are hard to read without knowing how many there are. `report.py` does it.
    - Bigger coins get a paragraph of two or three sentences, the others one line. When nothing is known about a small coin, its line shows its own X link and site.
    - No opinion, no list of gates, no separate section for the fomo wallets.

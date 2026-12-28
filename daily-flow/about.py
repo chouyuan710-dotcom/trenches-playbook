@@ -69,8 +69,7 @@ if "--fetch" in sys.argv:
            if (kk not in ABOUT or ALLC) and not e.get("twitter") and not e.get("website") and kk not in INFO]
     if "--lines" in sys.argv:   # the one-line coins without a text get a link to their X post or account instead
         D = short_list.dex(WORK)
-        ask += [("%s:%s" % x, x[0], F[x]["address"]) for x in short_list.everything(WORK) if F[x]["b"] + F[x]["s"] >= 1
-                and not short_list.is_full(F[x]) and "%s:%s" % x not in ABOUT and "%s:%s" % x not in INFO and not (D.get("%s:%s" % x) or {}).get("x")]
+        ask += [("%s:%s" % x, x[0], F[x]["address"]) for x in short_list.everything(WORK) if not short_list.is_full(F[x]) and "%s:%s" % x not in ABOUT and "%s:%s" % x not in INFO and not (D.get("%s:%s" % x) or {}).get("x")]
     save = lambda: json.dump(INFO, open(INFO_PATH, "w", encoding="utf8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(len(ask), "coins to ask GMGN about", flush=True)
     for n, (kk, chain, addr) in enumerate(ask, 1):

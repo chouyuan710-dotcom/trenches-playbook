@@ -5,7 +5,7 @@ usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the win
 
 The report has three parts only (since 2026-12-27): the narrative now and what could be big next; my top five with a review of the
 last five; and every eligible coin the followed wallets traded in the last 24 hours, with its CA, its age, what it is doing and how every
-wallet did with it. Skip meme coins below $10,000 market cap. The bigger coins get a full paragraph, the others one line. Every coin of part 3
+wallet did with it. Skip meme coins below $10,000 market cap, and wallets that traded less than $10 of a coin. The bigger coins get a full paragraph, the others one line. Every coin of part 3
 has a running number, and its first lines say how many coins there are to read (since 2026-12-28).
 
 WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, dex.json (prices.py), an optional
@@ -43,7 +43,7 @@ WORK, STAMP = sys.argv[1], sys.argv[2]
 load, key = coins.load, coins.key
 S = coins.summaries(WORK)
 CHAINS = list(S)
-ALL_FLOW = coins.flows(WORK)
+RAW, ALL_FLOW = coins.flows(WORK, every=True), coins.flows(WORK)   # all trades, for the totals; and those of $10 or more, for the page
 SCREEN = {c: load(os.path.join(WORK, c, "screen.json"), []) for c in CHAINS}
 SMJ = {c: load(os.path.join(WORK, c, "sm.json")) for c in CHAINS}
 LIVE = load(os.path.join(WORK, "live.json"), {})
@@ -147,20 +147,19 @@ def coin(chain, addr):   # for the top five
 # Filter only the in-memory lists used for display. Keep the grading history intact.
 d_ = picks.load()
 for lst in picks.of(d_, "wallet")[-2:]:
-    lst["order"] = [p["id"] for p in picks.picks_in(d_, lst) if coins.eligible_pick(p, MARKET, ALL_FLOW)]
+    lst["order"] = [p["id"] for p in picks.picks_in(d_, lst) if coins.eligible_pick(p, MARKET, RAW)]
 FIVE = [key(p["chain"], p["address"]) for p in picks.picks_in(d_, picks.of(d_, "wallet")[-1])]
 SHOW = coins.everything(WORK, skip=FIVE)
 FULL = [k for k in SHOW if coins.is_full(FLOW[k])]
-LINES = [k for k in SHOW if not coins.is_full(FLOW[k]) and not coins.is_dust(FLOW[k])]
-DUST = [k for k in SHOW if not coins.is_full(FLOW[k]) and coins.is_dust(FLOW[k])]
+LINES = [k for k in SHOW if not coins.is_full(FLOW[k])]
 OTHER = sorted((k for k in FLOW if coins.other_token(WORK, k, FLOW)), key=lambda k: -FLOW[k]["b"] - FLOW[k]["s"])
 total = lambda f: sum(S[c][f] for c in CHAINS)
 hrs = round((first["now"] - first["cutoff"]) / 3600)
 at = [MARKET[k].get("checked_at") or first["now"] for k in FIVE + SHOW if MARKET.get(k)] or [first["now"]]
 at = picks.bj(max(at), "%H:%M") if max(at) - min(at) < 600 else f"{picks.bj(min(at), '%H:%M')} to {picks.bj(max(at), '%H:%M')}"
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
-     f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded {len(ALL_FLOW):,} coins before filtering: "
-     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets bought {usd(total('sm_buy_usd'))}, sold {usd(total('sm_sell_usd'))}." + f" Prices from {at}. Meme coins below ${coins.MIN_MCAP:,} market cap are omitted.", "",
+     f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded {len(RAW):,} coins before filtering: "
+     f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets bought {usd(total('sm_buy_usd'))}, sold {usd(total('sm_sell_usd'))}." + f" Prices from {at}. Left out: meme coins below ${coins.MIN_MCAP:,} market cap, and trades where one wallet bought plus sold less than ${coins.MIN_TRADED} of a coin.", "",
      *([part["Note"], ""] if part.get("Note") else []),
      "## 1. The narrative", "", "### Now", "", part.get("Now", "_not written yet_"), "", f"Share of the wallets' trading: {TOPICS}.", "",
      "### Could be big next", "", part.get("Next", "_not written yet_"), "",
@@ -227,17 +226,17 @@ def source(k):
 
 PASSED = {k: o for k, o in coins.passed(WORK).items() if o["what"] or coins.eligible(MARKET.get(k))}
 # One running number through all groups of part 3, so that the reader knows how many coins there are and where they are.
-NUM, ENDS = itertools.count(1), [0, *itertools.accumulate(map(len, (FULL, LINES, DUST, OTHER, PASSED)))]
+NUM, ENDS = itertools.count(1), [0, *itertools.accumulate(map(len, (FULL, LINES, OTHER, PASSED)))]
 
 
 def span(a, b=None):
-    """The numbers of group a (or of groups a to b): "181 to 402"."""
+    """The numbers of group a (or of groups a to b): "181 to 376"."""
     lo, hi = ENDS[a] + 1, ENDS[(b or a) + 1]
     return f"{lo} to {hi}" if hi > lo else f"{lo}" if hi == lo else ""
 
 
 guide = [(span(0), f"have a paragraph: ${coins.FULL_TRADED:,} or more traded, or ${coins.FULL_SM} or more by SM wallets."), (span(1), "have one line each."),
-         (span(2), "were traded for under $1."), (span(3, 4), "are not memes, or a swap only went through them. You can skip those.")]
+         (span(2, 3), "are not memes, or a swap only went through them. You can skip those.")]
 L += [f"## 3. Eligible meme coins our wallets traded in {hrs} hours · {len(SHOW):,}", "",
       f"**{len(SHOW)} coins to read, numbered 1 to {len(SHOW)}.** The top five above are not repeated.", "",
       *[f"- **{r}** {what}" for r, what in guide if r], "",
@@ -253,14 +252,8 @@ for k in LINES:
     what = plain or source(k)
     L += [" · ".join([f"- **{next(NUM)}. {sym}**" + (f" {long_}" if long_ else ""), cap(k), age(k), CHAIN_NAME[k[0]], f"`{FLOW[k]['address']}`"] + [what] * bool(what))
           + (" " if plain else " · ") + coins.wallet_list(k[0], FLOW[k], price(k))]
-if DUST:
-    L += ["", f"### Traded for under $1 · {span(2)}", "", "Tiny test buys. They say nothing about what a wallet believes in.", ""]
-    by = {}
-    for k in DUST:
-        by.setdefault(" + ".join(sorted(coins.md(coins.short(k[0], w["n"])) for w in FLOW[k]["w"])), []).append(k)
-    L += [f"- {who}: " + " · ".join(f"**{next(NUM)}. {name(k)[0]}** {cap(k)}, {age(k)}, `{FLOW[k]['address']}`" for k in ks) for who, ks in sorted(by.items(), key=lambda x: -len(x[1]))]
 if OTHER:
-    L += ["", f"### Also traded, but not memes · {span(3)}", ""]
+    L += ["", f"### Also traded, but not memes · {span(2)}", ""]
     L += [f"- **{next(NUM)}. {name(k)[0]}** {coins.other_token(WORK, k, FLOW)} · `{FLOW[k]['address']}` · {coins.wallet_list(k[0], FLOW[k], price(k))}" for k in OTHER]
 
 
@@ -271,7 +264,7 @@ def size_age(k):
 
 
 if PASSED:
-    L += ["", f"### Only passed through · {span(4)}", "", "A wallet's swap went through these on the way to another coin, or the wallet paid with them. It did not choose them.", ""]
+    L += ["", f"### Only passed through · {span(3)}", "", "A wallet's swap went through these on the way to another coin, or the wallet paid with them. It did not choose them.", ""]
     by = {}
     for k, o in sorted(PASSED.items(), key=lambda x: -x[1]["usd"]):
         by.setdefault(" + ".join(sorted(coins.md(coins.short(k[0], w)) for w in o["w"])), []).append((k, o))
@@ -286,7 +279,7 @@ L += ["---", "", " ".join(bad + [f"Not counted: swaps of SOL, BNB, dollar coins,
 open(os.path.join(HERE, "reports", f"{STAMP}.md"), "w", encoding="utf8").write("\n".join(L))
 missing = ["%s:%s" % k for k in FIVE + FULL if "%s:%s" % k not in ABOUT]
 size = len("\n".join(L).encode())   # GitHub stops showing a page as text at 512,000 bytes
-print(f"{STAMP}: {len(FIVE)} picks, {len(FULL)} coins with a paragraph, {len(LINES)} with a line, {len(DUST)} under $1, {len(OTHER)} not memes; {size:,} bytes",
+print(f"{STAMP}: {len(FIVE)} picks, {len(FULL)} coins with a paragraph, {len(LINES)} with a line, {len(OTHER)} not memes; {size:,} bytes",
       "TOO LONG FOR GITHUB: raise coins.FULL_TRADED, never drop a coin" if size > 480_000 else "", f"| {len(missing)} without an About text:" if missing else "", *missing)
 
 # ---- everything behind it, for the next run ----

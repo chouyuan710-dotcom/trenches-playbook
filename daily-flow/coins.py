@@ -1,13 +1,14 @@
 """The coins of the report, and one line on how the followed wallets did with a coin.
 
 The report shows every eligible coin the followed wallets traded in the last 24 hours.
-Meme coins below MIN_MCAP are excluded. The bigger ones get a full paragraph with an "About" text, all others one line with CA, age and every wallet's result.
+Meme coins below MIN_MCAP are excluded, and so is every wallet that traded less than MIN_TRADED of a coin. The bigger coins get a full paragraph with an "About" text, all others one line with CA, age and every wallet's result.
 Shared by report.py, about.py, created.py and recheck.py, so that all of them work on the same list.
 """
 import collections, json, os, re
 from common import load_wallets, non_meme
 
 MIN_MCAP = 10_000   # USD, inclusive for meme coins
+MIN_TRADED = 10      # USD one wallet bought plus sold of one coin, inclusive (the owner's rule since 2026-12-28)
 FULL_TRADED = 1000   # a coin gets a full paragraph when the wallets bought plus sold this much, or
 FULL_SM = 200        # when SM wallets alone did this much; every other coin gets one line
 CHECKED = 25         # the coins that matter most: recheck.py looks at their chart and structure too
@@ -27,14 +28,23 @@ def summaries(work):
     return {c: s for c in CHAINS for s in [load(os.path.join(work, c, "summary.json"))] if s}
 
 
-def flows(work):
-    """(chain, address) -> the window's flow of every coin the wallets traded, with its address."""
-    return {key(c, a): dict(f, address=a) for c, s in summaries(work).items() for a, f in s["all_flows"].items()}
+def flows(work, every=False):
+    """(chain, address) -> the window's flow of every coin the wallets traded, with its address. A wallet that bought plus sold less than
+    MIN_TRADED of a coin is taken out of it, and a coin where no wallet reached that is left out. `every` keeps all trades."""
+    raw = {key(c, a): dict(f, address=a) for c, s in summaries(work).items() for a, f in s["all_flows"].items()}
+    return raw if every else {k: t for k, f in raw.items() for t in [trim(f)] if t["w"]}
+
+
+def trim(f):
+    """A coin's flow with only the wallets that traded MIN_TRADED or more of it, and its totals from them."""
+    ws = [w for w in f.get("w") or [] if w["b"] + w["s"] >= MIN_TRADED]
+    add = lambda side, sm=False: round(sum(w[side] for w in ws if w["sm"] or not sm), 2)
+    return dict(f, w=ws, b=add("b"), s=add("s"), smb=add("b", True), sms=add("s", True), bw=sum(w["b"] >= 1 for w in ws), sw=sum(w["s"] >= 1 for w in ws))
 
 
 def passed(work):
-    """(chain, address) -> the coins that a swap of the wallets only went through, or was paid with. Nobody chose them, but they are on the page too."""
-    return {key(c, a): dict(o, address=a) for c, s in summaries(work).items() for a, o in s.get("left_out", {}).items() if not o["money"]}
+    """(chain, address) -> the coins that a swap of the wallets only went through, or was paid with. Nobody chose them, but they are on the page too, from MIN_TRADED up."""
+    return {key(c, a): dict(o, address=a) for c, s in summaries(work).items() for a, o in s.get("left_out", {}).items() if not o["money"] and o["usd"] >= MIN_TRADED}
 
 
 def money(work):
@@ -122,11 +132,6 @@ def is_full(f):
     return f["b"] + f["s"] >= FULL_TRADED or sm >= FULL_SM
 
 
-def is_dust(f):
-    """Traded for under a dollar in all, mostly tiny test buys: listed by wallet at the end."""
-    return f["b"] + f["s"] < 1
-
-
 def full(work, skip=()):
     """The coins with a full paragraph, most important first."""
     f = flows(work)
@@ -181,8 +186,6 @@ def gain(x, cost=0):
 def one_wallet(chain, w, px):
     """'SM jelly阴谋4 bought $2.8k, now -8%' / 'Unfaze车头 in and out for $900, made $673' / 'paid7 sold $1.2k, lost $300 (-20%)'."""
     n, b, s, cost, left, lc = md(short(chain, w["n"])), w["b"], w["s"], w["cost"], w["left"], w["lc"]
-    if b + s < 1:
-        return f"{n} traded under $1"
     now = left * px if px else None
     if b >= 1 > s:
         return f"{n} bought {usd(b)}" + (f", now {(now / lc - 1) * 100:+.0f}%" if now is not None and lc else "")
@@ -206,7 +209,7 @@ def wallet_list(chain, f, px):
 def wallet_line(chain, f, px, pos=None):
     """Totals, then every wallet with its result, then what the SM wallets did over 7 days."""
     if not f:
-        return "none of the followed wallets traded it."
+        return f"no followed wallet traded ${MIN_TRADED} or more of it."
     many = lambda n: f"{n} wallet" + ("" if n == 1 else "s")
     bits = [f"{many(f['bw'])} bought {usd(f['b'])}"] * (f["b"] >= 1) + [f"{many(f['sw'])} sold {usd(f['s'])}"] * (f["s"] >= 1)
     line = (", ".join(bits) + ". " if len(f.get("w") or []) > 1 and bits else "") + wallet_list(chain, f, px) + "."

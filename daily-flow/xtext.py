@@ -41,7 +41,7 @@ def words(x):
 todo = []
 for c, a in C.everything(WORK):
     k = f"{c}:{a}"
-    if k in ABOUT or k in got or F[(c, a)]["b"] + F[(c, a)]["s"] < 1:
+    if k in ABOUT or k in got:
         continue
     links = list((D.get(k) or {}).get("x") or []) + [(INFO.get(k) or {}).get("twitter") or ""]
     post = next((m[1] for l in links for m in [re.search(r"status/(\d{15,20})", l)] if m), None)

@@ -5,7 +5,8 @@ usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the win
 
 The report has three parts only (since 2026-12-27): the narrative now and what could be big next; my top five with a review of the
 last five; and every eligible coin the followed wallets traded in the last 24 hours, with its CA, its age, what it is doing and how every
-wallet did with it. Skip meme coins below $10,000 market cap. The bigger coins get a full paragraph, the others one line.
+wallet did with it. Skip meme coins below $10,000 market cap. The bigger coins get a full paragraph, the others one line. Every coin of part 3
+has a running number, and its first lines say how many coins there are to read (since 2026-12-28).
 
 WORKDIR holds one folder per chain (sol/, bsc/) with summary.json, screen.json and sm.json, dex.json (prices.py), an optional
 live.json (from recheck.py) and notes.md, written by hand:
@@ -32,7 +33,7 @@ live.json (from recheck.py) and notes.md, written by hand:
 
 The top five and how the last five did come from diary/picks/picks.json (picks.py), the "About" texts from data/about.json (about.py).
 """
-import glob, json, os, re, sys, time
+import glob, itertools, json, os, re, sys, time
 from common import HERE, REPO, CHAIN_NAME, RUDE_NAME, THEMES, guess_theme, non_meme, printable
 import coins
 sys.path.insert(0, os.path.join(REPO, "diary", "picks"))
@@ -224,31 +225,43 @@ def source(k):
     return " · ".join(out_)
 
 
-L += [f"## 3. Eligible meme coins our wallets traded in {hrs} hours · {len(SHOW) + len(FIVE):,}", "",
-      f"Sorted by money, SM wallets counted double. {len(FULL)} coins with ${coins.FULL_TRADED:,} or more traded, or ${coins.FULL_SM} or more by SM wallets, "
-      f"have a paragraph. {len(LINES):,} more have one line each, below, and {len(DUST)} were traded for under $1. Every wallet is named with its result at the last price. "
-      "The percentage after the market cap is the change over 24 hours. X links and sites are the coins' own: nobody has checked them, so don't connect a wallet there. "
-      "The top five above are not repeated.", ""]
+PASSED = {k: o for k, o in coins.passed(WORK).items() if o["what"] or coins.eligible(MARKET.get(k))}
+# One running number through all groups of part 3, so that the reader knows how many coins there are and where they are.
+NUM, ENDS = itertools.count(1), [0, *itertools.accumulate(map(len, (FULL, LINES, DUST, OTHER, PASSED)))]
+
+
+def span(a, b=None):
+    """The numbers of group a (or of groups a to b): "181 to 402"."""
+    lo, hi = ENDS[a] + 1, ENDS[(b or a) + 1]
+    return f"{lo} to {hi}" if hi > lo else f"{lo}" if hi == lo else ""
+
+
+guide = [(span(0), f"have a paragraph: ${coins.FULL_TRADED:,} or more traded, or ${coins.FULL_SM} or more by SM wallets."), (span(1), "have one line each."),
+         (span(2), "were traded for under $1."), (span(3, 4), "are not memes, or a swap only went through them. You can skip those.")]
+L += [f"## 3. Eligible meme coins our wallets traded in {hrs} hours · {len(SHOW):,}", "",
+      f"**{len(SHOW)} coins to read, numbered 1 to {len(SHOW)}.** The top five above are not repeated.", "",
+      *[f"- **{r}** {what}" for r, what in guide if r], "",
+      "Sorted by money, SM wallets counted double. Every wallet is named with its result at the last price. "
+      "The percentage after the market cap is the change over 24 hours. X links and sites are the coins' own: nobody has checked them, so don't connect a wallet there.", ""]
 for k in FULL:
     sym, long_ = name(k)
-    L += [f"### {sym} · {cap(k)} · {age(k)} · {CHAIN_NAME[k[0]]}", "", f"`{FLOW[k]['address']}`", "", text(k), "", f"**Wallets:** {wallets(k)}", ""]
-L += [f"### All other coins, one line each · {len(LINES):,}", ""]
+    L += [f"### {next(NUM)}. {sym} · {cap(k)} · {age(k)} · {CHAIN_NAME[k[0]]}", "", f"`{FLOW[k]['address']}`", "", text(k), "", f"**Wallets:** {wallets(k)}", ""]
+L += [f"### All other coins, one line each · {span(1)}", ""] if LINES else []
 for k in LINES:
     sym, long_ = name(k)
     plain = brief(k) or ("" if source(k) else "Only the name is known." if not sym.startswith("(name not") else "Its name is offensive, so it is not printed.")
     what = plain or source(k)
-    L += [" · ".join([f"- **{sym}**" + (f" {long_}" if long_ else ""), cap(k), age(k), CHAIN_NAME[k[0]], f"`{FLOW[k]['address']}`"] + [what] * bool(what))
+    L += [" · ".join([f"- **{next(NUM)}. {sym}**" + (f" {long_}" if long_ else ""), cap(k), age(k), CHAIN_NAME[k[0]], f"`{FLOW[k]['address']}`"] + [what] * bool(what))
           + (" " if plain else " · ") + coins.wallet_list(k[0], FLOW[k], price(k))]
 if DUST:
-    L += ["", f"### Traded for under $1 · {len(DUST)}", "", "Tiny test buys. They say nothing about what a wallet believes in.", ""]
+    L += ["", f"### Traded for under $1 · {span(2)}", "", "Tiny test buys. They say nothing about what a wallet believes in.", ""]
     by = {}
     for k in DUST:
         by.setdefault(" + ".join(sorted(coins.md(coins.short(k[0], w["n"])) for w in FLOW[k]["w"])), []).append(k)
-    L += [f"- {who}: " + " · ".join(f"**{name(k)[0]}** {cap(k)}, {age(k)}, `{FLOW[k]['address']}`" for k in ks) for who, ks in sorted(by.items(), key=lambda x: -len(x[1]))]
+    L += [f"- {who}: " + " · ".join(f"**{next(NUM)}. {name(k)[0]}** {cap(k)}, {age(k)}, `{FLOW[k]['address']}`" for k in ks) for who, ks in sorted(by.items(), key=lambda x: -len(x[1]))]
 if OTHER:
-    L += ["", f"### Also traded, but not memes · {len(OTHER)}", ""]
-    L += [f"- **{name(k)[0]}** {coins.other_token(WORK, k, FLOW)} · `{FLOW[k]['address']}` · {coins.wallet_list(k[0], FLOW[k], price(k))}" for k in OTHER]
-PASSED = {k: o for k, o in coins.passed(WORK).items() if o["what"] or coins.eligible(MARKET.get(k))}
+    L += ["", f"### Also traded, but not memes · {span(3)}", ""]
+    L += [f"- **{next(NUM)}. {name(k)[0]}** {coins.other_token(WORK, k, FLOW)} · `{FLOW[k]['address']}` · {coins.wallet_list(k[0], FLOW[k], price(k))}" for k in OTHER]
 
 
 def size_age(k):
@@ -258,13 +271,13 @@ def size_age(k):
 
 
 if PASSED:
-    L += ["", f"### Only passed through · {len(PASSED)}", "", "A wallet's swap went through these on the way to another coin, or the wallet paid with them. It did not choose them.", ""]
+    L += ["", f"### Only passed through · {span(4)}", "", "A wallet's swap went through these on the way to another coin, or the wallet paid with them. It did not choose them.", ""]
     by = {}
     for k, o in sorted(PASSED.items(), key=lambda x: -x[1]["usd"]):
         by.setdefault(" + ".join(sorted(coins.md(coins.short(k[0], w)) for w in o["w"])), []).append((k, o))
     for who, ks in by.items():
         L += [f"- {who}: " + " · ".join(" ".join(x for x in (
-            f"**{printable(o['sym']) or '(name not printed)'}**", o["what"] or (printable(o["name"]) if o["name"].strip().lower() != o["sym"].strip().lower() else ""),
+            f"**{next(NUM)}. {printable(o['sym']) or '(name not printed)'}**", o["what"] or (printable(o["name"]) if o["name"].strip().lower() != o["sym"].strip().lower() else ""),
             size_age(k) if not o["what"] else "", f"`{o['address']}`") if x) for k, o in ks)]
 L += [""]
 bad = [f"{CHAIN_NAME[c]}: {S[c]['wallets_error']} wallets could not be read." for c in CHAINS if S[c]["wallets_error"]]
@@ -313,4 +326,6 @@ page = "\n".join(L)
 lost = [f["address"] for f in [*FLOW.values(), *PASSED.values()] if f["address"] not in page]
 if lost:
     sys.exit(f"NOT COMPLETE: {len(lost)} traded coins are missing from the page: " + " ".join(lost))
-print(f"complete: all {len(FLOW):,} eligible traded coins are on the page, and {len(PASSED)} that swaps only went through")
+if next(NUM) != ENDS[-1] + 1:
+    sys.exit("NOT COMPLETE: the coins of part 3 are not numbered 1 to " + str(ENDS[-1]))
+print(f"complete: all {len(FLOW):,} eligible traded coins are on the page, and {len(PASSED)} that swaps only went through; part 3 is numbered 1 to {ENDS[-1]}")

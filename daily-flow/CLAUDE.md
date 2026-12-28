@@ -12,6 +12,7 @@ Each combined Solana and BSC report has three parts and nothing else.
    - Leave one specific check for the next report.
 3. **Every eligible coin the followed wallets traded in the last 24 hours**, on Solana and BSC. For each one its market cap, days and CA, what it is doing or what people talk about, and how the wallets did.
    - Include every coin that meets the rule, even if the wallet traded less than $1. `report.py` stops with NOT COMPLETE when an eligible coin is missing.
+   - Number the coins 1., 2., 3. and so on, through all groups. The first lines say how many coins there are to read, which numbers have a paragraph and which have one line, and which can be skipped. The user asked for this on 2026-12-28: so many coins are hard to read without knowing how many there are. `report.py` does it.
    - Bigger coins get a paragraph of two or three sentences, the others one line. When nothing is known about a small coin, its line shows its own X link and site.
    - No opinion, no list of gates, no separate section for the fomo wallets.
 

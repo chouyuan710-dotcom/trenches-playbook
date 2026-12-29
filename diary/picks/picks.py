@@ -15,6 +15,7 @@ How a pick is graded, the same for all:
 - It starts at the live market cap when it enters the list. Staying on the list is not a new pick.
 - It ends when a 4-hour candle closes under its exit line (at that close), or when it leaves the list (at the live price then).
 - "Half off" is the same pick with half of it sold at +30%.
+- From December 29, 20:00 on, the exit line of a pick that has reached +30% is its start price, so that a win does not become a loss again.
 - The lists I gave in chat from December 21 to 25 end at their exit line or after 48 hours.
 Nothing here is a trade. Run it only when no other GMGN job is running.
 """
@@ -26,6 +27,7 @@ import gates  # noqa: E402
 
 PATH = os.path.join(HERE, "picks.json")
 OLD_HOURS, HALF = 48, 30
+RAISE_FROM = 1798545600   # 2026-12-29 20:00 Beijing: from here on the line of a pick that reached +30% is its start price
 
 
 def load():
@@ -80,10 +82,12 @@ def grade_one(p):
         print("no data", p["symbol"])
         return
     L = [(t, h * supply, l * supply, c * supply) for t, h, l, c in hours(p["chain"], p["address"], p["t"] // 3600 * 3600, now)]
-    last_day, closed = p["t"] + OLD_HOURS * 3600, None
+    last_day, closed, half_off = p["t"] + OLD_HOURS * 3600, None, False
     for t, h, l, c in L:   # 4-hour candles end at 00, 04, 08, 12, 16 and 20 Beijing time
         e = t + 3600
-        if p["t"] < e <= (min(now, last_day) if p.get("old") else now) and (e // 3600) % 4 == 0 and p.get("out") and c < p["out"]:
+        half_off = half_off or t >= p["t"] and h >= p["mcap"] * (1 + HALF / 100)
+        out = max(p.get("out") or 0, p["mcap"]) if half_off and e >= RAISE_FROM and not p.get("old") else p.get("out")
+        if p["t"] < e <= (min(now, last_day) if p.get("old") else now) and (e // 3600) % 4 == 0 and out and c < out:
             closed = {"t": e, "mcap": round(c), "why": "exit line"}
             break
     if not closed and p.get("old") and now >= last_day:
@@ -118,6 +122,11 @@ def half(p):
     return r if r is None or best(p) < HALF else (HALF + r) / 2
 
 
+def line(p):
+    """The exit line that holds now: the start price once half is off, the line of the pick before that."""
+    return max(p.get("out") or 0, p["mcap"]) if best(p) >= HALF and not p.get("old") else p.get("out")
+
+
 def score(ps):
     ps = [p for p in ps if result(p) is not None]
     r = [result(p) for p in ps]
@@ -137,6 +146,8 @@ def picks_in(d, lst):
 
 def new_list(d, spec):
     now, order, by = int(time.time()), [], spec["by"]
+    if of(d, by) and of(d, by)[-1]["list"] == spec["list"]:   # the same list once more is a correction, not a new list
+        d["lists"].remove(of(d, by)[-1])
     last = of(d, by)[-1] if of(d, by) else None
     for x in spec["picks"]:
         same = lambda p: p["chain"] == x["chain"] and p["address"].lower() == x["address"].lower()
@@ -179,12 +190,12 @@ def five(d, by, coin, zh=False):
             L += [f"**为什么选**　{p['why']}", "", f"**风险**　{p['risk']}", "",
                   "**计划**　" + (f"{bj(p['t'])} 在 {usd(p['mcap'], zh)}选入，到现在 {r:+.0f}%，继续留着。" if kept else f"新选入，{usd(p['mcap'], zh)}。")
                   + (f"已经到过 +{HALF}%，一半落袋；剩下的，" if best(p) >= HALF else f"涨 {HALF}%（{up}）先卖一半，")
-                  + (f"4 小时收在 {usd(p['out'], zh)}下方就放下。" if p.get("out") else "没有放下线。"), ""]
+                  + (f"4 小时收在 {usd(line(p), zh)}{'（选入价）' if line(p) != p.get('out') else ''}下方就放下。" if line(p) else "没有放下线。"), ""]
         else:
             L += [f"**Why:** {p['why']}", "", f"**Risk:** {p['risk']}", "",
                   "**Plan:** " + (f"kept since {bj(p['t'])}, {r:+.0f}% from {usd(p['mcap'])}. " if kept else f"new, at {usd(p['mcap'])}. ")
                   + (f"It passed +{HALF}%, so half is off. The rest goes" if best(p) >= HALF else f"Half off at {up} (+{HALF}%). Out")
-                  + (f" on a 4-hour close under {usd(p['out'])}." if p.get("out") else " without an exit line."), ""]
+                  + (f" on a 4-hour close under {usd(line(p))}{', its start price' if line(p) != p.get('out') else ''}." if line(p) else " without an exit line."), ""]
     return L
 
 
@@ -236,13 +247,14 @@ def page(d):
             old = [p for p in ps if p["now"]["t"] > p["t"]]
             L += [f"## {name}", "", score_line(score(old)) if old else "They have just started, so there is no score yet.", "", "| Picked | Coin | At | Highest | End | Result | Half off |", "|---|---|---|---|---|---|---|"]
             L += [row(p) for p in sorted(ps, key=lambda p: -p["t"])] + [""]
-    ls = [x for x in reversed(d["lists"]) if x.get("lesson")]
+    ls = list({(x["by"], x["list"]): x for x in d["lists"] if x.get("lesson")}.values())[::-1]
     if ls:
         L += ["## What I changed, newest first", ""] + [f"- **{x['list'][5:]}, {'X' if x['by'] == 'x' else 'wallet'} report.** {x['lesson']}" for x in ls] + [""]
     L += ["## How a pick is graded", "",
           "- It starts at the live market cap when it enters the list. Staying on the list is not a new pick.",
           "- It ends when a 4-hour candle closes under its exit line, at that close, or when it leaves the list, at the live price then.",
           f"- \"Half off\" is the same pick with half of it sold at +{HALF}%.",
+          f"- Since December 29, 20:00: once a pick has reached +{HALF}%, its exit line is its start price, so that a win does not become a loss again.",
           f"- The lists given in chat end at their exit line or after {OLD_HOURS} hours. The first one had no exit lines.",
           "- The highest price leaves out the hour of the pick. Fees and thin pools are not counted, so a real trade would have done worse.",
           "- A pick is an idea to watch, not a trade I made, and not financial advice.", "",

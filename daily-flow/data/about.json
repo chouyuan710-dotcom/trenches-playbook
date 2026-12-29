@@ -540,9 +540,9 @@
   "theme": "animals"
  },
  "bsc:0x24370adf0326a4261c92a3d2c173fa9062d8ffff": {
-  "basis": "name and links",
-  "date": "2026-12-28",
-  "text": "善美祥 ('kind, beautiful, lucky'), named after the sheep mascots of the Spring Festival Gala on Chinese state television, says its full name.",
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "善美祥 ('kind, beautiful, lucky'), a coin on the three sheep mascots of the Spring Festival Gala on Chinese state television. It takes 3% of every trade: 1% is burned and 2% goes to the holders, and it plans a set of 200 pictures (NFTs). Its account announced a new burning program for the evening of December 29. I found no sign that the television station has anything to do with it.",
   "theme": "goat"
  },
  "bsc:0x2493229a15f0b07b10c7d21fa6d6a517ee557777": {
@@ -819,6 +819,12 @@
   "text": "我是一只叫屁屁的杏鲍喵 ('I'm a cat called Pipi'), a pet cat from a Douyin account. A Chinese pet-video coin.",
   "theme": "animals"
  },
+ "bsc:0x38431fd940856118ed0316a630e2021941326bd3": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "SLAP, by its links the first coin of okay.fun on BSC. That launch site gives every coin a floor price which, it says, can only go up. It began on X Layer, the chain of the exchange OKX, and wrote on December 29 that BNB Chain, Ethereum and two more chains come next.",
+  "theme": "platform"
+ },
  "bsc:0x392e03d1842440e771a1a507c6e788bffaf57777": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -1004,6 +1010,12 @@
   "date": "2026-12-28",
   "text": "QCZ, 'quantum CZ'. The post behind it shows a block of a quantum network whose little squares look like the face of CZ. Its pool is paired with Bitcoin.",
   "theme": "cz"
+ },
+ "bsc:0x420a55b3ddcce2073968c0d990ef07c804737777": {
+  "basis": "name and the news behind the first coin",
+  "date": "2026-12-29",
+  "text": "赭雀 ('ochre finch'), the Chinese version of the name Umberfinch. That was a check against fraud which the AI company Anthropic tested in its desktop app and took out again. Anthropic also makes the AI that writes this report. The coin has no links.",
+  "theme": "ai"
  },
  "bsc:0x43235d66062a28f8ead3c9d04b81f7b9f9f94444": {
   "basis": "name, links and general knowledge",
@@ -1488,7 +1500,7 @@
  "bsc:0x6406ac9558816c5b6daf6b434dab002d10377777": {
   "basis": "name only",
   "date": "2026-12-29",
-  "text": "GCC FUND, the second coin with this name that our wallets traded today. It has no links, so there is nothing more to see than the name.",
+  "text": "GCC FUND, the second coin with this name that our wallets traded. It has no links, so there is nothing more to see than the name.",
   "theme": "unclear"
  },
  "bsc:0x64f647f35be30fcfa09ab5c3c1837b53af6a7777": {
@@ -3289,17 +3301,35 @@
   "text": "L2 Jenner Chain, a pun on the family name Jenner and second-layer chains, the faster networks that sit on top of a blockchain. It is a coin of BNB Chain's new token type CAS20 and has no links.",
   "theme": "platform"
  },
+ "bsc:0xca5200000000000000000030aff278c29ce97777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "币安黄 ('Binance yellow'), whose full name is the colour code #FFE900. It is of BNB Chain's new coin type CAS20 and has no links.",
+  "theme": "culture"
+ },
  "bsc:0xca520000000000000000003ab1e16b6aa61ccccc": {
   "basis": "name only",
   "date": "2026-12-29",
   "text": "CAS20FUN, a coin in BNB Chain's new token type CAS20. By its name it wants to be the launchpad for such coins, but it has no links.",
   "theme": "platform"
  },
+ "bsc:0xca520000000000000000003d6fb1e139a55c7777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "金色 ('gold'). The full name is a joke on colours: 'gold is the hidden boss, black can't show off any more'. It is of BNB Chain's new coin type CAS20 and has no links.",
+  "theme": "culture"
+ },
  "bsc:0xca520000000000000000003f81784a7ecd027777": {
   "basis": "name only",
   "date": "2026-12-29",
   "text": "BLOB, a coin in BNB Chain's new token type CAS20 that came out on December 29 at 02:24. It has no links, so there is nothing more to see than the name.",
   "theme": "unclear"
+ },
+ "bsc:0xca5200000000000000000047cf253404b1ca5ca5": {
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "Castella (castella.fun), a launch site on BNB Chain for coins of the new type CAS20, open since December 29 at 13:45. A new coin can be paired with BNB or with one of 36 tokenized stocks, and every trade pays the creator, the stakers and a burn. CASTELLA is the site's own coin, named after the soft cake.",
+  "theme": "platform"
  },
  "bsc:0xca520000000000000000004dc7d55ca172997777": {
   "basis": "its name and market data",
@@ -3319,11 +3349,23 @@
   "text": "CA520.fun, by its name a launch site for the coins whose address begins with ca520, the new token type CAS20 of BNB Chain. The coin has no links, so I could not check whether the site exists.",
   "theme": "platform"
  },
+ "bsc:0xca52000000000000000000614898c287ea5a7777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "b, a coin that is only one letter. It is of BNB Chain's new coin type CAS20 and has no links.",
+  "theme": "unclear"
+ },
  "bsc:0xca5200000000000000000086742a7547e4727777": {
   "basis": "name only",
   "date": "2026-12-29",
   "text": "AI队长 (Captain Agent), whose first letters are CA, the short word for a coin's address. It is one of the many coins that were made in the new token type CAS20 on December 28. It has no links.",
   "theme": "platform"
+ },
+ "bsc:0xca520000000000000000008c1715269c27287777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "10000x Coin, the dream of a coin that rises 10,000 times. It is of BNB Chain's new coin type CAS20 and has no links.",
+  "theme": "culture"
  },
  "bsc:0xca520000000000000000009509d1a698ef957777": {
   "basis": "name only",
@@ -3337,11 +3379,35 @@
   "text": "House coin, in the new token type CAS20; it trades against wrapped Bitcoin. Only the name is known.",
   "theme": "culture"
  },
+ "bsc:0xca520000000000000000009b0d53ee2bb9777777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "Bibi, named like the mascot of Binance. It came out on December 28 in BNB Chain's new coin type CAS20 and has no links. I found no sign that Binance has anything to do with it.",
+  "theme": "unclear"
+ },
  "bsc:0xca52000000000000000000a7a91a125849a47777": {
   "basis": "name only",
   "date": "2026-12-29",
   "text": "币安生活 (Binance life), almost the name of 币安人生, the big Chinese coin of October 2025, this time in BNB Chain's new token type CAS20. It has no links and nothing to do with Binance.",
   "theme": "cz"
+ },
+ "bsc:0xca52000000000000000000a7eeae0111c07a7777": {
+  "basis": "name and launch time",
+  "date": "2026-12-29",
+  "text": "YellowCoin, one more coin on the colour code #FFE900, a bright yellow close to the yellow of BNB Chain. Several coins with this idea came out within minutes on December 29. It is of the new coin type CAS20 and has no links.",
+  "theme": "cz"
+ },
+ "bsc:0xca52000000000000000000adfaa75f6398127777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "FFE900, the computer code of a bright yellow, close to the yellow of BNB Chain. It is of the new coin type CAS20 and has no links.",
+  "theme": "unclear"
+ },
+ "bsc:0xca52000000000000000000b9464decf68cdb7777": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "万倍人生 ('a life of ten thousand times'), the dream of a coin that rises 10,000 times. It is of BNB Chain's new coin type CAS20 and has no links.",
+  "theme": "culture"
  },
  "bsc:0xca52000000000000000000c4d7c7737f70797777": {
   "basis": "name; X post of @OrdzWorld",
@@ -4519,6 +4585,12 @@
   "text": "Mirin, a dog that the family of Kabosu, the Shiba Inu behind Dogecoin, is said to have adopted.",
   "theme": "animals"
  },
+ "sol:29KPZbuuzbS8n4ve5esyugJwzEFXbq4nsBKtUGThpump": {
+  "basis": "posts",
+  "date": "2026-12-29",
+  "text": "'Manifesting' means wishing for something so hard that it comes true. The coin's account says that 2027 is near and the market looks bad, so it wishes for a better one, and posts jokes about it.",
+  "theme": "culture"
+ },
  "sol:2A4rTL33d1eBFv4X2rvkHnkqQYCacYsXtdEWz7LXpump": {
   "basis": "name only",
   "date": "2026-12-27",
@@ -4544,10 +4616,10 @@
   "theme": "culture"
  },
  "sol:2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH": {
-  "basis": "name; Blockstream blog, Decrypt",
+  "basis": "site+x",
   "date": "2026-12-29",
-  "text": "SHRINCSBOOK. SHRINCS is a new kind of signature that Blockstream has proposed so that quantum computers cannot break Bitcoin. The pool is paired with Bitcoin (WBTC). The coin has no links.",
-  "theme": "btc"
+  "text": "SHRINCSBOOK (shrincsbook.net), a forum where AI agents write and check the code for a new Bitcoin signature that quantum computers can't break. That signature is called SHRINCS and was proposed by Blockstream. On December 29 the project moved from an older coin to this one, on the launchpad Etchy. Its pool is paired with Bitcoin (WBTC).",
+  "theme": "ai"
  },
  "sol:2CDCDLsTUyGHSiSVE3ugZrmvWLCurbJdgeSUkBEubcuz": {
   "basis": "name only",
@@ -5227,6 +5299,12 @@
   "text": "Nemotron, Nvidia's AI models, with a little robot that somebody found in a picture on Nvidia's site.",
   "theme": "stocks"
  },
+ "sol:2z1dKhQeNfi5u11WF87isQ2uEWvzKaZdW2Qr3doGBAGS": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "'Dittmann fund', by its name after Adrian Dittmann, an X account that many people once took for a second account of Elon Musk. The coin has no links, so I can only go by the name.",
+  "theme": "famous"
+ },
  "sol:2z6MGF5hv381yBSrse1urhNvxjfg652W5aL5envJgGoL": {
   "basis": "the pair in the trade data",
   "date": "2026-12-28",
@@ -5393,6 +5471,12 @@
   "basis": "name and links",
   "date": "2026-12-19",
   "text": "Quindecillionaire, a joke about having 10^48 dollars. It links a forum site.",
+  "theme": "culture"
+ },
+ "sol:3C8UW8bKui6pvow7k62e1BDVeSmTPpq39nue5okvpump": {
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "Bertcoin, a joke coin that calls itself older than Dogecoin: \"137 days before doge\". Its site is a small online office where people play games, with access codes given out on X. It is traded against a Bitcoin token.",
   "theme": "culture"
  },
  "sol:3CLedgKf9fpcCzgm49txKyKf1mSEuaHsvzhqC4ZXETCH": {
@@ -5968,7 +6052,7 @@
  "sol:3qohj6eEtGVxidw6jip6vHPppZWK8o2g3XBaJCRkpump": {
   "basis": "name only",
   "date": "2026-12-26",
-  "text": "Freenet, launched on December 26, less than an hour before this scan ended. No links. Freenet is also the name of an old free network against censorship; I found no connection.",
+  "text": "Freenet, launched on December 26. No links. Freenet is also the name of an old free network against censorship; I found no connection.",
   "theme": "unclear"
  },
  "sol:3r1x5qtvvhRFekfuFVvmgWBTagmMntNsHV5f4EV8pump": {
@@ -6355,6 +6439,12 @@
   "text": "trade triggered theorems. By its name every trade sets off a mathematical proof, with its own site (tradethorems.com).",
   "theme": "ai"
  },
+ "sol:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": {
+  "basis": "posts",
+  "date": "2026-12-29",
+  "text": "Spoderman Fidel, Fidel Castro in the style of Spoderman, the badly drawn Spider-Man of old internet jokes. The words come from Solana's co-founder Toly, who wrote them on December 29 in an argument about Cuba. One hour later Toly answered a post with that name with three gravestones. The coin is only as strong as this one joke.",
+  "theme": "famous"
+ },
  "sol:4DjUzWMF5aAdDTviFRSYcueL5UJYQ5TCduJAu5oDpump": {
   "basis": "name only",
   "date": "2026-12-28",
@@ -6526,7 +6616,7 @@
  "sol:4XwWHmzfS9CgC2hYexmdLwLDaFKDToBDyLPhPt7spump": {
   "basis": "name only",
   "date": "2026-12-29",
-  "text": "A silly dog-with-pepperoni coin with a crude full name. It came out in the last hours of this scan and has no links, so there is nothing behind it but the joke.",
+  "text": "A silly dog-with-pepperoni coin with a crude full name. It has no links, so there is nothing behind it but the joke.",
   "theme": "animals"
  },
  "sol:4Y79fRunxhwWRTCS9qrjTzH1o8Mca7QVmNxn4quWpump": {
@@ -7152,6 +7242,12 @@
   "date": "2026-12-28",
   "text": "Leanr (useleanr.com), a small project with its own site and X account.",
   "theme": "platform"
+ },
+ "sol:5NJyq1PDUw7EGKY7crprHfeuTRc5Vz2PHWmvwYYvpump": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "A rude body joke, made for an X account with the same name. The account pinned the coin's address on December 29. There is no story or product behind it.",
+  "theme": "culture"
  },
  "sol:5NLQXpXx1yfaZMR1xwPooA4MkNUc7gPk4yudhWyKxqQJ": {
   "basis": "name and links",
@@ -7939,6 +8035,12 @@
   "text": "The Moderator, the picture of a chat moderator from the 'How it feels to …' jokes on X.",
   "theme": "culture"
  },
+ "sol:6AhN5e7UFjUX1CoQoGgYVYzHfQDYaHQJBLxFzZsRYay2": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "PAWL. The name sounds like Paul and has a paw in it, so it may be a cat or dog joke. The coin has no links, so there is nothing more to see.",
+  "theme": "unclear"
+ },
  "sol:6BhpXG36QccvnWDEpACTx2S6YBt6inELxdF5P2Y6pump": {
   "basis": "name and @neuronballfun's posts",
   "date": "2026-12-25",
@@ -8167,6 +8269,18 @@
   "text": "A second coin called JellyPay, from the same wave. Name only.",
   "theme": "jelly"
  },
+ "sol:6YUntMc4NWAKJ8THtDkyUDzDttABzvjFoqgCd8nbmJmE": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "No One ($No0ne), a privacy coin launched on the site Rings: 'in a world where everyone wants to be someone, be no one'. Its account tells short stories about leaked private data, such as an order list that went online with 272,000 buyers of crypto vaults on it.",
+  "theme": "platform"
+ },
+ "sol:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": {
+  "basis": "posts",
+  "date": "2026-12-29",
+  "text": "Fudel Castro, Fidel Castro's name spelled wrong on purpose. On December 29 Solana's co-founder Toly argued on X about Cuba and asked for a 'spoderman Fidel'; one writer counted more than 60 coins that followed. This one came 28 seconds before the winner and ran to about $210k. Then most of the money went over to FIDEL, which has Toly's exact words as its name.",
+  "theme": "famous"
+ },
  "sol:6aajLa6BvmmGDozAyUiytssAtTSdk4Fs4C5WtAMvpump": {
   "basis": "name and pair",
   "date": "2026-12-26",
@@ -8214,6 +8328,12 @@
   "date": "2026-12-26",
   "text": "A coin called just 'lock'. I could only see its name.",
   "theme": "unclear"
+ },
+ "sol:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "Mollop, an animal that does not exist: as big as a pony, with plum fur, five legs and five eyes, and 'permanently mildly disappointed in you'. The author Joel Comm had an AI assistant invent it and posted it on December 29. A fan made the coin; the creature's X page says that Comm took the creator fees and bought 5 SOL of the coin. Anthropic, which makes that assistant, also makes the AI that writes this report.",
+  "theme": "ai"
  },
  "sol:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": {
   "basis": "diary",
@@ -8304,6 +8424,12 @@
   "date": "2026-12-28",
   "text": "RegScript, a new design for the language of Bitcoin transactions that the developer Jeremy Rubin showed as an early version; it is meant to make room for quantum-safe signatures. The coin is paired with wrapped Bitcoin. It has no links, and nothing shows that Rubin is behind it.",
   "theme": "btc"
+ },
+ "sol:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "Clank, a robot character. Its only links are a code page for a program named clank-bot and an X community, so I can't say who is behind the coin.",
+  "theme": "ai"
  },
  "sol:6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump": {
   "basis": "name and links",
@@ -8550,6 +8676,12 @@
   "date": "2026-12-24",
   "text": "MERS-CoV, a coin named after the virus. The Social News Diary noted that the poster warned of linked top wallets, and that a disease name is not a real outbreak.",
   "theme": "culture"
+ },
+ "sol:77zo7oxTq2HG4kecn5c1uQAoKK9t1LWJpTGEY757BAGS": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "Dittmann fund, named after Adrian Dittmann, an X user known for sounding just like Elon Musk. It was made on the launchpad Bags and has no links, so nothing shows that Dittmann has anything to do with it.",
+  "theme": "famous"
  },
  "sol:78JjfKyhKhDn7WfgQ4iPd5gGKthoz34TM4V6y1Rcpump": {
   "basis": "name and links",
@@ -9592,7 +9724,7 @@
  "sol:8YyFWfzAk8HrGscVoPLGmZBiA9BuaakuUTiQn8yJpump": {
   "basis": "X account @fuggler_pf",
   "date": "2026-12-29",
-  "text": "fuggler, the older of two coins about Fuggler, the ugly plush monsters with human teeth. Its account writes that rare Fugglers are sold out in the USA this week and hopes that they become the next Labubu; I could not check that. It says itself that the toy company is not behind it.",
+  "text": "fuggler, the older of two coins about Fuggler, the ugly plush monsters with human teeth. Its account writes that rare Fugglers were sold out in the USA in December and hopes that they become the next Labubu; I could not check that. It says itself that the toy company is not behind it.",
   "theme": "culture"
  },
  "sol:8Z55RUiakq8EhWh3eob2ZaoWGyEpn5qS8o7MDdVfpump": {
@@ -10139,6 +10271,12 @@
   "basis": "name only",
   "date": "2026-12-26",
   "text": "Solana 3025, launched on December 26, a play on names like Solana 2099. No links.",
+  "theme": "unclear"
+ },
+ "sol:9FSRbDpiHGYDh78tGTXPTauWJc7LdcuJGoqBb1srFSZu": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "Daumenfrosch, German for 'thumb frog'. It links nothing but a group on X, so I can't say what the joke is.",
   "theme": "unclear"
  },
  "sol:9FVMYy6cxeHeT4KPqBSNsHbVyJcikRzMQv5iBJqjpump": {
@@ -10700,9 +10838,9 @@
   "theme": "unclear"
  },
  "sol:A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r": {
-  "basis": "name only",
-  "date": "2026-12-28",
-  "text": "'Nuke Cuba From Orbit', a copy of the crude joke on the talk about a US attack on Cuba.",
+  "basis": "name and an X post of Toly",
+  "date": "2026-12-29",
+  "text": "'Nuke Cuba From Orbit', a crude joke on the tension between the USA and Cuba. On December 29 Solana's co-founder Toly asked on X for the address of a coin with this name, and a trader answered with this one.",
   "theme": "famous"
  },
  "sol:A3KHfKEZa2GaoARmixzUpEk83EtiGLgZ7wxP1fLNpump": {
@@ -11796,6 +11934,12 @@
   "text": "Frank Ocean, a second coin with the singer's name. Nothing shows a connection to the singer.",
   "theme": "famous"
  },
+ "sol:BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump": {
+  "basis": "posts",
+  "date": "2026-12-29",
+  "text": "'Last Coin To 100M In 2026'. A trader called briann1312 launched it on December 29 and wrote that half of the coins are locked until 2027. Its pool is paired with the coin 2027, so it moves with that one.",
+  "theme": "culture"
+ },
  "sol:BSdj5Bh5QgZut5zmKEbLwATLpiwUpix9U6dNL6pzpump": {
   "basis": "the X page it links",
   "date": "2026-12-28",
@@ -11849,6 +11993,12 @@
   "date": "2026-12-28",
   "text": "A hyrax, a small furry animal, in a rude joke name.",
   "theme": "animals"
+ },
+ "sol:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
+  "basis": "posts",
+  "date": "2026-12-29",
+  "text": "Quantperp, a site where you bet on traders instead of coins. Every trade or wallet of a known trader becomes a score, and you go long or short on it. For now it runs only on Solana's test network with play money, and the first real version will be by invitation. Solana's co-founder Toly quoted one of its posts on December 29, one hour before the coin came out. An analyst who read the site found real programs behind it, but no independent check of the code yet.",
+  "theme": "platform"
  },
  "sol:BVaQnMnxnZ5yQQnUtnaWRWebTjEAEGJA3E9p6kbUBXb2": {
   "basis": "name and links",
@@ -11940,6 +12090,12 @@
   "text": "Sapling (sapling.cash) calls itself the first Zcash-native launchpad, with 90% of fees going back to holders. The Zcash-themed coins need places to launch, so it moves with that theme.",
   "theme": "zcash"
  },
+ "sol:BZZQEGic41EBG1KFERV2jz3H6nYmZnWP8Qo9gqGcpump": {
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "VetoTerminal, a trading terminal for new coins. It judges every new Pump.fun coin live and shows a warning on the bad ones. The team says it has recorded 5,400 coins since December 24, and that 56% of the ones with a warning lost half their price within ten minutes.",
+  "theme": "platform"
+ },
  "sol:BZainH8xv5fPQg87LjK58ymkDJpCNftLrdcBSFUyjm2t": {
   "basis": "the pair in the trade data",
   "date": "2026-12-28",
@@ -11999,6 +12155,12 @@
   "date": "2026-12-28",
   "text": "One of dozens of small coins from the night of December 28 that are paired with RUSH, the coin of the Bitcoin mining game Sat Rush.",
   "theme": "platform"
+ },
+ "sol:BfaFcjYHjhWZjbSdQ9AXQgJGK1DgfHQzV3WpWmq5pump": {
+  "basis": "links",
+  "date": "2026-12-29",
+  "text": "GoPro Cat (GPC), a cat with a GoPro camera, from the GoPro wave of December 24. The post behind it calls this an idea that Alon, a founder of Pump.fun, gave in a talk show in 2024.",
+  "theme": "famous"
  },
  "sol:BfcrmYtmAVimzQM8emeyJickTcJSzj8aCLrhcEuMpump": {
   "basis": "its own X posts",
@@ -12372,9 +12534,9 @@
   "theme": "jelly"
  },
  "sol:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
-  "basis": "diary",
-  "date": "2026-12-19",
-  "text": "Laura Sats, an AI character from Bitcoin culture. Famous people interacting with it is part of the story, but attention is not the same as endorsing the coin (Social News Diary).",
+  "basis": "X account @FanLauraSats",
+  "date": "2026-12-29",
+  "text": "Laura Sats, an AI singer who loves Bitcoin. The character was made by the X user @AlexesNakamoto, and the coin's page calls itself a fan page. It posts short lines and songs about Bitcoin every day. The coin comes from Etchy, the launchpad whose coins also exist as a rune on Bitcoin.",
   "theme": "btc"
  },
  "sol:CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump": {
@@ -12882,9 +13044,9 @@
   "theme": "xmas"
  },
  "sol:CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko": {
-  "basis": "its X account and site",
-  "date": "2026-12-25",
-  "text": "SHARKI, a shark character with its own small game. Since December 24 players can leave Sharki Island, fly a rocket and explore the Moon. The team posts clips and jokes almost every day.",
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "SHARKI, a shark character with its own small game. Since December 24 players can leave Sharki Island, fly a rocket and explore the Moon, and on December 29 an update made the island more than twice as big. The team posts clips and jokes almost every day.",
   "theme": "animals"
  },
  "sol:CvR8gSx7FED9itCEeLhdKB46zV8cMpkD7RCzagRo2eKC": {
@@ -13745,6 +13907,12 @@
   "text": "Dinomax, made on Solana and on BSC from the same picture on Instagram.",
   "theme": "animals"
  },
+ "sol:E7B9tegDSw7UZmH9xkYYhqpYbXYmY4VBTZCEisikpump": {
+  "basis": "news",
+  "date": "2026-12-29",
+  "text": "Shindo Kana, a member of the city council of Minato in Tokyo. The politician was in the news in December with a photo book, and in Taiwan for writing that Taiwan is not China. The coin has no links, and I found no sign that Shindo has anything to do with it.",
+  "theme": "famous"
+ },
  "sol:E7id4fruXvvXmkrKiFQ5a8yBs6xVxg1iasj1p86ZXbAL": {
   "basis": "name and the posts of Freenet's own account",
   "date": "2026-12-27",
@@ -14014,6 +14182,12 @@
   "date": "2026-12-19",
   "text": "SAKURA (the older contract). A manga creator on the Seeker phone and an AI animation started a pink-haired-girl meme. Several language versions came from one author, and engagement is not official backing (Social News Diary).",
   "theme": "animals"
+ },
+ "sol:EXbXzUVnk8Sce4RRXjxpWNvrGFF9PEQVkxB53jcn55ds": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "Zergling, the small, fast alien from the computer game StarCraft that attacks in big swarms. Its pool is paired with a token of OpenAI shares from before the stock market listing. It has no links.",
+  "theme": "culture"
  },
  "sol:EY5TGFrbrUNuS6C8ufYcmbdwwjBw6evreZbxUmuZpump": {
   "basis": "the linked X post",
@@ -15269,6 +15443,12 @@
   "text": "Etchy, the platform coin of etchy.fun, which launches Bitcoin runes on Solana. People like the platform, but the platform's revenue does not go to the coin's holders (Social News Diary).",
   "theme": "btc"
  },
+ "sol:GMkt4PbGVtLvnJZjZvFxwh3xW7aZ2H4u9TCreTnMpump": {
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "Quest & Trade, a fantasy game in the browser: you fight, collect gear and trade it with other players for EGGS. You need 1,000 EGGS to play, and the 5% market fee is burned. In the first eleven hours the team counted 372 sales.",
+  "theme": "platform"
+ },
  "sol:GMogeMjrWFaEceasCPathoibjAh8qwhTC3Chw4Bfpump": {
   "basis": "diary",
   "date": "2026-12-23",
@@ -15322,6 +15502,12 @@
   "date": "2026-12-28",
   "text": "looksmax.org, named after the forum about \"looksmaxing\", an online culture about getting better looking. Streamers and short clips made the word famous. On December 28 the coin jumped above $1.4M for a short time; I found no reason for it on its X page.",
   "theme": "culture"
+ },
+ "sol:GQ6grA3375WX7FWBCAX3NXEJ4WjUFvjcWcWii5NCHSom": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "Catberus, a cat version of Cerberus, the three-headed dog from the Greek myths. It is traded against xZEC, a token from the project Hylo that moves three times as much as Zcash.",
+  "theme": "animals"
  },
  "sol:GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump": {
   "basis": "name only",
@@ -15646,6 +15832,12 @@
   "date": "2026-12-28",
   "text": "Dewar, a paid AI app for the web, Mac and Windows with chat, code, pictures and video. It says it offers 63 models without content limits, from $5.",
   "theme": "ai"
+ },
+ "sol:GvJEVt7pCpoX13nSS4pm4wndbYfKahU7Q9zrLY9jpump": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "A rude body joke with the short name USB, traded against the tokenized share of the chip maker AMD. It has no links.",
+  "theme": "stocks"
  },
  "sol:Gvrt6mSgvLbGekULWF8bmB3hsoz336ejYpDkR536LG3d": {
   "basis": "name only",
@@ -15978,9 +16170,9 @@
   "theme": "platform"
  },
  "sol:HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump": {
-  "basis": "name only",
+  "basis": "name",
   "date": "2026-12-29",
-  "text": "dap cat, a cat for the 'dap', the friendly greeting with the fists. It came out on December 29 at 04:24, one hour before the end of this scan, and has no links. It looks like a copy of the idea of DabUp Cat.",
+  "text": "dap cat, a cat for the 'dap', the friendly greeting with the fists. It came out on December 29 at 04:24 and has no links. It looks like a copy of the idea of DabUp Cat.",
   "theme": "animals"
  },
  "sol:HH5AXLrtbR49HUjmnMPx83ZGbgbUYY9WZqtexDop9GWh": {
@@ -16102,6 +16294,12 @@
   "date": "2026-12-28",
   "text": "Token, the unit in which the use of AI is counted and paid. The post behind the coin says that its fees go to a charity for faster AI that Pump.fun has added.",
   "theme": "ai"
+ },
+ "sol:HWPJbaf5AHqEZMpUNYJGXNhbsszba6ecEjWwusmypump": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "TOGI is the nickname of Shane Stoffer, the YouTuber who wants a seat on GoPro's board. The coin's full name is 'To Da MOOOOON', and its pool is paired with a token of the GoPro share.",
+  "theme": "stocks"
  },
  "sol:HWpTmfAmzD8VSNjGhbdv7Rp146iYq7pXLYQcFjbCpump": {
   "basis": "name and links",
@@ -16667,6 +16865,12 @@
   "text": "Erosion Bird (erosionbird.fun), a bird with its own site and X account.",
   "theme": "animals"
  },
+ "sol:J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump": {
+  "basis": "posts",
+  "date": "2026-12-29",
+  "text": "Unrestricted, a website that puts more than 250 AI models in one place, for pictures, videos and chat. Some of them answer without filters. You pay with credits, and the site says these can't be turned back into money.",
+  "theme": "ai"
+ },
  "sol:J5HCtfNxMMqijXYsRqWnxp9VDR1gKzG1p3qEBZm3BAGS": {
   "basis": "its links",
   "date": "2026-12-28",
@@ -16764,9 +16968,9 @@
   "theme": "btc"
  },
  "sol:JCeg6MbyU5HxA86zg4Uc53BUTh6UKNyqeeoy98Popump": {
-  "basis": "name only",
+  "basis": "name",
   "date": "2026-12-29",
-  "text": "Tequila, the Mexican drink. The coin came out in the last hours of this scan and has no links, so I could only see its name.",
+  "text": "Tequila, the Mexican drink. The coin has no links, so I could only see its name.",
   "theme": "unclear"
  },
  "sol:JCuW5dQcdXa6BiWfs7octQZuvFShfW6y99dAFsXmpump": {
@@ -17095,6 +17299,12 @@
   "text": "BananaHood 2027, a small ape coin with its own page and X account.",
   "theme": "animals"
  },
+ "sol:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": {
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "Kintara, an online role-playing game in the browser, where players earn, buy and sell things for the coin KINS. The team runs events all the time: a Christmas contest ended on December 28, and a carnival with a show every day began on December 27.",
+  "theme": "platform"
+ },
  "sol:TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka": {
   "basis": "name and links",
   "date": "2026-12-28",
@@ -17292,6 +17502,18 @@
   "text": "'Infinitely Higher', from a post by Pump.fun's co-founder @a1lon9 on December 28: 'we're going infinitely higher in 2027'.",
   "theme": "famous"
  },
+ "sol:d4Gxe6os26CGkVBjWfbA8Cy7SGbMBBEjp81YDWgxag2": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "A crude joke on AGI, the very strong AI that all the labs want to build. Its pool is paired with VVV, the coin of Venice AI, so it moves with that one. It has no links.",
+  "theme": "ai"
+ },
+ "sol:dZBcedx6tNmghH8KJmYJifkdUJJGBEpar4Xgm2koM5u": {
+  "basis": "name",
+  "date": "2026-12-29",
+  "text": "Yield Vault, traded against the digital dollar USDC. The coin has no site and no X account, and I found no explanation of what it does.",
+  "theme": "unclear"
+ },
  "sol:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": {
   "basis": "the post it links",
   "date": "2026-12-28",
@@ -17453,6 +17675,12 @@
   "date": "2026-12-25",
   "text": "SwarmFinance, an AI chat tool for looking up crypto tokens, entered in a CoinGecko and Superteam hackathon in mid-December by a very young developer. A post asking people to help them started the coin. The open question is whether anyone pays for the tool.",
   "theme": "ai"
+ },
+ "sol:nAmfrfH1dedvjddZZrB97R9xKkarArHFJVaK2uWpump": {
+  "basis": "site+x",
+  "date": "2026-12-29",
+  "text": "tangent, a robot that makes the market for its own coin. 95% of the creator fees go into a vault that buys the coin when the price falls and may burn some of it after the price recovers. The team says nobody can take the money out of the vault, and it writes down openly what the robot misses.",
+  "theme": "platform"
  },
  "sol:nWnDYs4dR57Cek8nsK1W8iWEqKiKZE1hW1CLvP3pump": {
   "basis": "@clussysol's profile and the name",

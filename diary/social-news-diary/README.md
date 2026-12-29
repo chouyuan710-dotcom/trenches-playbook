@@ -1,5 +1,7 @@
 # Social News Diary
 
+自 2026-12-30 07:31（北京时间）起，[由 Codex 接手 X 扫描](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3)。Claude 只运行 [Wallet Scan](../../daily-flow/README.md)，如收到旧的 X 定时任务，直接跳过。
+
 **[打开最新一期 PDF](latest.pdf)**
 
 [返回 Trench diary](../README.md) · [60 个观察账号](accounts.txt) · [SM 账号](sm_accounts.csv)

@@ -1,5 +1,7 @@
 # Claude · Daily Flow reports
 
+Codex follows the same rules when it [stands in](../AGENTS.md).
+
 Each combined Solana and BSC report has three parts and nothing else.
 
 **Market cap rule for all three parts.** Skip meme coins below $10,000 USD in market cap. Do not research, rank or mention them, including in the narrative, picks, review, short lines and swap routes. Exactly $10,000 qualifies. Use the run's existing prices and estimates. Keep the existing treatment of unknown caps and non-meme tokens. Preserve the raw scan and pick history.
@@ -21,7 +23,7 @@ Each combined Solana and BSC report has three parts and nothing else.
 
 Rules for the top five:
 
-- Run `picks.py grade wallet`, look at the score, and choose. The X picks belong to Codex since 2026-12-30 ([who runs what](../CLAUDE.md)): never grade, review or change them here. Then run `picks.py set` before writing the report ([how picks are graded](../diary/picks/README.md)).
+- Run `picks.py grade wallet`, look at the score, and choose. The X picks belong to Codex since 2026-12-30 ([who writes what](../AGENTS.md)): never grade, review or change them here. Then run `picks.py set` before writing the report ([how picks are graded](../diary/picks/README.md)).
 - Never change the start price or the exit line of a recorded pick, and never imply a trade that is not recorded.
 - Say so when no coin passes every check, and why the five are still the best of this run.
 - Count an overlapping event once. Flag missing data and small samples.

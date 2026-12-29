@@ -1,6 +1,6 @@
 # Social News Diary
 
-自 2026-12-30 07:31（北京时间）起，[由 Codex 接手 X 扫描](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3)。Claude 只运行 [Wallet Scan](../../daily-flow/README.md)，如收到旧的 X 定时任务，直接跳过。
+自 2026-12-30 07:31（北京时间）起，[由 Codex 接手 X 扫描](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3)。Claude 只运行 [Wallet Scan](../../daily-flow/README.md)，如收到旧的 X 定时任务，直接跳过。例外：如果 Codex 的额度用完，到 08:45 或 20:45 还没有发布，这一期由 Claude 代做（[规则](../../AGENTS.md)）。
 
 **[打开最新一期 PDF](latest.pdf)**
 

@@ -2,6 +2,8 @@
 
 Two reports, twice a day: one from my followed wallets, one from the X accounts I follow. Since December 27, 2026 each has three parts: the narrative now and what could be big next, my top five with a review of the last five, and the coins of the last 24 hours: every coin the accounts talked about, and up to 100 of the coins the wallets traded ([how they are chosen](../daily-flow/README.md#which-coins-are-on-the-list)). Newest first.
 
+Claude writes the wallet report and Codex the X report. When one of them is out of tokens, the other one steps in ([rule](../AGENTS.md), [list](stand-ins.md)).
+
 **[How my top fives are doing](picks/README.md)**: every pick graded the same way, with live prices.
 
 | Date | Picks (score) | Regime |

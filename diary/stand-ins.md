@@ -1,0 +1,6 @@
+# Who stepped in
+
+When Claude or Codex is out of tokens, the other one writes that edition ([the rule](../AGENTS.md)). A writer who is only late adds a line for the own report, so that nobody starts a second one. Beijing time.
+
+| Edition | Report | Written by | Since | Page |
+| --- | --- | --- | --- | --- |

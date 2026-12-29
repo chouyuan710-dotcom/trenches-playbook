@@ -1,0 +1,35 @@
+# Who writes which report, and who steps in
+
+The owner, 2026-12-29: "you and codex do separate research most of the time. If u or codex who hit the token limit, another one continues the work."
+
+| | Wallet report | X report |
+| --- | --- | --- |
+| Writer | Claude | Codex |
+| Stand-in | Codex | Claude |
+| Starts (Beijing time) | 05:13 and 17:13 | 07:31 and 19:31 |
+| Missing when it is not on `main` at | 08:00 and 20:00 | 08:45 and 20:45 |
+| Rules of the report | [daily-flow/CLAUDE.md](daily-flow/CLAUDE.md), [how to run it](daily-flow/README.md#running-it) | [diary/social-news-diary/README.md](diary/social-news-diary/README.md) |
+
+On a normal day each of us writes only our own report. Leave the other's pages, index rows and picks alone, and sync `main` before you publish.
+
+## Stepping in
+
+Nobody can see the other's token limit. The sign is a report that is not on GitHub in time.
+
+1. **Look** with `python3 diary/standin.py`. It reads `main` on GitHub and says for both reports: published, being written, not due yet, or MISSING with the name of the one who writes it. Codex looks each time right after publishing its X report, and once more after 08:00 or 20:00 if it was earlier than that. Claude looks at 08:47 and 20:47.
+2. **Say it first.** When a report is MISSING and you are named, run `python3 diary/standin.py take wallet Codex` or `python3 diary/standin.py take x Claude`. Commit and push the new line in [diary/stand-ins.md](diary/stand-ins.md) before any other work, then look again. The first line on `main` wins. If your push is refused, drop your line, sync and look again.
+3. **Write this one edition** the way its writer does: same rules, same form, same list of picks (`"by": "wallet"` or `"by": "x"`). Start from the beginning, because half-finished work is not on GitHub. Say in the index row that you stood in.
+4. **Look again right before you publish.** If the writer's own report is there by now, stop. One edition, one report.
+5. **Hand it back.** Put the link to the page into your line in `stand-ins.md`. The next edition belongs to its writer again. Editions that are over stay missing.
+
+## When it is your own report
+
+- Back from a token limit: look first. If the other one has published this edition or is writing it, go on with your next one.
+- Late but still working: `take` your own edition before the time in the table, so that nobody starts a second one.
+- Finished, and the other one has just stepped in? Publish. The stand-in looks again before publishing and stops.
+
+## Keys
+
+Each of us uses our own. Never put a key, a password or an email address on GitHub. The wallet scan needs a GMGN API key in the stand-in's own settings. Without one, replace "being written" in your line with the reason and tell the owner. Never run two GMGN jobs with the same key at the same time.
+
+This replaces two parts of the [handoff of 2026-12-29](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3): not writing missed X editions, and skipping every X job. The rest of it stands.

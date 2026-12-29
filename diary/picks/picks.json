@@ -281,6 +281,26 @@
     "青鬼 wallet 2026-12-29 07:00": "上午 11 点多冲过 +30%，卖了一半；13:09 SM 厉害stonk庄9 卖掉 1,100 美元，涨幅吐回去大半。天行者1 一枚没卖，剩下的一半留着，收在选入价 15.6 万下面就放下。",
     "POLYBEAR wallet 2026-12-28 07:00": "最高只到过 +22%，没有卖到一半，所以整枚亏了。买它的钱包也没有再买。"
    }
+  },
+  {
+   "by": "x",
+   "list": "2026-12-29 19:45",
+   "t": 1798544716,
+   "order": [
+    "RATTLESNAKE x 2026-12-27 12:13",
+    "PQA x 2026-12-27 12:13",
+    "Punch x 2026-12-28 19:50",
+    "Malfoid x 2026-12-28 07:51",
+    "Rings x 2026-12-29 19:45"
+   ],
+   "lesson": "这次查的是：名单第一次说到的币，和以前几期就说过的币，后来怎么走（12 月 17 日以来的 29 期）。2 到 14 天大的币，第一次被说到以后，20 次里有 18 次一天后是跌的，中间那枚跌 34%；以前就说过、到现在还站着的（64 次），中间那枚只跌 7%。两周以上的老币没有这个差别。**所以加两条：第一，两周以内的币，名单第一次说到的那一期不选，等后面几期又有人说、价还站得住，再考虑；第二，冲着日期买老币以前，先查它上一次是哪一天起跑的，DRB 就是没有查，早买了六天**。另外，到过 +30% 的，剩下一半收在选入价下面就放下，从今晚 20 点起两份报告都这样算。",
+   "review": {
+    "Punch x 2026-12-28 19:50": "13 点多又到过约 106 万，傍晚跌回到 82 万左右，没有新消息。+30% 的那一半早就卖了；从今晚 20 点起，另一半收在选入价 70.7 万下面就放下。",
+    "Malfoid x 2026-12-28 07:51": "白天最低约 21 万，16 点以后涨到过约 26 万。没有新消息，等 1 月 4 日的下一集。明早满 48 小时，那时候还不比选入时高就换掉。",
+    "DRB x 2026-12-27 20:05": "买早了六天。上个新年前后，它从去年 12 月 27 日慢慢跌到今年 1 月 2 日晚上，1 月 3 日才起跑，4 日最高比 2 日晚上高一倍多。两天里一直没有高过选入价，按规矩放下；1 月 2 日晚上再看它。",
+    "RATTLESNAKE x 2026-12-27 12:13": "早上 8 点多到过约 31 万，后来在 19 万到 28 万之间来回。说好 12 月 30 日 00:10 以前开的发币台，到现在还没有开。一半早就卖了；从今晚 20 点起，另一半收在选入价 14.1 万下面就放下。",
+    "PQA x 2026-12-27 12:13": "中午跌到过约 14 万；16:17 给 AI 智能体用的钱包接口上了测试网，一小时里冲到约 27 万，又回来一些。一半早就卖了；从今晚 20 点起，另一半收在选入价 10.9 万下面就放下。"
+   }
   }
  ],
  "picks": [
@@ -960,12 +980,12 @@
    "t": 1798344814,
    "mcap": 109306,
    "now": {
-    "t": 1798541361,
-    "mcap": 207935
+    "t": 1798544515,
+    "mcap": 198328
    },
    "out": 90000,
-   "why": "一夜从约 11 万回到约 17 万。开发者一晚上发了三个新东西，[03:43 说要给随机 30 个持币钱包发 NFT，还有一个扶持计划在等最后签字](https://x.com/CemBNB/status/2137635561611673686)；[07:20 说网站、钱包和发币台全部有了简体中文](https://x.com/CemBNB/status/2137690270351127024)。名单里 [@A8_Pedro 01:56 放弃量子狗，说它更靠谱](https://x.com/A8_Pedro/status/2137608726882500775)，还说币安官方的几个号都关注了开发者。BSC 的 Hooke 升级[据报道在 1 月中下旬](https://crypto.news/bnb-chain-hooke-quantum-security-upgrade/)。",
-   "risk": "它冲上去很快，跌下来也快：12 月 27 日到过约 34 万，一天就跌回 11 万。离升级还有两个多星期。真的钱还没有进到它的产品里，开发者在帖子里叫大家买。审计报告我没有看到。没过的检查：筹码（创建者的钱包又有了 20 万枚，只占总量的 0.02%）。",
+   "why": "抗量子是今天中文圈说得最多的题材，它是 BSC 上还在天天交东西的那一枚：[16:17 给 AI 智能体用的钱包接口上了测试网](https://x.com/CemBNB/status/2137825246073815547)。[@A8_Pedro 09:49 写了长文](https://x.com/A8_Pedro/status/2137727756997967896)，说开发者以前是币安链的员工，一直在做事，等到 20 万才买。现在约 20 万，比选入时高 81%，+30% 的那一半早就卖了。BNB Chain 的 Hooke 升级[据报道在 1 月中下旬](https://crypto.news/bnb-chain-hooke-quantum-security-upgrade/)；[币安钱包团队的 Anco 今晚 19:17 只写了一句“Post-Quantum? 👀”](https://x.com/AncoBinance/status/2137870655618252815)，还不知道指什么；量子狗半小时里涨了约五成，PQA 还没有动。",
+   "risk": "名单里只有一个账号在喊它。它涨跌都很快，12 月 27 日到过约 34 万，一天就跌回 11 万。产品都在测试网上，真的钱还没有进来。审计报告我没有看到。没过的检查：筹码（创建者的钱包又有了 20 万枚，只占总量的 0.02%）。",
    "hi": {
     "t": 1798362000,
     "mcap": 343849
@@ -1008,12 +1028,12 @@
    "t": 1798344814,
    "mcap": 141281,
    "now": {
-    "t": 1798541365,
-    "mcap": 212072
+    "t": 1798544519,
+    "mcap": 201715
    },
    "out": 100000,
-   "why": "昨晚的新消息最实在：[00:10 说自己的发币台 The Den 24 小时内开](https://x.com/RattleSnake_sol/status/2137581944145584271)，每笔交易抽 1%，拿来买 RATTLESNAKE 分给质押的人。这是它第一次让持币人有收入。[01:38 又说，以后 Rattle 的每个新版本都要先在它的代码上跑通才发](https://x.com/RattleSnake_sol/status/2137604196819943885)。现在约 21 万，比 12 月 27 日选入时高 50%，+30% 的那一半早就卖了，拿着的是另一半。",
-   "risk": "发币台还没有开，开了以后有没有人用，才算数。消息落地的时候最容易被人卖。没过的检查：筹码（没有查到创建者卖光）。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
+   "why": "今晚就有日期：[项目说自己的发币台 The Den 在 12 月 30 日 00:10 以前开](https://x.com/RattleSnake_sol/status/2137581944145584271)，每笔交易抽 1%，拿来买 RATTLESNAKE 分给质押的人。这是它第一次让持币人有收入。[01:38 又说，以后 Rattle 的每个新版本都要先在它的代码上跑通才发](https://x.com/RattleSnake_sol/status/2137604196819943885)。现在约 20 万，比 12 月 27 日选入时高 43%，+30% 的那一半早就卖了，拿着的是另一半。",
+   "risk": "到现在还没有开，白天也没有新消息，拖过今晚就容易被人卖；真的开了，也可能是“消息一到就卖”。没过的检查：筹码（没有查到创建者卖光）。它的证明用 Rattle 写成，Rattle 是 Anthropic 做的，写这份报告的 AI 也是 Anthropic 做的，这一点要说明。",
    "hi": {
     "t": 1798502400,
     "mcap": 307395
@@ -1130,8 +1150,8 @@
    "t": 1798373134,
    "mcap": 10151641,
    "now": {
-    "t": 1798541369,
-    "mcap": 8553783
+    "t": 1798544716,
+    "mcap": 8569154
    },
    "out": 8500000,
    "why": "日期是新年。去年 12 月 27 日到今年 1 月 4 日，它涨了 86%。大 Meme 币过去两个新年也都涨了，买点就在这三天的最后一跌。它是老币，池子有约 100 万美元，跌的时候卖得出去。[@atzebase 22:15 又说，感觉它快要跑了](https://x.com/atzebase/status/2137553105784861099)，那是喊话，不是消息。",
@@ -1140,7 +1160,12 @@
     "t": 1798373134,
     "mcap": 10151641
    },
-   "h24": 9042012
+   "h24": 9042012,
+   "closed": {
+    "t": 1798544716,
+    "mcap": 8569154,
+    "why": "left the list"
+   }
   },
   {
    "id": "HUSS wallet 2026-12-28 07:00",
@@ -1176,8 +1201,8 @@
    "t": 1798412606,
    "mcap": 418277,
    "now": {
-    "t": 1798541372,
-    "mcap": 635023
+    "t": 1798544526,
+    "mcap": 568617
    },
    "out": 330000,
    "why": "Half of it was sold at +30% on December 28. The other half stays, because the wallets stay: SM paid名人币庄4 put $13.0k in on December 28 and has not sold one coin, and SM 厉害stonk庄9 still holds its $5.3k from December 25. Between 18:03 and 18:05, right after the 24 hours of this report, that one sold some STONK and bought DOGEOLO for another $3.5k. The story has a date now, too. The pool is paired with VVV, the coin of Venice AI, so DOGEOLO moves with it. VVV, worth $1.9B, [stood higher than ever before today](https://dailycoin.com/why-is-venice-token-vvv-price-going-up-ath-rally), and [from January 5 Venice makes fewer new coins, in three steps down to half by March](https://panews.io/articles/01a25d47-7a17-73da-a66b-5a0271360e70).",
@@ -1273,11 +1298,11 @@
    "t": 1798415497,
    "mcap": 239317,
    "now": {
-    "t": 1798541380,
-    "mcap": 252041
+    "t": 1798544530,
+    "mcap": 250423
    },
    "out": 170000,
-   "why": "日期最清楚。HBO 的《哈利·波特》[1 月 4 日起每周一更新，到 2 月 8 日](https://www.nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259)，一共六次。它是老币，创建者已经卖光。梗在圈外先火，[梗百科 Know Your Meme 9 月 30 日专门写过](https://trending.knowyourmeme.com/editorials/guides/what-is-the-malfoid-meme-the-viral-female-draco-malfoy-fan-art-trend-explained)。现在约 23 万，比选入时低 3%。",
+   "why": "日期最清楚。HBO 的《哈利·波特》[1 月 4 日起每周一更新，到 2 月 8 日](https://www.nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259)，一共六次，所以留到那一天。同一部剧的另一枚币 Snape 一天里涨了 23%，说明有人在买这个题材，虽然今早以后它回落了一些；Malfoid 还没有跟上。它是老币，创建者已经卖光。现在约 25 万，比选入时高 5%。",
    "risk": "一天只有几万美元的成交。不是官方的。这个梗在美国有争议，[有媒体说它是右翼圈子的玩笑](https://www.planet-today.com/2026/11/malfoid-meme-why-harry-potter-fan.html)，它自己的账号也发过骂人的话，大平台可能躲着它。24 小时里名单没有人说到它。没过的检查：筹码（前十名占 31%）。",
    "hi": {
     "t": 1798538400,
@@ -1369,12 +1394,12 @@
    "t": 1798458539,
    "mcap": 706575,
    "now": {
-    "t": 1798541387,
-    "mcap": 829590
+    "t": 1798544534,
+    "mcap": 821783
    },
    "out": 520000,
-   "why": "它有日期：[2 月 6 日下午一点半，市川市为 Punch 办告别会，动物园里还准备立一座铜像](https://topics.smt.docomo.ne.jp/article/sankei/life/sankei-_life_trend_H2KTQS72X5DH3FHWHJRBQCPMFY)；[动物园说 1 月中旬公布死因，今年的游客比去年多一倍](https://news.yahoo.co.jp/articles/ba0cb14b715b1f4a1f950ed4409bd1e437c16e8b)。现在约 90 万，比昨晚选入时高 28%。它是老币，约 2.95 万人拿着，前十只占 11%，创建者卖光了，池子约 22 万美元。",
-   "risk": "告别会还有 39 天，中间可能又跌回去。去世那天它冲到约 854 万，上面套着很多人。日文报道的原文我这里打不开，看到的是标题和搜索摘要。名单里这一天没有人说到它。走势和筹码两项检查都过。",
+   "why": "它有日期：[2 月 6 日下午一点半，市川市为 Punch 办告别会，动物园里还准备立一座铜像](https://topics.smt.docomo.ne.jp/article/sankei/life/sankei-_life_trend_H2KTQS72X5DH3FHWHJRBQCPMFY)；[动物园说 1 月中旬公布死因，今年的游客比去年多一倍](https://news.yahoo.co.jp/articles/ba0cb14b715b1f4a1f950ed4409bd1e437c16e8b)。现在约 82 万，比选入时高 16%，+30% 的那一半已经卖了，拿着的是另一半。它是老币，约 2.95 万人拿着，前十只占 11%，创建者卖光了。",
+   "risk": "告别会还有 39 天，今天没有新消息，中间可能又跌回去。去世那天它冲到约 854 万，上面套着很多人。日文报道的原文我这里打不开，看到的是标题和搜索摘要。名单里这一天没有人说到它。没过的检查：走势（离历史最高太远，最近半天也没有创新高）。",
    "hi": {
     "t": 1798488000,
     "mcap": 1055993
@@ -1389,8 +1414,8 @@
    "t": 1798498745,
    "mcap": 156323,
    "now": {
-    "t": 1798541391,
-    "mcap": 168685
+    "t": 1798544537,
+    "mcap": 184709
    },
    "out": 115000,
    "why": "It touched $220k in the hour from 11:00, 41% above my start, so half of it is sold. The other half stays, because 天行者1 has not sold one of its coins, worth about $2.5k. [Two of the newest games came to the PlayStation 5 on December 17](https://www.gematsu.com/2026/11/ao-oni-the-horror-of-blueberry-onsen-plus-and-ao-oni-2-coming-to-ps5-on-december-17). The pool is big for its size, 19% of the market cap.",
@@ -1409,8 +1434,8 @@
    "t": 1798498745,
    "mcap": 342425,
    "now": {
-    "t": 1798541395,
-    "mcap": 337422
+    "t": 1798544541,
+    "mcap": 337589
    },
    "out": 250000,
    "why": "The check I promised: SM 厉害眼钱狗内幕13 still holds all of it. It paid about $353k on average, and the coin stands at $337k, so you pay 4% less than the wallet did. The team said on December 28 that [everybody can make a cartoon with one click \"next week\"](https://x.com/solangelestv/status/2137231293213446549), so that should come before January 4.",
@@ -1429,12 +1454,16 @@
    "t": 1798541737,
    "mcap": 374000,
    "now": {
-    "t": 1798541737,
-    "mcap": 374000
+    "t": 1798544545,
+    "mcap": 374361
    },
    "out": 300000,
    "why": "New in the list. kins13黑熊出货3 put $5.0k in at 13:03, in one buy, and has sold nothing. It paid $395k, and the coin stands at $373k, so you pay less than the wallet did. It has a date: from January 1 to 31 the members of the game's club [open one page of a winter book every day](https://x.com/PlayKintara/status/2136892373149860056). The pool is big, 21% of the market cap.",
-   "risk": "Only one wallet bought, and it is not an SM wallet. Only about $15k is traded in a day, so one sale moves the price. The creator still holds coins. Coins of games usually fall when the players sell what they earn."
+   "risk": "Only one wallet bought, and it is not an SM wallet. Only about $15k is traded in a day, so one sale moves the price. The creator still holds coins. Coins of games usually fall when the players sell what they earn.",
+   "hi": {
+    "t": 1798542000,
+    "mcap": 376614
+   }
   },
   {
    "id": "SHARKI wallet 2026-12-29 18:55",
@@ -1445,12 +1474,32 @@
    "t": 1798541737,
    "mcap": 278596,
    "now": {
-    "t": 1798541737,
-    "mcap": 278596
+    "t": 1798544549,
+    "mcap": 266480
    },
    "out": 205000,
    "why": "New in the list. SM nihao15 bought $148 at 14:47 and $589 at 15:57, and has sold nothing; at 18:50 it held about $2.9k in all. The team keeps building its small game: at 01:22 today came [an update that made the island more than twice as big](https://x.com/sharki_sol/status/2137600007612006507). It stands at $278k, about 5% above what the wallet paid today.",
-   "risk": "The two buys are small, $737 in all, and two other wallets sold $1.9k of it before, at 00:25 and 14:06. It had already risen 38% in a day when I chose it. I had it before, from December 25 to 27: it went up 48% and then ended 14% lower. No date ahead."
+   "risk": "The two buys are small, $737 in all, and two other wallets sold $1.9k of it before, at 00:25 and 14:06. It had already risen 38% in a day when I chose it. I had it before, from December 25 to 27: it went up 48% and then ended 14% lower. No date ahead.",
+   "hi": {
+    "t": 1798541737,
+    "mcap": 278596
+   }
+  },
+  {
+   "id": "Rings x 2026-12-29 19:45",
+   "by": "x",
+   "symbol": "Rings",
+   "chain": "sol",
+   "address": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+   "t": 1798544716,
+   "mcap": 3554548,
+   "now": {
+    "t": 1798544716,
+    "mcap": 3554548
+   },
+   "out": 2900000,
+   "why": "新选入，顶替 DRB。[@cfm_sol 12 月 23 日写长文说，它正在从一个工具变成一整套隐私交易的底子](https://x.com/cfm_sol/status/2135718231398584425)。选它有三个理由。一是我们跟踪的钱包里有六个是它的大户，加起来拿着总量的约 10%。其中两个是 SM：nihao4 从 11 月 22 日到 12 月 10 日买了约 3.2 万美元，wojack阴谋9 从 12 月 6 日到 24 日又买了 30 笔，约 2.3 万美元；到 19:27，这两个钱包买的这些一枚都没卖。二是团队几乎天天交东西：[自己数的是 48 天里更新了 131 次](https://x.com/RingsSOL/status/2137181637746012165)，[今天 06:07 公开了新发币台 Rings Curve 的代码](https://x.com/RingsSOL/status/2137671713362178294)。三是它用的底层在长大：[Helius 的 Privacy Rings 里存的钱，40 天从 3.6 万涨到 125 万美元](https://x.com/RingsSOL/status/2136763975173894300)，这是项目自己说的。要看的信号是 Rings Curve 从测试网搬到主网；它要等 Helius 的 Custom Rings：[Solana 的文档说那个还在做安全审计，目标是今年第四季度上主网](https://solana.com/developers/docs/finance/privacy)，[Helius 预计审计在 12 月做完](https://www.helius.dev/docs/privacy/security)。今年只剩两天，也可能拖到一月。",
+   "risk": "现在约 355 万，是五枚里最大的一枚，一天却只有约 5 万美元的成交，很薄：19:00 到 19:28，约 1.4 万美元的买卖就把它从约 298 万推到约 369 万，没有找到新消息。别追，跌回 310 万上下再买更划算；放下线在起涨的地方下面一点。另外四个大户是 11 月买的，现在的价大约是它们成本的两倍到五倍，它们一卖就会跌得很快。上主网没有写死的日子；两份文档的原文我这里打不开，看到的是搜索摘要。24 小时里名单没有人说到它。走势和筹码两项检查都过。"
   }
  ]
 }

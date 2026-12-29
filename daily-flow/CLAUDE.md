@@ -20,7 +20,7 @@ Each combined Solana and BSC report has three parts and nothing else.
 
 Rules for the top five:
 
-- Run `picks.py grade`, look at the score, and choose. Then run `picks.py set` before writing the report ([how picks are graded](../diary/picks/README.md)).
+- Run `picks.py grade wallet`, look at the score, and choose. The X picks belong to Codex since 2026-12-30 ([who runs what](../CLAUDE.md)): never grade, review or change them here. Then run `picks.py set` before writing the report ([how picks are graded](../diary/picks/README.md)).
 - Never change the start price or the exit line of a recorded pick, and never imply a trade that is not recorded.
 - Say so when no coin passes every check, and why the five are still the best of this run.
 - Count an overlapping event once. Flag missing data and small samples.

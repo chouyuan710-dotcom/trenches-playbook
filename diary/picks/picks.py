@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The top five of each report, graded with live prices, so that the next five can be better than the last.
 
-usage: picks.py grade             refresh prices and results of every open pick (GMGN, about 5 seconds a coin)
+usage: picks.py grade [wallet|x]  refresh prices and results of every open pick, or only those of one report (GMGN, about 5 seconds a coin)
        picks.py set FILE          make FILE the new top five of its report; its older picks that are not in FILE end at the live price
        picks.py page              write README.md, the scoreboard
 
@@ -265,8 +265,11 @@ def page(d):
 if __name__ == "__main__":
     d, cmd = load(), sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "grade":
+        only = sys.argv[2] if len(sys.argv) > 2 else None   # the records of the other report stay as they are
+        if only not in (None, "wallet", "x"):
+            sys.exit(__doc__)
         for p in d["picks"]:
-            if not p.get("closed"):
+            if not p.get("closed") and only in (None, p.get("by")):
                 grade_one(p)
                 print(p.get("by"), p["symbol"], usd(p["mcap"]), "->", p.get("closed") or p.get("now"), f"{result(p) or 0:+.0f}%", "high", f"{best(p):+.0f}%", flush=True)
         save(d)

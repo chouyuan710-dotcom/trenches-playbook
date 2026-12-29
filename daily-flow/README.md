@@ -64,7 +64,7 @@ python3 recheck.py work/STAMP           # fresh prices and checks for my open pi
 python3 about.py work/STAMP --fetch     # coins to read that have no description or topic yet, with the links GMGN knows
 python3 xtext.py work/STAMP             # the X posts those coins were made from, to write the descriptions
 python3 prices.py work/STAMP            # fresh prices for every coin, just before the report is written (run.sh does it once too)
-python3 ../diary/picks/picks.py grade   # how my open picks are doing
+python3 ../diary/picks/picks.py grade wallet   # how the open picks of this report are doing; the X picks are Codex's
 python3 ../diary/picks/picks.py set five.json   # record the new top five
 ./run.sh report                         # write the report again after work/STAMP/notes.md is done
 ```

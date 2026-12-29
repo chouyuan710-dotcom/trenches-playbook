@@ -13,8 +13,8 @@ Since 2026-12-29 it also skips tiny trades: a wallet that bought plus sold less 
 Since 2026-12-27 there are three parts:
 
 1. **The narrative.** What the wallets trade now, with the share of the biggest topics, and what could become big next: the date or the sign to wait for, and the coin.
-2. **My top five.** For each pick the CA, days, what it does, how the wallets did, why I chose it, the risk and the plan: sell half at +30%, out when a 4-hour candle closes under the exit line. Then a [review in Chinese](CLAUDE.md) of the last five and what I change. All picks are [graded the same way](../diary/picks/README.md).
-3. **The coins worth reading**, numbered 1, 2, 3 and so on. Together with my top five there are never more than 100. Each one has its market cap, days and CA, two or three sentences on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, how many still hold it, and what each of them made or lost.
+2. **My top five.** For each pick the CA, its picture, days, what it does, how the wallets did, why I chose it, the risk and the plan: sell half at +30%, out when a 4-hour candle closes under the exit line. Then a [review in Chinese](CLAUDE.md) of the last five and what I change. All picks are [graded the same way](../diary/picks/README.md).
+3. **The coins worth reading**, numbered 1, 2, 3 and so on. Together with my top five there are never more than 100. Each one has its market cap, days, CA and picture, two or three sentences on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, how many still hold it, and what each of them made or lost.
 
 All other coins the wallets traded stand on a second page, `reports/YYYY-MM-DD-HHMM-all.md`, one line each. Nobody needs to read it. It is there to search for a CA.
 
@@ -51,6 +51,7 @@ The report of 2026-12-27 05:14 still covers 12 hours and only 20 coins. Reports 
 - **SM wallets** passed [my test](../smart-money/README.md#sm-super-smart-wallets). They come first in every line, and one SM wallet that holds a coin counts like two others. "SM over 7 days" adds up their last week. One wallet that buys and sells in fixed half-hour slices (SM 浣熊出货30) does not count as a holder.
 - **fomo wallets** are followed wallets like the others since 2026-12-27. Before, they had their own section.
 - **Descriptions** are written by hand from a coin's name, its links and the X post it was made from, and are kept in [`data/about.json`](data/about.json). When only the name is known, the text says so. On the second page a coin without a text shows just its own X link and site. Nobody has checked those sites.
+- **Pictures** stand right after the CA since the report of 2026-12-30 05:13. They come from DexScreener, or from the icons of the X report, matched by chain and full contract address, and are kept as small copies in [`pics/`](pics). I look at every new one first. Pictures with sex, blood, hate symbols, slurs, private persons or children, and chat or wallet codes stay out, and the report says so ([list](data/nopic.json)). About a quarter of the coins has no picture yet.
 - **Topics.** Each coin gets one topic by hand in the same file. Small coins without one are guessed from the ticker.
 - **Prices and ages** of all coins come from DEX Screener just before the report is written, or from GMGN for the coins it doesn't know. The age counts from the day GMGN says the coin was made, or from the opening of its launch pool while it still trades there.
 - **My checks for a pick**, not printed for every coin: something still ahead, best with a date; a chart that is not fading; followed wallets net buying; and a clean structure (the developer has sold out, the top 10 hold under 30%, liquidity is at least 10% of the market cap, bots under 60%, bundlers under 30%).
@@ -66,6 +67,8 @@ python3 xtext.py work/STAMP             # the X posts those coins were made from
 python3 prices.py work/STAMP            # fresh prices for every coin, just before the report is written (run.sh does it once too)
 python3 ../diary/picks/picks.py grade wallet   # how the open picks of this report are doing; the X picks are Codex's
 python3 ../diary/picks/picks.py set five.json   # record the new top five
+python3 pics.py work/STAMP              # the pictures that are not in pics/ yet, on numbered sheets: look at every sheet
+python3 pics.py work/STAMP ok 7="it shows a slur"   # then take them in, without the numbers named here
 ./run.sh report                         # write the report again after work/STAMP/notes.md is done
 ```
 

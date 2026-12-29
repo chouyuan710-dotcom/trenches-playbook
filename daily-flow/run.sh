@@ -8,6 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 command -v gmgn-cli >/dev/null || npm install -g gmgn-cli@1.7.4 >/dev/null
+python3 -c "import PIL" 2>/dev/null || python3 -m pip install -q pillow   # for pics.py
 # In cloud sessions the network proxy injects the real key; this placeholder is replaced on the wire.
 export GMGN_API_KEY="${GMGN_API_KEY:-gmgn_placeholder_injected_by_proxy}"
 

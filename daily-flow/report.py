@@ -5,8 +5,8 @@ reports/README.md.
 usage: report.py WORKDIR STAMP     STAMP = YYYY-MM-DD-HHMM, Beijing time the window ends
 
 The report has three parts only (since 2026-12-27): the narrative now and what could be big next; my top five with a review of the
-last five; and the coins worth reading out of all the followed wallets traded in the last 24 hours, with CA, age, what the coin is doing
-and how every wallet did with it. The owner wants to read 100 coins at most, my top five included; coins.choose() has the rules (since
+last five; and the coins worth reading out of all the followed wallets traded in the last 24 hours, with CA, picture (pics.py), age, what the
+coin is doing and how every wallet did with it. The owner wants to read 100 coins at most, my top five included; coins.choose() has the rules (since
 2026-12-29). Every coin of part 3 has a running number, and its first lines say how many there are to read. The coins that are not on the
 list stand on the second page, one line each, only to search for a CA.
 
@@ -37,7 +37,7 @@ The top five and how the last five did come from diary/picks/picks.json (picks.p
 """
 import glob, json, os, re, sys
 from common import HERE, REPO, CHAIN_NAME, RUDE_NAME, THEMES, guess_theme, non_meme, printable
-import coins
+import coins, pics
 sys.path.insert(0, os.path.join(REPO, "diary", "picks"))
 import picks  # noqa: E402
 
@@ -137,9 +137,18 @@ def wallets(k):
     return coins.wallet_line(k[0], FLOW.get(k), price(k), POS.get(k))
 
 
+def name(k):
+    """Ticker, and the full name when it says more. Names that must not be printed stay out; the CA is there."""
+    d = DEX.get("%s:%s" % k) or {}
+    raw = (FLOW.get(k) or {}).get("sym") or d.get("symbol") or (MARKET.get(k) or {}).get("symbol") or ""
+    sym, full_ = printable(raw), printable(d.get("name"))
+    plain = lambda s: re.sub(r"\W+", "", s).lower()
+    return sym or (k[1][:6] if not raw else "(name not printed)"), full_ if sym and full_ and plain(full_) != plain(sym) else ""
+
+
 def coin(chain, addr):   # for the top five
     k = key(chain, addr)
-    return {"head": f"{age(k)} · {CHAIN_NAME[chain]}", "text": text(k), "wallets": wallets(k)}
+    return {"head": f"{age(k)} · {CHAIN_NAME[chain]}", "text": pics.tag(k, name(k)[0]) + "\n\n" + text(k), "wallets": wallets(k)}
 
 
 # ---- the report ----
@@ -167,15 +176,6 @@ L += ["### 上期判断复盘｜这次学到了什么", ""] + picks.review(d_, "
 mine = [p for p in picks.group(d_, "wallet") if p["t"] < picks.of(d_, "wallet")[-1]["t"]]   # without the ones that start now
 sc = [("This report's picks", picks.score(mine)), ("My four lists of December 21 to 25", picks.score(picks.group(d_, "chat")))]
 L += ["**Score so far.** " + " ".join(f"{n}: {picks.score_line(s)}" for n, s in sc if s) + " [All picks](../../diary/picks/README.md)", ""]
-
-
-def name(k):
-    """Ticker, and the full name when it says more. Names that must not be printed stay out; the CA is there."""
-    d = DEX.get("%s:%s" % k) or {}
-    raw = FLOW[k]["sym"] or d.get("symbol") or (MARKET.get(k) or {}).get("symbol") or ""
-    sym, full_ = printable(raw), printable(d.get("name"))
-    plain = lambda s: re.sub(r"\W+", "", s).lower()
-    return sym or (k[1][:6] if not raw else "(name not printed)"), full_ if sym and full_ and plain(full_) != plain(sym) else ""
 
 
 def cap(k):
@@ -235,7 +235,7 @@ L += [f"## 3. The coins worth reading · {len(READ)}", "",
       "Every wallet is named with its result at the last price. The percentage after the market cap is the change over 24 hours. "
       "X links and sites are the coins' own: nobody has checked them, so don't connect a wallet there.", ""]
 for n, k in enumerate(READ, 1):
-    L += [f"### {n}. {name(k)[0]} · {cap(k)} · {age(k)} · {CHAIN_NAME[k[0]]}", "", f"`{FLOW[k]['address']}`", "", text(k), "", f"**Wallets:** {wallets(k)}", ""]
+    L += [f"### {n}. {name(k)[0]} · {cap(k)} · {age(k)} · {CHAIN_NAME[k[0]]}", "", f"`{FLOW[k]['address']}`", "", pics.tag(k, name(k)[0]), "", text(k), "", f"**Wallets:** {wallets(k)}", ""]
 
 
 # ---- the second page: every other coin, one line each ----
@@ -325,3 +325,5 @@ if lost:
 if len(READ) + len(FIVE) > coins.MAX_COINS:
     sys.exit(f"TOO LONG: {len(READ) + len(FIVE)} coins to read")
 print(f"complete: {len(READ)} coins to read, numbered 1 to {len(READ)}, {len(READ) + len(FIVE)} with the picks; the other {other} memes, {len(OTHER)} not memes and {len(PASSED)} that swaps only went through are on the second page")
+bare = [k for k in FIVE + READ if not os.path.exists(pics.path(k))]
+print(f"pictures: {len(FIVE + READ) - len(bare)} of {len(FIVE + READ)}" + "; none for " * bool(bare) + ", ".join(name(k)[0] for k in bare))

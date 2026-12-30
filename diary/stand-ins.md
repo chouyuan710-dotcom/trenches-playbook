@@ -8,4 +8,4 @@ When Claude or Codex is out of tokens, the other one writes that edition ([the r
 | 2026-12-30 05:13 | wallet | Codex | 2026-12-30 08:57 | Blocked. GMGN_API_KEY is not configured in the Codex environment. No wallet scan ran. |
 | 2026-12-30 05:13 | wallet | Codex | 2026-12-30 10:19 | [Wallet report](../daily-flow/reports/2026-12-30-0513.md) |
 | 2026-12-30 17:13 | wallet | Codex | 2026-12-30 22:17 | being written |
-| 2026-12-30 19:31 | x | Codex | 2026-12-30 22:17 | being written |
+| 2026-12-30 19:31 | x | Codex | 2026-12-30 22:17 | [X report](social-news-diary/2026-12-30-1931/README.md) |

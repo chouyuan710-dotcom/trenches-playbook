@@ -4,13 +4,13 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## Wallet report, since December 27
 
-20 picks, 2 up, average -14%, middle -11%. 4 of them rose 30% or more first; with half sold there the average is -10%.
+21 picks, 3 up, average -14%, middle -11%. 4 of them rose 30% or more first; with half sold there the average is -10%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +0% | $165k · open | **+0%** | +0% |
-| 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +2% | $362k · open | **-3%** | -3% |
-| 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +4% | $247k · open | **-11%** | -11% |
+| 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +6% | $144k · open | **-13%** | -13% |
+| 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +2% | $337k · 12-30 22:36 · left the list | **-10%** | -10% |
+| 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +15% | $296k · open | **+6%** | +6% |
 | 12-29 06:59 | [青鬼](https://gmgn.ai/sol/token/8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump) | $156k | +41% | $146k · 12-30 04:00 · exit line | **-7%** | +12% |
 | 12-29 06:59 | [SOLANGELES](https://gmgn.ai/sol/token/8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump) | $342k | +5% | $335k · 12-30 10:34 · left the list | **-2%** | -2% |
 | 12-28 19:12 | [LUCE](https://gmgn.ai/sol/token/CBdCxKo9QavR9hfShgpEBG3zekorAeD7W1jfq2o3pump) | $249k | +1% | $222k · 12-29 06:59 · left the list | **-11%** | -11% |
@@ -76,6 +76,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-30 22:36, wallet report.** 续费日历没能为 KINS 带来第二个买家。下期先核对 SHARKI 是否再多一个净买入至少 500 美元并保留一半的独立钱包，再看四小时收盘能否超过 32 万美元。
 - **12-30 22:20, X report.** 公告先查首次发布时间，再登记后两次四小时收盘。下轮检查 PQA 是否出现一位新作者和可对账的收入回购，旧方案的转述不重置观察时间。
 - **12-30 10:34, wallet report.** Two SM wallets held DOGEOLO at 10:28, more than six hours after it broke its raised exit line. Keep the four-hour close rule. For KINS, count buyers other than kins13 after the renewal notice. A calendar event with a single buyer is a weak signal.
 - **12-30 08:52, X report.** 把“发了公告”和“消息后守住了价格”分开。下期逐项记录公告后的首两个四小时收盘，比较同一合约和起点，不重复计入旧帖。RATTLESNAKE 上线后仍跌破保护线，单例不足以调整阈值。

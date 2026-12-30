@@ -1,5 +1,7 @@
 # Who writes which report, and who steps in
 
+**Temporary handover from December 30, 2026, Beijing time.** Codex writes both reports on the regular schedule until the owner says otherwise. Claude should skip these editions. This takes priority over the regular rotation and handback below. Check main, claim the wallet slot with `python3 diary/standin.py take wallet Codex`, push the claim, and check again before starting. Keep the two scoring lists separate. If no GMGN key is configured, the owner has approved read-only public GMGN data with Solana and BSC explorer or RPC checks. Report any gaps.
+
 The owner, 2026-12-29: "you and codex do separate research most of the time. If u or codex who hit the token limit, another one continues the work."
 
 | | Wallet report | X report |

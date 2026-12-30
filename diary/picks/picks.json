@@ -356,6 +356,21 @@
     "Punch x 2026-12-28 19:50": "保护线守住了，名单仍无新增，价格恢复不能证明活动发酵。",
     "SENSE x 2026-12-30 08:52": "以 Jupiter 流通量重算，贴近起点。两条重叠帖子来自同一人，扩大采用的判断待验证。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2026-12-30 22:36",
+   "t": 1798641370,
+   "order": [
+    "SHARKI wallet 2026-12-29 18:55",
+    "LOOKSMAX wallet 2026-12-30 10:34"
+   ],
+   "lesson": "续费日历没能为 KINS 带来第二个买家。下期先核对 SHARKI 是否再多一个净买入至少 500 美元并保留一半的独立钱包，再看四小时收盘能否超过 32 万美元。",
+   "review": {
+    "KINS wallet 2026-12-29 18:55": "12 月 30 日 01:00 续费提醒后至 17:13，未见第二个名单钱包达标。原买家仍有约 1,248 万枚，满一天后主动移出，未触发 30 万美元放下线。",
+    "SHARKI wallet 2026-12-29 18:55": "12 月 30 日 08:24 和 08:26 的两笔买单来自同一新钱包，合计约 896 美元。16:00 收回起点上方，20:00 仍守住。",
+    "LOOKSMAX wallet 2026-12-30 10:34": "12 月 30 日 12:42 原买家追加约 118 美元，排除定时交易者后，没有新增独立买家达到 500 美元。20:00 收盘离放下线只剩约 4%。"
+   }
   }
  ],
  "picks": [
@@ -1535,8 +1550,8 @@
    "t": 1798541737,
    "mcap": 374000,
    "now": {
-    "t": 1798598068,
-    "mcap": 361882
+    "t": 1798641370,
+    "mcap": 336514
    },
    "out": 300000,
    "why": "At 01:00 on December 30 the game [reminded members to renew by December 31](https://x.com/PlayKintara/status/2137956834837164392) before its [January 1 journal](https://x.com/PlayKintara/status/2136892373149860056) opens. The $4,977 buyer still held 12.48M tokens at 10:28, and the cap is below its roughly $395k entry.",
@@ -1544,6 +1559,12 @@
    "hi": {
     "t": 1798585200,
     "mcap": 382659
+   },
+   "h24": 356771,
+   "closed": {
+    "t": 1798641370,
+    "mcap": 336514,
+    "why": "left the list"
    }
   },
   {
@@ -1555,16 +1576,17 @@
    "t": 1798541737,
    "mcap": 278596,
    "now": {
-    "t": 1798598068,
-    "mcap": 246716
+    "t": 1798641370,
+    "mcap": 296332
    },
    "out": 205000,
-   "why": "SM nihao15 bought $738 and still held 10.67M tokens when checked. The creator has exited and the top ten hold 24%. I am keeping the original test through its first day to see if the island expansion draws a second buyer.",
-   "risk": "The largest seller sold $1,804 more at 01:09. The pool holds about $34k. Without another buy or a new event, the 24-hour review is due at 18:55.",
+   "why": "A new tracked buyer, nihao11, spent $896 across two buys at 08:24 and 08:26. Its balance was 5.47M tokens on the evening check. The creator exited, the top ten own 24% and liquidity is about $38k.",
+   "risk": "The $1,804 sale at 01:09 still outweighs both buys over 24 hours. One new buyer gives limited support. Look for another independent wallet and a four-hour close over $320k.",
    "hi": {
-    "t": 1798560000,
-    "mcap": 289658
-   }
+    "t": 1798621200,
+    "mcap": 320641
+   },
+   "h24": 303078
   },
   {
    "id": "Rings x 2026-12-29 19:45",
@@ -1620,12 +1642,16 @@
    "t": 1798598068,
    "mcap": 164955,
    "now": {
-    "t": 1798598068,
-    "mcap": 164955
+    "t": 1798641370,
+    "mcap": 144187
    },
    "out": 131000,
-   "why": "Two wallets kept their exposure even after excluding the regular half-hour trader. SM 松鼠阴谋2 bought $983 at 01:01 near a $186k cap and still held 9.38M tokens at 10:29. The pool holds about 30% of the cap.",
-   "risk": "The 08:00 hour spiked and gave it back. The creator still holds tokens and there is no dated event. This is a rebound hypothesis that needs a new buyer and a four-hour close above $186k."
+   "why": "SM 松鼠阴谋2 added $118 to its earlier $983 buy and held 10.09M tokens on the evening check. The 16:00 and 20:00 closes of $133k and $136k both held the original line. Keep the original rebound test through December 31 at 10:34.",
+   "risk": "The creator still holds tokens and the cap sits about 31% below its high. A regular half-hour trader supplied $922 of buys since 05:13. I will drop it at the first-day review if another buyer and a close above $186k are still missing.",
+   "hi": {
+    "t": 1798599600,
+    "mcap": 175416
+   }
   }
  ]
 }

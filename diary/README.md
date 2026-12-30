@@ -2,13 +2,14 @@
 
 Two reports, twice a day: one from my followed wallets, one from the X accounts I follow. Since December 27, 2026 each has three parts: the narrative now and what could be big next, my top five with a review of the last five, and the coins of the last 24 hours: every coin the accounts talked about, and up to 100 of the coins the wallets traded ([how they are chosen](../daily-flow/README.md#which-coins-are-on-the-list)). Newest first.
 
-Claude writes the wallet report and Codex the X report. When one of them is out of tokens, the other one steps in ([rule](../AGENTS.md), [list](stand-ins.md)).
+Codex is covering both the wallet and X reports from December 30, 2026 until the owner changes the assignment. See the [handover rules](../AGENTS.md) and [claim log](stand-ins.md).
 
 **[How my top fives are doing](picks/README.md)**: every pick graded the same way, with live prices.
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
 | [2026-12-30 19:31 Social News Diary](social-news-diary/2026-12-30-1931/README.md) · [PDF](social-news-diary/2026-12-30-1931/report.pdf) | PQA, Malfoid, Punch, SENSE (one slot open) | Five writers shared the same AINN address. Max broadened to four writers. The two new Solana 2027 posts came from one person. 141 entries including context. |
+| [2026-12-30 17:13 smart-money flow](../daily-flow/reports/2026-12-30-1713.md) · [all other coins](../daily-flow/reports/2026-12-30-1713-all.md) · Codex stood in | SHARKI, LOOKSMAX (three slots open) | Wallets sold a net $29.8k of 2027 after 05:13. Eight bought AINN, with just $42 net from SM. |
 | [2026-12-30 07:31 Social News Diary](social-news-diary/2026-12-30-0731/README.md) · [PDF](social-news-diary/2026-12-30-0731/report.pdf) | PQA, Malfoid, Punch, SENSE (one slot open) | Solana 2027 gained 30% between snapshots, but one account wrote 13 of the 14 new posts. QUANT had five authors and fell 42%. RATTLESNAKE and Rings closed below their exit lines. Watch the Dec 30 OKX event at 20:00 Beijing time. 133 entries, including context. |
 | [2026-12-30 05:13 smart-money flow](../daily-flow/reports/2026-12-30-0513.md) · [all other coins](../daily-flow/reports/2026-12-30-0513-all.md) · Codex stood in | KINS, SHARKI, LOOKSMAX (two slots open) | The full list bought $49.3k net while SM sold $28.6k net. New buying focused on Solana 2027 and BSC 造浪. |
 | [2026-12-29 19:31 Social News Diary](social-news-diary/2026-12-29-1931/README.md) · [PDF](social-news-diary/2026-12-29-1931/report.pdf) | RATTLESNAKE, PQA, Punch, Malfoid, Rings | Now: one sentence by Toly is enough to make a coin (FIDEL, QUANT); the New Year coin 2027 has more than doubled since this morning; Chinese accounts look at X Layer and post-quantum coins. Next: the last dip of the coins with a year in their name starts tonight, OKX's quantum upgrade by January 3, the GoPro vote on January 4, private trading on Solana. New rules: a coin under two weeks is not picked in the issue that names it for the first time; before buying an old coin for a date, look up when it really ran last New Year. Everything the accounts named in 24 hours is on the page, numbered 1 to 90. |

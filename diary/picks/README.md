@@ -4,19 +4,20 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## Wallet report, since December 27
 
-20 picks, 5 up, average -10%, middle -11%. 4 of them rose 30% or more first; with half sold there the average is -8%.
+20 picks, 2 up, average -14%, middle -11%. 4 of them rose 30% or more first; with half sold there the average is -10%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +1% | $374k · open | **+0%** | +0% |
-| 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +0% | $266k · open | **-4%** | -4% |
-| 12-29 06:59 | [青鬼](https://gmgn.ai/sol/token/8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump) | $156k | +41% | $185k · open | **+18%** | +24% |
-| 12-29 06:59 | [SOLANGELES](https://gmgn.ai/sol/token/8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump) | $342k | +4% | $338k · open | **-1%** | -1% |
+| 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +0% | $165k · open | **+0%** | +0% |
+| 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +2% | $362k · open | **-3%** | -3% |
+| 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +4% | $247k · open | **-11%** | -11% |
+| 12-29 06:59 | [青鬼](https://gmgn.ai/sol/token/8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump) | $156k | +41% | $146k · 12-30 04:00 · exit line | **-7%** | +12% |
+| 12-29 06:59 | [SOLANGELES](https://gmgn.ai/sol/token/8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump) | $342k | +5% | $335k · 12-30 10:34 · left the list | **-2%** | -2% |
 | 12-28 19:12 | [LUCE](https://gmgn.ai/sol/token/CBdCxKo9QavR9hfShgpEBG3zekorAeD7W1jfq2o3pump) | $249k | +1% | $222k · 12-29 06:59 · left the list | **-11%** | -11% |
 | 12-28 19:12 | [Singularity](https://gmgn.ai/sol/token/4btUt5tQrN9MSfiHzZMdHf2ognjQZrWErjSJ9aiApump) | $122k | +41% | $109k · 12-29 18:55 · left the list | **-11%** | +10% |
 | 12-28 19:12 | [AMBA](https://gmgn.ai/sol/token/BxKJN4PKAT2CFhVbsyKzVyCznu5a2n2oVh8Pb2wdDjam) | $552k | +0% | $412k · 12-29 00:00 · exit line | **-25%** | -25% |
 | 12-28 07:03 | [HUSS](https://gmgn.ai/sol/token/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump) | $442k | +0% | $357k · 12-28 19:12 · left the list | **-19%** | -19% |
-| 12-28 07:03 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +115% | $569k · open | **+36%** | +33% |
+| 12-28 07:03 | [DOGEOLO](https://gmgn.ai/sol/token/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS) | $418k | +115% | $400k · 12-30 04:00 · exit line | **-4%** | +13% |
 | 12-28 07:03 | [灭霸](https://gmgn.ai/bsc/token/0xb797e101b46961ce340b5ed03d5523fb39957777) | $105k | +0% | $72.6k · 12-28 12:00 · exit line | **-31%** | -31% |
 | 12-28 07:03 | [Imagine](https://gmgn.ai/sol/token/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump) | $1.64M | +13% | $1.15M · 12-28 16:00 · exit line | **-29%** | -29% |
 | 12-28 07:03 | [POLYBEAR](https://gmgn.ai/sol/token/CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump) | $276k | +22% | $213k · 12-29 12:00 · exit line | **-23%** | -23% |
@@ -75,6 +76,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-30 10:34, wallet report.** Two SM wallets held DOGEOLO at 10:28, more than six hours after it broke its raised exit line. Keep the four-hour close rule. For KINS, count buyers other than kins13 after the renewal notice. A calendar event with a single buyer is a weak signal.
 - **12-30 08:52, X report.** 把“发了公告”和“消息后守住了价格”分开。下期逐项记录公告后的首两个四小时收盘，比较同一合约和起点，不重复计入旧帖。RATTLESNAKE 上线后仍跌破保护线，单例不足以调整阈值。
 - **12-29 19:45, X report.** 这次查的是：名单第一次说到的币，和以前几期就说过的币，后来怎么走（12 月 17 日以来的 29 期）。2 到 14 天大的币，第一次被说到以后，20 次里有 18 次一天后是跌的，中间那枚跌 34%；以前就说过、到现在还站着的（64 次），中间那枚只跌 7%。两周以上的老币没有这个差别。**所以加两条：第一，两周以内的币，名单第一次说到的那一期不选，等后面几期又有人说、价还站得住，再考虑；第二，冲着日期买老币以前，先查它上一次是哪一天起跑的，DRB 就是没有查，早买了六天**。另外，到过 +30% 的，剩下一半收在选入价下面就放下，从今晚 20 点起两份报告都这样算。
 - **12-29 18:55, wallet report.** Two new rules. **After +30% I don't let a win become a loss again.** I have made 46 picks since December 21. 20 of them rose 30% or more, but 12 of those 20 fell back under their start price later. So once half is sold at +30%, the other half now goes as soon as a 4-hour candle closes under the start price. I tested it on those 20: the other half would have ended at −8% in the middle instead of −21%, and at +11% on average instead of +3%. It has a price: it would have sold PQA, which is 90% up now. **A pick gets 24 hours, not 48.** On the seven evenings from December 20 to 26, one of our wallets bought an older coin for $500 or more and kept it 77 times. In 37 of these cases the coin had neither gained 30% nor lost 25% after 24 hours. One more day made it worse: they lost 8% on average, and only 2 of the 37 still reached +30%. So a pick that has not risen 30% after 24 hours leaves the list, unless a wallet bought it again or a date comes the next day.

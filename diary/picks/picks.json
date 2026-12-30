@@ -320,6 +320,24 @@
     "Malfoid x 2026-12-28 07:51": "原版在 48 小时节点高于起点，且已超过分半线。新出现的捆绑警告明确指另一个合约。",
     "Punch x 2026-12-28 19:50": "守住保护线，但最近两次四小时收盘离线很近。告别会尚远，名单内没有新提及，延续性弱于预期。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2026-12-30 10:34",
+   "t": 1798598068,
+   "order": [
+    "KINS wallet 2026-12-29 18:55",
+    "SHARKI wallet 2026-12-29 18:55",
+    "LOOKSMAX wallet 2026-12-30 10:34"
+   ],
+   "lesson": "Two SM wallets held DOGEOLO at 10:28, more than six hours after it broke its raised exit line. Keep the four-hour close rule. For KINS, count buyers other than kins13 after the renewal notice. A calendar event with a single buyer is a weak signal.",
+   "review": {
+    "DOGEOLO wallet 2026-12-28 07:00": "两只 SM 在 10:28 仍分别有 2,397 万和 1,696 万枚，04:00 收盘已跌破起点。按半仓规则合计约 +12.8%。",
+    "青鬼 wallet 2026-12-29 07:00": "04:00 收盘也跌破起点，早先模拟兑现的一半把合计表现留在约 +11.6%。",
+    "SOLANGELES wallet 2026-12-29 07:00": "满 24 小时约 34.0 万美元，只有原来的 SM 持仓，本窗口未见新买盘，按约定移出。",
+    "KINS wallet 2026-12-29 18:55": "12 月 29 日买入约 4,977 美元的钱包余额仍有 1,248 万枚，续费提醒已发，窗口内没等到第二位买家。",
+    "SHARKI wallet 2026-12-29 18:55": "12 月 30 日 01:09 一只钱包又卖了约 1,804 美元，游戏更新尚未换来新买家。"
+   }
   }
  ],
  "picks": [
@@ -1225,8 +1243,8 @@
    "t": 1798412606,
    "mcap": 418277,
    "now": {
-    "t": 1798544526,
-    "mcap": 568617
+    "t": 1798598068,
+    "mcap": 398835
    },
    "out": 330000,
    "why": "Half of it was sold at +30% on December 28. The other half stays, because the wallets stay: SM paid名人币庄4 put $13.0k in on December 28 and has not sold one coin, and SM 厉害stonk庄9 still holds its $5.3k from December 25. Between 18:03 and 18:05, right after the 24 hours of this report, that one sold some STONK and bought DOGEOLO for another $3.5k. The story has a date now, too. The pool is paired with VVV, the coin of Venice AI, so DOGEOLO moves with it. VVV, worth $1.9B, [stood higher than ever before today](https://dailycoin.com/why-is-venice-token-vvv-price-going-up-ath-rally), and [from January 5 Venice makes fewer new coins, in three steps down to half by March](https://panews.io/articles/01a25d47-7a17-73da-a66b-5a0271360e70).",
@@ -1235,7 +1253,13 @@
     "t": 1798470000,
     "mcap": 900495
    },
-   "h24": 499536
+   "h24": 499536,
+   "h48": 436967,
+   "closed": {
+    "t": 1798574400,
+    "mcap": 400256,
+    "why": "exit line"
+   }
   },
   {
    "id": "灭霸 wallet 2026-12-28 07:00",
@@ -1440,8 +1464,8 @@
    "t": 1798498745,
    "mcap": 156323,
    "now": {
-    "t": 1798544537,
-    "mcap": 184709
+    "t": 1798598068,
+    "mcap": 152644
    },
    "out": 115000,
    "why": "It touched $220k in the hour from 11:00, 41% above my start, so half of it is sold. The other half stays, because 天行者1 has not sold one of its coins, worth about $2.5k. [Two of the newest games came to the PlayStation 5 on December 17](https://www.gematsu.com/2026/11/ao-oni-the-horror-of-blueberry-onsen-plus-and-ao-oni-2-coming-to-ps5-on-december-17). The pool is big for its size, 19% of the market cap.",
@@ -1449,6 +1473,12 @@
    "hi": {
     "t": 1798513200,
     "mcap": 219758
+   },
+   "h24": 145171,
+   "closed": {
+    "t": 1798574400,
+    "mcap": 145817,
+    "why": "exit line"
    }
   },
   {
@@ -1460,15 +1490,21 @@
    "t": 1798498745,
    "mcap": 342425,
    "now": {
-    "t": 1798544541,
-    "mcap": 337589
+    "t": 1798598068,
+    "mcap": 334893
    },
    "out": 250000,
    "why": "The check I promised: SM 厉害眼钱狗内幕13 still holds all of it. It paid about $353k on average, and the coin stands at $337k, so you pay 4% less than the wallet did. The team said on December 28 that [everybody can make a cartoon with one click \"next week\"](https://x.com/solangelestv/status/2137231293213446549), so that should come before January 4.",
    "risk": "That one wallet pushed the price up itself, with $7.5k in two minutes, and in the whole day only about $28k was traded, its own buy included. The team named no exact day, and the creator still holds coins. Some of its jokes are in very bad taste, which can keep big names away.",
    "hi": {
     "t": 1798509600,
-    "mcap": 357148
+    "mcap": 357948
+   },
+   "h24": 339915,
+   "closed": {
+    "t": 1798598068,
+    "mcap": 334893,
+    "why": "left the list"
    }
   },
   {
@@ -1480,15 +1516,15 @@
    "t": 1798541737,
    "mcap": 374000,
    "now": {
-    "t": 1798544545,
-    "mcap": 374361
+    "t": 1798598068,
+    "mcap": 361882
    },
    "out": 300000,
-   "why": "New in the list. kins13黑熊出货3 put $5.0k in at 13:03, in one buy, and has sold nothing. It paid $395k, and the coin stands at $373k, so you pay less than the wallet did. It has a date: from January 1 to 31 the members of the game's club [open one page of a winter book every day](https://x.com/PlayKintara/status/2136892373149860056). The pool is big, 21% of the market cap.",
-   "risk": "Only one wallet bought, and it is not an SM wallet. Only about $15k is traded in a day, so one sale moves the price. The creator still holds coins. Coins of games usually fall when the players sell what they earn.",
+   "why": "At 01:00 on December 30 the game [reminded members to renew by December 31](https://x.com/PlayKintara/status/2137956834837164392) before its [January 1 journal](https://x.com/PlayKintara/status/2136892373149860056) opens. The $4,977 buyer still held 12.48M tokens at 10:28, and the cap is below its roughly $395k entry.",
+   "risk": "The creator still has tokens. The pool has about $77k, the last 12 hours made a lower high and no second tracked buyer appeared. Reassess at 18:55 if nobody joins.",
    "hi": {
-    "t": 1798542000,
-    "mcap": 376614
+    "t": 1798585200,
+    "mcap": 382659
    }
   },
   {
@@ -1500,15 +1536,15 @@
    "t": 1798541737,
    "mcap": 278596,
    "now": {
-    "t": 1798544549,
-    "mcap": 266480
+    "t": 1798598068,
+    "mcap": 246716
    },
    "out": 205000,
-   "why": "New in the list. SM nihao15 bought $148 at 14:47 and $589 at 15:57, and has sold nothing; at 18:50 it held about $2.9k in all. The team keeps building its small game: at 01:22 today came [an update that made the island more than twice as big](https://x.com/sharki_sol/status/2137600007612006507). It stands at $278k, about 5% above what the wallet paid today.",
-   "risk": "The two buys are small, $737 in all, and two other wallets sold $1.9k of it before, at 00:25 and 14:06. It had already risen 38% in a day when I chose it. I had it before, from December 25 to 27: it went up 48% and then ended 14% lower. No date ahead.",
+   "why": "SM nihao15 bought $738 and still held 10.67M tokens when checked. The creator has exited and the top ten hold 24%. I am keeping the original test through its first day to see if the island expansion draws a second buyer.",
+   "risk": "The largest seller sold $1,804 more at 01:09. The pool holds about $34k. Without another buy or a new event, the 24-hour review is due at 18:55.",
    "hi": {
-    "t": 1798541737,
-    "mcap": 278596
+    "t": 1798560000,
+    "mcap": 289658
    }
   },
   {
@@ -1551,6 +1587,22 @@
    "out": 555000,
    "why": "12 月 21 日已有同一地址记录，名单再次讨论仓库仿真。按流通量计算的 24 小时回撤和涨幅均在新选范围内。",
    "risk": "大户占比较高。项目展示的是仿真而非实机，缺少独立用户验证。"
+  },
+  {
+   "id": "LOOKSMAX wallet 2026-12-30 10:34",
+   "by": "wallet",
+   "symbol": "LOOKSMAX",
+   "chain": "sol",
+   "address": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+   "t": 1798598068,
+   "mcap": 164955,
+   "now": {
+    "t": 1798598068,
+    "mcap": 164955
+   },
+   "out": 131000,
+   "why": "Two wallets kept their exposure even after excluding the regular half-hour trader. SM 松鼠阴谋2 bought $983 at 01:01 near a $186k cap and still held 9.38M tokens at 10:29. The pool holds about 30% of the cap.",
+   "risk": "The 08:00 hour spiked and gave it back. The creator still holds tokens and there is no dated event. This is a rebound hypothesis that needs a new buyer and a four-hour close above $186k."
   }
  ]
 }

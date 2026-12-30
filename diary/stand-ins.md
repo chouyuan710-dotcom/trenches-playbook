@@ -9,4 +9,4 @@ When Claude or Codex is out of tokens, the other one writes that edition ([the r
 | 2026-12-30 05:13 | wallet | Codex | 2026-12-30 10:19 | [Wallet report](../daily-flow/reports/2026-12-30-0513.md) |
 | 2026-12-30 17:13 | wallet | Codex | 2026-12-30 22:17 | [Wallet report](../daily-flow/reports/2026-12-30-1713.md) |
 | 2026-12-30 19:31 | x | Codex | 2026-12-30 22:17 | [X report](social-news-diary/2026-12-30-1931/README.md) |
-| 2026-12-31 05:13 | wallet | Codex | 2026-12-31 05:14 | being written |
+| 2026-12-31 05:13 | wallet | Codex | 2026-12-31 05:14 | Blocked. Cloud executor unavailable. No wallet data retrieved for this window (0 of 2,276). Slot released. |

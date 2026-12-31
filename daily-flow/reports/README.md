@@ -1,4 +1,6 @@
-# Reports
+# Wallet Scan · Daily Flow
+
+[Wallet report summaries](../../diary/README.md#wallet-scan) · [Wallet picks](../../diary/picks/README.md#wallet-report-since-december-27)
 
 Newest first. Every 12 hours, one report covers both chains. Runs up to 2026-12-26 05:13 also have a phone PDF.
 

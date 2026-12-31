@@ -2,7 +2,7 @@
 
 Every 12 hours this scans all the wallets I follow, 1,235 on Solana ([list](../smart-money/solana.csv)) and 1,041 on BSC ([list](../smart-money/evm.csv)), for everything they traded in the last 24 hours. Then it writes **one report for both chains** (`reports/YYYY-MM-DD-HHMM.md`, Beijing time the window ends).
 
-**[→ Reports](reports/README.md)** · **[→ How my top fives are doing](../diary/picks/README.md)**
+**[→ Reports](reports/README.md)** · **[→ Wallet picks](../diary/picks/README.md#wallet-report-since-december-27)**
 
 ## What each report has
 
@@ -73,7 +73,7 @@ python3 pics.py work/STAMP ok 7="it shows a slur"   # then take them in, without
 ./run.sh report                         # the final page: it ends with "complete" and must not say "not written yet"
 ```
 
-Then add a row to [the index](../diary/README.md) and push both pages, `reports/README.md`, `data/`, `pics/` and `diary/picks/` to `main`. One GMGN job at a time: two at once get the key blocked for a while.
+Then add the new row at the top of the [Wallet Scan table](../diary/README.md#wallet-scan) in the diary and push both pages, `reports/README.md`, `data/`, `pics/` and `diary/picks/` to `main`. One GMGN job at a time: two at once get the key blocked for a while.
 
 `work/STAMP/notes.md` holds the parts written by hand: `## Now`, `## Next`, `## Five` (one line above the picks), `## Review` (in Chinese) and `## Coins`, with one `### <contract address>` block for each coin that has news. The rest is filled in by [`report.py`](report.py).
 

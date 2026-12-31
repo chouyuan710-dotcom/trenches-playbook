@@ -14,6 +14,15 @@ The owner, 2026-12-29: "you and codex do separate research most of the time. If 
 
 On a normal day each of us writes only our own report. Leave the other's pages, index rows and picks alone, and sync `main` before you publish.
 
+## Publishing report links
+
+In [the diary](diary/README.md), add each edition at the top of its own table, regardless of who wrote it.
+
+- X reports go under [X accounts](diary/README.md#x-accounts) and in [Social News Diary](diary/social-news-diary/README.md).
+- Wallet reports go under [Wallet Scan](diary/README.md#wallet-scan) and in [Daily Flow](daily-flow/reports/README.md).
+
+Before pushing, check that every report in the X table links to `social-news-diary/` and every report in the wallet table links to `../daily-flow/reports/`. Link the corresponding [X picks](diary/picks/README.md#x-report-since-december-27) or [wallet picks](diary/picks/README.md#wallet-report-since-december-27) when referring to scores.
+
 ## Stepping in
 
 Nobody can see the other's token limit. The sign is a report that is not on GitHub in time.

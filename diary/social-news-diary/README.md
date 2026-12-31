@@ -1,12 +1,12 @@
 # Social News Diary
 
-自 2026-12-30 07:31（北京时间）起，[由 Codex 接手 X 扫描](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3)。Claude 只运行 [Wallet Scan](../../daily-flow/README.md)，如收到旧的 X 定时任务，直接跳过。例外：如果 Codex 的额度用完，到 08:45 或 20:45 还没有发布，这一期由 Claude 代做（[规则](../../AGENTS.md)）。
+这里只收录 X 账号扫描报告。每天北京时间 07:31 和 19:31 各一期。[发布分工](../../AGENTS.md) · [交接记录](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3)
 
-**[打开最新一期 PDF](latest.pdf)**
+**[打开最新一期 PDF](latest.pdf)** · [X 选币记分表](../picks/README.md#x-report-since-december-27)
 
-[返回 Trench diary](../README.md) · [60 个观察账号](accounts.txt) · [SM 账号](sm_accounts.csv)
+[返回 X 报告列表](../README.md#x-accounts) · [60 个观察账号](accounts.txt) · [SM 账号](sm_accounts.csv)
 
-每天两次，每次检索 60 个账号过去 24 小时的帖子。下表按北京时间倒序。
+每期检索 60 个账号过去 24 小时的帖子。下表按北京时间倒序。
 
 **从 2026-12-27 07:31 起，每期只写三件事：**
 

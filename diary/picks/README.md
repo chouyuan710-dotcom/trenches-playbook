@@ -32,17 +32,18 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## X report, since December 27
 
-10 picks, 3 up, average +7%, middle -17%. 6 of them rose 30% or more first; with half sold there the average is +8%.
+10 picks, 3 up, average +6%, middle -17%. 6 of them rose 30% or more first; with half sold there the average is +8%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-30 08:52 | [SENSE](https://gmgn.ai/sol/token/GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun) | $659k | +20% | $496k · open | **-25%** | -25% |
+| 12-31 22:30 | [量子猫](https://gmgn.ai/xlayer/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb) | $4.89M | +0% | $4.89M · open | **+0%** | +0% |
+| 12-30 08:52 | [SENSE](https://gmgn.ai/sol/token/GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun) | $659k | +20% | $496k · 12-31 08:00 · exit line | **-25%** | -25% |
 | 12-29 19:45 | [Rings](https://gmgn.ai/sol/token/65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring) | $3.55M | +2% | $2.88M · 12-30 08:00 · exit line | **-19%** | -19% |
-| 12-28 19:48 | [Punch](https://gmgn.ai/sol/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | $707k | +49% | $928k · open | **+31%** | +31% |
-| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +123% | $376k · open | **+57%** | +44% |
+| 12-28 19:48 | [Punch](https://gmgn.ai/sol/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | $707k | +79% | $1.14M · open | **+61%** | +45% |
+| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +123% | $281k · open | **+17%** | +24% |
 | 12-27 20:05 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $10.15M | +0% | $8.57M · 12-29 19:45 · left the list | **-16%** | -16% |
 | 12-27 12:13 | [BBLX](https://gmgn.ai/sol/token/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | $117k | +32% | $63.4k · 12-28 07:51 · left the list | **-46%** | -8% |
-| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +281% | $264k · open | **+142%** | +86% |
+| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +281% | $260k · open | **+138%** | +84% |
 | 12-27 12:13 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $371k | +36% | $267k · 12-28 19:48 · left the list | **-28%** | +1% |
 | 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +118% | $140k · 12-30 04:00 · exit line | **-1%** | +14% |
 | 12-27 12:13 | [HWAN](https://gmgn.ai/sol/token/FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs) | $816k | +0% | $625k · 12-27 20:05 · left the list | **-23%** | -23% |
@@ -76,6 +77,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-31 22:30, X report.** 下一期先核对 1 月 1 日 00:00、04:00 的四小时收盘。量子猫要看到第二位新作者贴同址，另查平台后续交易能否单独核出买入。对 faucet 和 SIR 同时记录持币地址、主动成交与收盘，检验派发能否转成需求。
 - **12-31 17:26, wallet report.** VOXOL 两位原买家还在，新增买家没有出现。SHARKI 在移出后又获原钱包补仓，随后四小时收盘超过 32 万美元。下期分开记录老钱包补仓与新钱包加入，核对 SIR 的两位主要买家是否各留一半，另有一个新钱包净买入至少 500 美元并留下至少一半。
 - **12-31 10:35, wallet report.** 原钱包继续持有，无法证明买盘在扩大。下期先查 VOXOL 在 05:13 后能否新增一个净买入至少 500 美元并保留一半的独立钱包，再查两位原 SM 是否都还保留一半。
 - **12-31 07:39, X report.** 下一轮把首次独立给址与后续复述分开，复查 SOCK、MIMBO、量子狗有无第三名新作者，并对照首两名给址后的两次四小时收盘。PQA 继续等可对应的收入与买回交易。

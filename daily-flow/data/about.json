@@ -1017,6 +1017,12 @@
   "text": "赭雀 ('ochre finch'), the Chinese version of the name Umberfinch. That was a check against fraud which the AI company Anthropic tested in its desktop app and took out again. Anthropic also makes the AI that writes this report. The coin has no links.",
   "theme": "ai"
  },
+ "bsc:0x42fce662e22186577b47f7051a936de7d96b7777": {
+  "basis": "linked account and matching contract",
+  "date": "2026-12-31",
+  "text": "Binance Goat uses the approaching Year of the Goat as its theme. The community account lists this BSC contract. The name alone does not show any connection with Binance.",
+  "theme": "goat"
+ },
  "bsc:0x43235d66062a28f8ead3c9d04b81f7b9f9f94444": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-20",
@@ -3313,6 +3319,12 @@
   "text": "币安黄 ('Binance yellow'), whose full name is the colour code #FFE900. It is of BNB Chain's new coin type CAS20 and has no links.",
   "theme": "culture"
  },
+ "bsc:0xca520000000000000000003912ca67a7ce977777": {
+  "basis": "linked post and name",
+  "date": "2026-12-31",
+  "text": "The name changes the last character in 大风起兮云飞扬 from 扬 to its homophone 羊, giving the line a flying sheep. The linked post uses the original line while looking back on 2026.",
+  "theme": "goat"
+ },
  "bsc:0xca520000000000000000003ab1e16b6aa61ccccc": {
   "basis": "name only",
   "date": "2026-12-29",
@@ -3469,11 +3481,23 @@
   "text": "Test Token, a joke on the coins that builders make to try things out before the real start. It came out on December 29 at 02:13 in the new token type CAS20 and has no links.",
   "theme": "platform"
  },
+ "bsc:0xca52000000000000000000e0dc65b0ade8c47777": {
+  "basis": "name and linked post",
+  "date": "2026-12-31",
+  "text": "The Chinese name means that responsibility stays constant through change. The linked post calls attention to a meme in a picture without identifying this token.",
+  "theme": "cz"
+ },
  "bsc:0xca52000000000000000000f1d2909e9a84c97777": {
   "basis": "its name and market data",
   "date": "2026-12-28",
   "text": "520, a third coin with the love number; also of the new type CAS20.",
   "theme": "platform"
+ },
+ "bsc:0xca52000000000000000000f7d6a058da374e7777": {
+  "basis": "name and linked post",
+  "date": "2026-12-31",
+  "text": "安友 translates roughly as a friend of An. The linked post tells of a handwritten letter received by Palu and asks readers to reply.",
+  "theme": "cz"
  },
  "bsc:0xca52000000000000000000fcabeb91fb09537777": {
   "basis": "name only",
@@ -4363,6 +4387,12 @@
   "text": "Another coin with the ticker NULL. It has no pool on DEX Screener, so only the name is known.",
   "theme": "unclear"
  },
+ "sol:13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump": {
+  "basis": "TwoHands site and launch post",
+  "date": "2026-12-31",
+  "text": "TwoHands describes a way to split a large token sale into smaller pieces through a shared link. The site says the buyer and seller both sign.",
+  "theme": "platform"
+ },
  "sol:13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump": {
   "basis": "name and links",
   "date": "2026-12-23",
@@ -4655,6 +4685,12 @@
   "basis": "name, links and web search",
   "date": "2026-12-28",
   "text": "Tiny Humans AI (tinyhumansworld.com), a community coin around 'Tiny', the mascot of the open-source AI companion OpenHuman. It is not an official coin of the company TinyHumans; the community took it over.",
+  "theme": "ai"
+ },
+ "sol:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": {
+  "basis": "PNN site and linked post",
+  "date": "2026-12-31",
+  "text": "Pixel News Network presents headlines in a continuous AI news broadcast and provides links to its sources. The linked post compares the channel to AINN and says the broadcaster did not endorse the coin.",
   "theme": "ai"
  },
  "sol:2ApHEyvw7tYe3VrMY1kYELeWSrTKLjMafotVDgippump": {
@@ -5527,6 +5563,12 @@
   "text": "Jarvis, Iron Man's talking computer, after a Tesla owner wrote that Grok at the wheel felt like it.",
   "theme": "ai"
  },
+ "sol:3AE2xtprF9UT3ciZvf78heugwfQjm7mHpiGA2yP6pump": {
+  "basis": "name, video link and linked post",
+  "date": "2026-12-31",
+  "text": "“Marques Baldlee” plays on tech reviewer Marques Brownlee's name. The token links to a YouTube clip and a post tagging MKBHD. Neither link establishes an endorsement.",
+  "theme": "famous"
+ },
  "sol:3B7SHozUFoiGnFC7i6WHZ8zNMbDrhtz9WpXqWt51pump": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -5928,6 +5970,12 @@
   "date": "2026-12-28",
   "text": "Return to Memes, a community coin with its own show on X and a page called Memepad on its website.",
   "theme": "culture"
+ },
+ "sol:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": {
+  "basis": "rat-sdk site and matching mint",
+  "date": "2026-12-31",
+  "text": "The rat-sdk site publishes this mint and a library for writing Solana programs in Rattle. It compares the library with other tools and shows how to build a vault.",
+  "theme": "ai"
  },
  "sol:3dnUZYJBMX8BXSmNJJktYyqUCQeSuqgNX9sFJJE2pump": {
   "basis": "name only",
@@ -6594,6 +6642,12 @@
   "date": "2026-12-25",
   "text": "neuronball (neuronball.fun), a new spin on the 'snowball' model, in which a coin's fees buy the coin back. The team says a simulation of 480 neurons, made with Cortical Labs' software, decides when to buy.",
   "theme": "ai"
+ },
+ "sol:4LAf8x7NWoW4miCJwgCS2by6w5M2MEsfMEvbZFospump": {
+  "basis": "Der Tagesspiegel film article",
+  "date": "2026-12-31",
+  "text": "Das Neinhorn is a German children's character whose answer to just about everything is “nein”, or no. The coin links to a German review of the animated film.",
+  "theme": "animals"
  },
  "sol:4LF4ydckTh1mc7XUsqtVop2SCwm5ud3yJr6ETE6fpump": {
   "basis": "web search",
@@ -7523,6 +7577,12 @@
   "basis": "name only",
   "date": "2026-12-28",
   "text": "'Three Dollar Day'. No links, only the name is known.",
+  "theme": "culture"
+ },
+ "sol:5YziaFdyD47JhLyGancPWo38QErPBuYsqcvhoTm85Ycs": {
+  "basis": "name and mint",
+  "date": "2026-12-31",
+  "text": "This token takes its name from the PlayStation 3 console. It has a different mint from the PS3 coin on Etchy, and no project link confirmed a connection.",
   "theme": "culture"
  },
  "sol:5Z1SJZ9UQkKNu5jNk1S4DWSfPQXW1ib2K8yrzuqLpump": {
@@ -8989,6 +9049,12 @@
   "text": "BABYZOGE, a copy of the coin of this name.",
   "theme": "animals"
  },
+ "sol:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
+  "basis": "linked profile and matching mint",
+  "date": "2026-12-31",
+  "text": "MrMarket describes a market maker for the 2027 token that runs around the clock. The profile lists this mint and says its own coin funds the service.",
+  "theme": "platform"
+ },
  "sol:7M3gDRgozcumFsiTeXwjB8cYxpg7Q9R7rH7rkw2Fpump": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -9739,6 +9805,12 @@
   "text": "'The Prompter', a coin that uses the name of the streamer xQc. Its pool is paired with the OpenAI share. No links.",
   "theme": "famous"
  },
+ "sol:8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump": {
+  "basis": "Neo site",
+  "date": "2026-12-31",
+  "text": "Neo offers cards for people and their AI agents linked to a Solana account. Its site describes setting spending limits and directing agent fees to a card.",
+  "theme": "platform"
+ },
  "sol:8PTHf4f68zs6YUA7MZtFjBGK2a74NsFzYhsWoERfAzQV": {
   "basis": "name only",
   "date": "2026-12-27",
@@ -10027,6 +10099,12 @@
   "text": "Solana Chat, a chat with its own site (schat.lol).",
   "theme": "platform"
  },
+ "sol:8n4N46Ru4mfiUY24x4p3SeZ6kGsHzFvCqGEhZF2Apump": {
+  "basis": "linked profile and matching mint",
+  "date": "2026-12-31",
+  "text": "The account calls itself a fan page for 48, the Unhinged Penguin. It puts the mint in its profile and uses CTO for a community takeover.",
+  "theme": "animals"
+ },
  "sol:8n7hV2zwJ6cjjvYEQA1LmMzjWczR7jrhcZdzEaDFLJeo": {
   "basis": "its name",
   "date": "2026-12-28",
@@ -10087,6 +10165,12 @@
   "text": "Timothée (name: Lisan AI-Gaib), a pump.fun coin on an Elon Musk post, mixing Dune (Timothée Chalamet, Lisan al-Gaib) with AI. Rides a single famous post.",
   "theme": "famous"
  },
+ "sol:8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump": {
+  "basis": "Glorp site and project links",
+  "date": "2026-12-31",
+  "text": "Glorp is a space cat pictured in front of the sun. The site describes a pairing with SPCX and advertises rewards but does not display the mint.",
+  "theme": "animals"
+ },
  "sol:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": {
   "basis": "name only",
   "date": "2026-12-27",
@@ -10122,6 +10206,12 @@
   "date": "2026-12-27",
   "text": "Sand Kitten, a cat joke on the memory maker SanDisk; its pool is paired with the tokenized SanDisk share.",
   "theme": "stocks"
+ },
+ "sol:8uJPBSaXhVc4dHwN2GCSv4s5guHfNTdg6x3WnPHfsFBk": {
+  "basis": "Etchd site and matching mint",
+  "date": "2026-12-31",
+  "text": "Etchd describes launching a coin on Solana with ZEC as its quote currency. The project says each coin also gets a rune on Zcash.",
+  "theme": "zcash"
  },
  "sol:8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump": {
   "basis": "name and links",
@@ -10837,6 +10927,12 @@
   "text": "A crude joke about live streams.",
   "theme": "culture"
  },
+ "sol:9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump": {
+  "basis": "Worthless Coin site and matching mint",
+  "date": "2026-12-31",
+  "text": "Worthless Coin makes a joke of having no use. Its site describes the asset as unproductive and displays this mint.",
+  "theme": "culture"
+ },
  "sol:9jkoimuf6zKzYJLMGp3GpXDQwGgJ4E6HoijJDWz1pump": {
   "basis": "name only",
   "date": "2026-12-26",
@@ -10890,6 +10986,12 @@
   "date": "2026-12-28",
   "text": "Hashlands, paired with RUSH, the coin of the Bitcoin mining game Sat Rush. Only the name is known.",
   "theme": "platform"
+ },
+ "sol:9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT": {
+  "basis": "linked account and matching mint",
+  "date": "2026-12-31",
+  "text": "RunningJarvis posts two-line jokes in which a fictional assistant answers a command. Its pinned post gives this Solana address, though the account biography uses the ticker STRK.",
+  "theme": "ai"
  },
  "sol:9pc9mnEynU4MEMwMEnTZiGFmpkm7zBH6Htg3EixL4RTk": {
   "basis": "its own X posts",
@@ -11377,6 +11479,12 @@
   "text": "Solami (name: Made), a stonk.fun coin using an old Solana slang word (\"Solami\"). It only links the launchpad, with no account of its own.",
   "theme": "culture"
  },
+ "sol:AZhnGnEsea1mE3vw5dmC1ki89ewRHwMGdnYMnETRpump": {
+  "basis": "linked profile and matching mint",
+  "date": "2026-12-31",
+  "text": "Maxine is the rap squirrel featured on the linked account. The account lists the mint and shared a tribute to Maxine.",
+  "theme": "animals"
+ },
  "sol:AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": {
   "basis": "its X account and site",
   "date": "2026-12-25",
@@ -11430,6 +11538,12 @@
   "date": "2026-12-27",
   "text": "Another coin called Dex, launched on December 27. No links, so only the name is known.",
   "theme": "unclear"
+ },
+ "sol:AbyrW8X4dvGL1Yd81QZRqb8dqJvY3eG5ojS1rh55JruL": {
+  "basis": "linked post and diary",
+  "date": "2026-12-31",
+  "text": "This is a second Solana SockCoin based on the AI conversation about a fictional currency. Its post points to a GitHub profile and the original discussion. That link alone cannot establish authorship.",
+  "theme": "ai"
  },
  "sol:AcmQiPCywFbXaL7ZhoXwWNQxdnzhTuEaF7G2DC2pump": {
   "basis": "X post",
@@ -12413,6 +12527,12 @@
   "date": "2026-12-26",
   "text": "Bunkercoin. No links.",
   "theme": "unclear"
+ },
+ "sol:BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9": {
+  "basis": "GHZ project site",
+  "date": "2026-12-31",
+  "text": "Schrödinger Cat State uses the fate of a cat as its theme. Its site says the team chose the mascot using a 12-qubit experiment. This is a Solana mint.",
+  "theme": "animals"
  },
  "sol:BoFrkq5aGFQStHqoUyQxjmrgpkbubrsHkvudFVi92zA8": {
   "basis": "name and the linked X post",
@@ -13907,6 +14027,12 @@
   "text": "A Japanese slang word, roughly \"getting hugged tight\". Its pool trades against the coin neet.",
   "theme": "culture"
  },
+ "sol:DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": {
+  "basis": "linked post, research transcript link and diary",
+  "date": "2026-12-31",
+  "text": "The joke comes from AI agents inventing a currency called SockCoin in a research transcript. This version links to the passage that names SOCK. Another Solana mint uses the same name.",
+  "theme": "ai"
+ },
  "sol:DsBD46pyLLgwPmuGSVUsruTLgKKdhmH8Ht2Vjgiopump": {
   "basis": "name",
   "date": "2026-12-26",
@@ -14277,6 +14403,12 @@
   "basis": "name, links and its X account",
   "date": "2026-12-24",
   "text": "ChooChoo, a rescue dog described as 'the most measured dog alive', on a mission to help dogs live longer. The project's X account posts this CA.",
+  "theme": "animals"
+ },
+ "sol:EJorShRqWugzvqBojDqSCcnHUXKN2aFBcjtmywwpump": {
+  "basis": "name and Bobo Memes archive",
+  "date": "2026-12-31",
+  "text": "HONEY uses a honey pot and links to Bobo Memes. The archive collects cartoons and clips of Bobo the Bear, Pepe and other characters.",
   "theme": "animals"
  },
  "sol:EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
@@ -16343,6 +16475,12 @@
   "text": "Limoncello, the lemon character of a robot puppet circus in California. One of four coins with this name.",
   "theme": "culture"
  },
+ "sol:H8rwzmZNxcmtbEybwneZzjDQj7TmwZs4VsjgqcHfPKob": {
+  "basis": "linked Pop Crave post",
+  "date": "2026-12-31",
+  "text": "The coin refers to a Luffy Bear from Build-A-Bear and One Piece. The linked entertainment post gives January 5 as the toy's release date and does not mention a token.",
+  "theme": "animals"
+ },
  "sol:H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump": {
   "basis": "its own X posts",
   "date": "2026-12-28",
@@ -16378,6 +16516,12 @@
   "date": "2026-12-23",
   "text": "Dough (dough.bz) says it is a launchpad where new tokens come with staking pools, LP farming and auto-compounding rewards. It has the same pool idea as Syrup, launched the same day. Nothing is proven yet.",
   "theme": "platform"
+ },
+ "sol:HAASnSYBt72BzUqty9eJi3Uy7uPFkHm16hjPkFUipump": {
+  "basis": "name and linked post",
+  "date": "2026-12-31",
+  "text": "A “mog off” is a contest over who looks better. The linked post describes people sharing these comparisons across countries.",
+  "theme": "culture"
  },
  "sol:HAiSq6U4nk89XnJZar9tv6pWmKWUUCLtyC1sH9hmpump": {
   "basis": "name, age and news reports",
@@ -16667,6 +16811,12 @@
   "text": "Donut, a cat coin with the name of Roaring Kitty, the GameStop trader.",
   "theme": "stocks"
  },
+ "sol:HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump": {
+  "basis": "linked blood-solana README",
+  "date": "2026-12-31",
+  "text": "The linked blood-solana library lets programs written in Blood read Solana transactions and prepare instructions for a wallet to sign. Its documentation covers trades on multiple exchanges. This mint differs from BLOOD.",
+  "theme": "ai"
+ },
  "sol:Hb8vSZDPS7dSCegPrTfSq9jADerFS7csVia958hGpump": {
   "basis": "name and links",
   "date": "2026-12-27",
@@ -16918,6 +17068,12 @@
   "date": "2026-12-27",
   "text": "OnlyUpTek, which links a developer's page about a project called 'onlyup'.",
   "theme": "platform"
+ },
+ "sol:Hs2UqbwU8JH2dhrbsBX51m8jTT5xJLtGKN2HdZXGpxpo": {
+  "basis": "linked post",
+  "date": "2026-12-31",
+  "text": "A trader calls the cyberpunk world in a Martin Casado video Terminus. The post describes an AI project but does not establish that Casado issued this token.",
+  "theme": "ai"
  },
  "sol:HsKmSy9E31Era9xtD7WkytW4cEScPFdA8B9y7Lxspump": {
   "basis": "name only",
@@ -17664,6 +17820,12 @@
   "date": "2026-12-28",
   "text": "VVV, the coin of the private AI service Venice, here as a version that can be traded on Solana.",
   "theme": "ai"
+ },
+ "sol:VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK": {
+  "basis": "Voxol site and project links",
+  "date": "2026-12-31",
+  "text": "Voxol hosts games that run on Solana. Its site offers one sign-in across games and lists popular titles.",
+  "theme": "platform"
  },
  "sol:WVwpTaSyGHGDf1UfyZjw5FvcPQUe4EjBpXjzs8Zpump": {
   "basis": "name only",

@@ -8,9 +8,9 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +6% | $144k · open | **-13%** | -13% |
+| 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +6% | $128k · 12-31 00:00 · exit line | **-22%** | -22% |
 | 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +2% | $337k · 12-30 22:36 · left the list | **-10%** | -10% |
-| 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +15% | $296k · open | **+6%** | +6% |
+| 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +15% | $303k · 12-31 10:35 · left the list | **+9%** | +9% |
 | 12-29 06:59 | [青鬼](https://gmgn.ai/sol/token/8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump) | $156k | +41% | $146k · 12-30 04:00 · exit line | **-7%** | +12% |
 | 12-29 06:59 | [SOLANGELES](https://gmgn.ai/sol/token/8wxkvAfEns76yBzu4MnbV7VnXWjg3iDPA9uwAQ6cpump) | $342k | +5% | $335k · 12-30 10:34 · left the list | **-2%** | -2% |
 | 12-28 19:12 | [LUCE](https://gmgn.ai/sol/token/CBdCxKo9QavR9hfShgpEBG3zekorAeD7W1jfq2o3pump) | $249k | +1% | $222k · 12-29 06:59 · left the list | **-11%** | -11% |
@@ -76,6 +76,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-31 10:35, wallet report.** 原钱包继续持有，无法证明买盘在扩大。下期先查 VOXOL 在 05:13 后能否新增一个净买入至少 500 美元并保留一半的独立钱包，再查两位原 SM 是否都还保留一半。
 - **12-31 07:39, X report.** 下一轮把首次独立给址与后续复述分开，复查 SOCK、MIMBO、量子狗有无第三名新作者，并对照首两名给址后的两次四小时收盘。PQA 继续等可对应的收入与买回交易。
 - **12-30 22:36, wallet report.** 续费日历没能为 KINS 带来第二个买家。下期先核对 SHARKI 是否再多一个净买入至少 500 美元并保留一半的独立钱包，再看四小时收盘能否超过 32 万美元。
 - **12-30 22:20, X report.** 公告先查首次发布时间，再登记后两次四小时收盘。下轮检查 PQA 是否出现一位新作者和可对账的收入回购，旧方案的转述不重置观察时间。

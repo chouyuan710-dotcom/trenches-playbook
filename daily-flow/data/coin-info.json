@@ -1743,6 +1743,22 @@
 "twitter": "i/status/2137972049758781711",
 "website": ""
 },
+"bsc:0xca52000000000000000000e0dc65b0ade8c47777": {
+"launchpad_platform": null,
+"name": "万变之中 责任不变",
+"symbol": "蜕变",
+"telegram": "",
+"twitter": "tamara_giglio/status/2138231840477733190",
+"website": "https://x.com/tamara_giglio/status/2138231840477733190"
+},
+"bsc:0xca52000000000000000000f7d6a058da374e7777": {
+"launchpad_platform": null,
+"name": "安友",
+"symbol": "安友",
+"telegram": "",
+"twitter": "i/status/2138206240245461258",
+"website": ""
+},
 "bsc:0xca52000000000000000000ff3adce1d919ed7777": {
 "launchpad_platform": null,
 "name": "Moonbase",
@@ -2966,6 +2982,14 @@
 "telegram": "",
 "twitter": "onchaintruf/status/2136952367941657025",
 "website": ""
+},
+"sol:3AE2xtprF9UT3ciZvf78heugwfQjm7mHpiGA2yP6pump": {
+"launchpad_platform": null,
+"name": "Marques Baldlee",
+"symbol": "MKBHD",
+"telegram": "",
+"twitter": "elonmusk/status/2121497494710595872",
+"website": "https://www.youtube.com/watch?v=fgm5uZaS3-E&t=457s"
 },
 "sol:3B7SHozUFoiGnFC7i6WHZ8zNMbDrhtz9WpXqWt51pump": {
 "launchpad_platform": "Pump.fun",
@@ -7998,6 +8022,14 @@
 "telegram": "",
 "twitter": "xcad3z/status/2136972164595101862",
 "website": ""
+},
+"sol:H8rwzmZNxcmtbEybwneZzjDQj7TmwZs4VsjgqcHfPKob": {
+"launchpad_platform": null,
+"name": "Luffy bear",
+"symbol": "BEAR",
+"telegram": "",
+"twitter": "PopCrave/status/2137995963574714552",
+"website": "https://truthsocial.com/@realDonaldTrump/117871227878130682"
 },
 "sol:H9PeutPX1EffX3TTfFBD3Fcy8oYjLNNh5bUeXaChnbxZ": {
 "launchpad_platform": "Pump.fun",

@@ -389,6 +389,17 @@
     "Punch x 2026-12-28 19:50": "收盘和成交方向支持暂留，名单传播仍未出现。此前仅凭日期推算热度的依据偏弱。",
     "SENSE x 2026-12-30 08:52": "低估了采用证据缺失的风险。实时报价已低于放下线，但截至 07:31 最近一根四小时收盘仍高于线。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2026-12-31 10:35",
+   "t": 1798684535,
+   "order": [],
+   "lesson": "原钱包继续持有，无法证明买盘在扩大。下期先查 VOXOL 在 05:13 后能否新增一个净买入至少 500 美元并保留一半的独立钱包，再查两位原 SM 是否都还保留一半。",
+   "review": {
+    "SHARKI wallet 2026-12-29 18:55": "12 月 30 日 17:13 后未见新增买入。原有两笔共 896 美元，均来自 nihao11。12 月 31 日 08:00 四小时收在约 27.94 万美元，未达到 32 万美元，满一天未涨到 30%，主动移出。",
+    "LOOKSMAX wallet 2026-12-30 10:34": "12 月 31 日 00:00 四小时收在 127,917 美元，低于 13.1 万美元，按规则退出。04:00 重回线上，未重新选入。"
+   }
   }
  ],
  "picks": [
@@ -1594,8 +1605,8 @@
    "t": 1798541737,
    "mcap": 278596,
    "now": {
-    "t": 1798641370,
-    "mcap": 296332
+    "t": 1798684535,
+    "mcap": 302922
    },
    "out": 205000,
    "why": "A new tracked buyer, nihao11, spent $896 across two buys at 08:24 and 08:26. Its balance was 5.47M tokens on the evening check. The creator exited, the top ten own 24% and liquidity is about $38k.",
@@ -1604,7 +1615,12 @@
     "t": 1798621200,
     "mcap": 320641
    },
-   "h24": 303078
+   "h24": 303078,
+   "closed": {
+    "t": 1798684535,
+    "mcap": 302922,
+    "why": "left the list"
+   }
   },
   {
    "id": "Rings x 2026-12-29 19:45",
@@ -1660,8 +1676,8 @@
    "t": 1798598068,
    "mcap": 164955,
    "now": {
-    "t": 1798641370,
-    "mcap": 144187
+    "t": 1798684535,
+    "mcap": 142305
    },
    "out": 131000,
    "why": "SM 松鼠阴谋2 added $118 to its earlier $983 buy and held 10.09M tokens on the evening check. The 16:00 and 20:00 closes of $133k and $136k both held the original line. Keep the original rebound test through December 31 at 10:34.",
@@ -1669,6 +1685,12 @@
    "hi": {
     "t": 1798599600,
     "mcap": 175416
+   },
+   "h24": 145235,
+   "closed": {
+    "t": 1798646400,
+    "mcap": 127917,
+    "why": "exit line"
    }
   }
  ]

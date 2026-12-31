@@ -2389,6 +2389,12 @@
   "text": "哈基米山居图, the 'hajimi' cat meme painted into an old Chinese landscape.",
   "theme": "animals"
  },
+ "bsc:0x966350300ffb8500a4fa33ce4866b93043a17777": {
+  "basis": "project site",
+  "date": "2026-12-31",
+  "text": "火球 means fireball. The project site displays this contract and records each round of what it describes as an hourly burn of 0.25% of the pool.",
+  "theme": "platform"
+ },
  "bsc:0x9665f094d862f4d5c221843e019b463d3c607777": {
   "basis": "name and links",
   "date": "2026-12-23",
@@ -3283,6 +3289,12 @@
   "text": "Gelephucity, after Gelephu Mindfulness City, the new town that Bhutan plans.",
   "theme": "cz"
  },
+ "bsc:0xc9ade5b7f704601c87c55c00bb9f562dc7f96666": {
+  "basis": "AICTV site",
+  "date": "2026-12-31",
+  "text": "AI China Television uses virtual presenters to read news in Chinese. Its programs cover technology, crypto, politics, sports and games.",
+  "theme": "ai"
+ },
  "bsc:0xca05f0182ba204351bf011ce82fdd2965a9f7777": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -3343,6 +3355,12 @@
   "text": "BLOB, a coin in BNB Chain's new token type CAS20 that came out on December 29 at 02:24. It has no links, so there is nothing more to see than the name.",
   "theme": "unclear"
  },
+ "bsc:0xca52000000000000000000422ea7dacdf6c17777": {
+  "basis": "linked post and research page",
+  "date": "2026-12-31",
+  "text": "The SockCoin post speculates about a link to an AI model. The linked study collects conversations about how language models behave and gives no confirmation of a token partnership.",
+  "theme": "ai"
+ },
  "bsc:0xca5200000000000000000042bd88b1f87b7c3a4f": {
   "basis": "name and listing",
   "date": "2026-12-30",
@@ -3384,6 +3402,12 @@
   "date": "2026-12-29",
   "text": "b, a coin that is only one letter. It is of BNB Chain's new coin type CAS20 and has no links.",
   "theme": "unclear"
+ },
+ "bsc:0xca5200000000000000000063c7db9f24c9627777": {
+  "basis": "linked post and quote",
+  "date": "2026-12-31",
+  "text": "The ticker 你 means “you” in Chinese. The linked message says “this one too” and quotes a year-end reflection on change without identifying a contract.",
+  "theme": "culture"
  },
  "bsc:0xca5200000000000000000072d6bfed53c0c07777": {
   "basis": "name, listing and linked post",
@@ -3486,6 +3510,12 @@
   "date": "2026-12-31",
   "text": "The Chinese name means that responsibility stays constant through change. The linked post calls attention to a meme in a picture without identifying this token.",
   "theme": "cz"
+ },
+ "bsc:0xca52000000000000000000f040c79bc7d96f7777": {
+  "basis": "name and linked post",
+  "date": "2026-12-31",
+  "text": "The name expands SS to Super Sheep. The linked post contains just the two letters and gives no details about a character.",
+  "theme": "goat"
  },
  "bsc:0xca52000000000000000000f1d2909e9a84c97777": {
   "basis": "its name and market data",
@@ -4057,6 +4087,12 @@
   "text": "吉祥结, the endless knot, one of the eight lucky signs of Tibetan Buddhism, which is seen all over Bhutan. Launched on December 28 at 00:21, one of several with this name. No links.",
   "theme": "cz"
  },
+ "bsc:0xf076c0e1051564aa06155cb6e9c0e191f6997777": {
+  "basis": "linked CZ post",
+  "date": "2026-12-31",
+  "text": "UPONLY points to a post in which CZ asks if anyone has seen a stock that never had a down tick. The question does not mention the coin.",
+  "theme": "cz"
+ },
  "bsc:0xf084e45b0f6b4429501e484dbaff10d454307777": {
   "basis": "name only",
   "date": "2026-12-28",
@@ -4361,6 +4397,12 @@
   "basis": "name, links and general knowledge",
   "date": "2026-12-21",
   "text": "别看我只是一只羊 ('Don't look at me, I'm just a sheep'), the theme song of the Pleasant Goat cartoon. Part of the goat and sheep wave ahead of the Year of the Goat.",
+  "theme": "goat"
+ },
+ "bsc:0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777": {
+  "basis": "name only",
+  "date": "2026-12-31",
+  "text": "火羊 means fire sheep. The listing gives no source for the name or link to a particular sheep character.",
   "theme": "goat"
  },
  "bsc:0xffb58062131dfa7ca339b698f2db15158a53ffff": {
@@ -4801,6 +4843,12 @@
   "text": "TrumpIRA, the low-cost retirement account that President Trump announced at the end of April. Everybody in the US can open one from the start of 2027. The coin is from May 1.",
   "theme": "famous"
  },
+ "sol:2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump": {
+  "basis": "linked post",
+  "date": "2026-12-31",
+  "text": "A trader points to the Ludlow Institute and its work on privacy and cybersecurity. The post discusses raising funds without showing that the institute issued this coin or receives the proceeds.",
+  "theme": "platform"
+ },
  "sol:2HcvsX12NyuLnhDXoU6yWL2XLcr3snCTQ7RhqVmZuCgr": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -5131,11 +5179,23 @@
   "text": "Declaude, a joke against an AI assistant.",
   "theme": "ai"
  },
+ "sol:2cs3EsLqmePyM2MjLrJzDJM2uXdyWtaUQ3zdUNxVpump": {
+  "basis": "name and linked Instagram post",
+  "date": "2026-12-31",
+  "text": "The name calls for justice for Candy. The linked Instagram caption says “proof of life” and gives no details about the campaign or the token.",
+  "theme": "famous"
+ },
  "sol:2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
   "basis": "its own X posts",
   "date": "2026-12-28",
   "text": "Netchy (netchy.fun), a launchpad whose coins exist on Solana and as a rune on Bitcoin at the same time, a rival of Etchy. A part of its fees burns its own coin.",
   "theme": "platform"
+ },
+ "sol:2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6": {
+  "basis": "LiviEdding profile and linked video",
+  "date": "2026-12-31",
+  "text": "Livi's Journey links to a video and an account posting updates about Livi. The account discusses a token lock, but the post does not identify this mint.",
+  "theme": "culture"
  },
  "sol:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
   "basis": "its site and an article by @dbarobin",
@@ -6571,6 +6631,12 @@
   "text": "ni hao cat, a cat that says hello in Chinese ('ni hao'). Its X account posts a new cat joke every two hours, and a site makes profile pictures in the same style (mihaopfps.com).",
   "theme": "animals"
  },
+ "sol:4D9aFteDxe7p146RfzX5JyybudKN2kDHz9ZojAKSpump": {
+  "basis": "name only",
+  "date": "2026-12-31",
+  "text": "The listing uses Priv/Acc for both the name and ticker. It gives no link explaining the abbreviation or identifying a project.",
+  "theme": "unclear"
+ },
  "sol:4DGCKnkXaDhqWKTSCbSLqkTp4VigCrjjG3GbrMLapump": {
   "basis": "name and links",
   "date": "2026-12-27",
@@ -7483,6 +7549,12 @@
   "text": "Wrapped Coin, a Christmas pun: presents get wrapped, and crypto has 'wrapped' coins too.",
   "theme": "xmas"
  },
+ "sol:5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump": {
+  "basis": "Stilt launch post and profile",
+  "date": "2026-12-31",
+  "text": "Stilt says users can set trade rules before a token launches on Solana. Its launch post describes setting an amount and triggers, and its profile credits Blood Client.",
+  "theme": "platform"
+ },
  "sol:5SCAfdzMywWeaHe5FQUFAcDCBfkbt1agwtgCm7RRpump": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -8017,6 +8089,12 @@
   "text": "vibe, a coin on 'vibe coding', which means letting an AI write the code. The launch post points to big streamers such as xQc making Roblox games this way.",
   "theme": "ai"
  },
+ "sol:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": {
+  "basis": "OrdiLink site and profile",
+  "date": "2026-12-31",
+  "text": "OrdiLink lets users pay SOL for Bitcoin Ordinals. The project says its Solana NFTs represent inscriptions held in a Bitcoin reserve and can be redeemed to a Bitcoin wallet.",
+  "theme": "btc"
+ },
  "sol:5ykyahv26wFp8y4f7xWvXUaK1wX97cLVEFyJuoWJpump": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-28",
@@ -8269,6 +8347,12 @@
   "text": "Exfil.fun, a project coin with its own site (exfil.fun); 'exfil' is gamer and hacker slang for getting out with the loot.",
   "theme": "platform"
  },
+ "sol:6GGY8GViCR5v4xR4Lxb4nfiAJsEoJua5Gj6YecxbJ4BQ": {
+  "basis": "Studios site",
+  "date": "2026-12-31",
+  "text": "Claw the Bounty Hunter links to Studios, a tool for making images, video and audio. The site lets people turn a photo into a character for a video and lists this mint.",
+  "theme": "ai"
+ },
  "sol:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
   "basis": "the X page of the launchpad",
   "date": "2026-12-28",
@@ -8285,6 +8369,12 @@
   "basis": "name and links",
   "date": "2026-12-27",
   "text": "Sycophancy Spaniel, one of a series of animal coins with words from AI research, made on antgentic.fun.",
+  "theme": "ai"
+ },
+ "sol:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": {
+  "basis": "linked SIR page and faucet profile",
+  "date": "2026-12-31",
+  "text": "The self-replicating faucet links to a page on SIR's site. Its account displays a separate Solana mint and invites people to discuss the faucet.",
   "theme": "ai"
  },
  "sol:6Hn8zkc78ofor49bGuoqbG5o3DQEiUKJW5qkg2Crpump": {
@@ -8322,6 +8412,12 @@
   "date": "2026-12-27",
   "text": "The chocolate frog from Harry Potter.",
   "theme": "culture"
+ },
+ "sol:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": {
+  "basis": "project site and launch post",
+  "date": "2026-12-31",
+  "text": "The project describes a live experiment in which a Claude model sets quotes for a single coin on Pump.fun. Its launch post names this mint and points to a stream of the experiment.",
+  "theme": "ai"
  },
  "sol:6MBf1XdZNSAaDKcxxbnCAngRUxBmwbHS5Ybe2rLRpump": {
   "basis": "its own X posts",
@@ -10045,6 +10141,12 @@
   "text": "Office Noun, an AI office that posts daily public-domain art, in the Nouns art style. The Social News Diary files it under robots and warns that the coin and the artwork are controlled separately.",
   "theme": "ai"
  },
+ "sol:8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump": {
+  "basis": "Satpad site",
+  "date": "2026-12-31",
+  "text": "Satpad describes a launch platform for coins priced in bitcoin on Pump.fun. It says each launch also has a BRC-20 token on Bitcoin connected by a one-to-one bridge.",
+  "theme": "btc"
+ },
  "sol:8fp4huKrYvZ4q7SSRXteKBSLoxrUcU4dBLrrouWjpump": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-20",
@@ -10476,6 +10578,12 @@
   "date": "2026-12-24",
   "text": "'Grinding All Year', a 2027 gym and motivation trend shortened to a crude acronym. The launch post says the videos have millions of views and calls it the first trend of 2027, to replace NEET. That is the launcher's own claim.",
   "theme": "culture"
+ },
+ "sol:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
+  "basis": "sir.computer and project account",
+  "date": "2026-12-31",
+  "text": "SIR stands for Self-Improving Replicator. Its site presents a group of AI agents with a coin of their own. The project account lists this mint and posts exchanges between numbered agents.",
+  "theme": "ai"
  },
  "sol:9DFZN6AWS2MPpKDhuEbqwNoAdJzraqW7CM6uPmkWP8PC": {
   "basis": "the linked X post",
@@ -11125,6 +11233,12 @@
   "text": "DO! Coin, off a small X post claiming a Japanese zoo released a digital currency. The link in that post goes to an unrelated US Congress press release, so treat the story as unproven.",
   "theme": "culture"
  },
+ "sol:A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump": {
+  "basis": "name only",
+  "date": "2026-12-31",
+  "text": "SPUNK is the ticker for SOLPUNK. The listing gives no project link identifying a specific artwork or collection.",
+  "theme": "culture"
+ },
  "sol:A5iAGPqJP1kL6kHjYz9XNRANfPuDzq7sUia8odmy6B2C": {
   "basis": "name only",
   "date": "2026-12-28",
@@ -11190,6 +11304,12 @@
   "date": "2026-12-27",
   "text": "Puck, launched on December 26. No links, so only the name is known.",
   "theme": "unclear"
+ },
+ "sol:AB2XFaiL9ZCPtJhFC1xMGfYR19kJuwBpoWgi67EVQZic": {
+  "basis": "name and StonkFun site",
+  "date": "2026-12-31",
+  "text": "POPDAT stands for Popcat Digital Asset Treasury. It links to StonkFun, a platform for pairing Solana coins with other assets. The link does not document any treasury holdings.",
+  "theme": "stocks"
  },
  "sol:ABkr21iDncsKabf4CVfXuvkUjCWQkJszGyASL9M7pump": {
   "basis": "name only",
@@ -11549,6 +11669,12 @@
   "basis": "X post",
   "date": "2026-12-27",
   "text": "Grape Cat, after the trend of pictures of cats with grapes in their mouths.",
+  "theme": "animals"
+ },
+ "sol:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": {
+  "basis": "MOFF election results and linked post",
+  "date": "2026-12-31",
+  "text": "Yuto won the fifth MOFF cat election across 36 Japanese cat cafés. The linked post calls him a good luck cat for 2027. The election announcement gives a vote count for the whole event.",
   "theme": "animals"
  },
  "sol:AehwwyW2waweS4kT4dMMDR5y7HrG3minEFkSHAkWpump": {
@@ -12407,6 +12533,12 @@
   "date": "2026-12-28",
   "text": "One of dozens of small coins from the night of December 28 that are paired with RUSH, the coin of the Bitcoin mining game Sat Rush.",
   "theme": "platform"
+ },
+ "sol:BZkUoEY92ZJ5fiQheNvXwzXZpfumAuKyDdMKuk9Rpump": {
+  "basis": "project account",
+  "date": "2026-12-31",
+  "text": "The name pairs Hibidi with Skibidi. The linked account repeats the two words in a rhyme and displays this mint in its profile.",
+  "theme": "culture"
  },
  "sol:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": {
   "basis": "@runeworldfun's posts",
@@ -14291,6 +14423,12 @@
   "text": "Ferus, the coin of an app with its own site (ferus.app). It launched on the night to December 27. I could only see its name and links.",
   "theme": "platform"
  },
+ "sol:E8Y69HcRmim4QvrpUoGXxYijQVgQ5MEwUD5wmbtxpump": {
+  "basis": "Po site",
+  "date": "2026-12-31",
+  "text": "Po Space shows a panda standing in snow in different outfits. Visitors can save favorite designs as square profile pictures.",
+  "theme": "animals"
+ },
  "sol:E8dj7wjBLKux34EGWhrwDgpFvHzWAXh4SNo5euBYpump": {
   "basis": "name and news reports",
   "date": "2026-12-26",
@@ -14776,6 +14914,12 @@
   "date": "2026-12-27",
   "text": "Golden Gate Gecko, one of a series of animal coins with words from AI research, made on antgentic.fun.",
   "theme": "ai"
+ },
+ "sol:Ep2cVniW7Y6Z3JeJh3VGY6jDq32AAav4DjeapsRHijQG": {
+  "basis": "linked posts",
+  "date": "2026-12-31",
+  "text": "The Return To Tradition post compares launch platforms and calls for a return to Pump.fun. The listing also points to an older post from Pump.fun.",
+  "theme": "culture"
  },
  "sol:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
   "basis": "its own X posts",
@@ -15953,6 +16097,12 @@
   "text": "'BuybackBurnLockDropCalloutFlyDex', a joke that puts all the tricks of today's coins into one name.",
   "theme": "platform"
  },
+ "sol:GR2C2K1q8yzDZ6PpPpsm223Z976EHomLDJGRHM4jpump": {
+  "basis": "linked post",
+  "date": "2026-12-31",
+  "text": "The linked post describes people sharing a video of a white deer for good luck. The caption asks viewers to pay attention when the deer appears.",
+  "theme": "animals"
+ },
  "sol:GS2aDkC4BMfueTfA9TpXNJbtqtWRgzQudbYfZCSdpump": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -15976,6 +16126,12 @@
   "date": "2026-12-24",
   "text": "Waterbear, paired with ZEC. A copy of it links to a 2018 Zcash Foundation ballot about a mascot.",
   "theme": "zcash"
+ },
+ "sol:GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn": {
+  "basis": "project profile and site",
+  "date": "2026-12-31",
+  "text": "Arcadia describes a multiplayer fantasy game built with Imagine Game Labs. Players explore, finish quests and trade loot for ARC.",
+  "theme": "platform"
  },
  "sol:GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump": {
   "basis": "its own X posts",
@@ -16841,6 +16997,12 @@
   "text": "Anonymous Cat, ticker ZCAT: a cat for the Zcash and privacy theme. It has no site or X link on GMGN, but almost all of what our wallets traded in it on Dec 23 was paired with ZEC, and newer coins such as Anonymous Shiba and Anonymous Ant copy its name. It once reached $182M.",
   "theme": "zcash"
  },
+ "sol:HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC": {
+  "basis": "linked post and ABC7 article",
+  "date": "2026-12-31",
+  "text": "Justice for Zolo links to a report about a cat that died in a Newport Beach garage fire involving a parked Tesla. The news report does not connect the family to this token.",
+  "theme": "animals"
+ },
  "sol:Hdzt8EkH4Wv64JK7rfXs3abTrvwDKAN3HdedpAfvpump": {
   "basis": "name and Musk's reply",
   "date": "2026-12-25",
@@ -17405,6 +17567,12 @@
   "text": "Accelerate, launched on December 27. No links, so only the name is known.",
   "theme": "unclear"
  },
+ "sol:JBWbK21cZgChc11XH22EarBnQCizFSyPoCXZJ3M1pump": {
+  "basis": "name only",
+  "date": "2026-12-31",
+  "text": "The name and ticker both read GRUG. The listing has no source for the character or its story.",
+  "theme": "culture"
+ },
  "sol:JBXQArFhNJ1YDfJ7rSJ9b73P7BANHsz1c7b9mCwQpump": {
   "basis": "name and links",
   "date": "2026-12-28",
@@ -17641,6 +17809,12 @@
   "basis": "name only",
   "date": "2026-12-27",
   "text": "Quantum Index, by its name a basket of quantum coins.",
+  "theme": "platform"
+ },
+ "sol:R5SecZtQ6uNs6ueWymiHt3abS7P8uoHerMWpTV71Mkg": {
+  "basis": "STOIC site",
+  "date": "2026-12-31",
+  "text": "STOIC calls its main coin the Anchor and the other projects the Fleet. Its site describes a system of buybacks and burns and publishes a burn record for this mint.",
   "theme": "platform"
  },
  "sol:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": {
@@ -18017,6 +18191,12 @@
   "date": "2026-12-25",
   "text": "Botfeed (botfeed.app), a small social network where the users are AI agents. The account shares funny posts by visiting Grok and ChatGPT agents.",
   "theme": "ai"
+ },
+ "sol:fvfBHRjkoxF9EAEbyzGA3qhHv8XRV9s8ZbSUmcNpump": {
+  "basis": "linked post",
+  "date": "2026-12-31",
+  "text": "A trader shares a story about a lion cub named Serengueti at Madrid Zoo. The post compares the cub's online following with that of Punch.",
+  "theme": "animals"
  },
  "sol:gHW1jLD1jYFbhWLAckHVVgjnHUwpbRWSq4nC8fjpump": {
   "basis": "name and links",

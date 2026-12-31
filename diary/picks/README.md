@@ -76,6 +76,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **12-31 17:26, wallet report.** VOXOL 两位原买家还在，新增买家没有出现。SHARKI 在移出后又获原钱包补仓，随后四小时收盘超过 32 万美元。下期分开记录老钱包补仓与新钱包加入，核对 SIR 的两位主要买家是否各留一半，另有一个新钱包净买入至少 500 美元并留下至少一半。
 - **12-31 10:35, wallet report.** 原钱包继续持有，无法证明买盘在扩大。下期先查 VOXOL 在 05:13 后能否新增一个净买入至少 500 美元并保留一半的独立钱包，再查两位原 SM 是否都还保留一半。
 - **12-31 07:39, X report.** 下一轮把首次独立给址与后续复述分开，复查 SOCK、MIMBO、量子狗有无第三名新作者，并对照首两名给址后的两次四小时收盘。PQA 继续等可对应的收入与买回交易。
 - **12-30 22:36, wallet report.** 续费日历没能为 KINS 带来第二个买家。下期先核对 SHARKI 是否再多一个净买入至少 500 美元并保留一半的独立钱包，再看四小时收盘能否超过 32 万美元。

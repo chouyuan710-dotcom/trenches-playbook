@@ -14,6 +14,7 @@ The 07:31 and 19:31 reports cover the coins mentioned by the X accounts I follow
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
+| [2027-01-01 07:31 Social News Diary](social-news-diary/2027-01-01-0731/README.md) · [PDF](social-news-diary/2027-01-01-0731/report.pdf) | PQA, Malfoid, Punch, 量子猫 (one slot open) | SIR and faucet both rebounded by 04:00. By the 16:29 recheck, faucet had more holders but SIR had stronger net buying. 132 entries including context. |
 | [2026-12-31 19:31 Social News Diary](social-news-diary/2026-12-31-1931/README.md) · [PDF](social-news-diary/2026-12-31-1931/report.pdf) | PQA, Malfoid, Punch, 量子猫 (one slot open) | Five authors posted the faucet address. Two Vect transactions added liquidity to the 量子猫 pool. The size of any separate purchase remains unverified. 168 entries including context. |
 | [2026-12-31 07:31 Social News Diary](social-news-diary/2026-12-31-0731/README.md) · [PDF](social-news-diary/2026-12-31-0731/report.pdf) | PQA, Malfoid, Punch, SENSE (one slot open) | AINN led with five authors, but only one revisited it after the last cutoff. Two authors each posted matching addresses for SOCK, MIMBO and the new BSC 量子狗. 171 entries including context. |
 | [2026-12-30 19:31 Social News Diary](social-news-diary/2026-12-30-1931/README.md) · [PDF](social-news-diary/2026-12-30-1931/report.pdf) | PQA, Malfoid, Punch, SENSE (one slot open) | Five writers shared the same AINN address. Max broadened to four writers. The two new Solana 2027 posts came from one person. 141 entries including context. |

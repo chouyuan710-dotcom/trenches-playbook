@@ -1461,6 +1461,12 @@
   "text": "Cedric, 'The Golden Bull' (bnbcedric.lol), a golden bull as a mascot on BNB Chain since the end of June. I could only see its name, site and X community.",
   "theme": "animals"
  },
+ "bsc:0x5edb1d9c96240a6e09c6c4ec9335999eb61c6666": {
+  "basis": "looplabs.meme",
+  "date": "2027-01-02",
+  "text": "LFB expands to a slogan about building together. The linked LOOP site invites participants to join its community network as nodes or ambassadors.",
+  "theme": "platform"
+ },
  "bsc:0x6012d042a4f870bb90c4cdf4fa7526fdaf947777": {
   "basis": "name only",
   "date": "2026-12-27",
@@ -5047,6 +5053,12 @@
   "text": "MegaCoin, the example coin in OKX's guide for building on X Layer. Its post says itself that it is not an official coin.",
   "theme": "platform"
  },
+ "sol:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": {
+  "basis": "project link and reply by sir_replicator",
+  "date": "2027-01-02",
+  "text": "Margaret is a character on the SIR agent platform. A linked reply insists that the name must be written out in full, which explains the long ticker.",
+  "theme": "ai"
+ },
  "sol:2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -7393,6 +7405,12 @@
   "text": "Skynet, the computer from the Terminator films.",
   "theme": "ai"
  },
+ "sol:57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump": {
+  "basis": "rageprompter.org",
+  "date": "2027-01-02",
+  "text": "The Prompter turns streamer xQc’s way of talking to AI into a game-making joke. The project site invites visitors to give prompts and play the resulting games.",
+  "theme": "famous"
+ },
  "sol:58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": {
   "basis": "name and pools",
   "date": "2026-12-25",
@@ -7807,6 +7825,12 @@
   "text": "Snape's stare, the picture of Snape looking at Harry Potter in 2001 and in 2026.",
   "theme": "culture"
  },
+ "sol:5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo": {
+  "basis": "elixir.games",
+  "date": "2027-01-02",
+  "text": "Elixir Games offers browser games and a weekly leaderboard. Its site also invites people to build their own games with AI.",
+  "theme": "platform"
+ },
  "sol:5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump": {
   "basis": "name and links; posts on X",
   "date": "2026-12-22",
@@ -7842,6 +7866,12 @@
   "date": "2026-12-26",
   "text": "Dogemas, Doge and Christmas in one word.",
   "theme": "xmas"
+ },
+ "sol:5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump": {
+  "basis": "pumpnite.lol",
+  "date": "2027-01-02",
+  "text": "Pumpnite describes a battle royale game driven by a trading chart. Buys drop items into the game and sells introduce dangers.",
+  "theme": "platform"
  },
  "sol:5gHZDbjAFDx2qmumFkMJvYQ2NjgG7nDKp9d5FBk5AbEr": {
   "basis": "name and pool; stockanalysis.com and Benzinga on Shane Stoffer",
@@ -8719,6 +8749,12 @@
   "text": "Mollop, an animal that does not exist: as big as a pony, with plum fur, five legs and five eyes, and 'permanently mildly disappointed in you'. The author Joel Comm had an AI assistant invent it and posted it on December 29. A fan made the coin; the creature's X page says that Comm took the creator fees and bought 5 SOL of the coin. Anthropic, which makes that assistant, also makes the AI that writes this report.",
   "theme": "ai"
  },
+ "sol:6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT": {
+  "basis": "openlatent.net",
+  "date": "2027-01-02",
+  "text": "Latent offers software for running AI models on the user’s own device. Its website emphasizes offline conversations and keeping a local copy of a model.",
+  "theme": "ai"
+ },
  "sol:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": {
   "basis": "diary",
   "date": "2026-12-19",
@@ -8771,6 +8807,12 @@
   "basis": "name, links and general knowledge",
   "date": "2026-12-28",
   "text": "HogwartsCoin, after the school in Harry Potter.",
+  "theme": "culture"
+ },
+ "sol:6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump": {
+  "basis": "X post 2139090835270783465",
+  "date": "2027-01-02",
+  "text": "Hemmy takes its name from a joke circulating in short videos. The launch post links to two examples on TikTok and compares it with another meme.",
   "theme": "culture"
  },
  "sol:6hCbzkS9D6urNkjYwSnykBb55voCuKCEMWGheGREZwte": {
@@ -9593,6 +9635,12 @@
   "basis": "name only",
   "date": "2026-12-28",
   "text": "Aozora, Japanese for blue sky.",
+  "theme": "unclear"
+ },
+ "sol:7nLc71XkgNFH9EzwVjK2q8ukgNXD4iuWJfWVEGTfgKfB": {
+  "basis": "name and social handle",
+  "date": "2027-01-02",
+  "text": "The token uses the single word Wanted. The pair lists the account wanted_pump. Only the name and link were verified.",
   "theme": "unclear"
  },
  "sol:7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": {
@@ -10423,6 +10471,12 @@
   "text": "The Wizarding World (wizarding.fun), a Harry Potter fan coin with its own site, X account and YouTube channel.",
   "theme": "culture"
  },
+ "sol:8sK57UpDRa7Yh6oVHWqc7HajpZJmEEEiPbNpYFuvpump": {
+  "basis": "Metro Richmond Zoo post 2138981062302728198 and zoo website",
+  "date": "2027-01-02",
+  "text": "Cosmo is one of four proposed names for a male pygmy hippo born at Metro Richmond Zoo on December 21, 2026. The zoo connects the name with the winter solstice and the cosmos flower. Its poll gives no contract address.",
+  "theme": "animals"
+ },
  "sol:8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump": {
   "basis": "its X account",
   "date": "2026-12-25",
@@ -10434,6 +10488,12 @@
   "date": "2026-12-24",
   "text": "Loadout, a launchpad for games that says it comes from the creators of Illuvium. People back a game with SOL before it has a token. It said it bought back and burned 500 SOL of LOAD on Nov 30. I found no new post from the project that explains the jump on Dec 24.",
   "theme": "platform"
+ },
+ "sol:8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump": {
+  "basis": "createmeagame.com",
+  "date": "2027-01-02",
+  "text": "CreateMeAGame says a post can become a playable browser game. Players can reply in the same thread to request features or change the rules.",
+  "theme": "ai"
  },
  "sol:8t5C4AWDg4CroMChxdo7rG2e8nJM31QG2GG7Czx9X7x2": {
   "basis": "name, link and pool",
@@ -10981,6 +11041,12 @@
   "text": "Snowball, a coin that uses its fees to win new holders instead of burning coins, by its own words.",
   "theme": "platform"
  },
+ "sol:9TR7Kt1g5tqRE7WzfEXQdGNYWrRtxkaTaLKmCT4Fpump": {
+  "basis": "X post 2138966417479549200",
+  "date": "2027-01-02",
+  "text": "Kill The Sky points to a post by a game maker who says a short Grok 5 prompt became a playable 3D game. The creator reports spending about half an hour on the demonstration.",
+  "theme": "ai"
+ },
  "sol:9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump": {
   "basis": "the linked X post and the news",
   "date": "2026-12-28",
@@ -11034,6 +11100,12 @@
   "date": "2026-12-27",
   "text": "Singularity Inu, after a post that says Grok's logo stands for the singularity.",
   "theme": "ai"
+ },
+ "sol:9X9pqJjgF12bo2fuforuWz7Cqi1QdXMZ5tX3SpDnpump": {
+  "basis": "X post 2138803864153289110",
+  "date": "2027-01-02",
+  "text": "Life is Good refers to a photograph of Cristiano Ronaldo relaxing on a boat in 2017. The linked post compares its spread through comments with an earlier meme of Ronaldo taking a sip.",
+  "theme": "famous"
  },
  "sol:9XkpsTXmzK4ZVFrBFCs5sB7DyB6DMZP1uxpH7XUtpump": {
   "basis": "name and pool",
@@ -11833,6 +11905,12 @@
   "text": "Concentric, linked to the X account @lumpenspace and the site concentric.systems, so it comes from that account's AI and tech circle. I could only see its name and links.",
   "theme": "ai"
  },
+ "sol:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": {
+  "basis": "linked creator post and video",
+  "date": "2027-01-02",
+  "text": "Opium Bird is an Internet character associated with the year 2027. The linked creator post revisits the story as the calendar reaches that year.",
+  "theme": "animals"
+ },
  "sol:Agd5UmXyyPx5sxwxkKKC6Lwq5eMNZ2M5vYU8nxcXpump": {
   "basis": "name and links",
   "date": "2026-12-27",
@@ -12037,6 +12115,12 @@
   "text": "A second LEAR coin on the same OpenAI EIM1 story, launched four minutes after the bigger one (6dC6…). OpenAI has no link to it.",
   "theme": "ai"
  },
+ "sol:Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump": {
+  "basis": "name and social handle",
+  "date": "2027-01-02",
+  "text": "SSP stands for Self-Splitter Protocol. The only lead is the sspdotsplitter handle. No splitting mechanism was verified.",
+  "theme": "unclear"
+ },
  "sol:AvyQ3MhoeW8QY9oFoH4Gkkcvg1c3EA1QdgL3aS45pump": {
   "basis": "name and links",
   "date": "2026-12-28",
@@ -12161,6 +12245,12 @@
   "basis": "name only",
   "date": "2026-12-26",
   "text": "New Eden, launched on December 26. No links. It lost almost nine tenths of its value within hours.",
+  "theme": "unclear"
+ },
+ "sol:B39U6aXmHChxjqdbBg3mDVhioUvNv18z7TcUb46Cpump": {
+  "basis": "name and X reply 2139019027276030351",
+  "date": "2027-01-02",
+  "text": "The name pairs Lovey with Dovey. The linked reply discusses a possible charitable use without identifying a beneficiary. The project’s purpose remains unclear.",
   "theme": "unclear"
  },
  "sol:B3TfNXDYHZPkemQufUbbUA96nr23VZztW7h6P8TV9PNP": {
@@ -12846,6 +12936,12 @@
   "text": "Deep Fried Memes, pictures that have been edited until they look burnt.",
   "theme": "culture"
  },
+ "sol:BpTiW5D4meC8JLMpUL31pBECAuc1juADDPSepfWxpump": {
+  "basis": "name and social handle",
+  "date": "2027-01-02",
+  "text": "BabyTroll gives the familiar troll-face joke a baby version. Only the name and the babytrollsolana account were identified.",
+  "theme": "culture"
+ },
  "sol:BqM47r3mGbiDRmBqnc47c7t84npUQoRbRtspq4BGUX5U": {
   "basis": "name only",
   "date": "2026-12-26",
@@ -13289,6 +13385,12 @@
   "text": "Riffle (riffleliquid.com), a site about providing liquidity, called 'very interesting' by the trader account @kttradesx on the day it launched.",
   "theme": "platform"
  },
+ "sol:CNq2Cnd6TrsNUn35zHwHHENuT8PnHiUmTBTEetBPpump": {
+  "basis": "name and X post 2139013800762421554",
+  "date": "2027-01-02",
+  "text": "The pair uses the title Legends Skyreach. The linked post is about a puppy and gives no explanation for the ticker. A connection to an official game is unverified.",
+  "theme": "unclear"
+ },
  "sol:CNrtojEn1S5PgNU4RWCDdYJr3S2iLc8tZrJbb2Qepump": {
   "basis": "name and age",
   "date": "2026-12-26",
@@ -13468,6 +13570,12 @@
   "date": "2026-12-29",
   "text": "MKI.AnTT, a work tool for people who write programs for Solana: it tries to prove with mathematics that a program keeps to its rules. One developer builds it and takes a 6% tax on every trade of the coin. It is modeled on Rattle, a proof language by Anthropic, which also makes the AI that writes this report.",
   "theme": "platform"
+ },
+ "sol:CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU": {
+  "basis": "name and links",
+  "date": "2027-01-02",
+  "text": "The abbreviation e/acc stands for effective accelerationism, a movement favoring faster technological progress. The pair links to the Eaccmovement account. Its relationship to the movement is unverified.",
+  "theme": "ai"
  },
  "sol:CbyTNf7UPzvewHh4Zp6umogM2RWahhmGRJWLJnPwpump": {
   "basis": "its own X page",
@@ -14255,6 +14363,12 @@
   "text": "Zcash-Inu, a dog joke on Zcash, with a pool paired with ZEC.",
   "theme": "zcash"
  },
+ "sol:DftkQ59XKTVAfPfaKNnCzisWntq5wTpmyvyFDUy2Xypy": {
+  "basis": "linked post 2138939371659366589",
+  "date": "2027-01-02",
+  "text": "The linked post directs readers to the SeedThree code repository by SkyeShark. It gives no information about how the token relates to the code.",
+  "theme": "platform"
+ },
  "sol:DgauTE33afXNSmwbavbkiqEaSACEVL822ttTnZyypump": {
   "basis": "name and links",
   "date": "2026-12-27",
@@ -14729,6 +14843,12 @@
   "text": "Cheems, the Shiba dog of many jokes, launched on bonkit.app.",
   "theme": "animals"
  },
+ "sol:EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump": {
+  "basis": "lockedincoin.com",
+  "date": "2027-01-02",
+  "text": "Locked In uses the expression for concentrating on a task. Its website describes a Solana meme coin and lists its social links.",
+  "theme": "culture"
+ },
  "sol:EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -14926,6 +15046,12 @@
   "date": "2026-12-19",
   "text": "SAKURA (the older contract). A manga creator on the Seeker phone and an AI animation started a pink-haired-girl meme. Several language versions came from one author, and engagement is not official backing (Social News Diary).",
   "theme": "animals"
+ },
+ "sol:EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump": {
+  "basis": "forewecoin.xyz",
+  "date": "2027-01-02",
+  "text": "Happy Ewe Year replaces the word new with the name for a female sheep. The coin’s site ties the pun to the 2027 Year of the Fire Sheep.",
+  "theme": "goat"
  },
  "sol:EXbXzUVnk8Sce4RRXjxpWNvrGFF9PEQVkxB53jcn55ds": {
   "basis": "name",
@@ -15749,6 +15875,24 @@
   "text": "Fukucoin, one of several coins named after the rescue dog Fuku. Traders hope the owner of Kabosu, the dog behind Doge, will adopt it. Unconfirmed, and not an official coin.",
   "theme": "animals"
  },
+ "sol:FZE3KBbVbpFUUEm3XcXfi57hfaHgVHaZwHgrv2iopump": {
+  "basis": "goatbrain.onrender.com",
+  "date": "2027-01-02",
+  "text": "Goat Brain points to an interactive atlas of the domestic goat’s brain. The site lets the visitor explore a model described as weighing 85 grams.",
+  "theme": "animals"
+ },
+ "sol:FZP9jCWsLFsrrrduf2Qo28KojPu6TExYvEuEpHbtDJc8": {
+  "basis": "linked trademark filing and X post 2139090124512108844",
+  "date": "2027-01-02",
+  "text": "The joke joins two uses of the word accelerate. One is the Solana Foundation’s trademark application and the other is talk about faster progress in AI.",
+  "theme": "ai"
+ },
+ "sol:FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5": {
+  "basis": "linked post and quote",
+  "date": "2027-01-02",
+  "text": "The ticker refers to Nvidia’s Nemotron family of AI models. The linked post speculates about a new release and asks for a coin around the story. It provides no release confirmation from Nvidia.",
+  "theme": "ai"
+ },
  "sol:Fa6ECeWqumfDfu62ZFgibv15nifegAn898NaMZoMpump": {
   "basis": "its links",
   "date": "2026-12-28",
@@ -16319,6 +16463,12 @@
   "text": "BRIAN is named The Live Bull. The listing links to an X Space without a verified description of the discussion.",
   "theme": "animals"
  },
+ "sol:GNZ2hQrauRygBK7xi7oyw2mpq5qvafi4zyVPHkddpump": {
+  "basis": "name and SIR site link",
+  "date": "2027-01-02",
+  "text": "Poopcoin is a bathroom joke. The pair links to the SIR platform for AI agents, but the linked reply does not explain the connection.",
+  "theme": "culture"
+ },
  "sol:GPL3aGmZTzc7NsXFuZUg5GGjgbajoFx3gcMjq2fEpump": {
   "basis": "name only",
   "date": "2026-12-27",
@@ -16589,6 +16739,12 @@
   "text": "Froge, a green frog from stonkfun, the site where coins are paired with tokens of company shares. Its pool is paired with a token of OpenAI shares, and its account jokes that it is OpenAI's official mascot. OpenAI has nothing to do with it, and the account has been quiet since September.",
   "theme": "animals"
  },
+ "sol:GhvSB23cr5CdQ8uqrSDjL98RB6wsACxyyTZUPCm7pump": {
+  "basis": "X post 2138931344071930001",
+  "date": "2027-01-02",
+  "text": "Teddy is described in the linked post as a robot dog designed to work offline. The author says fees will support its development. That funding arrangement is unverified.",
+  "theme": "ai"
+ },
  "sol:Ghy6Pyek52cb1sjypgegEUAxpmFxYaggMqJnFZEypump": {
   "basis": "name only",
   "date": "2026-12-25",
@@ -16631,6 +16787,12 @@
   "text": "Starknet Pad, the first coin on the launchpad of Stark Terminal. Its pool is paired with STRK, Starknet's own coin.",
   "theme": "platform"
  },
+ "sol:Gkd2dqivLFGB1qgBA15wYCukmiddcPhPSc5N7KnYpump": {
+  "basis": "2027.sh and X post 2139047486354346206",
+  "date": "2027-01-02",
+  "text": "2027.sh is a directory for projects built in 2027. Visitors can submit a project or upvote one they like. A post about the domain links the attention to the start of the year.",
+  "theme": "platform"
+ },
  "sol:GmshYgy1nqUxw9ooza8UUnTw1rxDKM5t7HP4KSYVpump": {
   "basis": "name and links",
   "date": "2026-12-27",
@@ -16659,6 +16821,12 @@
   "basis": "name and links",
   "date": "2026-12-21",
   "text": "Tetsuo Wave, a Pump.fun coin from the Tetsuo AI-agent circle (the group behind AgenC and BROK), launched off an X post and also listed as an Etchy rune.",
+  "theme": "ai"
+ },
+ "sol:GqfKcCqbKLZ9mMw5iqLMXT8UkjNQp4oSHixAZv5kpump": {
+  "basis": "pivotmaxx.ai and X post 2139059849094738219",
+  "date": "2027-01-02",
+  "text": "The linked post points to a billboard inside the San Francisco racing demo. It shows Pivotmaxx, a fictional company that keeps changing businesses. The project site says a coin flip decides its next move.",
   "theme": "ai"
  },
  "sol:GrR1mQtMsDrEN1XPQmo4tdy3R4CqQb6bd9Hb7Jxspump": {
@@ -16726,6 +16894,12 @@
   "date": "2026-12-27",
   "text": "Caveat Owl, one of a series of animal coins with words from AI research, made on antgentic.fun.",
   "theme": "ai"
+ },
+ "sol:GxAqc7kZaFueeWjGMWN9kn8GCEQqq2jiaVkxPU4tpump": {
+  "basis": "name and social handle",
+  "date": "2027-01-02",
+  "text": "Market Milkers uses the initials MM. Its only listed lead is the volumepf account. The name and handle give no specific project details.",
+  "theme": "unclear"
  },
  "sol:GxBDYYjbxgtCCAPh6MXag4BdhtonRkRzybZVdrACpump": {
   "basis": "name, links and the linked X post",
@@ -16925,11 +17099,23 @@
   "text": "'Man tasting food', a reaction picture.",
   "theme": "culture"
  },
+ "sol:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": {
+  "basis": "name and SIR link",
+  "date": "2027-01-02",
+  "text": "This LM stands for Large Meme. The pair links to the SIR agent platform and the LM_S1R handle. Another mint uses LM for Large Model.",
+  "theme": "culture"
+ },
  "sol:H8WEJ8t74QaYfZ6UWRKtrnfm39x7qNAAUV4QScNipump": {
   "basis": "X post",
   "date": "2026-12-27",
   "text": "Limoncello, the lemon character of a robot puppet circus in California. One of four coins with this name.",
   "theme": "culture"
+ },
+ "sol:H8n9HFcycp83UdkZ5AJ2GMMJA8bNJ6URua6ci1QmHRBK": {
+  "basis": "name and X post 2139054172116840614",
+  "date": "2027-01-02",
+  "text": "LM expands to Large Model. The linked post discusses using small transformers after compressing video. It gives no token address.",
+  "theme": "ai"
  },
  "sol:H8rwzmZNxcmtbEybwneZzjDQj7TmwZs4VsjgqcHfPKob": {
   "basis": "linked Pop Crave post",
@@ -18402,6 +18588,12 @@
   "text": "Visionaire, by its X account (VisionaireAI) an AI project.",
   "theme": "ai"
  },
+ "sol:YuitYfFBNiFx29bJmiAYRDuX2mD8SJbK6TFovz5Bnqe": {
+  "basis": "percolean.dev and linked developer post",
+  "date": "2027-01-02",
+  "text": "The developer calls Percolean an experiment joining Percolator and Lean. The site advertises long and short positions from the moment a coin launches.",
+  "theme": "platform"
+ },
  "sol:Z7VPiaavgGe73ab7S9C6uEhT24WB8zGSXCL644p3HN7": {
   "basis": "name and listing",
   "date": "2026-12-30",
@@ -18947,5 +19139,11 @@
   "date": "2026-12-28",
   "text": "MUSK Index, a name after Elon Musk.",
   "theme": "famous"
+ },
+ "sol:zhnT89oL6me6b2KJFogjQ47V2s8aksoUq4LtKLnGNaq": {
+  "basis": "lean-badge.vercel.app and linked exchange",
+  "date": "2027-01-02",
+  "text": "LeanBadge refers to a Solana Breakpoint conference badge used to send SOL. Its website offers a browser demonstration of the Lean 4 wallet used by the badge.",
+  "theme": "ai"
  }
 }

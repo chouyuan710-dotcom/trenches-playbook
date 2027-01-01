@@ -4,11 +4,11 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## Wallet report, since December 27
 
-21 picks, 3 up, average -14%, middle -11%. 4 of them rose 30% or more first; with half sold there the average is -10%.
+22 picks, 4 up, average -13%, middle -11%. 4 of them rose 30% or more first; with half sold there the average is -10%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
-| 01-01 10:26 | [BITCORN](https://gmgn.ai/sol/token/6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH) | $79.6k | +0% | $79.6k · open | **+0%** | +0% |
+| 01-01 10:26 | [BITCORN](https://gmgn.ai/sol/token/6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH) | $79.6k | +6% | $79.7k · 01-01 22:04 · left the list | **+0%** | +0% |
 | 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +6% | $128k · 12-31 00:00 · exit line | **-22%** | -22% |
 | 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +2% | $337k · 12-30 22:36 · left the list | **-10%** | -10% |
 | 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +15% | $303k · 12-31 10:35 · left the list | **+9%** | +9% |
@@ -78,6 +78,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **01-01 22:04, wallet report.** 同一钱包追加的 287 美元 BITCORN 都到了别的地址。GMC 一笔交易的三条记录合计约为实际到账的两倍。下期按交易哈希和收款地址复核 SF（Dw6j）两位大买家是否各留一半，再查新钱包中是否至少两位各净买 500 美元并留一半。
 - **01-01 21:38, X report.** 1 月 2 日 00:00、04:00 复核 SIR 的收盘和六小时买卖额差。另把平台币、派发示例和新发行项目分开，逐项核对首次明确给址的人数。
 - **01-01 16:29, X report.** 把同一作者的重复更新、独立作者首次给址和主动成交分开记录。自动派发项目要同时比较平台币和示范币的收盘与买卖额差。
 - **01-01 10:26, wallet report.** SIR 的两位主要买家都保留过半，但新钱包净买最多仅 417 美元，最后一笔后余额为零。飞羊的最大买家整笔转出。下期查 BITCORN 原买家是否仍有 594 万枚，另有一个新钱包净买至少 500 美元并留下过半，转出和卖出分开记。

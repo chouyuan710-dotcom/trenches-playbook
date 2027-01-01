@@ -472,6 +472,16 @@
     "Punch x 2026-12-28 19:50": "20 时再收低，连续走弱。等待活动的理由还缺传播数据。",
     "量子猫 x 2026-12-31 22:30": "20 时低于 400 万。又一次明确给址仍是同一人，独立传播条件没满足。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2027-01-01 22:04",
+   "t": 1798812266,
+   "order": [],
+   "lesson": "同一钱包追加的 287 美元 BITCORN 都到了别的地址。GMC 一笔交易的三条记录合计约为实际到账的两倍。下期按交易哈希和收款地址复核 SF（Dw6j）两位大买家是否各留一半，再查新钱包中是否至少两位各净买 500 美元并留一半。",
+   "review": {
+    "BITCORN wallet 2027-01-01 10:26": "原买家仍有 1,188 万枚，新增买家为零，最后六小时净买入也为零。因买盘未延续而移出，四小时收盘没有跌破 6 万美元。"
+   }
   }
  ],
  "picks": [
@@ -1800,12 +1810,21 @@
    "t": 1798770380,
    "mcap": 79625,
    "now": {
-    "t": 1798770380,
-    "mcap": 79625
+    "t": 1798812266,
+    "mcap": 79717
    },
    "out": 60000,
    "why": "[Ranked play](https://bitcorn.survivors.lol/) uses BITCORN for entry and resets January 4 at 08:00 Beijing. One [buyer at 02:10](https://explorer.solana.com/tx/29EkDNPX6mC9Jc9zFKxUmyEC5bQfe3KQ1aeBWca9AvvU1qbh6DmYvX4DBTgXzrrTAe6dLvrfdGq4fswsaXiBWTW4) spent $997 and held all 11.88M tokens at 10:22. Entry is 5% below that buyer’s cost, with $1,115 in net buying over the final six hours.",
-   "risk": "The $204 buyer had no balance at 10:22, and an SM wallet sold $554 in the earlier half. On December 28 the implied cap hit $176k in the 04:00 hour, ahead of the weekly reset, and closed at $94k by 20:00. The $60k exit line sits just below the overnight low."
+   "risk": "The $204 buyer had no balance at 10:22, and an SM wallet sold $554 in the earlier half. On December 28 the implied cap hit $176k in the 04:00 hour, ahead of the weekly reset, and closed at $94k by 20:00. The $60k exit line sits just below the overnight low.",
+   "hi": {
+    "t": 1798772400,
+    "mcap": 84241
+   },
+   "closed": {
+    "t": 1798812266,
+    "mcap": 79717,
+    "why": "left the list"
+   }
   }
  ]
 }

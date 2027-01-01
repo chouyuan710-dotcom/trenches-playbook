@@ -287,6 +287,12 @@
   "text": "飞花令, an old Chinese party game in which every player must answer with a line of poetry. Launched on December 27; its pool is paired with the tokenized SpaceX share. No links.",
   "theme": "stocks"
  },
+ "bsc:0x11036c3cc8263ad0805b3c106e217a4f440c7777": {
+  "basis": "name and linked post 2138243715999379514",
+  "date": "2027-01-01",
+  "text": "The name quotes the line 大风起兮云飞扬 that opens He Yi’s reflection on 2026. The ticker replaces 飞扬 with the similar-sounding 飞羊, meaning flying sheep. This is a separate contract from the other flying sheep token.",
+  "theme": "goat"
+ },
  "bsc:0x1108752bae70fcc0a1280bb56e30e20631747777": {
   "basis": "name",
   "date": "2026-12-26",
@@ -3319,6 +3325,12 @@
   "text": "CAS, read here as Crypto Ape Standard, one of the first coins of BNB Chain's new token type CAS20, started on Flap on December 28 at 15:50.",
   "theme": "platform"
  },
+ "bsc:0xca520000000000000000002ed9339e74403a7777": {
+  "basis": "name and account handle",
+  "date": "2027-01-01",
+  "text": "量子孙悟空 adds “quantum” to the name of the Monkey King. Only the name and the quantum_wukong handle were verified.",
+  "theme": "culture"
+ },
  "bsc:0xca520000000000000000002ede5ca95bfc507777": {
   "basis": "name only",
   "date": "2026-12-29",
@@ -3552,6 +3564,12 @@
   "date": "2026-12-31",
   "text": "安友 translates roughly as a friend of An. The linked post tells of a handwritten letter received by Palu and asks readers to reply.",
   "theme": "cz"
+ },
+ "bsc:0xca52000000000000000000fa0fb02ed593a77777": {
+  "basis": "linked X post 2138587732092112929",
+  "date": "2027-01-01",
+  "text": "扭羊歌 is a pun on the name of a folk dance. The linked post revisits a group dance from the previous Year of the Goat, twelve years earlier.",
+  "theme": "goat"
  },
  "bsc:0xca52000000000000000000fcabeb91fb09537777": {
   "basis": "name only",
@@ -4519,6 +4537,12 @@
   "text": "FORMA (forma.family), a plan for a small machine that makes things at home with the help of AI, after a post in which Solana's co-founder Toly asked for such an automatic factory. So far there is a drawing; half of the trading fees are to pay for the first three machines.",
   "theme": "ai"
  },
+ "sol:1NsBzmmomsmufgdmcX79QfvfKP7G5Kg5Z6kDatHpump": {
+  "basis": "throatzilla.fun",
+  "date": "2027-01-01",
+  "text": "THROATZILLA is a monster parody. Its site invites the viewer to choose props and camera angles for a scene in a city.",
+  "theme": "culture"
+ },
  "sol:1ScCMRsLNkDX5AKzns5dYhWArsgrKSDPTdowAvhpump": {
   "basis": "name only",
   "date": "2026-12-26",
@@ -4740,6 +4764,12 @@
   "date": "2026-12-29",
   "text": "'Manifesting' means wishing for something so hard that it comes true. The coin's account says that 2027 is near and the market looks bad, so it wishes for a better one, and posts jokes about it.",
   "theme": "culture"
+ },
+ "sol:29NdgFqy96VKBuVb73RMB6t5NmQ5ZioqTcCYQrK9pump": {
+  "basis": "name and bigangel.jp",
+  "date": "2027-01-01",
+  "text": "The Japanese name びっくえんじぇる reads Big Angel. The linked group’s site lists its videos and appearances. Its connection to this token is unconfirmed.",
+  "theme": "animals"
  },
  "sol:2A4rTL33d1eBFv4X2rvkHnkqQYCacYsXtdEWz7LXpump": {
   "basis": "name only",
@@ -5339,6 +5369,12 @@
   "basis": "name, links and general knowledge",
   "date": "2026-12-27",
   "text": "Lil' Finder Guy, the little figure with the face of Finder, the file app on Apple computers.",
+  "theme": "animals"
+ },
+ "sol:2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump": {
+  "basis": "name and account link",
+  "date": "2027-01-01",
+  "text": "DEX stands for Dex the Monkey in this pair. The linked account presents itself as a fan page. Only the name and links were confirmed.",
   "theme": "animals"
  },
  "sol:2q1MnvazNUCwD4VryK9zjEatc3mi6a2Dwv2JfY3Cpump": {
@@ -6715,6 +6751,12 @@
   "text": "Another coin called GrokPod, launched on December 26 a few minutes before the larger one. No links.",
   "theme": "ai"
  },
+ "sol:4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw": {
+  "basis": "linked launch post 2138779193722933688",
+  "date": "2027-01-01",
+  "text": "The name Self-Transmitting Disease treats acquiring a token as catching a bug. The linked post describes a launch on SIR.",
+  "theme": "ai"
+ },
  "sol:4Jofkf6bFSybDdzhgn5E1CwspCd22JU5bFgffQWypump": {
   "basis": "the linked X post",
   "date": "2026-12-28",
@@ -6768,6 +6810,12 @@
   "date": "2026-12-21",
   "text": "ragebait, the internet word for posts made to provoke anger, launched off one X post.",
   "theme": "culture"
+ },
+ "sol:4NNoYbr1D92TCoRnuBjJ29Mo1ZitmZXWD1T6CGcUpump": {
+  "basis": "alocallcat.com",
+  "date": "2027-01-01",
+  "text": "Alo plays on answering a phone call. The site offers 64 versions of the cat for people to use as profile pictures.",
+  "theme": "animals"
  },
  "sol:4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS": {
   "basis": "name and links",
@@ -10087,6 +10135,12 @@
   "text": "Zhill, chill with the Z of Zcash; its pool is paired with ZEC.",
   "theme": "zcash"
  },
+ "sol:8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump": {
+  "basis": "linked post by AutismCapital and quote",
+  "date": "2027-01-01",
+  "text": "Clav Riddle comes from a fan suggestion to cast Clavicular as Tom Riddle. The linked exchange is about the resemblance. It contains no casting announcement.",
+  "theme": "culture"
+ },
  "sol:8Wd1gav9FFyXdwgDUD11mQt9S6rU6LHkgTUxLD1k2R8W": {
   "basis": "name and links",
   "date": "2026-12-21",
@@ -10349,6 +10403,12 @@
   "basis": "name only",
   "date": "2026-12-27",
   "text": "A crude joke on the math question P = NP.",
+  "theme": "culture"
+ },
+ "sol:8qhncbyPqQFDWdiJcyydAn8DWMU17Hd1bnxpKvQgPs86": {
+  "basis": "linked post 2138606046063005920",
+  "date": "2027-01-01",
+  "text": "The ticker ser plays on the name of the Sir launchpad. The linked post jokes about a swarm of agents launching there.",
   "theme": "culture"
  },
  "sol:8rQFyGefX1P9BJdHXdGSjXV3MK81CuWubM5ViNMQpump": {
@@ -11155,6 +11215,12 @@
   "text": "A crude alphabet joke: each letter of the ticker stands for a rude word. One of two same-name stonkfun contracts.",
   "theme": "culture"
  },
+ "sol:9msLfYfXBrSbrApCZAPuPMCNmPqNtEL1VPKh1AEYpump": {
+  "basis": "name and links",
+  "date": "2027-01-01",
+  "text": "This pair uses the name enu and links to EnuOnPump. The site plays on the question “enu or not.” Only the name and links were verified.",
+  "theme": "unclear"
+ },
  "sol:9nT3NpKHm2U5QpYAv566mkL9qZk3A8HZfvSuWgoMpump": {
   "basis": "X post",
   "date": "2026-12-27",
@@ -11340,6 +11406,12 @@
   "date": "2026-12-26",
   "text": "Cygnus. I could only see its name.",
   "theme": "unclear"
+ },
+ "sol:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": {
+  "basis": "diablogrok5.com",
+  "date": "2027-01-01",
+  "text": "DIABLO by Grok5 is the name of an independent browser role-playing game. Its site describes a fictional version of Elon Musk exploring a city beneath Mars.",
+  "theme": "ai"
  },
  "sol:A8HPN1MWcUYUp86yNjfVyqQuWm3nhGgoEbeNWU8fLgqp": {
   "basis": "name and pair",
@@ -13637,6 +13709,12 @@
   "text": "The Tortoise.",
   "theme": "animals"
  },
+ "sol:CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2": {
+  "basis": "pair name and SIR pad link",
+  "date": "2027-01-01",
+  "text": "The name Spontaneous Replicating Fart turns the idea of self-copying agents into a joke. The pair links to its own page on SIR, a platform for agents with coins.",
+  "theme": "ai"
+ },
  "sol:CwBW7n9bHWnH2pX89PD2cg5ACidFtN4VaytXXiMUoXTv": {
   "basis": "name only",
   "date": "2026-12-26",
@@ -13762,6 +13840,12 @@
   "date": "2026-12-28",
   "text": "Elephant Coin.",
   "theme": "animals"
+ },
+ "sol:D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump": {
+  "basis": "linked Grok Inu post",
+  "date": "2027-01-01",
+  "text": "Grok Inu adds the dog suffix to Grok. The linked post compares the idea with dog coins named after other AI companies.",
+  "theme": "ai"
  },
  "sol:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": {
   "basis": "site lamportrobotics.com, X account @LamportRobotics",
@@ -14014,6 +14098,12 @@
   "date": "2026-12-27",
   "text": "Vamp, a launchpad on Solana that gives every meme coin a launchpad of its own for the copies.",
   "theme": "platform"
+ },
+ "sol:DWMqsfyxUE8XfJp2RxZ6JLwSaoNz2Ea12JW2bFj7pump": {
+  "basis": "linked X post by fearonchain",
+  "date": "2027-01-01",
+  "text": "The meme is called “never blink soup.” The linked post calls it a joke from the future and points to a TikTok clip.",
+  "theme": "culture"
  },
  "sol:DWVNrFF3st5MR1tXEpmdJN5gJDwuBrszkvPuQndFfQwi": {
   "basis": "name only",
@@ -14327,6 +14417,12 @@
   "text": "Kekius Maximus, the frog in Roman armour that Elon Musk once used as a name on X.",
   "theme": "famous"
  },
+ "sol:Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS": {
+  "basis": "pair name, project link, and the SF racing post 2138791546082505005",
+  "date": "2027-01-01",
+  "text": "SF Racing takes its name from a Grok 5 demo of a race around San Francisco. Two different mints point to Ethan Reid’s page. The post about adding multiplayer gives no token address.",
+  "theme": "ai"
+ },
  "sol:DwdNdgBUzqokXBjy3CyjNYTzxKwxpVJ5EfSCef8RNtmw": {
   "basis": "the linked X post",
   "date": "2026-12-28",
@@ -14374,6 +14470,12 @@
   "date": "2026-12-26",
   "text": "Pulley (usepulley.fun). I could only see its name and links.",
   "theme": "unclear"
+ },
+ "sol:Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY": {
+  "basis": "linked X post 2138791546082505005 and its quoted demo",
+  "date": "2027-01-01",
+  "text": "SF Racing refers to a Grok 5 demo set on the streets of San Francisco. The linked post proposes multiplayer racing and characters that can hold a conversation. The post gives no mint.",
+  "theme": "ai"
  },
  "sol:Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump": {
   "basis": "name and links",
@@ -15371,6 +15473,12 @@
   "text": "Witch, 'Witches from Silicon Valley', paired with the AI Frontier coin. Its X account has a handful of followers.",
   "theme": "ai"
  },
+ "sol:FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump": {
+  "basis": "grokgames.studio and linked project post",
+  "date": "2027-01-01",
+  "text": "Grok Games Studio says a player can describe a game and launch a coin for it. Its stated model uses trading fees to fund a Grok agent that continues building the game.",
+  "theme": "ai"
+ },
  "sol:FBaQqJAuYkuKQpAcDuHtuupSPpqi33fbTxKXSjLDQory": {
   "basis": "web pages",
   "date": "2026-12-27",
@@ -15489,6 +15597,12 @@
   "basis": "name only",
   "date": "2026-12-28",
   "text": "Clark, a copy with the name of the comic character from Flork of Cows.",
+  "theme": "culture"
+ },
+ "sol:FLvjhR2FJvj76i1TPtFPHh6yr8zPiB3xUGLgKYDvpump": {
+  "basis": "linked post 2138836089951436870",
+  "date": "2027-01-01",
+  "text": "Primed plays on 2027 being a prime number. The linked exchange also points out that 2027 and 2029 form a pair of twin primes.",
   "theme": "culture"
  },
  "sol:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": {
@@ -16061,6 +16175,12 @@
   "text": "Avon Calling, the old doorbell slogan of Avon's door-to-door saleswomen. Its link is a Reddit nostalgia thread in r/GenX, so the hook is 1980s nostalgia.",
   "theme": "culture"
  },
+ "sol:GE1wCtpPXT2MfKfU6w5padjHUSw59Was1757NGGaf5RC": {
+  "basis": "abiogenesis.sh",
+  "date": "2027-01-01",
+  "text": "Abiogenesis describes a simulation where a token starts a civilization. In its design, creator rewards fund agents that have their own wallets and can trade with each other.",
+  "theme": "ai"
+ },
  "sol:GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump": {
   "basis": "Zonko website",
   "date": "2027-01-01",
@@ -16264,6 +16384,12 @@
   "date": "2026-12-27",
   "text": "'In the big 27', TikTok's way of saying the year 2027.",
   "theme": "xmas"
+ },
+ "sol:GSaPAZ3YVUdrq93KDeUERkGHLKXM7XUvCdv1YEMffE7u": {
+  "basis": "name and project URL",
+  "date": "2027-01-01",
+  "text": "GMP spells out Grok Manhattan Project. The name draws a parallel between the race to build AI and the wartime research project. Only the name and links were verified.",
+  "theme": "ai"
  },
  "sol:GSdTkgwMELcJ2LwEBSRjSRXVAbYzZJDUTnaWvQjWW98Y": {
   "basis": "name only",
@@ -16511,6 +16637,12 @@
   "text": "Odysseus, the Greek hero of the Odyssey.",
   "theme": "culture"
  },
+ "sol:GnEDwQruALYZmchUGZZUTeqKAAwAbQKLwSZoKcWFo2ow": {
+  "basis": "linked post and its quoted caption",
+  "date": "2027-01-01",
+  "text": "Return To Tradition plays on nostalgia for earlier Solana trading communities. The quoted caption looks back at the years 2023 to 2026.",
+  "theme": "culture"
+ },
  "sol:GoC8yNZ5gyqCyC5QzkwDrW7DVS5TnZCQ5RBptLpyBAGS": {
   "basis": "name and links",
   "date": "2026-12-23",
@@ -16545,6 +16677,12 @@
   "basis": "name only",
   "date": "2026-12-27",
   "text": "/acc, short for accelerationism, the call to build AI faster. The second coin with this name.",
+  "theme": "ai"
+ },
+ "sol:GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": {
+  "basis": "linked post and SIR project page",
+  "date": "2027-01-01",
+  "text": "Agent-4 draws on a fictional 2027 scenario about losing control of AI. The post links this mint to a SIR agent with a prompt about making copies of itself.",
   "theme": "ai"
  },
  "sol:GsjPUu82HCZFKZXMrQ8k3aQTziMNfHnqLwAJtJmTpump": {
@@ -16697,6 +16835,12 @@
   "text": "Carries the name of Boxabl, the American company that builds houses that fold up for transport. I found no link between the company and this coin.",
   "theme": "famous"
  },
+ "sol:H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump": {
+  "basis": "name, linked reply and Douyin link",
+  "date": "2027-01-01",
+  "text": "The coin uses the name 齐夏. Its linked reply discusses the name of a Douyin creator. The reply gives no clear explanation for this ticker.",
+  "theme": "unclear"
+ },
  "sol:H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": {
   "basis": "the post it links and its name",
   "date": "2026-12-28",
@@ -16732,6 +16876,12 @@
   "date": "2026-12-21",
   "text": "Slop, from 'AI slop', the word for low-quality AI content; its site is sloptok.me.",
   "theme": "ai"
+ },
+ "sol:H5gXHgkPGwNvDUAL2s75nyzgyJexc77RyHGPFeUBLvnU": {
+  "basis": "ponzinomics.lol",
+  "date": "2027-01-01",
+  "text": "Ponzinomics is a pun on the way token incentives are designed. Its site advertises staking and labels it high risk.",
+  "theme": "platform"
  },
  "sol:H5xEknR2io85sAkryY5ZEbsLavwRjHQ9b4eCAWFTpump": {
   "basis": "name and links",
@@ -16815,6 +16965,12 @@
   "basis": "name only",
   "date": "2026-12-28",
   "text": "A copy of the NeMo coin, which carries the name of Nvidia's AI models. Its name makes fun of a bigger copy.",
+  "theme": "ai"
+ },
+ "sol:H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw": {
+  "basis": "linked post by MiamiMinty",
+  "date": "2027-01-01",
+  "text": "The linked post describes Ajax as an AI model by PewDiePie. It promotes a token with the same name. The post does not establish who issued the coin.",
   "theme": "ai"
  },
  "sol:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": {
@@ -16972,6 +17128,12 @@
   "date": "2027-01-01",
   "text": "Crownwrit is a medieval role-playing game for browsers. Players elect kings, form clans and fight over villages in five kingdoms.",
   "theme": "platform"
+ },
+ "sol:HK2zCVerpqdraED3nJaNu2MzbdwqggcAcrb57d1Ypump": {
+  "basis": "raisingwe.science",
+  "date": "2027-01-01",
+  "text": "WE is a project about raising an artificial child online. The experiment asks what one child would learn from the people interacting with it.",
+  "theme": "ai"
  },
  "sol:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
   "basis": "name and links only",
@@ -17849,6 +18011,12 @@
   "text": "The Prophet (theprophet.fun), a small project with its own X account.",
   "theme": "platform"
  },
+ "sol:LoYpyWnv1gnriGomYdShxc9mLS8pGKFD29J2NNppump": {
+  "basis": "name and links",
+  "date": "2027-01-01",
+  "text": "FAIRS uses the name Fairs Monkey and links to a TikTok video. Only the name and links were verified.",
+  "theme": "animals"
+ },
  "sol:MGMuubtUEirmkhfEQdmGUh4pr7HuUdMWcZXFtpPbVJD": {
   "basis": "name on DexScreener",
   "date": "2026-12-24",
@@ -17925,6 +18093,12 @@
   "date": "2026-12-28",
   "text": "Pepe the frog on Solana, one of many copies of the well-known Ethereum coin; no links.",
   "theme": "animals"
+ },
+ "sol:PRTLSwfLzpVGSAQiUfXEenJkq1cwTsEcsn1hPL9zwwg": {
+  "basis": "theportal.to",
+  "date": "2027-01-01",
+  "text": "Portals offers games that run in a browser. Its site lists multiplayer arenas, quests and items players can collect.",
+  "theme": "platform"
  },
  "sol:PUSAG1stksTcAoK9MjinEHUwAYRJsbovywYCk37m6hy": {
   "basis": "name, links and general knowledge",
@@ -18474,6 +18648,12 @@
   "text": "Zkara. I could only see its name.",
   "theme": "unclear"
  },
+ "sol:kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump": {
+  "basis": "doudoubear.com",
+  "date": "2027-01-01",
+  "text": "豆豆 is the black bear pictured standing upright with a golden plush toy. Its website lets visitors generate their own plush portraits.",
+  "theme": "animals"
+ },
  "sol:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
   "basis": "project site and X diary",
   "date": "2026-12-30",
@@ -18526,6 +18706,12 @@
   "basis": "name, links and general knowledge",
   "date": "2026-12-24",
   "text": "Japanese Soldier: Hiroo Onoda, the soldier who kept fighting in the Philippine jungle until 1974 because he did not believe the war was over. Traders use him as a joke about never selling.",
+  "theme": "culture"
+ },
+ "sol:no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": {
+  "basis": "linked X post 2138818517239533770",
+  "date": "2027-01-01",
+  "text": "The ticker free refers to the line “the curse is lifted.” The linked post collects examples of people using the same line at the start of 2027.",
   "theme": "culture"
  },
  "sol:nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7": {

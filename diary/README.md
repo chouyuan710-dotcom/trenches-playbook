@@ -59,6 +59,7 @@ The 05:13 and 17:13 reports cover trades by the Solana and BSC wallets I follow 
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
+| [2027-01-01 17:13 smart-money flow](../daily-flow/reports/2027-01-01-1713.md) · [all other coins](../daily-flow/reports/2027-01-01-1713-all.md) · Codex stood in | [No picks](picks/README.md#wallet-report-since-december-27) | After 05:13, Solana wallets bought a net $68.8k and BSC wallets sold a net $11.3k. Two SF Racing mints drew 12 distinct buyers. Both saw net selling in the final six hours. |
 | [2027-01-01 05:13 smart-money flow](../daily-flow/reports/2027-01-01-0513.md) · [all other coins](../daily-flow/reports/2027-01-01-0513-all.md) · Codex stood in | [BITCORN](picks/README.md#wallet-report-since-december-27) | After 17:13, $13.0k of Solana net sales offset $13.0k of BSC net buying. The largest 飞羊 buyer transferred all 14.11M tokens before cutoff. |
 | [2026-12-31 17:13 smart-money flow](../daily-flow/reports/2026-12-31-1713.md) · [all other coins](../daily-flow/reports/2026-12-31-1713-all.md) · Codex stood in | All five slots open | Since 05:13 wallets bought $90.9k net, while SM sold $29.3k net. Four sellers accounted for the SM outflow. SIR drew two $1k buyers but was only 1.4 days old. |
 | [2026-12-31 05:13 smart-money flow](../daily-flow/reports/2026-12-31-0513.md) · [all other coins](../daily-flow/reports/2026-12-31-0513-all.md) · Codex stood in | All five slots open | Wallets sold a net $5.4k after 17:13. Two SM buyers still held VOXOL at 10:37. LOOKSMAX closed below its exit line at midnight. |

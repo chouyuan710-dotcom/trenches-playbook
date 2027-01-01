@@ -1,0 +1,467 @@
+﻿账号,渠道,页,状态,解析记录,最新可见_北京,最早可见_北京,查询,说明
+@xsol9e,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:2068145111356370944/statuses?with_replies=1,500
+@xsol9e,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/xsol9e/statuses?with_replies=1,按账号
+@xsol9e,TwStalker,1,200,20,,,https://twstalker.com/xsol9e,外层时间线，未计嵌套引用
+@degentymo,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:2025314090915430401/statuses?with_replies=1,500
+@degentymo,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/degentymo/statuses?with_replies=1,按账号
+@degentymo,TwStalker,1,200,20,,,https://twstalker.com/degentymo,外层时间线，未计嵌套引用
+@degentymo,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138683208367841293,
+@degentymo,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138671201253724458,
+@degentymo,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138693493086204253,
+@degentymo,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138690843573932162,
+@degentymo,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138784985523847663,
+@OnChainChef67,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1964862900939431936/statuses?with_replies=1,500
+@OnChainChef67,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/OnChainChef67/statuses?with_replies=1,按账号
+@OnChainChef67,TwStalker,1,503,0,,,https://twstalker.com/OnChainChef67,外层时间线，未计嵌套引用
+@OnChainChef67,Nitter,1,200,0,,,https://nitter.net/OnChainChef67/with_replies,无可解析记录
+@OnChainChef67,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138658522413899996,
+@HanPGL,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1955388581947772929/statuses?with_replies=1,500
+@HanPGL,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/HanPGL/statuses?with_replies=1,按账号
+@HanPGL,TwStalker,1,200,20,,,https://twstalker.com/HanPGL,外层时间线，未计嵌套引用
+@HanPGL,TwStalker 翻页,2,503,0,,,https://twstalker.com/service/api,
+@HanPGL,Nitter,1,200,0,,,https://nitter.net/HanPGL/with_replies,无可解析记录
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138603731658875041,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138618950166753328,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138619413394030989,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138645314462765170,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138681592398922107,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138681848855470225,
+@HanPGL,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138678045624143884,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138710827138011331,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138718902175793306,
+@HanPGL,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138717699874435125,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138723105875079414,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138747635389682166,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138747695200416073,
+@HanPGL,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138746343254565015,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138754892088942758,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138759285299433794,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138806402038558919,
+@HanPGL,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138736017268187209,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138806478798832065,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138823760132128920,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138867310702231783,
+@HanPGL,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138850007969395166,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138874506697736635,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138874984139526225,
+@HanPGL,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138874853713420612,
+@HanPGL,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138898631096709467,
+@HanPGL,转发缺口,1,未复核,0,,,https://x.com/dezgoldie/status/2138648779494666314,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@HanPGL,转发缺口,1,未复核,0,,,https://x.com/Pumpfun/status/2138678045624143884,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@atzebase,X 回复页,1,403,0,,,https://x.com/atzebase/with_replies,
+@atzebase,teapawt,1,403,0,,,https://teapawt.org/atzebase/with_replies,
+@atzebase,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1895460933037682688/statuses?with_replies=1,500
+@atzebase,FX 时间线,1,200,31,2027-01-01 21:24:44,2026-12-31 14:59:06,https://api.fxtwitter.com/2/profile/atzebase/statuses?with_replies=1,继续
+@atzebase,FX 时间线,2,200,30,2026-12-31 23:17:03,2026-12-31 08:46:46,https://api.fxtwitter.com/2/profile/id:1895460933037682688/statuses?with_replies=1,过起点，游标不存档
+@atzebase,TwStalker,1,200,21,,,https://twstalker.com/atzebase,外层时间线，未计嵌套引用
+@feibo03,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1877978075557945344/statuses?with_replies=1,500
+@feibo03,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/feibo03/statuses?with_replies=1,按账号
+@feibo03,TwStalker,1,200,20,,,https://twstalker.com/feibo03,外层时间线，未计嵌套引用
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138628254219342326,
+@feibo03,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138248863043686425,
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138630095644287141,
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138630173108875544,
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138724211460124776,
+@feibo03,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138664658244620778,
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138724318578082136,
+@feibo03,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138653949800432014,
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138952734414180740,
+@feibo03,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138953491972256018,
+@feibo03,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/1902009690088939556,
+@_notyeti,FX 时间线,1,200,38,2027-01-01 18:19:42,2027-01-01 04:34:02,https://api.fxtwitter.com/2/profile/id:1876310044326965248/statuses?with_replies=1,继续
+@_notyeti,FX 时间线,2,200,29,2027-01-01 06:10:20,2026-12-31 02:23:50,https://api.fxtwitter.com/2/profile/id:1876310044326965248/statuses?with_replies=1,过起点，游标不存档
+@_notyeti,TwStalker,1,200,20,,,https://twstalker.com/_notyeti,外层时间线，未计嵌套引用
+@_notyeti,引用,1,200,1,,,https://api.fxtwitter.com/2/status/2138658855941030008,
+@_notyeti,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138757792857027015,
+@_notyeti,引用,1,200,1,,,https://api.fxtwitter.com/2/status/2138791934265331761,
+@xanonxbt,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1864407712098078723/statuses?with_replies=1,500
+@xanonxbt,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/xanonxbt/statuses?with_replies=1,按账号
+@xanonxbt,TwStalker,1,200,17,,,https://twstalker.com/xanonxbt,外层时间线，未计嵌套引用
+@xanonxbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138599225638141994,
+@xanonxbt,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138599088665030668,
+@xanonxbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138700789254398433,
+@xanonxbt,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138689607445176578,
+@xanonxbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138759750108287482,
+@xanonxbt,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138756872136266205,
+@Hyper_HL,FX 时间线,1,200,21,2026-12-31 09:30:59,2026-09-16 00:29:33,https://api.fxtwitter.com/2/profile/id:1862045889377820672/statuses?with_replies=1,过起点
+@YangLuo3551,FX 时间线,1,200,39,2027-01-01 18:52:55,2026-12-14 08:09:57,https://api.fxtwitter.com/2/profile/id:1855270905972498432/statuses?with_replies=1,过起点
+@A9Less,FX 时间线,1,200,28,2027-01-01 13:42:55,2026-12-27 15:15:00,https://api.fxtwitter.com/2/profile/id:1838507593507143681/statuses?with_replies=1,过起点
+@kingofgoldendog,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1822870383630118912/statuses?with_replies=1,500
+@kingofgoldendog,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/kingofgoldendog/statuses?with_replies=1,按账号
+@kingofgoldendog,TwStalker,1,200,19,,,https://twstalker.com/kingofgoldendog,外层时间线，未计嵌套引用
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138608224098210259,
+@kingofgoldendog,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138598484106523039,
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615486728516018,
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615652659396874,
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138834342483054931,
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138836871568613838,
+@kingofgoldendog,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138835819301646570,
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138848627262910570,
+@kingofgoldendog,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138848124374503514,
+@kingofgoldendog,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138955698667245915,
+@kingofgoldendog,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138919770108117308,
+@MEADGod,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1792724913528172544/statuses?with_replies=1,500
+@MEADGod,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/MEADGod/statuses?with_replies=1,按账号
+@MEADGod,TwStalker,1,200,19,,,https://twstalker.com/MEADGod,外层时间线，未计嵌套引用
+@MEADGod,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138689609697796427,
+@MEADGod,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138873405483131131,
+@Shaco_xbt,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1783677533222813696/statuses?with_replies=1,500
+@Shaco_xbt,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/Shaco_xbt/statuses?with_replies=1,按账号
+@Shaco_xbt,TwStalker,1,200,20,,,https://twstalker.com/Shaco_xbt,外层时间线，未计嵌套引用
+@Shaco_xbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138634971501695223,
+@Shaco_xbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138636915570004183,
+@Shaco_xbt,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617855696650695,
+@Shaco_xbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138723781275480161,
+@Shaco_xbt,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138722839494848569,
+@Shaco_xbt,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138772790430110205,
+@Shaco_xbt,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138762332922585234,
+@A8_Pedro,X 回复页,1,403,0,,,https://x.com/A8_Pedro/with_replies,
+@A8_Pedro,teapawt,1,403,0,,,https://teapawt.org/A8_Pedro/with_replies,
+@A8_Pedro,FX 时间线,1,200,31,2027-01-01 21:20:26,2026-12-31 13:07:28,https://api.fxtwitter.com/2/profile/id:1768802827361730560/statuses?with_replies=1,过起点
+@anh_to_mi,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1767193323218067456/statuses?with_replies=1,500
+@anh_to_mi,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/anh_to_mi/statuses?with_replies=1,按账号
+@anh_to_mi,TwStalker,1,200,19,,,https://twstalker.com/anh_to_mi,外层时间线，未计嵌套引用
+@LacosteTN26,FX 时间线,1,200,36,2027-01-01 05:39:26,2026-12-28 01:09:08,https://api.fxtwitter.com/2/profile/id:1765003659375521792/statuses?with_replies=1,过起点
+@JITUI_Bnb,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1756348482082979840/statuses?with_replies=1,500
+@JITUI_Bnb,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/JITUI_Bnb/statuses?with_replies=1,按账号
+@JITUI_Bnb,TwStalker,1,503,0,,,https://twstalker.com/JITUI_Bnb,外层时间线，未计嵌套引用
+@JITUI_Bnb,Nitter,1,200,0,,,https://nitter.net/JITUI_Bnb/with_replies,无可解析记录
+@JITUI_Bnb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617655276015942,
+@JITUI_Bnb,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138602870325043284,
+@JITUI_Bnb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138683435451552109,
+@JITUI_Bnb,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138483526467190957,
+@JITUI_Bnb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138766974859771936,
+@sadd_asd77675,FX 时间线,1,200,39,2027-01-01 00:26:44,2026-12-27 00:13:58,https://api.fxtwitter.com/2/profile/id:1730516425230700544/statuses?with_replies=1,过起点
+@xbtDLN,FX 时间线,1,200,30,2027-01-01 13:37:31,2026-12-24 07:09:17,https://api.fxtwitter.com/2/profile/id:1704623690363629568/statuses?with_replies=1,过起点
+@bluezerone,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1687550591688654850/statuses?with_replies=1,500
+@bluezerone,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/bluezerone/statuses?with_replies=1,按账号
+@bluezerone,TwStalker,1,200,21,,,https://twstalker.com/bluezerone,外层时间线，未计嵌套引用
+@bluezerone,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617855696650695,
+@bluezerone,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138890256640622950,
+@bluezerone,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138642858374758843,
+@bluezerone,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138890673826984220,
+@bluezerone,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138636365046706352,
+@btc2ai,FX 时间线,1,200,27,2026-12-31 23:03:17,2026-12-30 16:05:20,https://api.fxtwitter.com/2/profile/id:1659207187330379778/statuses?with_replies=1,过起点
+@eth200000,FX 时间线,1,200,30,2026-12-30 15:35:46,2026-12-06 10:53:49,https://api.fxtwitter.com/2/profile/id:1644237739209138176/statuses?with_replies=1,过起点
+@meliboi_sama,FX 时间线,1,200,33,2026-12-31 09:58:05,2026-12-21 06:11:50,https://api.fxtwitter.com/2/profile/id:1639851624431767553/statuses?with_replies=1,过起点
+@run1ooooo1,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1634619334705442817/statuses?with_replies=1,500
+@run1ooooo1,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/run1ooooo1/statuses?with_replies=1,按账号
+@run1ooooo1,TwStalker,1,200,19,,,https://twstalker.com/run1ooooo1,外层时间线，未计嵌套引用
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138609664325746843,
+@run1ooooo1,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138424551335977041,
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138619970674418083,
+@run1ooooo1,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138472485838635210,
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138620559621489016,
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138629257874346005,
+@run1ooooo1,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138620559621489016,
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138687031534657794,
+@run1ooooo1,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138678212901351814,
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138879483570704778,
+@run1ooooo1,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138711845099979080,
+@run1ooooo1,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138880225236922748,
+@run1ooooo1,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138867859392717038,
+@cfm_sol,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1624959407594274818/statuses?with_replies=1,500
+@cfm_sol,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/cfm_sol/statuses?with_replies=1,按账号
+@cfm_sol,TwStalker,1,200,19,,,https://twstalker.com/cfm_sol,外层时间线，未计嵌套引用
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138599473039466644,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138864410718593130,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138871806165766568,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138873563633635407,
+@cfm_sol,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138872870679810541,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138877753076437166,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138883152160633077,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138904014527852954,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138929164497654237,
+@cfm_sol,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138922948434002213,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138931051821203469,
+@cfm_sol,引用,1,200,1,,,https://api.fxtwitter.com/2/status/2138877753076437166,
+@cfm_sol,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138960927194230956,
+@DegenVcap,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1610840844277526528/statuses?with_replies=1,500
+@DegenVcap,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/DegenVcap/statuses?with_replies=1,按账号
+@DegenVcap,TwStalker,1,200,20,,,https://twstalker.com/DegenVcap,外层时间线，未计嵌套引用
+@mewudi669,FX 时间线,1,200,32,2026-12-31 22:43:21,2026-12-30 19:34:17,https://api.fxtwitter.com/2/profile/id:1595960482464079872/statuses?with_replies=1,过起点
+@0xLeo7769,FX 时间线,1,200,33,2026-12-17 20:45:07,2026-11-12 04:12:02,https://api.fxtwitter.com/2/profile/id:1582683636708495360/statuses?with_replies=1,过起点
+@OrdzWorld,FX 时间线,1,200,28,2027-01-01 18:40:15,2026-12-30 23:39:20,https://api.fxtwitter.com/2/profile/id:1564294415576752128/statuses?with_replies=1,过起点
+@zhouyuan888,FX 时间线,1,200,34,2026-12-30 19:42:12,2026-12-05 12:11:46,https://api.fxtwitter.com/2/profile/id:1541029533637550080/statuses?with_replies=1,过起点
+@KoreanCryptoKOR,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1524665977694486528/statuses?with_replies=1,500
+@KoreanCryptoKOR,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/KoreanCryptoKOR/statuses?with_replies=1,按账号
+@KoreanCryptoKOR,TwStalker,1,200,18,,,https://twstalker.com/KoreanCryptoKOR,外层时间线，未计嵌套引用
+@KoreanCryptoKOR,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138833896880173214,
+@fuelkek,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1518671564916629505/statuses?with_replies=1,500
+@fuelkek,FX 时间线,1,200,25,2027-01-01 18:15:00,2026-12-30 15:45:00,https://api.fxtwitter.com/2/profile/fuelkek/statuses?with_replies=1,过起点
+@fuelkek,TwStalker,1,200,20,,,https://twstalker.com/fuelkek,外层时间线，未计嵌套引用
+@fuelkek,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138601230167613755,
+@SixteeN_E16,FX 时间线,1,200,25,2027-01-01 21:15:27,2026-12-30 14:08:22,https://api.fxtwitter.com/2/profile/id:1492016331209973760/statuses?with_replies=1,过起点
+@timtung_eth,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1483714806935093249/statuses?with_replies=1,500
+@timtung_eth,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/timtung_eth/statuses?with_replies=1,按账号
+@timtung_eth,TwStalker,1,200,20,,,https://twstalker.com/timtung_eth,外层时间线，未计嵌套引用
+@timtung_eth,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138860123267440781,
+@timtung_eth,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138848287860101187,
+@smokey0x,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1465299794893623302/statuses?with_replies=1,500
+@smokey0x,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/smokey0x/statuses?with_replies=1,按账号
+@smokey0x,TwStalker,1,200,20,,,https://twstalker.com/smokey0x,外层时间线，未计嵌套引用
+@0xAn2026,FX 时间线,1,200,26,2026-12-31 02:56:41,2026-11-15 23:10:04,https://api.fxtwitter.com/2/profile/id:1461729351972442119/statuses?with_replies=1,过起点
+@CLOUT_COCKS,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1453827847294910466/statuses?with_replies=1,500
+@CLOUT_COCKS,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/CLOUT_COCKS/statuses?with_replies=1,按账号
+@CLOUT_COCKS,TwStalker,1,503,0,,,https://twstalker.com/CLOUT_COCKS,外层时间线，未计嵌套引用
+@CLOUT_COCKS,Nitter,1,200,0,,,https://nitter.net/CLOUT_COCKS/with_replies,无可解析记录
+@CLOUT_COCKS,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138643292451643408,
+@CLOUT_COCKS,转发缺口,1,未复核,0,,,https://x.com/LaunchOnSF/status/2138675202485792958,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@CLOUT_COCKS,转发缺口,1,未复核,0,,,https://x.com/rektfencer/status/2138678826863608285,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@CLOUT_COCKS,转发缺口,1,未复核,0,,,https://x.com/BeerdHead/status/2138698701174444095,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@CLOUT_COCKS,转发缺口,1,未复核,0,,,https://x.com/DegenerateNews/status/2138704887479177360,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@CLOUT_COCKS,转发缺口,1,未复核,0,,,https://x.com/tradeslop/status/2138707959785865724,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@CLOUT_COCKS,转发缺口,1,未复核,0,,,https://x.com/Leo_Elory/status/2138710640244265329,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@Ash_RS9,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/Ash_RS9/statuses?with_replies=1,404
+@Ash_RS9,TwStalker,1,200,0,,,https://twstalker.com/Ash_RS9,外层时间线，未计嵌套引用
+@Ash_RS9,Nitter,1,200,0,,,https://nitter.net/Ash_RS9/with_replies,无可解析记录
+@kkashi_yt,FX 时间线,1,200,23,2027-01-01 19:06:47,2026-12-30 23:52:01,https://api.fxtwitter.com/2/profile/id:1435517423889707012/statuses?with_replies=1,过起点
+@CoinSlato,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1379916780492185600/statuses?with_replies=1,500
+@CoinSlato,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/CoinSlato/statuses?with_replies=1,按账号
+@CoinSlato,TwStalker,1,503,0,,,https://twstalker.com/CoinSlato,外层时间线，未计嵌套引用
+@CoinSlato,Nitter,1,200,0,,,https://nitter.net/CoinSlato/with_replies,无可解析记录
+@0x_wdb,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1377537268685041668/statuses?with_replies=1,500
+@0x_wdb,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/0x_wdb/statuses?with_replies=1,按账号
+@0x_wdb,TwStalker,1,200,20,,,https://twstalker.com/0x_wdb,外层时间线，未计嵌套引用
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138626946192027664,
+@0x_wdb,引用,1,200,1,,,https://api.fxtwitter.com/2/status/2137973079624282586,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138627555154710724,
+@0x_wdb,引用,1,200,1,,,https://api.fxtwitter.com/2/status/2138626946192027664,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138629858297254028,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138658921657344328,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668035624055160,
+@0x_wdb,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138667801082786215,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138669978832474356,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138672154522927126,
+@0x_wdb,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138672038881775920,
+@0x_wdb,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138872726974795952,
+@canhua1023,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1285586776292233219/statuses?with_replies=1,500
+@canhua1023,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/canhua1023/statuses?with_replies=1,按账号
+@canhua1023,TwStalker,1,200,21,,,https://twstalker.com/canhua1023,外层时间线，未计嵌套引用
+@uncleibbra,FX 时间线,1,200,20,2026-12-30 19:48:41,2026-12-30 19:48:41,https://api.fxtwitter.com/2/profile/id:1281523868000280578/statuses?with_replies=1,继续
+@uncleibbra,FX 时间线,2,500,0,,,https://api.fxtwitter.com/2/profile/id:1281523868000280578/statuses?with_replies=1,翻页中断，游标不存档
+@uncleibbra,TwStalker,1,200,20,,,https://twstalker.com/uncleibbra,外层时间线，未计嵌套引用
+@Hueerv,FX 时间线,1,200,35,2026-12-22 21:56:17,2026-09-09 19:35:44,https://api.fxtwitter.com/2/profile/id:1241256512284028929/statuses?with_replies=1,过起点
+@syk233,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1231219682117484544/statuses?with_replies=1,500
+@syk233,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/syk233/statuses?with_replies=1,按账号
+@syk233,TwStalker,1,200,20,,,https://twstalker.com/syk233,外层时间线，未计嵌套引用
+@syk233,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138638273698488611,
+@syk233,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138787994782126201,
+@syk233,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138810490940010581,
+@syk233,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138930034580844719,
+@syk233,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138960391585902966,
+@syk233,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138958363581116887,
+@monchhh0,FX 时间线,1,200,23,2026-12-31 00:20:04,2026-12-23 00:44:13,https://api.fxtwitter.com/2/profile/id:1216790276540370944/statuses?with_replies=1,过起点
+@BitClaw_X,FX 时间线,1,200,30,2026-12-10 14:13:17,2026-09-16 20:07:52,https://api.fxtwitter.com/2/profile/id:1174962584182640640/statuses?with_replies=1,过起点
+@Pirate__BTC,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1076793834686828544/statuses?with_replies=1,500
+@Pirate__BTC,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/Pirate__BTC/statuses?with_replies=1,按账号
+@Pirate__BTC,TwStalker,1,200,19,,,https://twstalker.com/Pirate__BTC,外层时间线，未计嵌套引用
+@jadedev888,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:973876211846975489/statuses?with_replies=1,500
+@jadedev888,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/jadedev888/statuses?with_replies=1,按账号
+@jadedev888,TwStalker,1,200,19,,,https://twstalker.com/jadedev888,外层时间线，未计嵌套引用
+@jadedev888,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138807866580672627,
+@solssesh,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:855964727603625984/statuses?with_replies=1,500
+@solssesh,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/solssesh/statuses?with_replies=1,按账号
+@solssesh,TwStalker,1,200,19,,,https://twstalker.com/solssesh,外层时间线，未计嵌套引用
+@holdonyourrope,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:700967888719626241/statuses?with_replies=1,500
+@holdonyourrope,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/holdonyourrope/statuses?with_replies=1,按账号
+@holdonyourrope,TwStalker,1,503,0,,,https://twstalker.com/holdonyourrope,外层时间线，未计嵌套引用
+@holdonyourrope,Nitter,1,200,0,,,https://nitter.net/holdonyourrope/with_replies,无可解析记录
+@goldiewhyte,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:1472831142/statuses?with_replies=1,500
+@goldiewhyte,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/goldiewhyte/statuses?with_replies=1,按账号
+@goldiewhyte,TwStalker,1,503,0,,,https://twstalker.com/goldiewhyte,外层时间线，未计嵌套引用
+@goldiewhyte,Nitter,1,200,0,,,https://nitter.net/goldiewhyte/with_replies,无可解析记录
+@badattrading_,X 回复页,1,403,0,,,https://x.com/badattrading_/with_replies,
+@badattrading_,teapawt,1,403,0,,,https://teapawt.org/badattrading_/with_replies,
+@badattrading_,FX 时间线,1,200,24,2027-01-01 18:48:41,2027-01-01 16:54:26,https://api.fxtwitter.com/2/profile/id:975758426/statuses?with_replies=1,继续
+@badattrading_,FX 时间线,2,500,0,,,https://api.fxtwitter.com/2/profile/id:975758426/statuses?with_replies=1,翻页中断，游标不存档
+@badattrading_,TwStalker,1,200,20,,,https://twstalker.com/badattrading_,外层时间线，未计嵌套引用
+@badattrading_,TwStalker 翻页,2,503,0,,,https://twstalker.com/service/api,
+@badattrading_,Nitter,1,200,0,,,https://nitter.net/badattrading_/with_replies,无可解析记录
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138608519116931182,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138471069942006046,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138608613056991556,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138600432381616254,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138608784964546653,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138596546740670933,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138609003899027517,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138365448978608347,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138609215577170290,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138612400991383712,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138556737519231264,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138612551323697249,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138611828804710478,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138613275239842249,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138589767818207280,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138613456207306972,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138610047647379937,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138614060560298205,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138614211324563802,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138614680079720457,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138613768796160130,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138614905469321450,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615247854248242,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138614905469321450,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615647324254400,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615358999445542,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615764613775524,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138615669721637321,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138616625742156265,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138616522268717207,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617167025234093,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138616856647004398,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617516310044828,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617340715757586,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138617633792512086,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138616094180946188,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138630804372611533,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138626293293887508,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138631731993563377,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138381922015322412,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138631917952282750,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138632114920894878,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138631924075684346,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138650663810900062,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138652321538056201,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138650663810900062,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138652556830388678,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138650663810900062,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138652618826404029,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138651726421135738,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138652983541837826,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138650928995581964,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138654456879210891,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138650663810900062,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138654879472300208,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138655095969755484,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138654429951971509,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138660151418904853,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138659954601181289,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138660319857643625,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138660151418904853,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138661316051263678,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138660966640353558,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138661610189451709,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138661316051263678,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138664657350988223,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138665386044444708,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138664719401824614,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138666256949805450,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138665886743752904,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138667553643708703,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138667301658403021,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668066443772204,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668561627271474,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668352914526603,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668774974755183,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668591411302804,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138668918105399795,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138669555782459576,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138669154013999249,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138669812674969762,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670183568769171,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670600172294361,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670479888298424,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670711267115330,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670060516291056,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138671763756310978,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670252380623089,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138672104966938723,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138546176870031738,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138673654833754556,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138670183568769171,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138674936516411580,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138674627182252401,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138676010233245734,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138353830999851290,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138676237233234358,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138522763719782569,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138676321232494951,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138676944963018909,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138677718833312004,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138449844134170945,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138678370057543967,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138679240208085170,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138679352552214805,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138681469052866840,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138681761412346325,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138682335323095529,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138681761412346325,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138683085365617149,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138682017050988902,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138683185190125758,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138682956092936479,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138683649805398029,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138683123932045497,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684341656105025,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138661429893042427,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684465052340230,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684621802160258,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684465052340230,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684856221499563,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684967962263691,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684742103154693,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138685126074876060,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684802261746128,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138685222115758199,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138685016804573490,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138685811755237599,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138685634328068397,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138686190878654744,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138685892269350976,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138686918573645936,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138686608106827973,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138687143002472884,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138686918573645936,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138687401212207129,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138687270358253737,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138687967635836964,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138687822940770812,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138689037951209881,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138688195051003907,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138689367724171345,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138689107463385271,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138711609015242792,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138684059136176393,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138720480261546123,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138716383039136183,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138720630182715800,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138719431802953838,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138720659777699884,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138718369809625095,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138745564116476064,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138732455158796487,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138745629476114687,
+@badattrading_,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138948363261280306,
+@badattrading_,父帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138948363261280306,
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/bandosei/status/2138616675243118677,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/KingKaranCrypto/status/2138636656848638264,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/neverfadeaway_1/status/2138664373832847732,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/mert/status/2138680541842919482,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/miagia/status/2138684059136176393,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/__EastCloud__/status/2138722455669887089,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/blacksnapememe2/status/2138729877620842919,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/AutismCapital/status/2138740634932609420,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/KinguOG/status/2138749945243214038,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@badattrading_,转发缺口,1,未复核,0,,,https://x.com/The_cris06/status/2138756334036349180,上期观察到的转发关系，本期未在公开列表中复核，未计入
+@vanillafunk713,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:759254106/statuses?with_replies=1,500
+@vanillafunk713,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/vanillafunk713/statuses?with_replies=1,按账号
+@vanillafunk713,TwStalker,1,200,20,,,https://twstalker.com/vanillafunk713,外层时间线，未计嵌套引用
+@treyerl,FX 时间线,1,200,20,2027-01-01 19:37:39,2026-12-17 14:24:22,https://api.fxtwitter.com/2/profile/id:574166659/statuses?with_replies=1,过起点
+@ruleronchain,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:540045859/statuses?with_replies=1,500
+@ruleronchain,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/ruleronchain/statuses?with_replies=1,按账号
+@ruleronchain,TwStalker,1,200,20,,,https://twstalker.com/ruleronchain,外层时间线，未计嵌套引用
+@biggybaps,FX 时间线,1,500,0,,,https://api.fxtwitter.com/2/profile/id:344530947/statuses?with_replies=1,500
+@biggybaps,FX 时间线,1,404,0,,,https://api.fxtwitter.com/2/profile/biggybaps/statuses?with_replies=1,按账号
+@biggybaps,TwStalker,1,200,20,,,https://twstalker.com/biggybaps,外层时间线，未计嵌套引用
+@biggybaps,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138695024980504785,
+@biggybaps,FX 单帖,1,200,1,,,https://api.fxtwitter.com/2/status/2138840829284250084,
+@chadpatrick,FX 时间线,1,200,22,2027-01-01 14:27:09,2026-12-15 21:52:10,https://api.fxtwitter.com/2/profile/id:21048009/statuses?with_replies=1,过起点
+@chadpatrick,引用,1,200,1,,,https://api.fxtwitter.com/2/status/2138845815275753616,
+@dbarobin,FX 时间线,1,200,20,2027-01-01 20:12:03,2026-12-31 17:38:55,https://api.fxtwitter.com/2/profile/id:623583276/statuses?with_replies=1,过起点
+@dbarobin,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138810558942167187,
+@dbarobin,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138810585009824173,
+@dbarobin,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138836959997178229,
+@dbarobin,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138837080981831820,
+@dbarobin,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138942173605490990,
+@dbarobin,单帖及长文,1,200,1,,,https://api.fxtwitter.com/2/status/2138942198745903384,

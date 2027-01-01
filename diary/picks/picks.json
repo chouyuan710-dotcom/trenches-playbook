@@ -426,6 +426,16 @@
     "Punch x 2026-12-28 19:50": "保留判断暂时成立。流动性和成交方向仍支持观察，尚未验证活动能带来新传播。",
     "SENSE x 2026-12-30 08:52": "当时低估了缺少第二个用例的风险。08:00 首次收在 55.5 万以下，模拟退出。此后的反弹不改写成绩。"
    }
+  },
+  {
+   "by": "wallet",
+   "list": "2027-01-01 10:26",
+   "t": 1798770380,
+   "order": [
+    "BITCORN wallet 2027-01-01 10:26"
+   ],
+   "lesson": "SIR 的两位主要买家都保留过半，但新钱包净买最多仅 417 美元，最后一笔后余额为零。飞羊的最大买家整笔转出。下期查 BITCORN 原买家是否仍有 594 万枚，另有一个新钱包净买至少 500 美元并留下过半，转出和卖出分开记。",
+   "review": {}
   }
  ],
  "picks": [
@@ -1740,6 +1750,22 @@
    "out": 3800000,
    "why": "两位名单作者再提，明确地址与上期相同。Vect 公示的两笔加池均已核验，16 时及 20 时收盘都高于 12 时的 381.5 万。",
    "risk": "只有一人完整给址。24 小时卖出额较大，两笔加池仍不足以证明具体回购金额。关注撤池及同名分流。"
+  },
+  {
+   "id": "BITCORN wallet 2027-01-01 10:26",
+   "by": "wallet",
+   "symbol": "BITCORN",
+   "chain": "sol",
+   "address": "6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH",
+   "t": 1798770380,
+   "mcap": 79625,
+   "now": {
+    "t": 1798770380,
+    "mcap": 79625
+   },
+   "out": 60000,
+   "why": "[Ranked play](https://bitcorn.survivors.lol/) uses BITCORN for entry and resets January 4 at 08:00 Beijing. One [buyer at 02:10](https://explorer.solana.com/tx/29EkDNPX6mC9Jc9zFKxUmyEC5bQfe3KQ1aeBWca9AvvU1qbh6DmYvX4DBTgXzrrTAe6dLvrfdGq4fswsaXiBWTW4) spent $997 and held all 11.88M tokens at 10:22. Entry is 5% below that buyer’s cost, with $1,115 in net buying over the final six hours.",
+   "risk": "The $204 buyer had no balance at 10:22, and an SM wallet sold $554 in the earlier half. On December 28 the implied cap hit $176k in the 04:00 hour, ahead of the weekly reset, and closed at $94k by 20:00. The $60k exit line sits just below the overnight low."
   }
  ]
 }

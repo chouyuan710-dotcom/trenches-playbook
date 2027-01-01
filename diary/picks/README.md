@@ -8,6 +8,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
+| 01-01 10:26 | [BITCORN](https://gmgn.ai/sol/token/6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH) | $79.6k | +0% | $79.6k · open | **+0%** | +0% |
 | 12-30 10:34 | [LOOKSMAX](https://gmgn.ai/sol/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump) | $165k | +6% | $128k · 12-31 00:00 · exit line | **-22%** | -22% |
 | 12-29 18:55 | [KINS](https://gmgn.ai/sol/token/Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump) | $374k | +2% | $337k · 12-30 22:36 · left the list | **-10%** | -10% |
 | 12-29 18:55 | [SHARKI](https://gmgn.ai/sol/token/CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko) | $279k | +15% | $303k · 12-31 10:35 · left the list | **+9%** | +9% |
@@ -77,6 +78,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **01-01 10:26, wallet report.** SIR 的两位主要买家都保留过半，但新钱包净买最多仅 417 美元，最后一笔后余额为零。飞羊的最大买家整笔转出。下期查 BITCORN 原买家是否仍有 594 万枚，另有一个新钱包净买至少 500 美元并留下过半，转出和卖出分开记。
 - **12-31 22:30, X report.** 下一期先核对 1 月 1 日 00:00、04:00 的四小时收盘。量子猫要看到第二位新作者贴同址，另查平台后续交易能否单独核出买入。对 faucet 和 SIR 同时记录持币地址、主动成交与收盘，检验派发能否转成需求。
 - **12-31 17:26, wallet report.** VOXOL 两位原买家还在，新增买家没有出现。SHARKI 在移出后又获原钱包补仓，随后四小时收盘超过 32 万美元。下期分开记录老钱包补仓与新钱包加入，核对 SIR 的两位主要买家是否各留一半，另有一个新钱包净买入至少 500 美元并留下至少一半。
 - **12-31 10:35, wallet report.** 原钱包继续持有，无法证明买盘在扩大。下期先查 VOXOL 在 05:13 后能否新增一个净买入至少 500 美元并保留一半的独立钱包，再查两位原 SM 是否都还保留一半。

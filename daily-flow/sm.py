@@ -11,7 +11,7 @@ wallets still holds today. Gates 2 and 4 come from gates.py. The SM version of g
 at least 2 SM wallets still hold, and more SM wallets hold than net sold over the 7 days.
 """
 import collections, json, os, subprocess, sys, time
-from common import sm_wallets, excluded, NONMEME_PREFIX
+from common import sm_wallets, excluded, routing, NONMEME_PREFIX
 from gates import check
 from coins import MIN_MCAP
 
@@ -49,9 +49,7 @@ for l in open(os.path.join(WORK, "activity-sm.jsonl")):
     if k not in seen:
         seen.add(k)
         rows.append(r)
-hop = collections.defaultdict(set)
-for r in rows:
-    hop[r["tx_hash"]].add(r.get("quote_address") or "")
+is_hop = routing(rows)
 
 pos = collections.defaultdict(lambda: {"buy_usd": 0.0, "sell_usd": 0.0, "buy_amt": 0.0, "sell_amt": 0.0,
                                        "first_buy": None, "last_ts": 0})
@@ -59,7 +57,7 @@ meta = {}
 for r in rows:
     t = r["token"]
     addr, sym = t["address"], t.get("symbol") or ""
-    if excluded(addr, sym) or (addr in hop[r["tx_hash"]] and addr != r.get("quote_address")):
+    if excluded(addr, sym) or is_hop(r):
         continue
     meta.setdefault(addr, {"symbol": sym, "launchpad": r.get("launchpad_platform") or ""})
     p = pos[(r["wallet"], addr)]

@@ -18,14 +18,20 @@ REPORTS = {
     "wallet": ("Claude", "Codex", {"05:13": "08:00", "17:13": "20:00"}, 3, r"daily-flow/reports/(\d{4}-\d\d-\d\d-\d{4})\.md"),
     "x": ("Codex", "Claude", {"07:31": "08:45", "19:31": "20:45"}, 2, r"diary/social-news-diary/(\d{4}-\d\d-\d\d-\d{4})/README\.md"),
 }
-# Temporary handover in AGENTS.md. Set to None when the owner restores the usual rotation.
-TEMPORARY_WRITER = "Codex"
+# A temporary handover: this writer covers both reports, for editions that start before HANDOVER_ENDS (None: until the owner ends it).
+# The last one went from December 30 to January 2 (AGENTS.md). Set TEMPORARY_WRITER to None for the usual rotation.
+TEMPORARY_WRITER, HANDOVER_ENDS = "Codex", "2027-01-03 05:13"
 EARLY = timedelta(minutes=30)   # a run may start a little before its planned time
 HOLDS = timedelta(hours=4)      # a line without a report keeps the other one away for this long
 
 
 def at(day, clock):
     return datetime.strptime(f"{day:%Y-%m-%d} {clock}", "%Y-%m-%d %H:%M")
+
+
+def covering(start):
+    """Who covers both reports for an edition that starts then, or None: the usual rotation."""
+    return TEMPORARY_WRITER if HANDOVER_ENDS is None or start < datetime.strptime(HANDOVER_ENDS, "%Y-%m-%d %H:%M") else None
 
 
 def state(report, now, files, log):
@@ -46,8 +52,8 @@ def state(report, now, files, log):
         return "open", start, f"not there yet, counts as missing from {due:%H:%M} on"
     if now > after - timedelta(hours=hours):
         return "over", start, f"missed, and too late to write it now: the next one starts at {after:%H:%M}"
-    if TEMPORARY_WRITER:
-        return "missing", start, f"MISSING. {TEMPORARY_WRITER} is covering this edition: python3 diary/standin.py take {report} {TEMPORARY_WRITER}"
+    if cover := covering(start):
+        return "missing", start, f"MISSING. {cover} is covering this edition: python3 diary/standin.py take {report} {cover}"
     return "missing", start, f"MISSING. {writer} did not publish it, so {second} writes it: python3 diary/standin.py take {report} {second}"
 
 
@@ -75,9 +81,10 @@ def main(args):
         return
     _, report, who = args
     what, start, text = state(report, now, files, log)
-    if TEMPORARY_WRITER and who != TEMPORARY_WRITER:
-        sys.exit(f"no line added. {TEMPORARY_WRITER} is covering this edition")
-    if what != "missing" and not (what == "open" and who == (TEMPORARY_WRITER or REPORTS[report][0])):
+    cover = covering(start)
+    if cover and who != cover:
+        sys.exit(f"no line added. {cover} is covering this edition")
+    if what != "missing" and not (what == "open" and who == (cover or REPORTS[report][0])):   # a writer who is late takes the own edition early
         sys.exit(f"no line added. {report} report of {start:%m-%d %H:%M}: {text}")
     with open(os.path.join(REPO, LOG), "a", encoding="utf8") as f:
         f.write(f"| {start:%Y-%m-%d %H:%M} | {report} | {who} | {now:%Y-%m-%d %H:%M} | being written |\n")

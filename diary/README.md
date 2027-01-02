@@ -4,7 +4,7 @@
 
 Each list is newest first. Times are in Beijing time.
 
-Codex is covering both the wallet and X reports from December 30, 2026 until the owner changes the assignment. See the [handover rules](../AGENTS.md) and [claim log](stand-ins.md).
+Claude writes the wallet reports and Codex the X reports. From December 30, 2026 to January 2, 2027 Codex covered both. See [who steps in when](../AGENTS.md) and the [claim log](stand-ins.md).
 
 ## X accounts
 

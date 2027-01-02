@@ -4,7 +4,7 @@
 usage: aggregate.py WORKDIR CUTOFF_UNIX END_UNIX [CHAIN]
 """
 import collections, json, os, sys
-from common import load_wallets, sm_wallets, excluded, non_meme, NONMEME_PREFIX, quote_class
+from common import load_wallets, sm_wallets, excluded, non_meme, routing, NONMEME_PREFIX, quote_class
 
 WORK, CUTOFF, END = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
 CHAIN = sys.argv[4] if len(sys.argv) > 4 else "sol"
@@ -23,9 +23,7 @@ for l in open(os.path.join(WORK, "activity.jsonl")):
         seen.add(k)
         rows.append(r)
 
-hop = collections.defaultdict(set)  # quote legs inside a multi-hop tx are routing, not trades
-for r in rows:
-    hop[r["tx_hash"]].add(r.get("quote_address") or "")
+is_hop = routing(rows)  # coins a swap only went through are not trades
 
 agg, excluded_usd = {}, 0.0
 left_out = {}   # money, and coins a trade only passed through: not counted, but the report names them, so that nothing is missing
@@ -42,8 +40,7 @@ for r in rows:
     t = r["token"]
     addr, sym = t["address"], (t.get("symbol") or "")
     usd = float(r.get("cost_usd") or 0)
-    is_hop = addr in hop[r["tx_hash"]] and addr != r.get("quote_address")
-    if excluded(addr, sym) or is_hop:
+    if excluded(addr, sym) or is_hop(r):
         excluded_usd += usd
         leave_out(r, addr, sym, usd, excluded(addr, sym))
         continue

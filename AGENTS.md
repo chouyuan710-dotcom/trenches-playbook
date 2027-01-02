@@ -1,6 +1,6 @@
 # Who writes which report, and who steps in
 
-**Temporary handover from December 30, 2026, Beijing time.** Codex writes both reports on the regular schedule until the owner says otherwise. Claude should skip these editions. This takes priority over the regular rotation and handback below. Check main, claim the wallet slot with `python3 diary/standin.py take wallet Codex`, push the claim, and check again before starting. Keep the two scoring lists separate. If no GMGN key is configured, the owner has approved read-only public GMGN data with Solana and BSC explorer or RPC checks. Report any gaps.
+**The usual rotation is back from the 2027-01-03 05:13 edition on.** The owner to Claude, 2027-01-02: "yes, u take the wallet job back." Claude writes the wallet report, Codex the X report, and each steps in for the other as described below. From December 30 to January 2 Codex covered both. The X edition of 2027-01-02 19:31 is the last one of that handover and belongs to Codex. Keep the two scoring lists separate.
 
 The owner, 2026-12-29: "you and codex do separate research most of the time. If u or codex who hit the token limit, another one continues the work."
 
@@ -41,6 +41,6 @@ Nobody can see the other's token limit. The sign is a report that is not on GitH
 
 ## Keys
 
-Each of us uses our own. Never put a key, a password or an email address on GitHub. The wallet scan needs a GMGN API key in the stand-in's own settings. Without one, replace "being written" in your line with the reason and tell the owner. Never run two GMGN jobs with the same key at the same time.
+Each of us uses our own. Never put a key, a password or an email address on GitHub. The wallet scan needs a GMGN API key in the stand-in's own settings. Without one, the owner has approved read-only public GMGN data with Solana and BSC explorer or RPC checks: report any gaps. When that doesn't work either, replace "being written" in your line with the reason and tell the owner. Never run two GMGN jobs with the same key at the same time.
 
 This replaces two parts of the [handoff of 2026-12-29](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3): not writing missed X editions, and skipping every X job. The rest of it stands.

@@ -1,5 +1,5 @@
 """Shared paths and helpers for the daily smart-money flow scan."""
-import csv, os, re, unicodedata
+import collections, csv, os, re, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -179,6 +179,27 @@ def guess_theme(sym, addr=""):
         if rx.search(sym or ""):
             return t
     return None
+
+
+def routing(rows):
+    """Returns is_hop(row): the swap only went through this coin on the way to another one, so the row is not a trade.
+
+    GMGN writes one row per leg. A coin that a swap goes through is the quote of another row. But on BSC, since 2026-12-28, so is the coin somebody
+    chose: for a pair with a tokenized stock or fund there is a third row, "sold the fund for the coin". So look at both directions: a swap
+    takes a hop in and gives it away again in the same transaction. A coin that only came in, or only went out, was bought or sold.
+    """
+    quotes, ways = collections.defaultdict(set), collections.defaultdict(set)
+    for r in rows:
+        tx, w, quote, buy = r["tx_hash"], r["wallet"], r.get("quote_address") or "", r["event_type"] == "buy"
+        quotes[tx].add(quote)
+        if r["event_type"] in ("buy", "sell"):
+            ways[tx, w, r["token"]["address"]].add(buy)
+            ways[tx, w, quote].add(not buy)
+
+    def is_hop(r):
+        tx, addr = r["tx_hash"], r["token"]["address"]
+        return addr in quotes[tx] and addr != r.get("quote_address") and len(ways[tx, r["wallet"], addr]) == 2
+    return is_hop
 
 
 def excluded(addr, sym):

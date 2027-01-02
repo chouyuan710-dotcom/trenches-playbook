@@ -19,8 +19,8 @@ REPORTS = {
     "x": ("Codex", "Claude", {"07:31": "08:45", "19:31": "20:45"}, 2, r"diary/social-news-diary/(\d{4}-\d\d-\d\d-\d{4})/README\.md"),
 }
 # A temporary handover: this writer covers both reports, for editions that start before HANDOVER_ENDS (None: until the owner ends it).
-# The last one went from December 30 to January 2 (AGENTS.md). Set TEMPORARY_WRITER to None for the usual rotation.
-TEMPORARY_WRITER, HANDOVER_ENDS = "Codex", "2027-01-03 05:13"
+# Now: Claude covers both since January 2 (AGENTS.md). Set TEMPORARY_WRITER to None for the usual rotation.
+TEMPORARY_WRITER, HANDOVER_ENDS = "Claude", None
 EARLY = timedelta(minutes=30)   # a run may start a little before its planned time
 HOLDS = timedelta(hours=4)      # a line without a report keeps the other one away for this long
 

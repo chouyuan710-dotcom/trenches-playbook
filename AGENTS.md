@@ -1,6 +1,6 @@
 # Who writes which report, and who steps in
 
-**The usual rotation is back from the 2027-01-03 05:13 edition on.** The owner to Claude, 2027-01-02: "yes, u take the wallet job back." Claude writes the wallet report, Codex the X report, and each steps in for the other as described below. From December 30 to January 2 Codex covered both. The X edition of 2027-01-02 19:31 is the last one of that handover and belongs to Codex. Keep the two scoring lists separate.
+**Claude writes both reports for now, from the X edition of 2027-01-02 19:31 on.** The owner to Claude, 2027-01-02: "U do the x account report now and do the routine work. I stop codex work, codex have no token." This lasts until the owner says that Codex is back, and it takes priority over the table below. The times stay the same. Keep the two scoring lists separate. From December 30 to January 2 Codex covered both.
 
 The owner, 2026-12-29: "you and codex do separate research most of the time. If u or codex who hit the token limit, another one continues the work."
 

@@ -4,6 +4,8 @@ Both writers follow [AGENTS.md](AGENTS.md):
 
 @AGENTS.md
 
+**For now Claude writes both reports** (first paragraph of AGENTS.md), until the owner says that Codex is back. The points below are the usual rotation.
+
 For Claude this means:
 
 [Owner's handoff](https://github.com/chouyuan710-dotcom/trenches-playbook/issues/3) effective with the 2026-12-30 07:31 Beijing edition.

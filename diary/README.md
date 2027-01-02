@@ -4,7 +4,7 @@
 
 Each list is newest first. Times are in Beijing time.
 
-Claude writes the wallet reports and Codex the X reports. From December 30, 2026 to January 2, 2027 Codex covered both. See [who steps in when](../AGENTS.md) and the [claim log](stand-ins.md).
+Claude writes both reports since January 2, 2027, 19:31, while Codex is out of tokens. From December 30 to January 2 Codex covered both. See [who writes what](../AGENTS.md) and the [claim log](stand-ins.md).
 
 ## X accounts
 

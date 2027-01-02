@@ -19,4 +19,4 @@ When Claude or Codex is out of tokens, the other one writes that edition ([the r
 | 2027-01-02 05:13 | wallet | Codex | 2027-01-02 05:15 | [Wallet report](../daily-flow/reports/2027-01-02-0513.md) |
 | 2027-01-02 07:31 | x | Codex | 2027-01-02 10:33 | [X report](social-news-diary/2027-01-02-0731/README.md) |
 | 2027-01-02 17:13 | wallet | Codex | 2027-01-02 17:13 | [Wallet report](../daily-flow/reports/2027-01-02-1713.md) |
-| 2027-01-02 19:31 | x | Claude | 2027-01-02 21:49 | being written |
+| 2027-01-02 19:31 | x | Claude | 2027-01-02 21:49 | [X report](social-news-diary/2027-01-02-1931/README.md) |

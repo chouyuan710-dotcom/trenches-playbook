@@ -33,18 +33,21 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## X report, since December 27
 
-11 picks, 3 up, average +2%, middle -19%. 6 of them rose 30% or more first; with half sold there the average is +4%.
+11 picks, 2 up, average +11%, middle -19%. 6 of them rose 30% or more first; with half sold there the average is +9%.
 
 | Picked | Coin | At | Highest | End | Result | Half off |
 |---|---|---|---|---|---|---|
+| 01-02 23:26 | [TROLL](https://gmgn.ai/sol/token/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2) | $25.53M | +0% | $25.53M · open | **+0%** | +0% |
+| 01-02 23:26 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $8.80M | +0% | $8.80M · open | **+0%** | +0% |
+| 01-02 23:26 | [善绵绵](https://gmgn.ai/bsc/token/0x5384d176485abf7bfa98c97092771c6db24e7777) | $4.27M | +0% | $4.27M · open | **+0%** | +0% |
 | 12-31 22:30 | [量子猫](https://gmgn.ai/xlayer/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb) | $4.89M | +2% | $3.67M · 01-02 04:00 · exit line | **-25%** | -25% |
 | 12-30 08:52 | [SENSE](https://gmgn.ai/sol/token/GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun) | $659k | +20% | $496k · 12-31 08:00 · exit line | **-25%** | -25% |
 | 12-29 19:45 | [Rings](https://gmgn.ai/sol/token/65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring) | $3.55M | +2% | $2.88M · 12-30 08:00 · exit line | **-19%** | -19% |
-| 12-28 19:48 | [Punch](https://gmgn.ai/sol/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | $707k | +86% | $827k · open | **+17%** | +24% |
-| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +123% | $245k · open | **+2%** | +16% |
+| 12-28 19:48 | [Punch](https://gmgn.ai/sol/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | $707k | +86% | $889k · open | **+26%** | +28% |
+| 12-28 07:51 | [Malfoid](https://gmgn.ai/sol/token/6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga) | $239k | +123% | $234k · 01-02 16:00 · exit line | **-2%** | +14% |
 | 12-27 20:05 | [DRB](https://gmgn.ai/base/token/0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2) | $10.15M | +0% | $8.57M · 12-29 19:45 · left the list | **-16%** | -16% |
 | 12-27 12:13 | [BBLX](https://gmgn.ai/sol/token/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump) | $117k | +32% | $63.4k · 12-28 07:51 · left the list | **-46%** | -8% |
-| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +281% | $316k · open | **+189%** | +110% |
+| 12-27 12:13 | [PQA](https://gmgn.ai/bsc/token/0x0dc7c94a5e0d912613682c10bb7183aecb137777) | $109k | +326% | $420k · open | **+284%** | +157% |
 | 12-27 12:13 | [INSTAR](https://gmgn.ai/sol/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | $371k | +36% | $267k · 12-28 19:48 · left the list | **-28%** | +1% |
 | 12-27 12:13 | [RATTLESNAKE](https://gmgn.ai/sol/token/BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump) | $141k | +118% | $140k · 12-30 04:00 · exit line | **-1%** | +14% |
 | 12-27 12:13 | [HWAN](https://gmgn.ai/sol/token/FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs) | $816k | +0% | $625k · 12-27 20:05 · left the list | **-23%** | -23% |
@@ -78,6 +81,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 
 ## What I changed, newest first
 
+- **01-02 23:26, X report.** **翻过一倍的币，放下线改成最高价的一半**。我拿以前翻过倍的七枚试了一遍：线留在选入价，剩下的那一半平均亏 7%；线放在最高价的一半，平均赚 52%。不过只有七枚，差距大半来自 SOLC 一枚；照新规矩，PQA 也会早早卖在 +42%，拿不到现在的价钱。新规矩只管今晚以后选的币，老的不改。**五格每次都选满**，缺哪条检查就写出来。**下次要看的**：TROLL 和 DRB 到 1 月 4 日 0 点，要是都没有高过今晚的选入价，新年反弹这个判断就是错的，两枚一起放下。
 - **01-02 17:30, wallet report.** GG 两名原买家都留过半，但没有新钱包达到净买 500 美元的门槛。下期按本期同一 Solana 合约核对 CREATE 三名 SM 的余额，至少两人各保留新增买量的一半，并有两名本期未买过的新钱包各净买至少 500 美元且留过半，才算资金继续扩散。
 - **01-02 10:41, X report.** 今后逐一核对同一主题下的具体合约。把费用转账、公开市场买回和实际销毁分别记录。达到保护线后按收盘执行，退出后不拿补查价重算。
 - **01-02 05:32, wallet report.** 上期 SF 两名大买家都留过半，但只有一个新钱包净买至少 500 美元并留过半。下期查 GG 两名大买家是否各留至少一半（约 1,039 万和 482 万枚），另有两个新钱包各净买 500 美元并留过半。
@@ -112,6 +116,7 @@ The top five of both reports, all graded the same way, so I can see what works a
 - It ends when a 4-hour candle closes under its exit line, at that close, or when it leaves the list, at the live price then.
 - "Half off" is the same pick with half of it sold at +30%.
 - Since December 29, 20:00: once a pick has reached +30%, its exit line is its start price, so that a win does not become a loss again.
+- For picks made since January 2, 2027, 23:00: once a pick has doubled, its exit line is half its highest price, so that a big win is not given back. Older picks keep their lines.
 - The lists given in chat end at their exit line or after 48 hours. The first one had no exit lines.
 - The highest price leaves out the hour of the pick. Fees and thin pools are not counted, so a real trade would have done worse.
 - A pick is an idea to watch, not a trade I made, and not financial advice.

@@ -3343,6 +3343,12 @@
   "text": "L2 Jenner Chain, a pun on the family name Jenner and second-layer chains, the faster networks that sit on top of a blockchain. It is a coin of BNB Chain's new token type CAS20 and has no links.",
   "theme": "platform"
  },
+ "bsc:0xca520000000000000000002ef947d3ec6d822027": {
+  "basis": "name and project link",
+  "date": "2027-01-02",
+  "text": "Believe Cat pairs a cat mascot with the Believe In name. The token listing links to the BSC launchpad’s documentation, which by itself does not establish an endorsement.",
+  "theme": "animals"
+ },
  "bsc:0xca5200000000000000000030aff278c29ce97777": {
   "basis": "name",
   "date": "2026-12-29",
@@ -3432,6 +3438,12 @@
   "date": "2026-12-31",
   "text": "The ticker 你 means “you” in Chinese. The linked message says “this one too” and quotes a year-end reflection on change without identifying a contract.",
   "theme": "culture"
+ },
+ "bsc:0xca520000000000000000006a4ae433c4775c7777": {
+  "basis": "name and https://x.com/jiaodu668/status/2139242004664221734",
+  "date": "2027-01-02",
+  "text": "A [Chinese-language post](https://x.com/jiaodu668/status/2139242004664221734) calls the goat in a short AI animation Koko and links the story to the Year of the Goat. The goat eats the shadow of someone who stole its owner’s shadow. This BSC contract and the Solana mint share the clip but have separate markets.",
+  "theme": "goat"
  },
  "bsc:0xca5200000000000000000072d6bfed53c0c07777": {
   "basis": "name, listing and linked post",
@@ -3547,11 +3559,23 @@
   "text": "Test Token, a joke on the coins that builders make to try things out before the real start. It came out on December 29 at 02:13 in the new token type CAS20 and has no links.",
   "theme": "platform"
  },
+ "bsc:0xca52000000000000000000dddac7e55651132027": {
+  "basis": "project site and linked X account",
+  "date": "2027-01-02",
+  "text": "[Believe In](https://believein.app/) presents itself as a BNB Chain launchpad. It says part of each trade goes into locked liquidity and part pays for buybacks and burns. Its public landing page does not establish that those fees accrue to this token.",
+  "theme": "platform"
+ },
  "bsc:0xca52000000000000000000e0dc65b0ade8c47777": {
   "basis": "name and linked post",
   "date": "2026-12-31",
   "text": "The Chinese name means that responsibility stays constant through change. The linked post calls attention to a meme in a picture without identifying this token.",
   "theme": "cz"
+ },
+ "bsc:0xca52000000000000000000eed9efd9bb3cc87777": {
+  "basis": "name and https://x.com/BSCLuffy_/status/2139284462617985518",
+  "date": "2027-01-02",
+  "text": "The ticker replaces 扬 in 扬帆起航, “set sail”, with the similar-sounding 羊, “sheep”. The [linked post](https://x.com/BSCLuffy_/status/2139284462617985518) connects a Binance greeting to the Year of the Goat. The greeting itself names no contract.",
+  "theme": "goat"
  },
  "bsc:0xca52000000000000000000f040c79bc7d96f7777": {
   "basis": "name and linked post",
@@ -3575,6 +3599,12 @@
   "basis": "linked X post 2138587732092112929",
   "date": "2027-01-01",
   "text": "扭羊歌 is a pun on the name of a folk dance. The linked post revisits a group dance from the previous Year of the Goat, twelve years earlier.",
+  "theme": "goat"
+ },
+ "bsc:0xca52000000000000000000fa1305c79e1f8a7777": {
+  "basis": "name and https://x.com/heyibinance/status/2072225619799109844",
+  "date": "2027-01-02",
+  "text": "领头羊 means the sheep leading a flock, or the leader in an industry. In the [linked reply](https://x.com/heyibinance/status/2072225619799109844), Yi He uses the expression to explain why attacking a bigger rival can make two firms look evenly matched. The reply gives no token address.",
   "theme": "goat"
  },
  "bsc:0xca52000000000000000000fcabeb91fb09537777": {
@@ -4777,6 +4807,12 @@
   "text": "The Japanese name びっくえんじぇる reads Big Angel. The linked group’s site lists its videos and appearances. Its connection to this token is unconfirmed.",
   "theme": "animals"
  },
+ "sol:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": {
+  "basis": "name, artwork and video link",
+  "date": "2027-01-02",
+  "text": "The picture shows a small reptile labelled Greg. The listing links to a video, but the source of the image and any connection to its creator remain unverified.",
+  "theme": "animals"
+ },
  "sol:2A4rTL33d1eBFv4X2rvkHnkqQYCacYsXtdEWz7LXpump": {
   "basis": "name only",
   "date": "2026-12-27",
@@ -5190,6 +5226,12 @@
   "date": "2026-12-28",
   "text": "A copy of '$1', the old joke 'just buy $1 worth of this coin'. No links.",
   "theme": "culture"
+ },
+ "sol:2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump": {
+  "basis": "project website",
+  "date": "2027-01-02",
+  "text": "[Claude Terminal](https://www.claudeterminal.xyz/) describes a Solana interface that turns a typed request into a proposed swap, bridge transfer or bot. The site shows a preview before signing and describes a practice mode. Its name does not establish an affiliation with Anthropic.",
+  "theme": "ai"
  },
  "sol:2bYp5YuE9rXVHpETLux4UGhhA9WQX846rNABS4rT2mh4": {
   "basis": "X post",
@@ -6391,6 +6433,12 @@
   "text": "Rhythm Games, after the rhythm-game videos on TikTok that people follow with their feet. The post behind it speaks of 90 million views in two days.",
   "theme": "culture"
  },
+ "sol:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": {
+  "basis": "project website and https://x.com/tracework/status/2139218949472452866",
+  "date": "2027-01-02",
+  "text": "[GrokBoy](https://tracework1.github.io/grokboy/) collects AI-built games in a browser interface shaped like a handheld console. The [announcement](https://x.com/tracework/status/2139218949472452866) describes each game as a cartridge. The site identifies the library as a fan project.",
+  "theme": "ai"
+ },
  "sol:3uVbrwaUMpYBbj8nQ4c851zLhVFGKCi1MaYukJKbDZE8": {
   "basis": "name and links",
   "date": "2026-12-27",
@@ -6979,6 +7027,12 @@
   "text": "Carries the name of Zama, a company for encrypted smart contracts. I did not check whether it is the official version on Solana.",
   "theme": "platform"
  },
+ "sol:4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": {
+  "basis": "game website and https://x.com/FaucetStein/status/2138989016901095555",
+  "date": "2027-01-02",
+  "text": "[Cinderwake](https://sanctuary-fan-arpg.vercel.app/) is a fan-made action game set in a frozen mountain range, with solo play and groups of up to four. The [linked discussion](https://x.com/FaucetStein/status/2138989016901095555) focuses on renaming a Grok-built game after comparisons with Diablo.",
+  "theme": "ai"
+ },
  "sol:4aZk4ifky8hy59dZ37LDAr3Ui8qqCkDTSLjhB94STuQu": {
   "basis": "its own X posts",
   "date": "2026-12-28",
@@ -7031,6 +7085,12 @@
   "basis": "name only",
   "date": "2026-12-25",
   "text": "cyborgesian, a word play on 'cyborg' and the writer Borges. Only the name is known.",
+  "theme": "ai"
+ },
+ "sol:4emkvbZEAqyjCCE38SSrduArgkQUKGMQfY7yjNMxpump": {
+  "basis": "name and https://x.com/tetsuoai/status/2139169991530586526",
+  "date": "2027-01-02",
+  "text": "The Drowned Reliquary links to [a developer’s account](https://x.com/tetsuoai/status/2139169991530586526) of expanding a one-room Grok 5 game into a dungeon adventure. The developer describes adding a town, character selection and cutscenes. The post describes the game without confirming this mint.",
   "theme": "ai"
  },
  "sol:4fCwRhFEEMeqnervnjCCzQyw436g5WJKPKk7QPC6pump": {
@@ -7164,6 +7224,12 @@
   "date": "2026-12-27",
   "text": "A toilet joke that links a real group for fair access to toilets.",
   "theme": "culture"
+ },
+ "sol:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": {
+  "basis": "project website and https://x.com/igmarinelli/status/2139188737959510193",
+  "date": "2027-01-02",
+  "text": "[LiveWar](https://livewar.org/) maps conflicts, compares regional coverage and replays historical campaigns. A [supporter’s post](https://x.com/igmarinelli/status/2139188737959510193) includes this exact Solana mint and describes an interest in earlier detection of conflict.",
+  "theme": "platform"
  },
  "sol:4qCrbVx2uqiCViEF9fo7QZ7RsBLMmnMfduF5f91opump": {
   "basis": "name only",
@@ -9649,6 +9715,12 @@
   "text": "Pikku, a capybara on a small island on the screen that decides by itself when to eat, play, sleep or learn. The developer Hayden Bleasel showed it on X, and the code is open. The coin links that post, which does not make it official.",
   "theme": "famous"
  },
+ "sol:7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump": {
+  "basis": "name and https://x.com/Zeeko__Dev/status/2139270904836198422",
+  "date": "2027-01-02",
+  "text": "The [linked post](https://x.com/Zeeko__Dev/status/2139270904836198422) collects memes around the phrase “airborne fentanyl” from a political news clip. The author describes it as a trend on X. No independent count of its reach is available.",
+  "theme": "culture"
+ },
  "sol:7qNc6GZqaSQSsZ8yCG4mLqTNxcRJYhi3vb8MnicDpump": {
   "basis": "name and Know Your Meme's page",
   "date": "2026-12-27",
@@ -10159,6 +10231,12 @@
   "text": "Bonnie, a character with its own X and Instagram account from the BONK world; the pool is paired with BONK.",
   "theme": "animals"
  },
+ "sol:8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump": {
+  "basis": "artwork and https://x.com/JakeRobinsonGov/status/2139281087222202751",
+  "date": "2027-01-02",
+  "text": "Duck Tape Banana reverses the familiar artwork of a banana taped to a wall. In the [linked discussion](https://x.com/JakeRobinsonGov/status/2139281087222202751) the banana becomes the strip holding a piece of tape in place.",
+  "theme": "culture"
+ },
  "sol:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": {
   "basis": "name and links",
   "date": "2026-12-25",
@@ -10194,6 +10272,12 @@
   "date": "2026-12-21",
   "text": "The Promptoor, a joke on people who write AI prompts, launched on stonkfun off an X post.",
   "theme": "ai"
+ },
+ "sol:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": {
+  "basis": "name and https://x.com/topfloormoorf/status/2139194668214599872",
+  "date": "2027-01-02",
+  "text": "A [post linked to Willow](https://x.com/topfloormoorf/status/2139194668214599872) uses a willow bending in a storm as a symbol of resilience and points to a TikTok clip. The author suggests making it a coin. The post does not establish that the video creator issued this mint.",
+  "theme": "animals"
  },
  "sol:8XEwD3hK9YdJNTW3BAe4xBtH6aBGQLasoUd1imNLpump": {
   "basis": "name and links",
@@ -12277,6 +12361,12 @@
   "text": "Pepe the frog on Solana, a community coin from 2024.",
   "theme": "animals"
  },
+ "sol:B5oSSQEiAeoHsCYViybuw8Finiik4kqFScE2QEqvJxo6": {
+  "basis": "name and project site",
+  "date": "2027-01-02",
+  "text": "DSI expands to Digital Super Intelligence. Its project link leads to the [Self-Improving Replicator](https://sir.computer/) launch interface, which names Venice as the underlying service.",
+  "theme": "ai"
+ },
  "sol:B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump": {
   "basis": "name only",
   "date": "2026-12-29",
@@ -12648,6 +12738,12 @@
   "text": "The name pairs Doge with a nut and the listing links to the dogenutpump account. No further story could be verified from the page.",
   "theme": "animals"
  },
+ "sol:BUCcBtr52B9vpbs3veeQPBsi8AYfTtr8cRyjnE6ipump": {
+  "basis": "name only",
+  "date": "2027-01-02",
+  "text": "Only the name Fungi Farms is confirmed. The available listing does not identify a farm, game or project behind the mint.",
+  "theme": "unclear"
+ },
  "sol:BUswdDVgsM4kNuqRXywPbpiroKXV4gPNafvaB37wDSk1": {
   "basis": "the pair in the trade data",
   "date": "2026-12-28",
@@ -12863,6 +12959,12 @@
   "date": "2026-12-27",
   "text": "Zakura Cat, a cat for the Zcash theme.",
   "theme": "zcash"
+ },
+ "sol:Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": {
+  "basis": "name and artwork",
+  "date": "2027-01-02",
+  "text": "The mint is listed as Warcoin with ticker WAR. Its artwork resembles an official seal, but the listing gives no evidence of a government connection.",
+  "theme": "unclear"
  },
  "sol:BhfphmUtjUTfj2RfsaTrt97AuvH8BkKTfZfMMFWcpump": {
   "basis": "Hermit website",
@@ -13258,6 +13360,12 @@
   "date": "2026-12-27",
   "text": "10M MCAP BEFORE 2027, a race to a market cap of $10M before the New Year.",
   "theme": "xmas"
+ },
+ "sol:CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump": {
+  "basis": "project site",
+  "date": "2027-01-02",
+  "text": "[5chan](https://5chan.app/) describes an open-source imageboard built on the Bitsocial protocol. It says boards are run without a single network-wide administrator. The site describes the forum, but does not confirm a role for this token.",
+  "theme": "platform"
  },
  "sol:CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
   "basis": "its own X posts",
@@ -13973,6 +14081,12 @@
   "text": "Embervane, a pump.fun coin linking a post on The Colony, a site for AI agents. An AI-agent coin.",
   "theme": "ai"
  },
+ "sol:D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump": {
+  "basis": "studio website",
+  "date": "2027-01-02",
+  "text": "[AFK Studios](https://afkstudios.app/) presents Misprint, a Roblox adventure where the player lines up ink colours across different islands. The studio labels the footage as a concept for a game in development.",
+  "theme": "platform"
+ },
  "sol:D5eXPie8dVhRY5aUpaFsGN91mYyWEohG4mh2eJdbRXY8": {
   "basis": "the pair in the trade data",
   "date": "2026-12-28",
@@ -14429,6 +14543,12 @@
   "text": "A goat coin whose letters spell AGI, now run by its community.",
   "theme": "goat"
  },
+ "sol:DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump": {
+  "basis": "project website",
+  "date": "2027-01-02",
+  "text": "The [Chunky Boy site](https://chunkyboy.fun/) collects posts in which Elon Musk uses the phrase “chunky boy”. The site calls itself a fan project and disclaims ties to Musk, SpaceX and xAI.",
+  "theme": "culture"
+ },
  "sol:Dkw1ZdBRxKyHwjMpqZxrifyvR3VKAFWMdTK8Sg3Epump": {
   "basis": "name",
   "date": "2026-12-25",
@@ -14860,6 +14980,12 @@
   "date": "2026-12-26",
   "text": "Reverie. No links, and I could not find out what stands behind the name.",
   "theme": "unclear"
+ },
+ "sol:EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": {
+  "basis": "project website",
+  "date": "2027-01-02",
+  "text": "The [self-replicating Fart site](https://self-replicating-fart.pages.dev/) depicts token distribution as a spreading cloud and labels wallets as infected. The display does not independently establish how the tokens reached those wallets.",
+  "theme": "culture"
  },
  "sol:EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump": {
   "basis": "name, links and general knowledge",
@@ -15406,6 +15532,12 @@
   "date": "2026-12-28",
   "text": "AI-Trader, an open-source program on GitHub that lets AI trade by itself. The coin was made after the program came onto GitHub's trending list.",
   "theme": "ai"
+ },
+ "sol:Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump": {
+  "basis": "name, artwork and account",
+  "date": "2027-01-02",
+  "text": "Flying Fentanyl Drone turns the phrase “airborne fentanyl” into a visual pun about a drone carrying a parcel. Its account uses the drone version of the joke and links to a search on X.",
+  "theme": "culture"
  },
  "sol:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
   "basis": "diary, name and links",
@@ -16991,6 +17123,12 @@
   "text": "Make Easy Money Everyday, which spells MEME. Made from the TikTok trend of 2027 acronyms.",
   "theme": "culture"
  },
+ "sol:H2RegTAR5VfvifgKkkJMmzJ8gso91rifTEZK2GjNpump": {
+  "basis": "name and https://x.com/Oceanwonders01/status/2138824371682922626",
+  "date": "2027-01-02",
+  "text": "The name identifies Cosmo as a dolphin, and the [linked post](https://x.com/Oceanwonders01/status/2138824371682922626) describes Cosmo greeting the person who filmed the clip. This mint is separate from the hippo naming story. The post gives no mint address.",
+  "theme": "animals"
+ },
  "sol:H2c31USxu35MDkBrGph8pUDUnmzo2e4Rf4hnvL2Upump": {
   "basis": "name, links and general knowledge",
   "date": "2026-12-28",
@@ -17332,6 +17470,12 @@
   "date": "2026-12-26",
   "text": "Blind Ape (@blindaperings). I could only see its name and one link; it has almost no trading.",
   "theme": "unclear"
+ },
+ "sol:HMSzYLJRoME6BxvCyY96DmA7zGgqSjiKPxqHmT6Apump": {
+  "basis": "name and website address",
+  "date": "2027-01-02",
+  "text": "The token spells out BIOS as “Boobies In Open Sight”, a play on the computer term. The pair points to a site with that name, with no verified link to a hardware maker.",
+  "theme": "culture"
  },
  "sol:HMTwjQPHbf82woGKMwDyPHAxgpwVj4boFQPMwk5Bpump": {
   "basis": "name and links",
@@ -18016,6 +18160,12 @@
   "date": "2026-12-26",
   "text": "The Ants, launched on December 26 with a pool paired with the OpenAI share. No links.",
   "theme": "unclear"
+ },
+ "sol:J5RHJefzbEYb2Rs4VPbNqBFfakdgg5ZzZugit6m8pump": {
+  "basis": "name and https://x.com/ugo_0o/status/2139270151681855708",
+  "date": "2027-01-02",
+  "text": "The Solana listing points to a [post about the creator](https://x.com/ugo_0o/status/2139270151681855708) of an animated clip in which a goat eats the shadow of a thief. The poster says the creator plans to claim fees. The post alone does not verify a claim or payment.",
+  "theme": "animals"
  },
  "sol:J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": {
   "basis": "X account @ascension_p2e",

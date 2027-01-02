@@ -1,8 +1,10 @@
 # The Trenches Playbook: A Professional Handbook for Meme Coin Trading
 
-Dec 2, 2026 · bear-market section added Dec 24, 2026 · @Jason
+Dec 2, 2026 · bear-market section added Dec 24, 2026 · 2027 guidance added Jan 2, 2027 · @Jason
 
-**New:** [10 newest fomo videos: what traders think in this bear market](fomo-videos/2026-12-24.md) · [phone PDF](fomo-videos/2026-12-24.pdf)
+**New:** [2027 Meme Trading Guidance](#2027-meme-trading-guidance) · [10 latest fomo videos](fomo-videos/2027-01-02.md)
+
+**Before that:** [what traders think in this bear market](fomo-videos/2026-12-24.md) · [phone PDF](fomo-videos/2026-12-24.pdf)
 
 ## How to use this book
 
@@ -109,6 +111,82 @@ Read it top to bottom: an idea reaches your wallet only after it survives the di
 16) **Fix your worst trades first.** Removing one C-game habit (revenge, FOMO entries, moved stops) does more for you than any new entry method.
 
 > **Daily mantra:** Big force before ticker. Evidence before size. Exit before fantasy. Process before outcome.
+
+## 2027 Meme Trading Guidance
+
+*Written January 2, 2027, from the [10 latest fomo videos](fomo-videos/2027-01-02.md) and our own daily reports. Review it at the end of each month.*
+
+**Start 2027 small and mostly in cash. Trade old rules with smaller size, look for places that bring new people, and raise size only when the market proves it has changed.**
+
+Labels: **\[Said\]** a guest said it · **\[Ours\]** our own numbers · **\[Rule\]** my rule, built from both. The thresholds marked \[Rule\] are starting points, not tested results.
+
+### Where we are now
+
+- **Contracting market.** Bitcoin is near $46,500 and the fear index is at 12 \[Ours, [Jan 2 report](diary/social-news-diary/2027-01-02-1931/README.md)\].
+- **Few new buyers.** In 2026, once all of crypto X talked about a coin, it was finished, because nobody new came in to buy ([47:28](https://www.youtube.com/watch?v=JtXWLPfBjl0&t=2848s)) \[Said, @ThePumponomics\].
+- **Small coins rarely grow.** Of 656 coins first seen under $250K on Dec 14–24, 4 touched $1M \[Ours\].
+- **Following wallets alone did not pay.** Our [22 wallet picks](diary/picks/README.md#wallet-report-since-december-27) average −13%, with 4 up. The 11 X picks average +11%, but the middle one is −19%: one coin, PQA, carries the list \[Ours\]. Both samples are small.
+
+### How to trade memes in this market
+
+1. **Bet small.** The most common advice of 100+ guests (38%) \[Said\]. Use the probe size, 0.25–1% of the trading bankroll, and assume it goes to zero. Coins under $250K get the bottom of that range \[Rule\].
+2. **Skip brand-new pairs.** Bots and call groups own the first minutes (Ep 110) \[Said\]. Let a coin live two days and pull back first \[Rule\].
+3. **Check four things before buying:** who buys after me, is this the leading copy, what happens next and when, and can the pool take my exit? One missing answer means no trade \[Rule\].
+4. **Sell into attention.** When the whole timeline talks about your coin, sell at least half \[Rule, from Ep 117\].
+5. **Write the money-out line first.** Sell half at +30%. If a coin doubles, move the exit for the rest up to half of its highest price \[Rule\]. *Honest check:* selling half at +30% improved the wallet picks (−13% to −10%) but cost the X picks a little (+11% to +9%) \[Ours\]. It protects you; it does not create an edge.
+6. **Cut fast, never add lower.** Sell at your written exit, or at −30% at the latest. If a new buy feels wrong and you cannot say why you hold it, leave \[Rule\].
+7. **Stop after eight failed trades of the same kind.** The method does not fit this market (@rvttrades, Ep 107) \[Said\].
+8. **Delete the coin after you sell.** Look again after two weeks (Ep 117) \[Said\].
+9. **Move profit to the bank, and keep a job.** Both come up again and again in these talks \[Said\].
+
+### The switch: when to trade bigger
+
+Count these signs every Sunday \[Rule\]:
+
+1. Bitcoin closes the week above its high of the previous four weeks.
+2. A new meme stays above $100M for seven days.
+3. Small coins hold their price overnight again.
+4. One clear leader takes a story, not 20 copies.
+5. People outside crypto join: friends, normal news, app-store charts.
+
+| Signs | Mode | What to do |
+| --- | --- | --- |
+| 0–1 | Defense (**start here**) | At most two probes open; the rest in cash |
+| 2–3 | Test | Up to 1–3% in a proven leader, at most three positions |
+| 4–5, for two weeks | Attack | Up to 5% in the best leader, inside the [normal limits](#22-sizing-three-caps-take-the-smallest). Hold winners longer, because new buyers now arrive after crypto X does |
+
+Fall back one step as soon as the count falls. **If this never reaches Attack in 2027, staying in Defense was the right trade.** @shillcapital thinks old-style memes will not return at all (Ep 114).
+
+### Opportunities to watch in 2027
+
+Ranked by how likely they are to bring **new people**. This is a watchlist, not a buy list.
+
+| Opportunity | Why it could work | Signal to act on | What kills it |
+| --- | --- | --- | --- |
+| **1. Stocks on-chain** | Four guests point there. It could reach stock traders who never used crypto. Meme pools already pair with stock tokens | Trading keeps growing for weeks, and one platform or coin clearly leads | Rules, or coins that only move for a day on news |
+| **2. A new chain** | @kyle: a new place brings new money, often into the chain's own launchpad token (Ep 113). **Ink:** token planned for Q1 2027. **Elysium:** building starts Jan 21 | Wallets and trading still grow after the rewards stop | Paid hype; the token launch itself is often the moment to sell |
+| **3. Small AI-made games and products** | The hottest story in our reports now: DIABLO, CREATE, GG. People can play them, not just look | People still play after a week; the developer confirms the exact contract | The same fast wallets rotate between the coins; GG had already fallen 85% from its high on Jan 2 |
+| **4. AI or quantum computers against crypto** | @rvttrades sees the story forming (Ep 107). News moves it within minutes | A dated upgrade or release, bought before the date | The date arrives: sell before it, not after |
+| **5. Culture with a date** | You know when attention comes. Next: the Spring Festival Gala on Feb 5 and the Year of the Sheep on Feb 6 | The leading coin makes a new high weeks before | Holding past the date |
+| **6. Old big memes that survive** | Deep pools, known by everyone. In the last two New Years all 21 we checked were up on Jan 4 compared with Dec 27 | A strong Bitcoin, or a clear date | By Jan 31, 19 of the 21 were below Dec 27. Only two years of data |
+
+**My order of work:** learn 1 and 2 now, because they are slow and you have time. Use 3, 4 and 5 for small trades. Leave 6 until Bitcoin turns.
+
+### The year in steps
+
+| When | Do this |
+| --- | --- |
+| **January** | Defense. Sell any New Year trade by Jan 6. Read about Ink and Elysium; buy nothing only because it is new |
+| **February–March** | Trade the Year of the Sheep before Feb 5, not after. Watch the Ink token launch, then wait for the first sell-off to end |
+| **Every month** | Bank part of the profit. Review the five worst trades. Recheck this section against both scoreboards |
+| **End of each quarter** | If 20 or more trades average below zero, halve the size or stop that setup |
+| **Any time** | Follow the switch above, not the calendar. Nobody knows which month the market turns |
+
+### What would prove this wrong
+
+- **Too careful:** three new memes pass $100M and stay there while the switch still says Defense. Then the signs are too slow; change them.
+- **Too hopeful:** stocks on-chain grow, but none of that money reaches memes. Then trade the platforms or the stocks, or stay out.
+- **Winners mislead us.** @Jebbapluv turned $250 into a self-reported $315K with small, fast trades, and still says not to copy (Ep 118, description only). We do not see the accounts that lost.
 
 ## Part I — Market principles: what you are really trading
 
@@ -1318,6 +1396,7 @@ Most traders lose for five reasons: they size too big, so one rug erases a week;
 
 * English auto-captions of 22 recent *in the trenches* videos, downloaded and read in full on 2026-12-02 (Ep 81–82, Ep 84, Ep 86–87, Ep 89–91, Ep 94 and Ep 96–107, with Ep 100 skimmed, plus the Brian Shannon special). Timestamped notes behind every claim are available on request.
 * Full recordings of Ep 107–116 that the host posts on X, turned into text with a speech-to-text program and read in full on 2026-12-24. YouTube blocks automatic reading, so its captions were not used. Quotes and times are in [`fomo-videos/2026-12-24.md`](fomo-videos/2026-12-24.md).
+* For the 2027 guidance (2027-01-02): the full YouTube captions of Ep 117, and only the channel's descriptions of Ep 118 and the 100-trader video. What was read and what was not is listed in [`fomo-videos/2027-01-02.md`](fomo-videos/2027-01-02.md).
 
 ### E. Smart money follow list
 

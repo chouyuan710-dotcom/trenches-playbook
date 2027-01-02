@@ -14,6 +14,7 @@ The 07:31 and 19:31 reports cover the coins mentioned by the X accounts I follow
 
 | Date | Picks (score) | Regime |
 | --- | --- | --- |
+| [2027-01-02 07:31 Social News Diary](social-news-diary/2027-01-02-0731/README.md) · [PDF](social-news-diary/2027-01-02-0731/report.pdf) | PQA, Malfoid, Punch (two slots open) | Four authors mentioned DIABLO, one posted its contract. 量子猫 closed below its exit line at 04:00. 140 entries including context. Quotes checked at 10:41. |
 | [2027-01-01 19:31 Social News Diary](social-news-diary/2027-01-01-1931/README.md) · [PDF](social-news-diary/2027-01-01-1931/report.pdf) | PQA, Malfoid, Punch, 量子猫 (one slot open) | SIR led faucet in six-hour net buying. Two more authors posted the LeanBoy address. 96 entries including context. Quotes checked at 21:38. |
 | [2027-01-01 07:31 Social News Diary](social-news-diary/2027-01-01-0731/README.md) · [PDF](social-news-diary/2027-01-01-0731/report.pdf) | PQA, Malfoid, Punch, 量子猫 (one slot open) | SIR and faucet both rebounded by 04:00. By the 16:29 recheck, faucet had more holders but SIR had stronger net buying. 132 entries including context. |
 | [2026-12-31 19:31 Social News Diary](social-news-diary/2026-12-31-1931/README.md) · [PDF](social-news-diary/2026-12-31-1931/report.pdf) | PQA, Malfoid, Punch, 量子猫 (one slot open) | Five authors posted the faucet address. Two Vect transactions added liquidity to the 量子猫 pool. The size of any separate purchase remains unverified. 168 entries including context. |

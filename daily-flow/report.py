@@ -307,10 +307,14 @@ def pdf_link(n):   # phone PDFs were only made up to the 2026-12-26 05:13 run
     return f"[PDF](pdf/{n}.pdf)" if os.path.exists(os.path.join(HERE, "reports", "pdf", n + ".pdf")) else "—"
 
 
-idx = ["# Reports", "", "Newest first. Every 12 hours, one report covers both chains. "
-       "Runs up to 2026-12-26 05:13 also have a phone PDF.", "",
+# editions somebody else wrote: diary/stand-ins.md links their pages
+stood_in = {page: who for who, page in re.findall(r"(?m)^\|[^|]*\| wallet \| (?!Claude)(\w+) \|[^|]*\|.*/reports/([\d-]+)\.md\)",
+                                                  open(os.path.join(HERE, "..", "diary", "stand-ins.md"), encoding="utf8").read())}
+idx = ["# Wallet Scan · Daily Flow", "", "[Wallet report summaries](../../diary/README.md#wallet-scan) · [Wallet picks](../../diary/picks/README.md#wallet-report-since-december-27)", "",
+       "Newest first. Every 12 hours, one report covers both chains. Runs up to 2026-12-26 05:13 also have a phone PDF.", "",
        "| Run (Beijing) | Report | PDF |", "|---|---|---|"]
-idx += [f"| {r[:10]} {r[11:13]}:{r[13:15]} | [Solana + BSC]({r}.md)" + (f" · [all other coins]({r}-all.md)" if r in second else "") + f" | {pdf_link(r)} |" for r in runs]
+idx += [f"| {r[:10]} {r[11:13]}:{r[13:15]} | [Solana + BSC]({r}.md)" + (f" · [all other coins]({r}-all.md)" if r in second else "")
+        + (f" · {stood_in[r]} stood in" if r in stood_in else "") + f" | {pdf_link(r)} |" for r in runs]
 if old:
     idx += ["", "## Earlier: one report per chain per day", "", "| Date | Solana | BSC |", "|---|---|---|"]
     for d in old:

@@ -2,7 +2,7 @@
 
 Codex follows the same rules when it [stands in](../AGENTS.md).
 
-Each combined Solana and BSC report has three parts and nothing else.
+Each combined Solana and BSC report has three parts and, under the header, [one line about Adam Back's Bitcoin address](../AGENTS.md#adam-backs-address-one-line-in-every-report). Nothing else.
 
 **Market cap rule for all three parts.** Skip meme coins below $10,000 USD in market cap. Do not research, rank or mention them, including in the narrative, picks, review, short lines and swap routes. Exactly $10,000 qualifies. Use the run's existing prices and estimates. Keep the existing treatment of unknown caps and non-meme tokens. Preserve the raw scan and pick history.
 

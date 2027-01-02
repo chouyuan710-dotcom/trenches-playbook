@@ -5,6 +5,7 @@
 #                       SM positions, price every coin, write reports/STAMP.md and STAMP-all.md (STAMP = Beijing YYYY-MM-DD-HHMM)
 #   ./run.sh report     re-render the latest run's report (e.g. after writing work/STAMP/notes.md or data/about.json)
 # A run takes about 90 minutes on GMGN's free plan. If it is interrupted, run it again: it resumes.
+# Right before the report is written, both forms look whether money has left Adam Back's Bitcoin address (../diary/adam_fees.py, no GMGN call).
 set -euo pipefail
 cd "$(dirname "$0")"
 command -v gmgn-cli >/dev/null || npm install -g gmgn-cli@1.7.4 >/dev/null
@@ -12,9 +13,10 @@ python3 -c "import PIL" 2>/dev/null || python3 -m pip install -q pillow   # for 
 # In cloud sessions the network proxy injects the real key; this placeholder is replaced on the wire.
 export GMGN_API_KEY="${GMGN_API_KEY:-gmgn_placeholder_injected_by_proxy}"
 
+address() { timeout 300 python3 ../diary/adam_fees.py || echo "ADAM BACK'S ADDRESS NOT CHECKED, the report shows the time of the last check"; }
 latest() { ls -d work/20??-??-??-???? 2>/dev/null | sort | tail -1 || true; }
 if [ "${1:-}" = "report" ]; then
-  WORK=$(latest); python3 created.py "$WORK"; python3 report.py "$WORK" "$(basename "$WORK")"; exit 0
+  WORK=$(latest); address; python3 created.py "$WORK"; python3 report.py "$WORK" "$(basename "$WORK")"; exit 0
 fi
 
 # resume an unfinished run (no report yet), else start a new one
@@ -48,5 +50,6 @@ for CHAIN in sol bsc; do
 done
 python3 prices.py "$WORK" > "$WORK/prices.log"   # market cap, age and links of every coin (DexScreener, then GMGN)
 python3 created.py "$WORK" > /dev/null           # creation time of every coin whose pool may be younger (cached in data/created.json)
+address
 python3 report.py "$WORK" "$STAMP"
 echo "FINISHED $STAMP"

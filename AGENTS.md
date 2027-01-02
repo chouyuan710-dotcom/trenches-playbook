@@ -23,6 +23,15 @@ In [the diary](diary/README.md), add each edition at the top of its own table, r
 
 Before pushing, check that every report in the X table links to `social-news-diary/` and every report in the wallet table links to `../daily-flow/reports/`. Link the corresponding [X picks](diary/picks/README.md#x-report-since-december-27) or [wallet picks](diary/picks/README.md#wallet-report-since-december-27) when referring to scores.
 
+## Adam Back's address: one line in every report
+
+The owner, 2027-01-03: "yes, check the address in every report." The ADAM coin sends its fees to Adam Back's own Bitcoin address, and the owner wants to know when money leaves it.
+
+- Run `python3 diary/adam_fees.py` right before you write the page. It reads the Bitcoin blocks that are new since the last check and prints the line in English and in Chinese. It needs no key. The wallet report's `run.sh` does this by itself.
+- The line stands under the header, above part 1: English in the wallet report (`report.py` puts it there), Chinese in the X report. Commit [diary/data/adam-fees.json](diary/data/adam-fees.json) together with the report.
+- When money has left, say so in the first sentence of your reply to the owner: how much, when, and to which address. Call it a donation only when Adam Back or the receiver says so, because the chain doesn't show the reason.
+- The line says nothing about buying the coin, and it is not one of the numbered coins.
+
 ## Stepping in
 
 Nobody can see the other's token limit. The sign is a report that is not on GitHub in time.

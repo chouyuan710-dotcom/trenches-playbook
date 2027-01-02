@@ -33,13 +33,14 @@ live.json (from recheck.py) and notes.md, written by hand:
     ### <contract address>
     What is new with this coin in this window, one or two sentences (optional). It is printed after its "About" text.
 
-The top five and how the last five did come from diary/picks/picks.json (picks.py), the "About" texts from data/about.json (about.py).
+The top five and how the last five did come from diary/picks/picks.json (picks.py), the "About" texts from data/about.json (about.py),
+and the line about Adam Back's Bitcoin address under the header from diary/adam_fees.py.
 """
 import glob, json, os, re, sys
 from common import HERE, REPO, CHAIN_NAME, RUDE_NAME, THEMES, guess_theme, non_meme, printable
 import coins, pics
-sys.path.insert(0, os.path.join(REPO, "diary", "picks"))
-import picks  # noqa: E402
+sys.path[:0] = [os.path.join(REPO, "diary", "picks"), os.path.join(REPO, "diary")]
+import picks, adam_fees  # noqa: E402
 
 WORK, STAMP = sys.argv[1], sys.argv[2]
 load, key = coins.load, coins.key
@@ -167,7 +168,7 @@ at = picks.bj(max(at), "%H:%M") if max(at) - min(at) < 600 else f"{picks.bj(min(
 L = [f"# Smart-money flow · {STAMP[:10]} {STAMP[11:13]}:{STAMP[13:15]} Beijing", "",
      f"The {hrs} hours before {STAMP[11:13]}:{STAMP[13:15]}, Solana and BSC. {total('wallets_active')} of {total('wallets_scanned'):,} followed wallets traded {len(RAW):,} coins: "
      f"bought {usd(total('total_buy_usd'))}, sold {usd(total('total_sell_usd'))}. SM wallets bought {usd(total('sm_buy_usd'))}, sold {usd(total('sm_sell_usd'))}." + f" Prices from {at}.", "",
-     *([part["Note"], ""] if part.get("Note") else []),
+     *([part["Note"], ""] if part.get("Note") else []), *([adam_fees.line(), ""] if adam_fees.load() else []),
      "## 1. The narrative", "", "### Now", "", part.get("Now", "_not written yet_"), "", f"Share of the wallets' trading: {TOPICS}.", "",
      "### Could be big next", "", part.get("Next", "_not written yet_"), "",
      ("## 2. My top five" if len(FIVE) == 5 else f"## 2. My picks · {len(FIVE)}"), "", *([part["Five"], ""] if part.get("Five") else [])]

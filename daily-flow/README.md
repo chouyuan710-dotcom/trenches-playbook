@@ -16,6 +16,8 @@ Since 2026-12-27 there are three parts:
 2. **My top five.** For each pick the CA, its picture, days, what it does, how the wallets did, why I chose it, the risk and the plan: sell half at +30%, out when a 4-hour candle closes under the exit line. Then a [review in Chinese](CLAUDE.md) of the last five and what I change. All picks are [graded the same way](../diary/picks/README.md).
 3. **The coins worth reading**, numbered 1, 2, 3 and so on. Together with my top five there are never more than 100. Each one has its market cap, days, CA and picture, two or three sentences on what the coin is doing or what people talk about, and a line on the wallets: who bought or sold, how many still hold it, and what each of them made or lost.
 
+Since 2027-01-03 one line under the header says whether money has left Adam Back's Bitcoin address, where the fees of the ADAM coin go. [`adam_fees.py`](../diary/adam_fees.py) reads it from the Bitcoin chain.
+
 All other coins the wallets traded stand on a second page, `reports/YYYY-MM-DD-HHMM-all.md`, one line each. Nobody needs to read it. It is there to search for a CA.
 
 ### Which coins are on the list
@@ -75,7 +77,7 @@ python3 pics.py work/STAMP ok 7="it shows a slur"   # then take them in, without
 ./run.sh report                         # the final page: it ends with "complete" and must not say "not written yet"
 ```
 
-Then add the new row at the top of the [Wallet Scan table](../diary/README.md#wallet-scan) in the diary and push both pages, `reports/README.md`, `data/`, `pics/` and `diary/picks/` to `main`. One GMGN job at a time: two at once get the key blocked for a while.
+Then add the new row at the top of the [Wallet Scan table](../diary/README.md#wallet-scan) in the diary and push both pages, `reports/README.md`, `data/`, `pics/`, `diary/picks/` and `diary/data/adam-fees.json` to `main`. One GMGN job at a time: two at once get the key blocked for a while.
 
 `work/STAMP/notes.md` holds the parts written by hand: `## Now`, `## Next`, `## Five` (one line above the picks), `## Review` (in Chinese) and `## Coins`, with one `### <contract address>` block for each coin that has news. The rest is filled in by [`report.py`](report.py).
 

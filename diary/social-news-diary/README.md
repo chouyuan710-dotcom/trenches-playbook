@@ -16,6 +16,8 @@
 
 全部帖子、每个币的数字和账号核对仍在每期的 CSV 和 Excel 里，正文不再重复。
 
+**Adam Back 的比特币地址**　从 2027-01-03 07:31 起，标题下面多一行：ADAM 币的手续费打到 Adam Back 自己的比特币地址，用户要求每期都看有没有钱转出（2027-01-03 原话：“yes, check the address in every report”）。写报告前运行 `python3 diary/adam_fees.py`，把它打印的中文那一行放在第一部分前面，并把 [adam-fees.json](../data/adam-fees.json) 和报告一起提交。有钱转出时，回复用户的第一句就要写。[规则](../../AGENTS.md#adam-backs-address-one-line-in-every-report)
+
 **币种图标**　五选和逐币清单按链和完整合约地址匹配图标。生成 PDF 前，先运行 `sm_red.py`，再运行 `python coin_icons.py YYYY-MM-DD-HHMM`（需要 Pillow）。把当期的 `icons/` 和报告一起提交。缺图或合约待核的条目照常列出。
 
 **SM 账号用红色显示。** 名单在 [sm_accounts.csv](sm_accounts.csv)，目前为 @anh_to_mi。从 2026-12-24 23:40 加刊起，报告写好后、生成 PDF 前运行 `python sm_red.py YYYY-MM-DD-HHMM`：只要 SM 账号提到某个币，该币整段都为红色，包括标题、CA、数据、叙事和全部讨论；正文中提到该账号或该 CA 的段落也为红色。网页、PDF 和 Excel 相同；GitHub 页面不能显示彩色文字，改用 🔴 标记。SM 只表示该账号曾较早提到大涨的币，不代表其持仓或买入。
